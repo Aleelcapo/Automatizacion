@@ -1,4 +1,4 @@
-import React, {useMemo} from 'react';
+import React, {createContext, useContext, useMemo} from 'react';
 import * as THREE from 'three';
 import {useThree} from '@react-three/fiber';
 import {LineSegments2} from 'three/examples/jsm/lines/LineSegments2.js';
@@ -45,12 +45,12 @@ export const gradiente = () => {
 
 // ---------- silueta: casco invertido con grosor constante en píxeles ----------
 const cacheSilueta = new Map<string, THREE.ShaderMaterial>();
-export const matSilueta = (px: number, w: number, h: number) => {
-  const k = `${px}|${w}|${h}`;
+export const matSilueta = (px: number, w: number, h: number, tinta = TINTA) => {
+  const k = `${px}|${w}|${h}|${tinta}`;
   let m = cacheSilueta.get(k);
   if (m) return m;
   m = new THREE.ShaderMaterial({
-    uniforms: {grosor: {value: px}, res: {value: new THREE.Vector2(w, h)}, color: {value: new THREE.Color(TINTA)}},
+    uniforms: {grosor: {value: px}, res: {value: new THREE.Vector2(w, h)}, color: {value: new THREE.Color(tinta)}},
     vertexShader: `
       uniform float grosor; uniform vec2 res;
       void main(){
@@ -99,6 +99,34 @@ export const useRes = () => {
   return [size.width, size.height] as const;
 };
 
+// ---------- acabado (plano = serie vieja, suave = sombreado continuo tipo "plastilina pintada") ----------
+export type Acabado = {suave: boolean; linea: number; silueta: number; umbral: number; tinta: string};
+export const ACABADO_PLANO: Acabado = {suave: false, linea: 1, silueta: 1, umbral: 0, tinta: TINTA};
+export const AcabadoCtx = createContext<Acabado>(ACABADO_PLANO);
+const cacheSuave = new Map<string, THREE.Material>();
+export const matSuave = (color: string, opts: {mapa?: THREE.Texture; vertexColors?: boolean; opacity?: number; doble?: boolean} = {}) => {
+  const k = `${color}|${opts.mapa?.uuid ?? ''}|${opts.vertexColors ? 1 : 0}|${opts.opacity ?? 1}|${opts.doble ? 1 : 0}`;
+  let m = cacheSuave.get(k);
+  if (m) return m;
+  const o = opts.opacity ?? 1;
+  m = new THREE.MeshStandardMaterial({
+    color,
+    roughness: 0.82,
+    metalness: 0,
+    map: opts.mapa ?? null,
+    vertexColors: !!opts.vertexColors,
+    transparent: o < 1,
+    opacity: o,
+    depthWrite: o >= 1,
+    side: opts.doble ? THREE.DoubleSide : THREE.FrontSide,
+    polygonOffset: true,
+    polygonOffsetFactor: 1,
+    polygonOffsetUnits: 1,
+  });
+  cacheSuave.set(k, m);
+  return m;
+};
+
 // ---------- materiales de color ----------
 const cacheMat = new Map<string, THREE.Material>();
 export const matColor = (color: string, opts: {mapa?: THREE.Texture; vertexColors?: boolean; opacity?: number; doble?: boolean} = {}) => {
@@ -142,16 +170,22 @@ export const P: React.FC<
   }
 > = ({geo, color = '#ffffff', mapa, vc, opacity = 1, doble, linea = 1.6, silueta = 2.2, umbral = 28, sombra = true, colorLinea, position, rotation, scale}) => {
   const [w, h] = useRes();
+  const ac = useContext(AcabadoCtx);
+  const lw = linea * ac.linea;
+  const sw = silueta * ac.silueta;
+  const um = Math.max(umbral, ac.umbral);
+  const cl0 = colorLinea ?? ac.tinta;
   const lineas = useMemo(() => {
-    if (!linea) return null;
-    const l = new LineSegments2(aristas(geo, umbral), matLinea(linea, w, h, colorLinea));
+    if (!lw) return null;
+    const l = new LineSegments2(aristas(geo, um), matLinea(lw, w, h, cl0));
     l.frustumCulled = false;
     return l;
-  }, [geo, linea, umbral, w, h, colorLinea]);
+  }, [geo, lw, um, w, h, cl0]);
+  const mat = ac.suave ? matSuave(color, {mapa, vertexColors: vc, opacity, doble}) : matColor(color, {mapa, vertexColors: vc, opacity, doble});
   return (
     <group position={position} rotation={rotation} scale={scale}>
-      <mesh geometry={geo} material={matColor(color, {mapa, vertexColors: vc, opacity, doble})} castShadow={sombra} />
-      {silueta > 0 && opacity >= 1 && <mesh geometry={geo} material={matSilueta(silueta, w, h)} />}
+      <mesh geometry={geo} material={mat} castShadow={sombra} receiveShadow={ac.suave && opacity >= 1} />
+      {sw > 0 && opacity >= 1 && <mesh geometry={geo} material={matSilueta(sw, w, h, ac.tinta)} />}
       {lineas && <primitive object={lineas} />}
     </group>
   );

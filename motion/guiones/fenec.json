@@ -1,0 +1,124 @@
+{
+ "id": "fenec",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "fenec1",
+   "text": "Si tu tío Claudio vuelve de Marruecos y te regala un zorrito chiquito, color arena, con unas orejas más grandes que su cabeza… felicidades, tienes un fénec.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "fénec."
+    ]
+   ]
+  },
+  {
+   "scene": "fenec2",
+   "text": "Le pones una camita, croquetas de gato y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "fenec3",
+   "text": "Pero a la noche no te deja dormir: corre, salta y chilla como alarma.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "fenec4",
+   "text": "Es que en el desierto de día hace demasiado calor, así que sale a cazar de noche. Mientras tú duermes, él está en su horario de trabajo. Ese es su día.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "día."
+    ]
+   ]
+  },
+  {
+   "scene": "fenec5",
+   "text": "Pero a la semana el sillón tiene un agujero y las macetas están vacías.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "fenec6",
+   "text": "Es que en la arena vive en madrigueras que él mismo cava. Si no tiene dónde escarbar, escarba lo que encuentre. Por eso necesita un cajón grande con arena o tierra. Esa es su madriguera.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "madriguera."
+    ]
+   ]
+  },
+  {
+   "scene": "fenec7",
+   "text": "Pero en invierno lo ves temblando, hecho bolita.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "fenec8",
+   "text": "Es que esas orejas gigantes no son para oír mejor: son radiadores. Sueltan el calor del cuerpo. En el desierto eso lo salva… pero en una casa fría lo congela.",
+   "keys": [],
+   "sfx": [
+    [
+     "pop",
+     "radiadores."
+    ]
+   ]
+  },
+  {
+   "scene": "fenec9",
+   "text": "Pero con las croquetas de gato engorda y se enferma.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "fenec10",
+   "text": "Es que en la naturaleza come insectos, lagartijas, huevos y algo de fruta. Necesita proteína de verdad.",
+   "keys": [],
+   "sfx": [
+    [
+     "pop",
+     "proteína"
+    ]
+   ]
+  },
+  {
+   "scene": "fenec11",
+   "text": "Ahora sí, tienes un fénec feliz. Y cuidado con la puerta: si se escapa, no lo alcanzas ni en moto.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "feliz."
+    ]
+   ]
+  }
+ ]
+}
