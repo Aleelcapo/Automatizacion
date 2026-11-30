@@ -6,7 +6,7 @@ import {RenderPass} from 'three/examples/jsm/postprocessing/RenderPass.js';
 import {GTAOPass} from 'three/examples/jsm/postprocessing/GTAOPass.js';
 import {OutputPass} from 'three/examples/jsm/postprocessing/OutputPass.js';
 import {RoundedBoxGeometry} from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
-import {Acabado, AcabadoCtx, G, P, canvasTex, cil, esf, rnd} from './kit';
+import {Acabado, AcabadoCtx, G, P, canvasTex, cil, esf, gradienteSuave, rnd} from './kit';
 
 /*
  Acabado "suave" (serie Mascotas, tanda 2):
@@ -18,7 +18,7 @@ import {Acabado, AcabadoCtx, G, P, canvasTex, cil, esf, rnd} from './kit';
 */
 
 export const TINTA_SUAVE = '#2a2220';
-export const ACABADO_SUAVE: Acabado = {suave: true, linea: 0.55, silueta: 0.6, umbral: 50, tinta: TINTA_SUAVE};
+export const ACABADO_SUAVE: Acabado = {suave: true, linea: 0.9, silueta: 1.35, umbral: 38, tinta: TINTA_SUAVE, ondula: 0.45};
 
 export const ConAcabado: React.FC<{children: React.ReactNode}> = ({children}) => <AcabadoCtx.Provider value={ACABADO_SUAVE}>{children}</AcabadoCtx.Provider>;
 
@@ -259,7 +259,7 @@ export const Plano: React.FC<{w: number; h: number; tex?: THREE.Texture; color?:
 }) => (
   <mesh position={position} rotation={rotation} receiveShadow={sombra}>
     <planeGeometry args={[w, h]} />
-    <meshStandardMaterial color={color} map={tex ?? null} roughness={0.9} metalness={0} />
+    <meshToonMaterial color={color} map={tex ?? null} gradientMap={gradienteSuave()} />
   </mesh>
 );
 

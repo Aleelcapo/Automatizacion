@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import {AbsoluteFill, Audio, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {ThreeCanvas} from '@remotion/three';
 import datos from '../data/fenec.json';
-import {Camara, G, P, Pose, canvasTex, cil, esf, lerp, poseCamara, r, rnd, tiemposPalabras, tuboAhusado, ventana} from './kit';
+import {Camara, G, P, Pose, gradienteSuave, canvasTex, cil, esf, lerp, poseCamara, r, rnd, tiemposPalabras, tuboAhusado, ventana} from './kit';
 import {Confeti, ICONOS, Ic, Ranura, Sprite, crearSubtitulo, texOndas} from './mascotas';
 import {ConAcabado, Cuenco, LucesSuaves, Plano, PostAO, Tio2, cajaR, capsula, texArena, texParedPaneles, texPisoTablas, texTela, toro} from './acabado';
 import {FUENTE} from '../serie/tema';
@@ -302,7 +302,7 @@ const Sala: React.FC<{t: number; noche: number}> = ({t, noche}) => {
         <P geo={cajaR(0.6, 0.45, 0.04, 0.015)} color="#7a5232" />
         <mesh position={[0, 0, 0.022]}>
           <planeGeometry args={[0.52, 0.37]} />
-          <meshStandardMaterial color="#f2c98a" roughness={1} />
+          <meshToonMaterial color="#f2c98a" gradientMap={gradienteSuave()} />
         </mesh>
         <P geo={esf(0.08, 20)} color="#e0784a" position={[0.1, 0.05, 0.03]} scale={[1, 1, 0.2]} silueta={0} />
         <P geo={cajaR(0.5, 0.08, 0.01, 0.004)} color="#d9a05e" position={[0, -0.12, 0.03]} silueta={0} linea={0} />
@@ -351,7 +351,7 @@ const geoDunas = G('dunas', () => {
 const Desierto: React.FC<{t: number; noche: number}> = ({t, noche}) => (
   <group position={[DES, 0, 0]}>
     <mesh geometry={geoDunas} receiveShadow>
-      <meshStandardMaterial map={texArena()} color="#ffffff" roughness={0.95} />
+      <meshToonMaterial map={texArena()} color="#ffffff" gradientMap={gradienteSuave()} />
     </mesh>
     {/* duna con madriguera */}
     <P geo={esf(1, 48)} color="#efc58a" position={[-0.6, -0.55, -0.6]} scale={[1.6, 0.9, 1.2]} silueta={1.4} linea={0} />
@@ -445,14 +445,14 @@ const Escena: React.FC<{t: number}> = ({t}) => {
 
   return (
     <ConAcabado>
-      <Camara pos={cam.pos} obj={cam.obj} fov={cam.fov} />
+      <Camara {...tele(cam, 1.9)} />
       {!enDes && (
         <LucesSuaves
           area={3.6}
           centro={[0.3, 0.6, -0.6]}
           dir={nocheSala ? [0.35, 1, 0.5] : [-0.45, 1, 0.6]}
-          sol={nocheSala ? 0.8 : 1.9}
-          cielo={nocheSala ? 0.85 : 1.6}
+          sol={nocheSala ? 0.55 : 1.15}
+          cielo={nocheSala ? 1.25 : 2.35}
           tono={nocheSala ? '#a9b8ff' : '#fff4e2'}
         />
       )}
@@ -461,12 +461,12 @@ const Escena: React.FC<{t: number}> = ({t}) => {
           area={4}
           centro={[DES, 0.3, 0]}
           dir={[0.6, 1, -0.4]}
-          sol={lerp(2.2, 0.7, nocheDes)}
-          cielo={lerp(1.6, 0.8, nocheDes)}
+          sol={lerp(1.35, 0.5, nocheDes)}
+          cielo={lerp(2.3, 1.2, nocheDes)}
           tono={nocheDes > 0.5 ? '#9fb2ff' : '#fff0d2'}
         />
       )}
-      <PostAO radio={enDes ? 0.6 : 0.3} />
+      <PostAO radio={enDes ? 0.6 : 0.3} fuerza={0.35} />
       {!enDes && cosas}
       {enDes && <Desierto t={t} noche={nocheDes} />}
       {conTio && (
@@ -493,6 +493,12 @@ const Escena: React.FC<{t: number}> = ({t}) => {
       )}
     </ConAcabado>
   );
+};
+/** Aleja la cámara y cierra el lente manteniendo el encuadre: menos deformación de perspectiva, look más ilustrado. */
+const tele = (c: {pos: THREE.Vector3; obj: THREE.Vector3; fov: number}, k: number) => {
+  const d = c.pos.clone().sub(c.obj);
+  const fov = (2 * Math.atan(Math.tan(((c.fov / 2) * Math.PI) / 180) / k) * 180) / Math.PI;
+  return {pos: c.obj.clone().add(d.multiplyScalar(k)), obj: c.obj, fov};
 };
 const cl01 = (x: number) => Math.max(0, Math.min(1, x));
 

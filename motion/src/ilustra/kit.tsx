@@ -43,22 +43,39 @@ export const gradiente = () => {
   return _grad;
 };
 
+// gradiente "dibujo": luz plana, terminador corto y suave, sombra apenas más oscura
+let _gradS: THREE.DataTexture | null = null;
+export const gradienteSuave = () => {
+  if (_gradS) return _gradS;
+  const v = [214, 218, 232, 250, 255, 255, 255, 255];
+  const data = new Uint8Array(v.flatMap((x) => [x, x, x, 255]));
+  _gradS = new THREE.DataTexture(data, v.length, 1, THREE.RGBAFormat);
+  _gradS.minFilter = THREE.LinearFilter;
+  _gradS.magFilter = THREE.LinearFilter;
+  _gradS.generateMipmaps = false;
+  _gradS.needsUpdate = true;
+  return _gradS;
+};
+
 // ---------- silueta: casco invertido con grosor constante en píxeles ----------
 const cacheSilueta = new Map<string, THREE.ShaderMaterial>();
-export const matSilueta = (px: number, w: number, h: number, tinta = TINTA) => {
-  const k = `${px}|${w}|${h}|${tinta}`;
+export const matSilueta = (px: number, w: number, h: number, tinta = TINTA, ondula = 0) => {
+  const k = `${px}|${w}|${h}|${tinta}|${ondula}`;
   let m = cacheSilueta.get(k);
   if (m) return m;
   m = new THREE.ShaderMaterial({
-    uniforms: {grosor: {value: px}, res: {value: new THREE.Vector2(w, h)}, color: {value: new THREE.Color(tinta)}},
+    uniforms: {grosor: {value: px}, res: {value: new THREE.Vector2(w, h)}, color: {value: new THREE.Color(tinta)}, ondula: {value: ondula}},
     vertexShader: `
-      uniform float grosor; uniform vec2 res;
+      uniform float grosor; uniform vec2 res; uniform float ondula;
       void main(){
         vec4 p = projectionMatrix * modelViewMatrix * vec4(position,1.0);
+        vec3 wp = (modelMatrix * vec4(position,1.0)).xyz * 9.0;
+        float nz = sin(wp.x*3.1+wp.y*1.7)*0.5 + sin(wp.y*4.3-wp.z*2.9)*0.35 + sin(wp.z*5.7+wp.x*2.3)*0.25;
+        float g = grosor * (1.0 + ondula * nz);
         vec3 n = normalize(normalMatrix * normal);
         vec4 q = projectionMatrix * vec4(n, 0.0);
         vec2 d = q.xy; float L = length(d);
-        if (L > 1e-5) p.xy += (d / L) * grosor * 2.0 / res * p.w;
+        if (L > 1e-5) p.xy += (d / L) * g * 2.0 / res * p.w;
         gl_Position = p;
       }`,
     fragmentShader: `uniform vec3 color; void main(){ gl_FragColor = vec4(color,1.0); }`,
@@ -100,7 +117,7 @@ export const useRes = () => {
 };
 
 // ---------- acabado (plano = serie vieja, suave = sombreado continuo tipo "plastilina pintada") ----------
-export type Acabado = {suave: boolean; linea: number; silueta: number; umbral: number; tinta: string};
+export type Acabado = {suave: boolean; linea: number; silueta: number; umbral: number; tinta: string; ondula?: number};
 export const ACABADO_PLANO: Acabado = {suave: false, linea: 1, silueta: 1, umbral: 0, tinta: TINTA};
 export const AcabadoCtx = createContext<Acabado>(ACABADO_PLANO);
 const cacheSuave = new Map<string, THREE.Material>();
@@ -109,10 +126,9 @@ export const matSuave = (color: string, opts: {mapa?: THREE.Texture; vertexColor
   let m = cacheSuave.get(k);
   if (m) return m;
   const o = opts.opacity ?? 1;
-  m = new THREE.MeshStandardMaterial({
+  m = new THREE.MeshToonMaterial({
     color,
-    roughness: 0.82,
-    metalness: 0,
+    gradientMap: gradienteSuave(),
     map: opts.mapa ?? null,
     vertexColors: !!opts.vertexColors,
     transparent: o < 1,
@@ -185,7 +201,7 @@ export const P: React.FC<
   return (
     <group position={position} rotation={rotation} scale={scale}>
       <mesh geometry={geo} material={mat} castShadow={sombra} receiveShadow={ac.suave && opacity >= 1} />
-      {sw > 0 && opacity >= 1 && <mesh geometry={geo} material={matSilueta(sw, w, h, ac.tinta)} />}
+      {sw > 0 && opacity >= 1 && <mesh geometry={geo} material={matSilueta(sw, w, h, ac.tinta, ac.ondula ?? 0)} />}
       {lineas && <primitive object={lineas} />}
     </group>
   );
