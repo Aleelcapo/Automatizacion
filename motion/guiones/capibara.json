@@ -1,0 +1,124 @@
+{
+ "id": "capibara",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "capibara1",
+   "text": "Si tu tío Claudio vuelve de Venezuela y te regala un roedor del tamaño de un perro, con cara cuadrada y cara de que nada le importa… felicidades, tienes un capibara.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "capibara."
+    ]
+   ]
+  },
+  {
+   "scene": "capibara2",
+   "text": "Le pones un rincón en el patio, pasto y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "capibara3",
+   "text": "Pero a los días notas que tiene la piel reseca y agrietada.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "capibara4",
+   "text": "Es que el capibara es medio pez: vive en ríos y lagunas, se mete al agua para refrescarse y para esconderse. Sin agua se le quema la piel. Por eso necesita una pileta donde meterse entero. Esa es su laguna.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "laguna."
+    ]
+   ]
+  },
+  {
+   "scene": "capibara5",
+   "text": "Pero luego lo ves triste, echado todo el día sin comer.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "capibara6",
+   "text": "Es que en la naturaleza vive en grupos de diez o veinte. Solo se deprime. Esa es su familia.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "familia."
+    ]
+   ]
+  },
+  {
+   "scene": "capibara7",
+   "text": "Pero un día lo ves comiéndose su propia caca.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "capibara8",
+   "text": "Es que el pasto es muy difícil de digerir. Así que hace dos tipos de popó: uno blandito, lleno de vitaminas, que se vuelve a comer para aprovecharlo. Asqueroso, pero normal.",
+   "keys": [],
+   "sfx": [
+    [
+     "pop",
+     "normal."
+    ]
+   ]
+  },
+  {
+   "scene": "capibara9",
+   "text": "Pero también muerde la cerca, la puerta y la mesa.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "capibara10",
+   "text": "Es que sus dientes nunca dejan de crecer. Tiene que gastarlos con pasto duro y ramas. Esos son sus cepillos.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "cepillos."
+    ]
+   ]
+  },
+  {
+   "scene": "capibara11",
+   "text": "Ahora sí, tienes un capibara feliz. Y no te sorprendas si un pájaro se le sube a la cabeza: le cae bien a todo el mundo.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "feliz."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2096 @@
+{
+ "id": "suricata",
+ "duration": 70.92,
+ "beats": [
+  {
+   "scene": "suricata1",
+   "sfx": [
+    [
+     "coin",
+     "suricata."
+    ]
+   ],
+   "start": 0.0,
+   "dur": 10.78,
+   "text": "Si tu tío Claudio vuelve de Sudáfrica y te regala un bichito flaco que se para en dos patas y mira para todos lados como guardia de seguridad… felicidades, tienes una suricata.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.285,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.285,
+     "e": 0.405,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.405,
+     "e": 0.585,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.585,
+     "e": 1.045,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.045,
+     "e": 1.465,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.465,
+     "e": 1.605,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.605,
+     "e": 2.185,
+     "w": "Sudáfrica",
+     "a": [
+      "sudáfrica"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.185,
+     "e": 2.505,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.505,
+     "e": 2.605,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.605,
+     "e": 2.925,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.925,
+     "e": 3.105,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.105,
+     "e": 3.525,
+     "w": "bichito",
+     "a": [
+      "bichito"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.525,
+     "e": 3.985,
+     "w": "flaco",
+     "a": [
+      "flaco"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.985,
+     "e": 4.205,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.205,
+     "e": 4.395,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.395,
+     "e": 4.585,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.585,
+     "e": 4.685,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.685,
+     "e": 4.845,
+     "w": "dos",
+     "a": [
+      "dos"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.845,
+     "e": 5.385,
+     "w": "patas",
+     "a": [
+      "patas"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.385,
+     "e": 5.605,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.605,
+     "e": 5.805,
+     "w": "mira",
+     "a": [
+      "mira"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.805,
+     "e": 6.005,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.005,
+     "e": 6.285,
+     "w": "todos",
+     "a": [
+      "todos"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.285,
+     "e": 6.625,
+     "w": "lados",
+     "a": [
+      "lados"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.625,
+     "e": 6.965,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.965,
+     "e": 7.325,
+     "w": "guardia",
+     "a": [
+      "guardia"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.325,
+     "e": 7.445,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.445,
+     "e": 7.925,
+     "w": "seguridad…",
+     "a": [
+      "seguridad"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.24,
+     "e": 8.945,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.31,
+     "e": 9.575,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.575,
+     "e": 9.975,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.975,
+     "e": 10.535,
+     "w": "suricata.",
+     "a": [
+      "suricata"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "suricata2",
+   "sfx": [],
+   "start": 10.78,
+   "dur": 2.83,
+   "text": "La pones en una caja con una mantita y listo.",
+   "words": [
+    {
+     "t": 10.9,
+     "e": 11.025,
+     "w": "La",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.025,
+     "e": 11.245,
+     "w": "pones",
+     "a": [
+      "pones"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.245,
+     "e": 11.445,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.445,
+     "e": 11.585,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.585,
+     "e": 11.905,
+     "w": "caja",
+     "a": [
+      "caja"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.905,
+     "e": 12.125,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.125,
+     "e": 12.285,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.285,
+     "e": 12.765,
+     "w": "mantita",
+     "a": [
+      "mantita"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.765,
+     "e": 13.085,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.085,
+     "e": 13.73,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "suricata3",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 13.61,
+   "dur": 3.79,
+   "text": "Pero a los días ves que se pasa horas parada mirando la ventana.",
+   "words": [
+    {
+     "t": 13.73,
+     "e": 13.865,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.865,
+     "e": 13.965,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.965,
+     "e": 14.145,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.145,
+     "e": 14.385,
+     "w": "días",
+     "a": [
+      "días"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.385,
+     "e": 14.785,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.785,
+     "e": 14.965,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.965,
+     "e": 15.085,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.085,
+     "e": 15.305,
+     "w": "pasa",
+     "a": [
+      "pasa"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.305,
+     "e": 15.765,
+     "w": "horas",
+     "a": [
+      "horas"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.765,
+     "e": 16.265,
+     "w": "parada",
+     "a": [
+      "parada"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.265,
+     "e": 16.645,
+     "w": "mirando",
+     "a": [
+      "mirando"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.645,
+     "e": 16.785,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.785,
+     "e": 17.205,
+     "w": "ventana.",
+     "a": [
+      "ventana"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "suricata4",
+   "sfx": [
+    [
+     "stamp",
+     "cuidarte."
+    ]
+   ],
+   "start": 17.4,
+   "dur": 10.69,
+   "text": "Es que en el desierto siempre hay una suricata de guardia, vigilando que no venga un águila. Si ve algo raro, grita y todas corren a esconderse. Esa es su forma de cuidarte.",
+   "words": [
+    {
+     "t": 17.52,
+     "e": 17.655,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.655,
+     "e": 17.775,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.775,
+     "e": 17.915,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.915,
+     "e": 18.055,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.055,
+     "e": 18.515,
+     "w": "desierto",
+     "a": [
+      "desierto"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.515,
+     "e": 18.995,
+     "w": "siempre",
+     "a": [
+      "siempre"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.995,
+     "e": 19.415,
+     "w": "hay",
+     "a": [
+      "hay"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.415,
+     "e": 19.555,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.555,
+     "e": 20.035,
+     "w": "suricata",
+     "a": [
+      "suricata"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.035,
+     "e": 20.195,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.195,
+     "e": 20.77,
+     "w": "guardia,",
+     "a": [
+      "guardia"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.77,
+     "e": 21.325,
+     "w": "vigilando",
+     "a": [
+      "vigilando"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.325,
+     "e": 21.525,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.525,
+     "e": 21.685,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.685,
+     "e": 21.905,
+     "w": "venga",
+     "a": [
+      "venga"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.905,
+     "e": 22.105,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.105,
+     "e": 22.385,
+     "w": "águila.",
+     "a": [
+      "águila"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.7,
+     "e": 22.865,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.865,
+     "e": 23.005,
+     "w": "ve",
+     "a": [
+      "ve"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.005,
+     "e": 23.205,
+     "w": "algo",
+     "a": [
+      "algo"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.205,
+     "e": 23.585,
+     "w": "raro,",
+     "a": [
+      "raro"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.885,
+     "e": 24.205,
+     "w": "grita",
+     "a": [
+      "grita"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.205,
+     "e": 24.485,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.485,
+     "e": 24.845,
+     "w": "todas",
+     "a": [
+      "todas"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.845,
+     "e": 25.285,
+     "w": "corren",
+     "a": [
+      "corren"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.285,
+     "e": 25.365,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.365,
+     "e": 25.925,
+     "w": "esconderse.",
+     "a": [
+      "esconderse"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.23,
+     "e": 26.585,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.585,
+     "e": 26.825,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.825,
+     "e": 26.965,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.965,
+     "e": 27.245,
+     "w": "forma",
+     "a": [
+      "forma"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.245,
+     "e": 27.445,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.445,
+     "e": 27.885,
+     "w": "cuidarte.",
+     "a": [
+      "cuidarte"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "suricata5",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 28.09,
+   "dur": 3.72,
+   "text": "Pero luego notas que la panza la pone siempre contra la lámpara.",
+   "words": [
+    {
+     "t": 28.21,
+     "e": 28.355,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.355,
+     "e": 28.695,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.695,
+     "e": 29.095,
+     "w": "notas",
+     "a": [
+      "notas"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.095,
+     "e": 29.255,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.255,
+     "e": 29.395,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.395,
+     "e": 29.795,
+     "w": "panza",
+     "a": [
+      "panza"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.795,
+     "e": 29.935,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.935,
+     "e": 30.195,
+     "w": "pone",
+     "a": [
+      "pone"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.195,
+     "e": 30.695,
+     "w": "siempre",
+     "a": [
+      "siempre"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.695,
+     "e": 31.035,
+     "w": "contra",
+     "a": [
+      "contra"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.035,
+     "e": 31.215,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.215,
+     "e": 31.595,
+     "w": "lámpara.",
+     "a": [
+      "lámpara"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "suricata6",
+   "sfx": [
+    [
+     "stamp",
+     "sol."
+    ]
+   ],
+   "start": 31.81,
+   "dur": 11.69,
+   "text": "Es que tiene una mancha oscura en la panza, sin casi nada de pelo. De mañana se para al sol y se calienta por ahí, como un panel solar. Por eso necesita una lámpara de calor. Ese es su sol.",
+   "words": [
+    {
+     "t": 31.93,
+     "e": 32.055,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.055,
+     "e": 32.175,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.175,
+     "e": 32.415,
+     "w": "tiene",
+     "a": [
+      "tiene"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.415,
+     "e": 32.615,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.615,
+     "e": 32.955,
+     "w": "mancha",
+     "a": [
+      "mancha"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.955,
+     "e": 33.375,
+     "w": "oscura",
+     "a": [
+      "oscura"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.375,
+     "e": 33.475,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.475,
+     "e": 33.595,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.595,
+     "e": 34.015,
+     "w": "panza,",
+     "a": [
+      "panza"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.14,
+     "e": 34.355,
+     "w": "sin",
+     "a": [
+      "sin"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.355,
+     "e": 34.655,
+     "w": "casi",
+     "a": [
+      "casi"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.655,
+     "e": 34.975,
+     "w": "nada",
+     "a": [
+      "nada"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.975,
+     "e": 35.195,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.195,
+     "e": 35.395,
+     "w": "pelo.",
+     "a": [
+      "pelo"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.74,
+     "e": 35.885,
+     "w": "De",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.885,
+     "e": 36.145,
+     "w": "mañana",
+     "a": [
+      "mañana"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.145,
+     "e": 36.505,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.505,
+     "e": 36.745,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.745,
+     "e": 36.905,
+     "w": "al",
+     "a": [
+      "al"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.905,
+     "e": 37.145,
+     "w": "sol",
+     "a": [
+      "sol"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.145,
+     "e": 37.365,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.365,
+     "e": 37.505,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.505,
+     "e": 37.985,
+     "w": "calienta",
+     "a": [
+      "calienta"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.985,
+     "e": 38.165,
+     "w": "por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.165,
+     "e": 38.345,
+     "w": "ahí,",
+     "a": [
+      "ahí"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.54,
+     "e": 38.705,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.705,
+     "e": 38.885,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.885,
+     "e": 39.105,
+     "w": "panel",
+     "a": [
+      "panel"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.105,
+     "e": 39.445,
+     "w": "solar.",
+     "a": [
+      "solar"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.78,
+     "e": 39.955,
+     "w": "Por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.955,
+     "e": 40.175,
+     "w": "eso",
+     "a": [
+      "eso"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.175,
+     "e": 40.735,
+     "w": "necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.735,
+     "e": 40.955,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.955,
+     "e": 41.355,
+     "w": "lámpara",
+     "a": [
+      "lámpara"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.355,
+     "e": 41.515,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.515,
+     "e": 41.735,
+     "w": "calor.",
+     "a": [
+      "calor"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.125,
+     "e": 42.465,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.465,
+     "e": 42.805,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.805,
+     "e": 43.005,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.005,
+     "e": 43.305,
+     "w": "sol.",
+     "a": [
+      "sol"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "suricata7",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 43.5,
+   "dur": 2.67,
+   "text": "Pero un día te muerde y no te suelta.",
+   "words": [
+    {
+     "t": 43.62,
+     "e": 43.765,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.765,
+     "e": 43.985,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.985,
+     "e": 44.205,
+     "w": "día",
+     "a": [
+      "día"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.205,
+     "e": 44.465,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.465,
+     "e": 44.965,
+     "w": "muerde",
+     "a": [
+      "muerde"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.965,
+     "e": 45.185,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.185,
+     "e": 45.405,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.405,
+     "e": 45.565,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.565,
+     "e": 46.005,
+     "w": "suelta.",
+     "a": [
+      "suelta"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "suricata8",
+   "sfx": [
+    [
+     "stamp",
+     "familia."
+    ]
+   ],
+   "start": 46.17,
+   "dur": 7.58,
+   "text": "Es que vive en grupos de hasta cuarenta, y sola se estresa. Y una suricata estresada muerde. Esa es su familia.",
+   "words": [
+    {
+     "t": 46.29,
+     "e": 46.415,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.415,
+     "e": 46.535,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.535,
+     "e": 46.695,
+     "w": "vive",
+     "a": [
+      "vive"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.695,
+     "e": 46.915,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.915,
+     "e": 47.135,
+     "w": "grupos",
+     "a": [
+      "grupos"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.135,
+     "e": 47.355,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.355,
+     "e": 47.535,
+     "w": "hasta",
+     "a": [
+      "hasta"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.535,
+     "e": 47.915,
+     "w": "40",
+     "a": [
+      "cuarenta",
+      "40"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.915,
+     "e": 48.425,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.425,
+     "e": 48.765,
+     "w": "sola",
+     "a": [
+      "sola"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.765,
+     "e": 49.085,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.085,
+     "e": 49.605,
+     "w": "estresa.",
+     "a": [
+      "estresa"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.915,
+     "e": 49.995,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.995,
+     "e": 50.155,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.155,
+     "e": 50.675,
+     "w": "suricata",
+     "a": [
+      "suricata"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.675,
+     "e": 51.295,
+     "w": "estresada",
+     "a": [
+      "estresada"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.295,
+     "e": 52.015,
+     "w": "muerde.",
+     "a": [
+      "muerde"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.31,
+     "e": 52.705,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.705,
+     "e": 52.965,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.965,
+     "e": 53.125,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.125,
+     "e": 53.545,
+     "w": "familia.",
+     "a": [
+      "familia"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "suricata9",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 53.75,
+   "dur": 1.825,
+   "text": "Pero tampoco come croquetas.",
+   "words": [
+    {
+     "t": 53.87,
+     "e": 54.015,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.015,
+     "e": 54.395,
+     "w": "tampoco",
+     "a": [
+      "tampoco"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.395,
+     "e": 54.735,
+     "w": "come",
+     "a": [
+      "come"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.735,
+     "e": 55.355,
+     "w": "croquetas.",
+     "a": [
+      "croquetas"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "suricata10",
+   "sfx": [
+    [
+     "pop",
+     "escorpiones."
+    ]
+   ],
+   "start": 55.575,
+   "dur": 6.775,
+   "text": "Es que en la naturaleza come escarabajos, gusanos… y hasta escorpiones. Le pica el veneno, pero aguanta.",
+   "words": [
+    {
+     "t": 55.695,
+     "e": 55.815,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.815,
+     "e": 55.915,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.915,
+     "e": 56.015,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.015,
+     "e": 56.095,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.095,
+     "e": 56.735,
+     "w": "naturaleza",
+     "a": [
+      "naturaleza"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.735,
+     "e": 57.075,
+     "w": "come",
+     "a": [
+      "come"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.075,
+     "e": 57.935,
+     "w": "escarabajos,",
+     "a": [
+      "escarabajos"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.155,
+     "e": 58.655,
+     "w": "gusanos…",
+     "a": [
+      "gusanos"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.655,
+     "e": 59.055,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.055,
+     "e": 59.275,
+     "w": "hasta",
+     "a": [
+      "hasta"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.275,
+     "e": 59.935,
+     "w": "escorpiones.",
+     "a": [
+      "escorpiones"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.43,
+     "e": 60.585,
+     "w": "Le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.585,
+     "e": 60.845,
+     "w": "pica",
+     "a": [
+      "pica"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.845,
+     "e": 60.925,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.925,
+     "e": 61.325,
+     "w": "veneno,",
+     "a": [
+      "veneno"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.535,
+     "e": 61.695,
+     "w": "pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.695,
+     "e": 62.135,
+     "w": "aguanta.",
+     "a": [
+      "aguanta"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "suricata11",
+   "sfx": [
+    [
+     "coin",
+     "feliz."
+    ]
+   ],
+   "start": 62.35,
+   "dur": 8.57,
+   "text": "Ahora sí, tienes una suricata feliz. Y que no te extrañe: va a seguir haciendo guardia, aunque en tu casa no haya águilas.",
+   "words": [
+    {
+     "t": 62.47,
+     "e": 62.735,
+     "w": "Ahora",
+     "a": [
+      "ahora"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.735,
+     "e": 63.015,
+     "w": "sí,",
+     "a": [
+      "sí"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.225,
+     "e": 63.465,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.465,
+     "e": 63.765,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.765,
+     "e": 64.325,
+     "w": "suricata",
+     "a": [
+      "suricata"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.325,
+     "e": 64.625,
+     "w": "feliz.",
+     "a": [
+      "feliz"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.995,
+     "e": 65.055,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.055,
+     "e": 65.155,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.155,
+     "e": 65.255,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.255,
+     "e": 65.355,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.355,
+     "e": 65.855,
+     "w": "extrañe:",
+     "a": [
+      "extrañe"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.035,
+     "e": 66.255,
+     "w": "va",
+     "a": [
+      "va"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.255,
+     "e": 66.375,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.375,
+     "e": 66.575,
+     "w": "seguir",
+     "a": [
+      "seguir"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.575,
+     "e": 66.915,
+     "w": "haciendo",
+     "a": [
+      "haciendo"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.915,
+     "e": 67.475,
+     "w": "guardia,",
+     "a": [
+      "guardia"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.475,
+     "e": 67.795,
+     "w": "aunque",
+     "a": [
+      "aunque"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.795,
+     "e": 68.035,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.035,
+     "e": 68.155,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.155,
+     "e": 68.415,
+     "w": "casa",
+     "a": [
+      "casa"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.415,
+     "e": 68.775,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.775,
+     "e": 69.035,
+     "w": "haya",
+     "a": [
+      "haya"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.035,
+     "e": 69.575,
+     "w": "águilas.",
+     "a": [
+      "águilas"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}

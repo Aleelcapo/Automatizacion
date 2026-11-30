@@ -334,8 +334,7 @@ const Sofa: React.FC<{roto?: boolean}> = ({roto}) => (
   </group>
 );
 
-const Mesita: React.FC<{t: number}> = ({t}) => {
-  const suena = ventana(t, ev.chilla, ev.es1 + 0.3, 0.1);
+const Mesita: React.FC<{t: number; suena: number}> = ({t, suena}) => {
   const sac = suena * Math.sin(t * 70) * 0.06;
   return (
     <group>
@@ -366,7 +365,7 @@ const Mesita: React.FC<{t: number}> = ({t}) => {
   );
 };
 
-const CAMA: [number, number, number] = [1.25, 0, -0.85];
+export const CAMA: [number, number, number] = [1.25, 0, -0.85];
 const Camita: React.FC = () => (
   <group>
     <P geo={cil(0.3, 0.31, 0.05, 40)} color="#7fb6c8" position={[0, 0.025, 0]} />
@@ -375,8 +374,8 @@ const Camita: React.FC = () => (
   </group>
 );
 
-const CAJON: [number, number, number] = [0.05, 0, -1.2];
-const Cajon: React.FC = () => (
+export const CAJON: [number, number, number] = [0.05, 0, -1.2];
+export const Cajon: React.FC = () => (
   <group>
     {[-1, 1].map((s) => (
       <P key={s} geo={cajaR(0.95, 0.16, 0.05, 0.015)} color="#c8935e" position={[0, 0.08, s * 0.33]} />
@@ -411,8 +410,8 @@ const Puerta: React.FC<{abre: number}> = ({abre}) => (
   </group>
 );
 
-type EstadoSala = {roto?: boolean; vacia?: boolean; cajon?: boolean; ventana?: 'dia' | 'noche' | 'nieve'; puerta?: number; bichos?: boolean};
-const Sala: React.FC<{t: number; noche: number; e?: EstadoSala}> = ({t, noche, e = {}}) => {
+export type EstadoSala = {roto?: boolean; vacia?: boolean; cajon?: boolean; ventana?: 'dia' | 'noche' | 'nieve'; puerta?: number; bichos?: boolean};
+export const Sala: React.FC<{t: number; noche: number; e?: EstadoSala; suena?: number; sinCama?: boolean; sinComida?: boolean}> = ({t, noche, e = {}, suena = 0, sinCama, sinComida}) => {
   _tv ??= texVentana();
   _tvN ??= texVentanaNoche();
   _tvI ??= texVentanaNieve();
@@ -460,24 +459,30 @@ const Sala: React.FC<{t: number; noche: number; e?: EstadoSala}> = ({t, noche, e
       {/* alfombra */}
       <P geo={cajaR(2.4, 0.02, 1.6, 0.01)} color="#ffffff" mapa={texTela('#f3e7d2', '#e8b98a', 'huellas', [3, 2])} position={[1.0, 0.01, -0.5]} linea={0} silueta={0.5} />
       <group position={[2.35, 0, -1.55]} rotation={[0, -0.3, 0]}>
-        <Mesita t={t} />
+        <Mesita t={t} suena={suena} />
       </group>
-      <group position={CAMA}>
-        <Camita />
-      </group>
+      {!sinCama && (
+        <group position={CAMA}>
+          <Camita />
+        </group>
+      )}
       {/* comida de gato */}
-      <group position={[1.75, 0.02, -0.45]}>
-        {e.bichos ? <Cuenco comida="#6f7a3a" n={8} /> : <Cuenco />}
-      </group>
-      <group position={[2.0, 0, -0.8]} rotation={[0, -0.6, 0]}>
-        <P geo={cajaR(0.22, 0.32, 0.1, 0.03)} color="#ffffff" mapa={texBolsaGato()} position={[0, 0.16, 0]} />
-      </group>
+      {!sinComida && (
+        <>
+          <group position={[1.75, 0.02, -0.45]}>
+            {e.bichos ? <Cuenco comida="#6f7a3a" n={8} /> : <Cuenco />}
+          </group>
+          <group position={[2.0, 0, -0.8]} rotation={[0, -0.6, 0]}>
+            <P geo={cajaR(0.22, 0.32, 0.1, 0.03)} color="#ffffff" mapa={texBolsaGato()} position={[0, 0.16, 0]} />
+          </group>
+        </>
+      )}
     </group>
   );
 };
 
 // ---------- desierto ----------
-const DES = 40;
+export const DES = 40;
 const geoDunas = G('dunas', () => {
   const g = new THREE.PlaneGeometry(60, 60, 160, 160);
   g.rotateX(-Math.PI / 2);
@@ -492,17 +497,21 @@ const geoDunas = G('dunas', () => {
   g.computeVertexNormals();
   return g;
 });
-const Desierto: React.FC<{t: number; noche: number}> = ({t, noche}) => (
+export const Desierto: React.FC<{t: number; noche: number; sinMadriguera?: boolean}> = ({t, noche, sinMadriguera}) => (
   <group position={[DES, 0, 0]}>
     <mesh geometry={geoDunas} receiveShadow>
       <meshToonMaterial map={texArena()} color="#ffffff" gradientMap={gradienteSuave()} />
     </mesh>
     {/* duna con madriguera */}
-    <P geo={esf(1, 48)} color="#efc58a" position={[-0.6, -0.55, -0.6]} scale={[1.6, 0.9, 1.2]} silueta={1.4} linea={0} />
-    <mesh position={[-0.2, 0.18, 0.34]} rotation={[-0.35, 0.25, 0]}>
-      <circleGeometry args={[0.17, 40]} />
-      <meshBasicMaterial color="#5a3a22" />
-    </mesh>
+    {!sinMadriguera && (
+      <>
+        <P geo={esf(1, 48)} color="#efc58a" position={[-0.6, -0.55, -0.6]} scale={[1.6, 0.9, 1.2]} silueta={1.4} linea={0} />
+        <mesh position={[-0.2, 0.18, 0.34]} rotation={[-0.35, 0.25, 0]}>
+          <circleGeometry args={[0.17, 40]} />
+          <meshBasicMaterial color="#5a3a22" />
+        </mesh>
+      </>
+    )}
     {/* piedras y arbusto seco */}
     {[
       [1.2, -0.4, 0.14],
@@ -525,7 +534,7 @@ const Desierto: React.FC<{t: number; noche: number}> = ({t, noche}) => (
 );
 
 // ---------- comida del desierto ----------
-const Grillo: React.FC<{t: number}> = ({t}) => (
+export const Grillo: React.FC<{t: number}> = ({t}) => (
   <group>
     <P geo={capsula(0.018, 0.05)} color="#5d6b2e" position={[0, 0.025, 0]} rotation={[0, 0, Math.PI / 2]} />
     <P geo={esf(0.016, 12)} color="#4c5826" position={[0.04, 0.03, 0]} />
@@ -566,7 +575,7 @@ const Datiles: React.FC = () => (
   </group>
 );
 /** Partículas que salen volando (arena, relleno). */
-const Chorro: React.FC<{t: number; o: [number, number, number]; color: string; dir?: number; n?: number; r0?: number}> = ({t, o, color, dir = -1, n = 14, r0 = 0.014}) => (
+export const Chorro: React.FC<{t: number; o: [number, number, number]; color: string; dir?: number; n?: number; r0?: number}> = ({t, o, color, dir = -1, n = 14, r0 = 0.014}) => (
   <group position={o}>
     {Array.from({length: n}, (_, i) => {
       const u = (t * 1.6 + rnd(i)) % 1;
@@ -804,7 +813,7 @@ const Escena: React.FC<{t: number}> = ({t}) => {
       <Camara {...tele(cam, 1.9)} />
       {luz}
       <PostAO radio={enDes ? 0.6 : 0.3} fuerza={0.35} />
-      {!enDes && <Sala t={t} noche={nocheSala ? 1 : 0} e={estado} />}
+      {!enDes && <Sala t={t} noche={nocheSala ? 1 : 0} e={estado} suena={ventana(t, ev.chilla, ev.es1 + 0.3, 0.1)} />}
       {enDes && <Desierto t={t} noche={nocheDes} />}
       {conTio && (
         <group position={[tioX, 0, 0]} rotation={[0, giro, 0]}>
@@ -852,7 +861,7 @@ const Escena: React.FC<{t: number}> = ({t}) => {
   );
 };
 /** Aleja la cámara y cierra el lente manteniendo el encuadre: menos deformación de perspectiva, look más ilustrado. */
-const tele = (c: {pos: THREE.Vector3; obj: THREE.Vector3; fov: number}, k: number) => {
+export const tele = (c: {pos: THREE.Vector3; obj: THREE.Vector3; fov: number}, k: number) => {
   const d = c.pos.clone().sub(c.obj);
   const fov = (2 * Math.atan(Math.tan(((c.fov / 2) * Math.PI) / 180) / k) * 180) / Math.PI;
   return {pos: c.obj.clone().add(d.multiplyScalar(k)), obj: c.obj, fov};

@@ -1,0 +1,2142 @@
+{
+ "id": "capibara",
+ "duration": 71.35,
+ "beats": [
+  {
+   "scene": "capibara1",
+   "sfx": [
+    [
+     "coin",
+     "capibara."
+    ]
+   ],
+   "start": 0.0,
+   "dur": 10.58,
+   "text": "Si tu tío Claudio vuelve de Venezuela y te regala un roedor del tamaño de un perro, con cara cuadrada y cara de que nada le importa… felicidades, tienes un capibara.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.305,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.305,
+     "e": 0.425,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.425,
+     "e": 0.605,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.605,
+     "e": 1.085,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.085,
+     "e": 1.505,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.505,
+     "e": 1.625,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.625,
+     "e": 2.065,
+     "w": "Venezuela",
+     "a": [
+      "venezuela"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.065,
+     "e": 2.425,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.425,
+     "e": 2.565,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.565,
+     "e": 2.865,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.865,
+     "e": 3.045,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.045,
+     "e": 3.425,
+     "w": "roedor",
+     "a": [
+      "roedor"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.425,
+     "e": 3.745,
+     "w": "del",
+     "a": [
+      "del"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.745,
+     "e": 4.165,
+     "w": "tamaño",
+     "a": [
+      "tamaño"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.165,
+     "e": 4.305,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.305,
+     "e": 4.465,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.465,
+     "e": 4.925,
+     "w": "perro,",
+     "a": [
+      "perro"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.925,
+     "e": 5.185,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.185,
+     "e": 5.425,
+     "w": "cara",
+     "a": [
+      "cara"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.425,
+     "e": 5.965,
+     "w": "cuadrada",
+     "a": [
+      "cuadrada"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.965,
+     "e": 6.245,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.245,
+     "e": 6.505,
+     "w": "cara",
+     "a": [
+      "cara"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.505,
+     "e": 6.665,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.665,
+     "e": 6.805,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.805,
+     "e": 7.125,
+     "w": "nada",
+     "a": [
+      "nada"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.125,
+     "e": 7.305,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.305,
+     "e": 7.725,
+     "w": "importa…",
+     "a": [
+      "importa"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.08,
+     "e": 8.745,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.22,
+     "e": 9.625,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.625,
+     "e": 9.825,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.825,
+     "e": 10.365,
+     "w": "capibara.",
+     "a": [
+      "capibara"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "capibara2",
+   "sfx": [],
+   "start": 10.58,
+   "dur": 3.2,
+   "text": "Le pones un rincón en el patio, pasto y listo.",
+   "words": [
+    {
+     "t": 10.7,
+     "e": 10.825,
+     "w": "Le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.825,
+     "e": 11.025,
+     "w": "pones",
+     "a": [
+      "pones"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.025,
+     "e": 11.205,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.205,
+     "e": 11.545,
+     "w": "rincón",
+     "a": [
+      "rincón"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.545,
+     "e": 11.705,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.705,
+     "e": 11.825,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.825,
+     "e": 12.105,
+     "w": "patio,",
+     "a": [
+      "patio"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.525,
+     "e": 12.965,
+     "w": "pasto",
+     "a": [
+      "pasto"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.965,
+     "e": 13.215,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.215,
+     "e": 13.9,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "capibara3",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 13.78,
+   "dur": 3.54,
+   "text": "Pero a los días notas que tiene la piel reseca y agrietada.",
+   "words": [
+    {
+     "t": 13.9,
+     "e": 14.035,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.035,
+     "e": 14.155,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.155,
+     "e": 14.315,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.315,
+     "e": 14.535,
+     "w": "días",
+     "a": [
+      "días"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.535,
+     "e": 15.095,
+     "w": "notas",
+     "a": [
+      "notas"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.095,
+     "e": 15.255,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.255,
+     "e": 15.455,
+     "w": "tiene",
+     "a": [
+      "tiene"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.455,
+     "e": 15.615,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.615,
+     "e": 15.795,
+     "w": "piel",
+     "a": [
+      "piel"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.795,
+     "e": 16.475,
+     "w": "reseca",
+     "a": [
+      "reseca"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.475,
+     "e": 16.615,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.615,
+     "e": 17.135,
+     "w": "agrietada.",
+     "a": [
+      "agrietada"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "capibara4",
+   "sfx": [
+    [
+     "stamp",
+     "laguna."
+    ]
+   ],
+   "start": 17.32,
+   "dur": 12.945,
+   "text": "Es que el capibara es medio pez: vive en ríos y lagunas, se mete al agua para refrescarse y para esconderse. Sin agua se le quema la piel. Por eso necesita una pileta donde meterse entero. Esa es su laguna.",
+   "words": [
+    {
+     "t": 17.44,
+     "e": 17.555,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.555,
+     "e": 17.655,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.655,
+     "e": 17.755,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.755,
+     "e": 18.235,
+     "w": "capibara",
+     "a": [
+      "capibara"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.235,
+     "e": 18.555,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.555,
+     "e": 18.915,
+     "w": "medio",
+     "a": [
+      "medio"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.915,
+     "e": 19.38,
+     "w": "pez:",
+     "a": [
+      "pez"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.395,
+     "e": 19.555,
+     "w": "vive",
+     "a": [
+      "vive"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.555,
+     "e": 19.855,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.855,
+     "e": 20.175,
+     "w": "ríos",
+     "a": [
+      "ríos"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.175,
+     "e": 20.315,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.315,
+     "e": 20.815,
+     "w": "lagunas,",
+     "a": [
+      "lagunas"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.135,
+     "e": 21.215,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.215,
+     "e": 21.395,
+     "w": "mete",
+     "a": [
+      "mete"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.395,
+     "e": 21.555,
+     "w": "al",
+     "a": [
+      "al"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.555,
+     "e": 21.775,
+     "w": "agua",
+     "a": [
+      "agua"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.775,
+     "e": 21.955,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.955,
+     "e": 22.735,
+     "w": "refrescarse",
+     "a": [
+      "refrescarse"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.735,
+     "e": 22.915,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.915,
+     "e": 23.055,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.055,
+     "e": 23.675,
+     "w": "esconderse.",
+     "a": [
+      "esconderse"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.96,
+     "e": 24.155,
+     "w": "Sin",
+     "a": [
+      "sin"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.155,
+     "e": 24.475,
+     "w": "agua",
+     "a": [
+      "agua"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.475,
+     "e": 24.735,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.735,
+     "e": 24.895,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.895,
+     "e": 25.155,
+     "w": "quema",
+     "a": [
+      "quema"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.155,
+     "e": 25.295,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.295,
+     "e": 25.555,
+     "w": "piel.",
+     "a": [
+      "piel"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.94,
+     "e": 26.085,
+     "w": "Por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.085,
+     "e": 26.285,
+     "w": "eso",
+     "a": [
+      "eso"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.285,
+     "e": 26.705,
+     "w": "necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.705,
+     "e": 26.925,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.925,
+     "e": 27.365,
+     "w": "pileta",
+     "a": [
+      "pileta"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.365,
+     "e": 27.605,
+     "w": "donde",
+     "a": [
+      "donde"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.605,
+     "e": 28.125,
+     "w": "meterse",
+     "a": [
+      "meterse"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.125,
+     "e": 28.485,
+     "w": "entero.",
+     "a": [
+      "entero"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.81,
+     "e": 29.165,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.165,
+     "e": 29.425,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.425,
+     "e": 29.585,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.585,
+     "e": 29.985,
+     "w": "laguna.",
+     "a": [
+      "laguna"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "capibara5",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 30.265,
+   "dur": 3.445,
+   "text": "Pero luego lo ves triste, echado todo el día sin comer.",
+   "words": [
+    {
+     "t": 30.385,
+     "e": 30.405,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.405,
+     "e": 30.725,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.725,
+     "e": 30.925,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.925,
+     "e": 31.085,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.085,
+     "e": 31.585,
+     "w": "triste,",
+     "a": [
+      "triste"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.875,
+     "e": 32.235,
+     "w": "echado",
+     "a": [
+      "echado"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.235,
+     "e": 32.555,
+     "w": "todo",
+     "a": [
+      "todo"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.555,
+     "e": 32.815,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.815,
+     "e": 32.995,
+     "w": "día",
+     "a": [
+      "día"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.995,
+     "e": 33.195,
+     "w": "sin",
+     "a": [
+      "sin"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.195,
+     "e": 33.515,
+     "w": "comer.",
+     "a": [
+      "comer"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "capibara6",
+   "sfx": [
+    [
+     "stamp",
+     "familia."
+    ]
+   ],
+   "start": 33.71,
+   "dur": 5.86,
+   "text": "Es que en la naturaleza vive en grupos de diez o veinte. Solo se deprime. Esa es su familia.",
+   "words": [
+    {
+     "t": 33.83,
+     "e": 33.945,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.945,
+     "e": 34.045,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.045,
+     "e": 34.145,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.145,
+     "e": 34.225,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.225,
+     "e": 34.845,
+     "w": "naturaleza",
+     "a": [
+      "naturaleza"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.845,
+     "e": 35.065,
+     "w": "vive",
+     "a": [
+      "vive"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.065,
+     "e": 35.285,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.285,
+     "e": 35.525,
+     "w": "grupos",
+     "a": [
+      "grupos"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.525,
+     "e": 35.785,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.785,
+     "e": 36.045,
+     "w": "10",
+     "a": [
+      "diez",
+      "10"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.045,
+     "e": 36.285,
+     "w": "o",
+     "a": [
+      "o"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.285,
+     "e": 36.585,
+     "w": "20.",
+     "a": [
+      "veinte",
+      "20"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.97,
+     "e": 37.285,
+     "w": "Solo",
+     "a": [
+      "solo"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.285,
+     "e": 37.485,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.485,
+     "e": 37.865,
+     "w": "deprime.",
+     "a": [
+      "deprime"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.19,
+     "e": 38.565,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.565,
+     "e": 38.805,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.805,
+     "e": 38.945,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.945,
+     "e": 39.325,
+     "w": "familia.",
+     "a": [
+      "familia"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "capibara7",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 39.57,
+   "dur": 2.92,
+   "text": "Pero un día lo ves comiéndose su propia caca.",
+   "words": [
+    {
+     "t": 39.69,
+     "e": 39.825,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.825,
+     "e": 40.025,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.025,
+     "e": 40.245,
+     "w": "día",
+     "a": [
+      "día"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.245,
+     "e": 40.585,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.585,
+     "e": 40.745,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.745,
+     "e": 41.325,
+     "w": "comiéndose",
+     "a": [
+      "comiéndose"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.325,
+     "e": 41.525,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.525,
+     "e": 41.845,
+     "w": "propia",
+     "a": [
+      "propia"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.845,
+     "e": 42.245,
+     "w": "caca.",
+     "a": [
+      "caca"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "capibara8",
+   "sfx": [
+    [
+     "pop",
+     "normal."
+    ]
+   ],
+   "start": 42.49,
+   "dur": 10.32,
+   "text": "Es que el pasto es muy difícil de digerir. Así que hace dos tipos de popó: uno blandito, lleno de vitaminas, que se vuelve a comer para aprovecharlo. Asqueroso, pero normal.",
+   "words": [
+    {
+     "t": 42.61,
+     "e": 42.745,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.745,
+     "e": 42.845,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.845,
+     "e": 42.965,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.965,
+     "e": 43.325,
+     "w": "pasto",
+     "a": [
+      "pasto"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.325,
+     "e": 43.425,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.425,
+     "e": 43.725,
+     "w": "muy",
+     "a": [
+      "muy"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.725,
+     "e": 44.145,
+     "w": "difícil",
+     "a": [
+      "difícil"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.145,
+     "e": 44.345,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.345,
+     "e": 45.02,
+     "w": "digerir.",
+     "a": [
+      "digerir"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.02,
+     "e": 45.185,
+     "w": "Así",
+     "a": [
+      "así"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.185,
+     "e": 45.365,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.365,
+     "e": 45.545,
+     "w": "hace",
+     "a": [
+      "hace"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.545,
+     "e": 45.885,
+     "w": "dos",
+     "a": [
+      "dos"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.885,
+     "e": 46.205,
+     "w": "tipos",
+     "a": [
+      "tipos"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.205,
+     "e": 46.365,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.365,
+     "e": 46.665,
+     "w": "popó:",
+     "a": [
+      "popó"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.96,
+     "e": 47.165,
+     "w": "uno",
+     "a": [
+      "uno"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.165,
+     "e": 47.745,
+     "w": "blandito,",
+     "a": [
+      "blandito"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.985,
+     "e": 48.205,
+     "w": "lleno",
+     "a": [
+      "lleno"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.205,
+     "e": 48.345,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.345,
+     "e": 48.965,
+     "w": "vitaminas,",
+     "a": [
+      "vitaminas"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.085,
+     "e": 49.145,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.145,
+     "e": 49.285,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.285,
+     "e": 49.665,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.665,
+     "e": 49.765,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.765,
+     "e": 49.985,
+     "w": "comer",
+     "a": [
+      "comer"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.985,
+     "e": 50.245,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.245,
+     "e": 51.19,
+     "w": "aprovecharlo.",
+     "a": [
+      "aprovecharlo"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.195,
+     "e": 51.795,
+     "w": "Asqueroso,",
+     "a": [
+      "asqueroso"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.115,
+     "e": 52.175,
+     "w": "pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.175,
+     "e": 52.555,
+     "w": "normal.",
+     "a": [
+      "normal"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "capibara9",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 52.81,
+   "dur": 3.39,
+   "text": "Pero también muerde la cerca, la puerta y la mesa.",
+   "words": [
+    {
+     "t": 52.93,
+     "e": 53.065,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.065,
+     "e": 53.505,
+     "w": "también",
+     "a": [
+      "también"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.505,
+     "e": 53.945,
+     "w": "muerde",
+     "a": [
+      "muerde"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.945,
+     "e": 54.065,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.065,
+     "e": 54.425,
+     "w": "cerca,",
+     "a": [
+      "cerca"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.785,
+     "e": 54.865,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.865,
+     "e": 55.265,
+     "w": "puerta",
+     "a": [
+      "puerta"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.265,
+     "e": 55.565,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.565,
+     "e": 55.685,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.685,
+     "e": 55.985,
+     "w": "mesa.",
+     "a": [
+      "mesa"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "capibara10",
+   "sfx": [
+    [
+     "stamp",
+     "cepillos."
+    ]
+   ],
+   "start": 56.2,
+   "dur": 6.83,
+   "text": "Es que sus dientes nunca dejan de crecer. Tiene que gastarlos con pasto duro y ramas. Esos son sus cepillos.",
+   "words": [
+    {
+     "t": 56.32,
+     "e": 56.435,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.435,
+     "e": 56.535,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.535,
+     "e": 56.735,
+     "w": "sus",
+     "a": [
+      "sus"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.735,
+     "e": 57.095,
+     "w": "dientes",
+     "a": [
+      "dientes"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.095,
+     "e": 57.515,
+     "w": "nunca",
+     "a": [
+      "nunca"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.515,
+     "e": 58.035,
+     "w": "dejan",
+     "a": [
+      "dejan"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.035,
+     "e": 58.155,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.155,
+     "e": 58.575,
+     "w": "crecer.",
+     "a": [
+      "crecer"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.85,
+     "e": 59.035,
+     "w": "Tiene",
+     "a": [
+      "tiene"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.035,
+     "e": 59.155,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.155,
+     "e": 59.695,
+     "w": "gastarlos",
+     "a": [
+      "gastarlos"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.695,
+     "e": 59.875,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.875,
+     "e": 60.335,
+     "w": "pasto",
+     "a": [
+      "pasto"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.335,
+     "e": 60.655,
+     "w": "duro",
+     "a": [
+      "duro"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.655,
+     "e": 60.775,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.775,
+     "e": 61.255,
+     "w": "ramas.",
+     "a": [
+      "ramas"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.54,
+     "e": 61.875,
+     "w": "Esos",
+     "a": [
+      "esos"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.875,
+     "e": 62.215,
+     "w": "son",
+     "a": [
+      "son"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.215,
+     "e": 62.375,
+     "w": "sus",
+     "a": [
+      "sus"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.375,
+     "e": 62.855,
+     "w": "cepillos.",
+     "a": [
+      "cepillos"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "capibara11",
+   "sfx": [
+    [
+     "coin",
+     "feliz."
+    ]
+   ],
+   "start": 63.03,
+   "dur": 8.32,
+   "text": "Ahora sí, tienes un capibara feliz. Y no te sorprendas si un pájaro se le sube a la cabeza: le cae bien a todo el mundo.",
+   "words": [
+    {
+     "t": 63.15,
+     "e": 63.405,
+     "w": "Ahora",
+     "a": [
+      "ahora"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.405,
+     "e": 63.705,
+     "w": "sí,",
+     "a": [
+      "sí"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.915,
+     "e": 64.175,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.175,
+     "e": 64.475,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.475,
+     "e": 64.975,
+     "w": "capibara",
+     "a": [
+      "capibara"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.975,
+     "e": 65.295,
+     "w": "feliz.",
+     "a": [
+      "feliz"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.645,
+     "e": 65.725,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.725,
+     "e": 65.825,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.825,
+     "e": 65.925,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.925,
+     "e": 66.505,
+     "w": "sorprendas",
+     "a": [
+      "sorprendas"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.505,
+     "e": 66.665,
+     "w": "si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.665,
+     "e": 66.785,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.785,
+     "e": 67.165,
+     "w": "pájaro",
+     "a": [
+      "pájaro"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.165,
+     "e": 67.305,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.305,
+     "e": 67.405,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.405,
+     "e": 67.645,
+     "w": "sube",
+     "a": [
+      "sube"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.645,
+     "e": 67.705,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.705,
+     "e": 67.765,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.765,
+     "e": 68.045,
+     "w": "cabeza:",
+     "a": [
+      "cabeza"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.525,
+     "e": 68.645,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.645,
+     "e": 68.965,
+     "w": "cae",
+     "a": [
+      "cae"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.965,
+     "e": 69.145,
+     "w": "bien",
+     "a": [
+      "bien"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.145,
+     "e": 69.305,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.305,
+     "e": 69.565,
+     "w": "todo",
+     "a": [
+      "todo"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.565,
+     "e": 69.745,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.745,
+     "e": 69.985,
+     "w": "mundo.",
+     "a": [
+      "mundo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}

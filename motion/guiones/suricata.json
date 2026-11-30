@@ -1,0 +1,124 @@
+{
+ "id": "suricata",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "suricata1",
+   "text": "Si tu tío Claudio vuelve de Sudáfrica y te regala un bichito flaco que se para en dos patas y mira para todos lados como guardia de seguridad… felicidades, tienes una suricata.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "suricata."
+    ]
+   ]
+  },
+  {
+   "scene": "suricata2",
+   "text": "La pones en una caja con una mantita y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "suricata3",
+   "text": "Pero a los días ves que se pasa horas parada mirando la ventana.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "suricata4",
+   "text": "Es que en el desierto siempre hay una suricata de guardia, vigilando que no venga un águila. Si ve algo raro, grita y todas corren a esconderse. Esa es su forma de cuidarte.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "cuidarte."
+    ]
+   ]
+  },
+  {
+   "scene": "suricata5",
+   "text": "Pero luego notas que la panza la pone siempre contra la lámpara.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "suricata6",
+   "text": "Es que tiene una mancha oscura en la panza, sin casi nada de pelo. De mañana se para al sol y se calienta por ahí, como un panel solar. Por eso necesita una lámpara de calor. Ese es su sol.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "sol."
+    ]
+   ]
+  },
+  {
+   "scene": "suricata7",
+   "text": "Pero un día te muerde y no te suelta.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "suricata8",
+   "text": "Es que vive en grupos de hasta cuarenta, y sola se estresa. Y una suricata estresada muerde. Esa es su familia.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "familia."
+    ]
+   ]
+  },
+  {
+   "scene": "suricata9",
+   "text": "Pero tampoco come croquetas.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "suricata10",
+   "text": "Es que en la naturaleza come escarabajos, gusanos… y hasta escorpiones. Le pica el veneno, pero aguanta.",
+   "keys": [],
+   "sfx": [
+    [
+     "pop",
+     "escorpiones."
+    ]
+   ]
+  },
+  {
+   "scene": "suricata11",
+   "text": "Ahora sí, tienes una suricata feliz. Y que no te extrañe: va a seguir haciendo guardia, aunque en tu casa no haya águilas.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "feliz."
+    ]
+   ]
+  }
+ ]
+}
