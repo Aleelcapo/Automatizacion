@@ -107,7 +107,7 @@ export const capsula = (rr: number, largo: number, s = 16) => G(`cap|${rr}|${lar
 export const toro = (R: number, rr: number) => G(`toro|${R}|${rr}`, () => new THREE.TorusGeometry(R, rr, 16, 48));
 
 // ---------- texturas pintadas ----------
-const pinceladas = (g: CanvasRenderingContext2D, w: number, h: number, base: string, tonos: string[], n: number, largo: number, alto: number, semilla: number, alfa = 0.25) => {
+export const pinceladas = (g: CanvasRenderingContext2D, w: number, h: number, base: string, tonos: string[], n: number, largo: number, alto: number, semilla: number, alfa = 0.25) => {
   g.fillStyle = base;
   g.fillRect(0, 0, w, h);
   for (let i = 0; i < n; i++) {
