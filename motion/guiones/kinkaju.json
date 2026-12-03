@@ -1,0 +1,119 @@
+{
+ "id": "kinkaju",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "kinkaju1",
+   "text": "Si tu tío Claudio vuelve de Honduras y te regala un peluche dorado, con ojos enormes y una cola que se agarra a todo como si fuera una mano… felicidades, tienes un kinkajú.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "kinkajú."
+    ]
+   ]
+  },
+  {
+   "scene": "kinkaju2",
+   "text": "Lo pones en tu cuarto, le das fruta y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "kinkaju3",
+   "text": "Pero de día no se mueve y si lo despiertas te muerde.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "kinkaju4",
+   "text": "Es que vive de noche, en lo alto de los árboles. De día duerme hecho bolita en un hueco. Si lo despiertas, para él son las tres de la mañana. Esa es su cama.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "cama."
+    ]
+   ]
+  },
+  {
+   "scene": "kinkaju5",
+   "text": "Pero de noche desarma todo: abre los cajones, tira las cortinas y se cuelga de la lámpara.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "kinkaju6",
+   "text": "Es que en la selva casi nunca baja al suelo. Necesita ramas, cuerdas y altura para trepar todo el tiempo. Ese es su árbol.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "árbol."
+    ]
+   ]
+  },
+  {
+   "scene": "kinkaju7",
+   "text": "Pero lo ves metiendo la lengua en el azucarero.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "kinkaju8",
+   "text": "Es que su lengua es larguísima y la usa para sacar néctar de las flores y miel de las colmenas. Le encanta lo dulce… pero en casa con azúcar, dulces y galletas se enferma. Esa es su golosina, no su comida.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "comida."
+    ]
+   ]
+  },
+  {
+   "scene": "kinkaju9",
+   "text": "Pero lo más importante no es la comida.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "kinkaju10",
+   "text": "Es que un kinkajú puede vivir más de veinte años, y en muchos países tenerlo es ilegal.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "kinkaju11",
+   "text": "Ahora sí, tienes un kinkajú feliz. Aunque en realidad su casa siempre va a estar allá arriba, en la selva.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "feliz."
+    ]
+   ]
+  }
+ ]
+}

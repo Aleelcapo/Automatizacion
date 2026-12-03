@@ -1,0 +1,131 @@
+{
+ "id": "titi",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "titi1",
+   "text": "Si tu tío Claudio vuelve de Brasil y te regala un monito del tamaño de una ardilla, con dos mechones blancos en las orejas como si tuviera audífonos… felicidades, tienes un tití.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "tití."
+    ]
+   ]
+  },
+  {
+   "scene": "titi2",
+   "text": "Lo pones en tu cuarto, le das plátano y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "titi3",
+   "text": "Pero a los días grita sin parar cuando sales de la casa.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "titi4",
+   "text": "Es que en la selva vive en familias, y siempre hay alguien abrazado a él. Solo se desespera. Esa es su familia, y tú no alcanzas.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "alcanzas."
+    ]
+   ]
+  },
+  {
+   "scene": "titi5",
+   "text": "Pero luego notas que toda la casa huele raro.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "titi6",
+   "text": "Es que se frota la cola y orina en los muebles. Así marca su territorio con olor. Para él no es suciedad: es su firma.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "titi7",
+   "text": "Pero a los meses ves que se le doblan los huesos.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "titi8",
+   "text": "Es que necesita sol de verdad o una lámpara especial para tener huesos fuertes. Detrás de la ventana no le llega. Ese es su sol.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "sol."
+    ]
+   ]
+  },
+  {
+   "scene": "titi9",
+   "text": "Pero tampoco puede comer solo plátano.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "titi10",
+   "text": "Es que en la naturaleza come insectos, frutas y la goma que sale de los árboles. Con dulces se enferma.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "titi11",
+   "text": "Pero lo más importante no es la comida.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "titi12",
+   "text": "Es que los monos te pueden pasar enfermedades, tú se las puedes pasar a ellos… y en muchos países tenerlo es ilegal.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "titi13",
+   "text": "Ahora sí, tienes un tití feliz. Aunque en realidad, su casa está en la selva, con su familia.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "feliz."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2005 @@
+{
+ "id": "cacatua",
+ "duration": 81.72,
+ "beats": [
+  {
+   "scene": "cacatua1",
+   "sfx": [
+    [
+     "coin",
+     "cacatúa."
+    ]
+   ],
+   "start": 0.0,
+   "dur": 10.745,
+   "text": "Si tu tío Claudio vuelve de Australia y te regala un pájaro blanco, con una cresta amarilla que se levanta como abanico cuando se emociona… felicidades, tienes una cacatúa.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.285,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.285,
+     "e": 0.405,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.405,
+     "e": 0.565,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.565,
+     "e": 1.005,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.005,
+     "e": 1.405,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.405,
+     "e": 1.505,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.505,
+     "e": 1.925,
+     "w": "Australia",
+     "a": [
+      "australia"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.925,
+     "e": 2.245,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.245,
+     "e": 2.385,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.385,
+     "e": 2.705,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.705,
+     "e": 2.905,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.905,
+     "e": 3.405,
+     "w": "pájaro",
+     "a": [
+      "pájaro"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.405,
+     "e": 3.845,
+     "w": "blanco,",
+     "a": [
+      "blanco"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.845,
+     "e": 4.145,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.145,
+     "e": 4.305,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.305,
+     "e": 4.665,
+     "w": "cresta",
+     "a": [
+      "cresta"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.665,
+     "e": 5.145,
+     "w": "amarilla",
+     "a": [
+      "amarilla"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.145,
+     "e": 5.325,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.325,
+     "e": 5.485,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.485,
+     "e": 6.005,
+     "w": "levanta",
+     "a": [
+      "levanta"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.005,
+     "e": 6.225,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.225,
+     "e": 6.685,
+     "w": "abanico",
+     "a": [
+      "abanico"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.685,
+     "e": 6.885,
+     "w": "cuando",
+     "a": [
+      "cuando"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.885,
+     "e": 7.105,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.105,
+     "e": 7.565,
+     "w": "emociona…",
+     "a": [
+      "emociona"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.915,
+     "e": 8.695,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.18,
+     "e": 9.615,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.615,
+     "e": 9.915,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.915,
+     "e": 10.455,
+     "w": "cacatúa.",
+     "a": [
+      "cacatúa"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "cacatua2",
+   "sfx": [],
+   "start": 10.745,
+   "dur": 2.675,
+   "text": "La pones en una jaula en el patio y listo.",
+   "words": [
+    {
+     "t": 10.865,
+     "e": 10.965,
+     "w": "La",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.965,
+     "e": 11.185,
+     "w": "pones",
+     "a": [
+      "pones"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.185,
+     "e": 11.365,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.365,
+     "e": 11.505,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.505,
+     "e": 11.825,
+     "w": "jaula",
+     "a": [
+      "jaula"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.825,
+     "e": 11.965,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.965,
+     "e": 12.065,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.065,
+     "e": 12.345,
+     "w": "patio",
+     "a": [
+      "patio"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.345,
+     "e": 12.805,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.805,
+     "e": 13.54,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "cacatua3",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 13.42,
+   "dur": 3.29,
+   "text": "Pero cuando sales de la casa grita como sirena.",
+   "words": [
+    {
+     "t": 13.54,
+     "e": 13.725,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.725,
+     "e": 14.145,
+     "w": "cuando",
+     "a": [
+      "cuando"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.145,
+     "e": 14.505,
+     "w": "sales",
+     "a": [
+      "sales"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.505,
+     "e": 14.705,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.705,
+     "e": 14.805,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.805,
+     "e": 15.065,
+     "w": "casa",
+     "a": [
+      "casa"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.065,
+     "e": 15.745,
+     "w": "grita",
+     "a": [
+      "grita"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.745,
+     "e": 16.025,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.025,
+     "e": 16.505,
+     "w": "sirena.",
+     "a": [
+      "sirena"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "cacatua4",
+   "sfx": [
+    [
+     "stamp",
+     "familia."
+    ]
+   ],
+   "start": 16.71,
+   "dur": 11.685,
+   "text": "Es que en la naturaleza vive en bandadas enormes, y nunca está sola. Tú eres su bandada ahora. Necesita horas contigo todos los días. Esa es su familia.",
+   "words": [
+    {
+     "t": 16.83,
+     "e": 17.005,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.005,
+     "e": 17.165,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.165,
+     "e": 17.465,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.465,
+     "e": 17.545,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.545,
+     "e": 18.165,
+     "w": "naturaleza",
+     "a": [
+      "naturaleza"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.165,
+     "e": 18.395,
+     "w": "vive",
+     "a": [
+      "vive"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.395,
+     "e": 18.625,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.625,
+     "e": 19.205,
+     "w": "bandadas",
+     "a": [
+      "bandadas"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.205,
+     "e": 20.105,
+     "w": "enormes,",
+     "a": [
+      "enormes"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.105,
+     "e": 20.465,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.465,
+     "e": 20.925,
+     "w": "nunca",
+     "a": [
+      "nunca"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.925,
+     "e": 21.225,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.225,
+     "e": 21.525,
+     "w": "sola.",
+     "a": [
+      "sola"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.895,
+     "e": 22.055,
+     "w": "Tú",
+     "a": [
+      "tú"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.055,
+     "e": 22.475,
+     "w": "eres",
+     "a": [
+      "eres"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.475,
+     "e": 22.715,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.715,
+     "e": 23.115,
+     "w": "bandada",
+     "a": [
+      "bandada"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.115,
+     "e": 23.395,
+     "w": "ahora.",
+     "a": [
+      "ahora"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.395,
+     "e": 24.295,
+     "w": "Necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.295,
+     "e": 24.755,
+     "w": "horas",
+     "a": [
+      "horas"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.755,
+     "e": 25.355,
+     "w": "contigo",
+     "a": [
+      "contigo"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.355,
+     "e": 25.795,
+     "w": "todos",
+     "a": [
+      "todos"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.795,
+     "e": 26.115,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.115,
+     "e": 26.355,
+     "w": "días.",
+     "a": [
+      "días"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.83,
+     "e": 27.255,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.255,
+     "e": 27.515,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.515,
+     "e": 27.655,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.655,
+     "e": 28.055,
+     "w": "familia.",
+     "a": [
+      "familia"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "cacatua5",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 28.395,
+   "dur": 3.87,
+   "text": "Pero a los meses ves que se está arrancando las plumas.",
+   "words": [
+    {
+     "t": 28.515,
+     "e": 28.815,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.815,
+     "e": 29.155,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.155,
+     "e": 29.315,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.315,
+     "e": 29.655,
+     "w": "meses",
+     "a": [
+      "meses"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.655,
+     "e": 30.075,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.075,
+     "e": 30.275,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.275,
+     "e": 30.415,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.415,
+     "e": 30.735,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.735,
+     "e": 31.335,
+     "w": "arrancando",
+     "a": [
+      "arrancando"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.335,
+     "e": 31.595,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.595,
+     "e": 32.015,
+     "w": "plumas.",
+     "a": [
+      "plumas"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "cacatua6",
+   "sfx": [
+    [
+     "stamp",
+     "entretenerse."
+    ]
+   ],
+   "start": 32.265,
+   "dur": 11.865,
+   "text": "Es que cuando se aburre o se siente sola, se estresa y se despluma ella misma. Necesita juguetes, ramas para romper y cosas que hacer. Esa es su forma de entretenerse.",
+   "words": [
+    {
+     "t": 32.385,
+     "e": 32.525,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.525,
+     "e": 32.685,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.685,
+     "e": 33.065,
+     "w": "cuando",
+     "a": [
+      "cuando"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.065,
+     "e": 33.285,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.285,
+     "e": 33.765,
+     "w": "aburre",
+     "a": [
+      "aburre"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.765,
+     "e": 33.965,
+     "w": "o",
+     "a": [
+      "o"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.965,
+     "e": 34.105,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.105,
+     "e": 34.405,
+     "w": "siente",
+     "a": [
+      "siente"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.405,
+     "e": 34.745,
+     "w": "sola,",
+     "a": [
+      "sola"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.745,
+     "e": 35.145,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.145,
+     "e": 35.765,
+     "w": "estresa",
+     "a": [
+      "estresa"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.765,
+     "e": 36.025,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.025,
+     "e": 36.185,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.185,
+     "e": 36.805,
+     "w": "despluma",
+     "a": [
+      "despluma"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.805,
+     "e": 37.085,
+     "w": "ella",
+     "a": [
+      "ella"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.085,
+     "e": 37.425,
+     "w": "misma.",
+     "a": [
+      "misma"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.825,
+     "e": 38.385,
+     "w": "Necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.385,
+     "e": 39.165,
+     "w": "juguetes,",
+     "a": [
+      "juguetes"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.425,
+     "e": 39.765,
+     "w": "ramas",
+     "a": [
+      "ramas"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.765,
+     "e": 39.945,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.945,
+     "e": 40.365,
+     "w": "romper",
+     "a": [
+      "romper"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.365,
+     "e": 40.745,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.745,
+     "e": 41.125,
+     "w": "cosas",
+     "a": [
+      "cosas"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.125,
+     "e": 41.345,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.345,
+     "e": 41.565,
+     "w": "hacer.",
+     "a": [
+      "hacer"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.055,
+     "e": 42.455,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.455,
+     "e": 42.735,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.735,
+     "e": 42.895,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.895,
+     "e": 43.155,
+     "w": "forma",
+     "a": [
+      "forma"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.155,
+     "e": 43.315,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.315,
+     "e": 43.955,
+     "w": "entretenerse.",
+     "a": [
+      "entretenerse"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "cacatua7",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 44.13,
+   "dur": 4.285,
+   "text": "Pero luego notas que hay polvo blanco por todos los muebles.",
+   "words": [
+    {
+     "t": 44.25,
+     "e": 44.435,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.435,
+     "e": 44.935,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.935,
+     "e": 45.375,
+     "w": "notas",
+     "a": [
+      "notas"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.375,
+     "e": 45.515,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.515,
+     "e": 45.655,
+     "w": "hay",
+     "a": [
+      "hay"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.655,
+     "e": 46.075,
+     "w": "polvo",
+     "a": [
+      "polvo"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.075,
+     "e": 46.495,
+     "w": "blanco",
+     "a": [
+      "blanco"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.495,
+     "e": 46.835,
+     "w": "por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.835,
+     "e": 47.335,
+     "w": "todos",
+     "a": [
+      "todos"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.335,
+     "e": 47.635,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.635,
+     "e": 48.035,
+     "w": "muebles.",
+     "a": [
+      "muebles"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "cacatua8",
+   "sfx": [],
+   "start": 48.415,
+   "dur": 10.02,
+   "text": "Es que tiene plumas especiales que se deshacen en polvo, como talco. Así se mantiene limpia e impermeable. A algunas personas les da alergia.",
+   "words": [
+    {
+     "t": 48.535,
+     "e": 48.795,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.795,
+     "e": 48.955,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.955,
+     "e": 49.335,
+     "w": "tiene",
+     "a": [
+      "tiene"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.335,
+     "e": 49.795,
+     "w": "plumas",
+     "a": [
+      "plumas"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.795,
+     "e": 50.515,
+     "w": "especiales",
+     "a": [
+      "especiales"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.515,
+     "e": 50.635,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.635,
+     "e": 50.775,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.775,
+     "e": 51.395,
+     "w": "deshacen",
+     "a": [
+      "deshacen"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.395,
+     "e": 51.535,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.535,
+     "e": 51.915,
+     "w": "polvo,",
+     "a": [
+      "polvo"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.915,
+     "e": 52.265,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.265,
+     "e": 52.705,
+     "w": "talco.",
+     "a": [
+      "talco"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.165,
+     "e": 53.485,
+     "w": "Así",
+     "a": [
+      "así"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.485,
+     "e": 53.745,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.745,
+     "e": 54.145,
+     "w": "mantiene",
+     "a": [
+      "mantiene"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.145,
+     "e": 54.805,
+     "w": "limpia",
+     "a": [
+      "limpia"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.805,
+     "e": 55.005,
+     "w": "e",
+     "a": [
+      "e"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.005,
+     "e": 55.665,
+     "w": "impermeable.",
+     "a": [
+      "impermeable"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.03,
+     "e": 56.545,
+     "w": "algunas",
+     "a": [
+      "algunas"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.545,
+     "e": 57.005,
+     "w": "personas",
+     "a": [
+      "personas"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.005,
+     "e": 57.445,
+     "w": "les",
+     "a": [
+      "les"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.445,
+     "e": 57.685,
+     "w": "da",
+     "a": [
+      "da"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.685,
+     "e": 58.145,
+     "w": "alergia.",
+     "a": [
+      "alergia"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "cacatua9",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 58.435,
+   "dur": 3.38,
+   "text": "Pero lo más importante no es la comida.",
+   "words": [
+    {
+     "t": 58.555,
+     "e": 58.815,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.815,
+     "e": 59.195,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.195,
+     "e": 59.555,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.555,
+     "e": 60.135,
+     "w": "importante",
+     "a": [
+      "importante"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.135,
+     "e": 60.715,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.715,
+     "e": 60.955,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.955,
+     "e": 61.095,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.095,
+     "e": 61.415,
+     "w": "comida.",
+     "a": [
+      "comida"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "cacatua10",
+   "sfx": [],
+   "start": 61.815,
+   "dur": 9.99,
+   "text": "Es que una cacatúa puede vivir más de sesenta años. Y como se encariña con una sola persona, si te vas, sufre muchísimo.",
+   "words": [
+    {
+     "t": 61.935,
+     "e": 62.055,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.055,
+     "e": 62.215,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.215,
+     "e": 62.575,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.575,
+     "e": 63.095,
+     "w": "cacatúa",
+     "a": [
+      "cacatúa"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.095,
+     "e": 63.495,
+     "w": "puede",
+     "a": [
+      "puede"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.495,
+     "e": 63.775,
+     "w": "vivir",
+     "a": [
+      "vivir"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.775,
+     "e": 64.195,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.195,
+     "e": 64.415,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.415,
+     "e": 65.095,
+     "w": "60",
+     "a": [
+      "sesenta",
+      "60"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.095,
+     "e": 65.715,
+     "w": "años.",
+     "a": [
+      "años"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.2,
+     "e": 66.375,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.375,
+     "e": 66.655,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.655,
+     "e": 66.835,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.835,
+     "e": 67.315,
+     "w": "encariña",
+     "a": [
+      "encariña"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.315,
+     "e": 67.615,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.615,
+     "e": 68.095,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.095,
+     "e": 68.355,
+     "w": "sola",
+     "a": [
+      "sola"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.355,
+     "e": 68.935,
+     "w": "persona,",
+     "a": [
+      "persona"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.225,
+     "e": 69.325,
+     "w": "si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.325,
+     "e": 69.465,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.465,
+     "e": 69.745,
+     "w": "vas,",
+     "a": [
+      "vas"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.745,
+     "e": 70.545,
+     "w": "sufre",
+     "a": [
+      "sufre"
+     ],
+     "k": false
+    },
+    {
+     "t": 70.545,
+     "e": 71.305,
+     "w": "muchísimo.",
+     "a": [
+      "muchísimo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "cacatua11",
+   "sfx": [
+    [
+     "coin",
+     "feliz."
+    ]
+   ],
+   "start": 71.805,
+   "dur": 9.915,
+   "text": "Ahora sí, tienes una cacatúa feliz. Y cuando levante la cresta y empiece a bailar sola… vas a saber que está contenta.",
+   "words": [
+    {
+     "t": 71.925,
+     "e": 72.325,
+     "w": "Ahora",
+     "a": [
+      "ahora"
+     ],
+     "k": false
+    },
+    {
+     "t": 72.325,
+     "e": 72.605,
+     "w": "sí,",
+     "a": [
+      "sí"
+     ],
+     "k": false
+    },
+    {
+     "t": 72.8,
+     "e": 73.075,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 73.075,
+     "e": 73.555,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 73.555,
+     "e": 74.135,
+     "w": "cacatúa",
+     "a": [
+      "cacatúa"
+     ],
+     "k": false
+    },
+    {
+     "t": 74.135,
+     "e": 74.435,
+     "w": "feliz.",
+     "a": [
+      "feliz"
+     ],
+     "k": false
+    },
+    {
+     "t": 74.77,
+     "e": 74.895,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 74.895,
+     "e": 75.095,
+     "w": "cuando",
+     "a": [
+      "cuando"
+     ],
+     "k": false
+    },
+    {
+     "t": 75.095,
+     "e": 75.555,
+     "w": "levante",
+     "a": [
+      "levante"
+     ],
+     "k": false
+    },
+    {
+     "t": 75.555,
+     "e": 75.735,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 75.735,
+     "e": 76.155,
+     "w": "cresta",
+     "a": [
+      "cresta"
+     ],
+     "k": false
+    },
+    {
+     "t": 76.155,
+     "e": 76.435,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 76.435,
+     "e": 76.955,
+     "w": "empiece",
+     "a": [
+      "empiece"
+     ],
+     "k": false
+    },
+    {
+     "t": 76.955,
+     "e": 77.215,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 77.215,
+     "e": 77.575,
+     "w": "bailar",
+     "a": [
+      "bailar"
+     ],
+     "k": false
+    },
+    {
+     "t": 77.575,
+     "e": 77.835,
+     "w": "sola…",
+     "a": [
+      "sola"
+     ],
+     "k": false
+    },
+    {
+     "t": 78.145,
+     "e": 78.525,
+     "w": "vas",
+     "a": [
+      "vas"
+     ],
+     "k": false
+    },
+    {
+     "t": 78.525,
+     "e": 78.685,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 78.685,
+     "e": 78.985,
+     "w": "saber",
+     "a": [
+      "saber"
+     ],
+     "k": false
+    },
+    {
+     "t": 78.985,
+     "e": 79.325,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 79.325,
+     "e": 79.685,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 79.685,
+     "e": 80.425,
+     "w": "contenta.",
+     "a": [
+      "contenta"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}

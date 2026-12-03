@@ -1,0 +1,114 @@
+{
+ "id": "piton",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "piton1",
+   "text": "Si tu tío Claudio vuelve de Ghana y te regala una serpiente gorda, con manchas como camuflaje, que se hace bolita cuando la asustas… felicidades, tienes una pitón real.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "real."
+    ]
+   ]
+  },
+  {
+   "scene": "piton2",
+   "text": "La pones en una pecera de vidrio, sin nada adentro y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "piton3",
+   "text": "Pero a la semana sigue hecha bolita y no come.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "piton4",
+   "text": "Es que en la naturaleza vive escondida en cuevas y madrigueras. Si no tiene dónde esconderse, siente que todos la ven y se estresa tanto que deja de comer. Por eso necesita dos escondites, uno caliente y uno fresco. Esa es su cueva.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "cueva."
+    ]
+   ]
+  },
+  {
+   "scene": "piton5",
+   "text": "Pero luego notas que se le ponen los ojos azules.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "piton6",
+   "text": "Es que está por cambiar la piel. Y para soltarla entera necesita humedad. Si el aire está seco, se le queda pegada a pedazos. Esa es su ropa nueva.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "nueva."
+    ]
+   ]
+  },
+  {
+   "scene": "piton7",
+   "text": "Pero un día le das una rata viva y la serpiente sale lastimada.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "piton8",
+   "text": "Es que una rata asustada muerde. Por eso se le da comida ya muerta y descongelada. Así no corre peligro.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "piton9",
+   "text": "Pero en invierno pasa meses sin comer.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "piton10",
+   "text": "Es que a veces simplemente ayuna. No está enferma: lo hace en la naturaleza también.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "piton11",
+   "text": "Ahora sí, tienes una pitón real feliz. Y prepárate: vive más de treinta años. Y si encuentra una rendija… se escapa.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "feliz."
+    ]
+   ]
+  }
+ ]
+}

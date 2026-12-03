@@ -1,0 +1,2200 @@
+{
+ "id": "titi",
+ "duration": 70.66,
+ "beats": [
+  {
+   "scene": "titi1",
+   "sfx": [
+    [
+     "coin",
+     "tití."
+    ]
+   ],
+   "start": 0.0,
+   "dur": 10.54,
+   "text": "Si tu tío Claudio vuelve de Brasil y te regala un monito del tamaño de una ardilla, con dos mechones blancos en las orejas como si tuviera audífonos… felicidades, tienes un tití.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.295,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.295,
+     "e": 0.415,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.415,
+     "e": 0.595,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.595,
+     "e": 1.075,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.075,
+     "e": 1.455,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.455,
+     "e": 1.595,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.595,
+     "e": 1.975,
+     "w": "Brasil",
+     "a": [
+      "brasil"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.975,
+     "e": 2.275,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.275,
+     "e": 2.395,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.395,
+     "e": 2.715,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.715,
+     "e": 2.895,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.895,
+     "e": 3.255,
+     "w": "monito",
+     "a": [
+      "monito"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.255,
+     "e": 3.475,
+     "w": "del",
+     "a": [
+      "del"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.475,
+     "e": 3.895,
+     "w": "tamaño",
+     "a": [
+      "tamaño"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.895,
+     "e": 4.035,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.035,
+     "e": 4.215,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.215,
+     "e": 4.655,
+     "w": "ardilla,",
+     "a": [
+      "ardilla"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.655,
+     "e": 5.065,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.065,
+     "e": 5.265,
+     "w": "dos",
+     "a": [
+      "dos"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.265,
+     "e": 5.585,
+     "w": "mechones",
+     "a": [
+      "mechones"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.585,
+     "e": 6.085,
+     "w": "blancos",
+     "a": [
+      "blancos"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.085,
+     "e": 6.225,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.225,
+     "e": 6.345,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.345,
+     "e": 6.745,
+     "w": "orejas",
+     "a": [
+      "orejas"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.745,
+     "e": 7.025,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.025,
+     "e": 7.205,
+     "w": "si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.205,
+     "e": 7.565,
+     "w": "tuviera",
+     "a": [
+      "tuviera"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.565,
+     "e": 8.38,
+     "w": "audífonos…",
+     "a": [
+      "audífonos"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.38,
+     "e": 8.985,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.47,
+     "e": 9.845,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.845,
+     "e": 9.985,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.985,
+     "e": 10.385,
+     "w": "tití.",
+     "a": [
+      "tití"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "titi2",
+   "sfx": [],
+   "start": 10.54,
+   "dur": 3.01,
+   "text": "Lo pones en tu cuarto, le das plátano y listo.",
+   "words": [
+    {
+     "t": 10.66,
+     "e": 10.785,
+     "w": "Lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.785,
+     "e": 11.005,
+     "w": "pones",
+     "a": [
+      "pones"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.005,
+     "e": 11.185,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.185,
+     "e": 11.305,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.305,
+     "e": 11.585,
+     "w": "cuarto,",
+     "a": [
+      "cuarto"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.945,
+     "e": 12.025,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.025,
+     "e": 12.185,
+     "w": "das",
+     "a": [
+      "das"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.185,
+     "e": 12.625,
+     "w": "plátano",
+     "a": [
+      "plátano"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.625,
+     "e": 12.985,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.985,
+     "e": 13.67,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "titi3",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 13.55,
+   "dur": 3.39,
+   "text": "Pero a los días grita sin parar cuando sales de la casa.",
+   "words": [
+    {
+     "t": 13.67,
+     "e": 13.815,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.815,
+     "e": 13.935,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.935,
+     "e": 14.095,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.095,
+     "e": 14.315,
+     "w": "días",
+     "a": [
+      "días"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.315,
+     "e": 14.875,
+     "w": "grita",
+     "a": [
+      "grita"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.875,
+     "e": 15.175,
+     "w": "sin",
+     "a": [
+      "sin"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.175,
+     "e": 15.555,
+     "w": "parar",
+     "a": [
+      "parar"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.555,
+     "e": 15.855,
+     "w": "cuando",
+     "a": [
+      "cuando"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.855,
+     "e": 16.195,
+     "w": "sales",
+     "a": [
+      "sales"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.195,
+     "e": 16.355,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.355,
+     "e": 16.455,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.455,
+     "e": 16.715,
+     "w": "casa.",
+     "a": [
+      "casa"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "titi4",
+   "sfx": [
+    [
+     "stamp",
+     "alcanzas."
+    ]
+   ],
+   "start": 16.94,
+   "dur": 8.44,
+   "text": "Es que en la selva vive en familias, y siempre hay alguien abrazado a él. Solo se desespera. Esa es su familia, y tú no alcanzas.",
+   "words": [
+    {
+     "t": 17.06,
+     "e": 17.185,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.185,
+     "e": 17.305,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.305,
+     "e": 17.405,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.405,
+     "e": 17.525,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.525,
+     "e": 17.945,
+     "w": "selva",
+     "a": [
+      "selva"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.945,
+     "e": 18.145,
+     "w": "vive",
+     "a": [
+      "vive"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.145,
+     "e": 18.345,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.345,
+     "e": 19.065,
+     "w": "familias,",
+     "a": [
+      "familias"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.065,
+     "e": 19.295,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.295,
+     "e": 19.735,
+     "w": "siempre",
+     "a": [
+      "siempre"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.735,
+     "e": 19.975,
+     "w": "hay",
+     "a": [
+      "hay"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.975,
+     "e": 20.235,
+     "w": "alguien",
+     "a": [
+      "alguien"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.235,
+     "e": 20.735,
+     "w": "abrazado",
+     "a": [
+      "abrazado"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.735,
+     "e": 20.875,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.875,
+     "e": 21.035,
+     "w": "él.",
+     "a": [
+      "él"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.29,
+     "e": 21.605,
+     "w": "Solo",
+     "a": [
+      "solo"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.605,
+     "e": 21.805,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.805,
+     "e": 22.425,
+     "w": "desespera.",
+     "a": [
+      "desespera"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.7,
+     "e": 23.035,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.035,
+     "e": 23.135,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.135,
+     "e": 23.255,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.255,
+     "e": 23.675,
+     "w": "familia,",
+     "a": [
+      "familia"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.675,
+     "e": 23.975,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.975,
+     "e": 24.215,
+     "w": "tú",
+     "a": [
+      "tú"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.215,
+     "e": 24.595,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.595,
+     "e": 25.235,
+     "w": "alcanzas.",
+     "a": [
+      "alcanzas"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "titi5",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 25.38,
+   "dur": 2.94,
+   "text": "Pero luego notas que toda la casa huele raro.",
+   "words": [
+    {
+     "t": 25.5,
+     "e": 25.635,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.635,
+     "e": 25.975,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.975,
+     "e": 26.455,
+     "w": "notas",
+     "a": [
+      "notas"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.455,
+     "e": 26.635,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.635,
+     "e": 26.955,
+     "w": "toda",
+     "a": [
+      "toda"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.955,
+     "e": 27.175,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.175,
+     "e": 27.395,
+     "w": "casa",
+     "a": [
+      "casa"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.395,
+     "e": 27.755,
+     "w": "huele",
+     "a": [
+      "huele"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.755,
+     "e": 28.155,
+     "w": "raro.",
+     "a": [
+      "raro"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "titi6",
+   "sfx": [],
+   "start": 28.32,
+   "dur": 7.41,
+   "text": "Es que se frota la cola y orina en los muebles. Así marca su territorio con olor. Para él no es suciedad: es su firma.",
+   "words": [
+    {
+     "t": 28.44,
+     "e": 28.545,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.545,
+     "e": 28.665,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.665,
+     "e": 28.805,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.805,
+     "e": 29.105,
+     "w": "frota",
+     "a": [
+      "frota"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.105,
+     "e": 29.285,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.285,
+     "e": 29.545,
+     "w": "cola",
+     "a": [
+      "cola"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.545,
+     "e": 29.805,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.805,
+     "e": 30.125,
+     "w": "orina",
+     "a": [
+      "orina"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.125,
+     "e": 30.225,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.225,
+     "e": 30.365,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.365,
+     "e": 30.805,
+     "w": "muebles.",
+     "a": [
+      "muebles"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.19,
+     "e": 31.515,
+     "w": "Así",
+     "a": [
+      "así"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.515,
+     "e": 31.875,
+     "w": "marca",
+     "a": [
+      "marca"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.875,
+     "e": 32.075,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.075,
+     "e": 32.595,
+     "w": "territorio",
+     "a": [
+      "territorio"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.595,
+     "e": 32.795,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.795,
+     "e": 33.075,
+     "w": "olor.",
+     "a": [
+      "olor"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.33,
+     "e": 33.505,
+     "w": "Para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.505,
+     "e": 33.725,
+     "w": "él",
+     "a": [
+      "él"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.725,
+     "e": 34.005,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.005,
+     "e": 34.145,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.145,
+     "e": 34.605,
+     "w": "suciedad:",
+     "a": [
+      "suciedad"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.78,
+     "e": 34.985,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.985,
+     "e": 35.165,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.165,
+     "e": 35.85,
+     "w": "firma.",
+     "a": [
+      "firma"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "titi7",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 35.73,
+   "dur": 2.69,
+   "text": "Pero a los meses ves que se le doblan los huesos.",
+   "words": [
+    {
+     "t": 35.85,
+     "e": 35.995,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.995,
+     "e": 36.095,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.095,
+     "e": 36.235,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.235,
+     "e": 36.595,
+     "w": "meses",
+     "a": [
+      "meses"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.595,
+     "e": 36.935,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.935,
+     "e": 37.115,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.115,
+     "e": 37.255,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.255,
+     "e": 37.375,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.375,
+     "e": 37.695,
+     "w": "doblan",
+     "a": [
+      "doblan"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.695,
+     "e": 37.875,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.875,
+     "e": 38.54,
+     "w": "huesos.",
+     "a": [
+      "huesos"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "titi8",
+   "sfx": [
+    [
+     "stamp",
+     "sol."
+    ]
+   ],
+   "start": 38.42,
+   "dur": 7.62,
+   "text": "Es que necesita sol de verdad o una lámpara especial para tener huesos fuertes. Detrás de la ventana no le llega. Ese es su sol.",
+   "words": [
+    {
+     "t": 38.54,
+     "e": 38.645,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.645,
+     "e": 38.765,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.765,
+     "e": 39.205,
+     "w": "necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.205,
+     "e": 39.605,
+     "w": "sol",
+     "a": [
+      "sol"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.605,
+     "e": 39.765,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.765,
+     "e": 40.085,
+     "w": "verdad",
+     "a": [
+      "verdad"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.085,
+     "e": 40.375,
+     "w": "o",
+     "a": [
+      "o"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.375,
+     "e": 40.575,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.575,
+     "e": 40.895,
+     "w": "lámpara",
+     "a": [
+      "lámpara"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.895,
+     "e": 41.415,
+     "w": "especial",
+     "a": [
+      "especial"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.415,
+     "e": 41.655,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.655,
+     "e": 41.895,
+     "w": "tener",
+     "a": [
+      "tener"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.895,
+     "e": 42.275,
+     "w": "huesos",
+     "a": [
+      "huesos"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.275,
+     "e": 42.775,
+     "w": "fuertes.",
+     "a": [
+      "fuertes"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.07,
+     "e": 43.375,
+     "w": "Detrás",
+     "a": [
+      "detrás"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.375,
+     "e": 43.495,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.495,
+     "e": 43.595,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.595,
+     "e": 44.015,
+     "w": "ventana",
+     "a": [
+      "ventana"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.015,
+     "e": 44.255,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.255,
+     "e": 44.375,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.375,
+     "e": 44.615,
+     "w": "llega.",
+     "a": [
+      "llega"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.985,
+     "e": 45.285,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.285,
+     "e": 45.485,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.485,
+     "e": 45.625,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.625,
+     "e": 45.885,
+     "w": "sol.",
+     "a": [
+      "sol"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "titi9",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 46.04,
+   "dur": 2.235,
+   "text": "Pero tampoco puede comer solo plátano.",
+   "words": [
+    {
+     "t": 46.16,
+     "e": 46.295,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.295,
+     "e": 46.635,
+     "w": "tampoco",
+     "a": [
+      "tampoco"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.635,
+     "e": 46.995,
+     "w": "puede",
+     "a": [
+      "puede"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.995,
+     "e": 47.295,
+     "w": "comer",
+     "a": [
+      "comer"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.295,
+     "e": 47.575,
+     "w": "solo",
+     "a": [
+      "solo"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.575,
+     "e": 48.095,
+     "w": "plátano.",
+     "a": [
+      "plátano"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "titi10",
+   "sfx": [],
+   "start": 48.275,
+   "dur": 6.215,
+   "text": "Es que en la naturaleza come insectos, frutas y la goma que sale de los árboles. Con dulces se enferma.",
+   "words": [
+    {
+     "t": 48.395,
+     "e": 48.515,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.515,
+     "e": 48.615,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.615,
+     "e": 48.715,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.715,
+     "e": 48.795,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.795,
+     "e": 49.415,
+     "w": "naturaleza",
+     "a": [
+      "naturaleza"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.415,
+     "e": 49.675,
+     "w": "come",
+     "a": [
+      "come"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.675,
+     "e": 50.455,
+     "w": "insectos,",
+     "a": [
+      "insectos"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.575,
+     "e": 51.095,
+     "w": "frutas",
+     "a": [
+      "frutas"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.095,
+     "e": 51.295,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.295,
+     "e": 51.435,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.435,
+     "e": 51.715,
+     "w": "goma",
+     "a": [
+      "goma"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.715,
+     "e": 51.875,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.875,
+     "e": 52.095,
+     "w": "sale",
+     "a": [
+      "sale"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.095,
+     "e": 52.255,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.255,
+     "e": 52.355,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.355,
+     "e": 52.795,
+     "w": "árboles.",
+     "a": [
+      "árboles"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.07,
+     "e": 53.225,
+     "w": "Con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.225,
+     "e": 53.685,
+     "w": "dulces",
+     "a": [
+      "dulces"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.685,
+     "e": 53.865,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.865,
+     "e": 54.61,
+     "w": "enferma.",
+     "a": [
+      "enferma"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "titi11",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 54.49,
+   "dur": 2.475,
+   "text": "Pero lo más importante no es la comida.",
+   "words": [
+    {
+     "t": 54.61,
+     "e": 54.755,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.755,
+     "e": 54.895,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.895,
+     "e": 55.095,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.095,
+     "e": 55.635,
+     "w": "importante",
+     "a": [
+      "importante"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.635,
+     "e": 56.015,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.015,
+     "e": 56.235,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.235,
+     "e": 56.375,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.375,
+     "e": 56.675,
+     "w": "comida.",
+     "a": [
+      "comida"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "titi12",
+   "sfx": [],
+   "start": 56.965,
+   "dur": 6.705,
+   "text": "Es que los monos te pueden pasar enfermedades, tú se las puedes pasar a ellos… y en muchos países tenerlo es ilegal.",
+   "words": [
+    {
+     "t": 57.085,
+     "e": 57.125,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.125,
+     "e": 57.225,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.225,
+     "e": 57.385,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.385,
+     "e": 57.805,
+     "w": "monos",
+     "a": [
+      "monos"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.805,
+     "e": 57.945,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.945,
+     "e": 58.205,
+     "w": "pueden",
+     "a": [
+      "pueden"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.205,
+     "e": 58.465,
+     "w": "pasar",
+     "a": [
+      "pasar"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.465,
+     "e": 59.225,
+     "w": "enfermedades,",
+     "a": [
+      "enfermedades"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.625,
+     "e": 59.785,
+     "w": "tú",
+     "a": [
+      "tú"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.785,
+     "e": 59.965,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.965,
+     "e": 60.065,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.065,
+     "e": 60.285,
+     "w": "puedes",
+     "a": [
+      "puedes"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.285,
+     "e": 60.625,
+     "w": "pasar",
+     "a": [
+      "pasar"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.625,
+     "e": 60.785,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.785,
+     "e": 61.005,
+     "w": "ellos…",
+     "a": [
+      "ellos"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.005,
+     "e": 61.355,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.355,
+     "e": 61.475,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.475,
+     "e": 61.695,
+     "w": "muchos",
+     "a": [
+      "muchos"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.695,
+     "e": 62.175,
+     "w": "países",
+     "a": [
+      "países"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.175,
+     "e": 62.835,
+     "w": "tenerlo",
+     "a": [
+      "tenerlo"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.835,
+     "e": 63.075,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.075,
+     "e": 63.79,
+     "w": "ilegal.",
+     "a": [
+      "ilegal"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "titi13",
+   "sfx": [
+    [
+     "coin",
+     "feliz."
+    ]
+   ],
+   "start": 63.67,
+   "dur": 6.99,
+   "text": "Ahora sí, tienes un tití feliz. Aunque en realidad, su casa está en la selva, con su familia.",
+   "words": [
+    {
+     "t": 63.79,
+     "e": 64.065,
+     "w": "Ahora",
+     "a": [
+      "ahora"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.065,
+     "e": 64.365,
+     "w": "sí,",
+     "a": [
+      "sí"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.56,
+     "e": 64.815,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.815,
+     "e": 65.075,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.075,
+     "e": 65.475,
+     "w": "tití",
+     "a": [
+      "tití"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.475,
+     "e": 65.755,
+     "w": "feliz.",
+     "a": [
+      "feliz"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.1,
+     "e": 66.295,
+     "w": "Aunque",
+     "a": [
+      "aunque"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.295,
+     "e": 66.515,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.515,
+     "e": 66.915,
+     "w": "realidad,",
+     "a": [
+      "realidad"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.915,
+     "e": 67.335,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.335,
+     "e": 67.575,
+     "w": "casa",
+     "a": [
+      "casa"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.575,
+     "e": 67.855,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.855,
+     "e": 67.975,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.975,
+     "e": 68.075,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.075,
+     "e": 68.59,
+     "w": "selva,",
+     "a": [
+      "selva"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.59,
+     "e": 68.725,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.725,
+     "e": 68.885,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.885,
+     "e": 69.265,
+     "w": "familia.",
+     "a": [
+      "familia"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}

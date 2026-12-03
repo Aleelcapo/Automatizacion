@@ -1,0 +1,114 @@
+{
+ "id": "tarantula",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "tarantula1",
+   "text": "Si tu tío Claudio vuelve de México y te regala una araña peluda, del tamaño de tu mano, con las patas rojas y negras… felicidades, tienes una tarántula.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "tarántula."
+    ]
+   ]
+  },
+  {
+   "scene": "tarantula2",
+   "text": "La pones en una pecera alta, con una ramita, y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "tarantula3",
+   "text": "Pero un día se cae de la rama y se lastima.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "tarantula4",
+   "text": "Es que su panza es como un globo de agua: si cae desde lo alto, se revienta. Por eso su casa no va a lo alto, sino a lo ancho, con tierra para cavar. Ese es su suelo.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "suelo."
+    ]
+   ]
+  },
+  {
+   "scene": "tarantula5",
+   "text": "Pero luego la tocas y te pica toda la mano.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "tarantula6",
+   "text": "Es que cuando se asusta se rasca la panza con las patas y te lanza pelitos que pican como ortiga. Esa es su forma de defenderse. Se mira, pero no se toca.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "tarantula7",
+   "text": "Pero un día la encuentras panza arriba, sin moverse.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "tarantula8",
+   "text": "Es que no está muerta: está cambiando de piel. Se pone boca arriba y se sale del esqueleto viejo, como de un traje. Esos días no la toques ni le des grillos. Ese es su traje nuevo.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "nuevo."
+    ]
+   ]
+  },
+  {
+   "scene": "tarantula9",
+   "text": "Pero lo más importante no es la comida.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "tarantula10",
+   "text": "Es que una tarántula hembra puede vivir más de veinte años. Va a estar contigo en la escuela, en la universidad… y en tu primer trabajo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "tarantula11",
+   "text": "Ahora sí, tienes una tarántula feliz. Y al final no era tan aterradora: solo quería que la dejaran tranquila.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "feliz."
+    ]
+   ]
+  }
+ ]
+}

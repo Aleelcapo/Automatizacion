@@ -1,0 +1,114 @@
+{
+ "id": "cacatua",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "cacatua1",
+   "text": "Si tu tío Claudio vuelve de Australia y te regala un pájaro blanco, con una cresta amarilla que se levanta como abanico cuando se emociona… felicidades, tienes una cacatúa.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "cacatúa."
+    ]
+   ]
+  },
+  {
+   "scene": "cacatua2",
+   "text": "La pones en una jaula en el patio y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "cacatua3",
+   "text": "Pero cuando sales de la casa grita como sirena.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "cacatua4",
+   "text": "Es que en la naturaleza vive en bandadas enormes, y nunca está sola. Tú eres su bandada ahora. Necesita horas contigo todos los días. Esa es su familia.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "familia."
+    ]
+   ]
+  },
+  {
+   "scene": "cacatua5",
+   "text": "Pero a los meses ves que se está arrancando las plumas.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "cacatua6",
+   "text": "Es que cuando se aburre o se siente sola, se estresa y se despluma ella misma. Necesita juguetes, ramas para romper y cosas que hacer. Esa es su forma de entretenerse.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "entretenerse."
+    ]
+   ]
+  },
+  {
+   "scene": "cacatua7",
+   "text": "Pero luego notas que hay polvo blanco por todos los muebles.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "cacatua8",
+   "text": "Es que tiene plumas especiales que se deshacen en polvo, como talco. Así se mantiene limpia e impermeable. A algunas personas les da alergia.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "cacatua9",
+   "text": "Pero lo más importante no es la comida.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "cacatua10",
+   "text": "Es que una cacatúa puede vivir más de sesenta años. Y como se encariña con una sola persona, si te vas, sufre muchísimo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "cacatua11",
+   "text": "Ahora sí, tienes una cacatúa feliz. Y cuando levante la cresta y empiece a bailar sola… vas a saber que está contenta.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "feliz."
+    ]
+   ]
+  }
+ ]
+}

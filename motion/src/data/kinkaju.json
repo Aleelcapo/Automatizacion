@@ -1,0 +1,2190 @@
+{
+ "id": "kinkaju",
+ "duration": 84.41,
+ "beats": [
+  {
+   "scene": "kinkaju1",
+   "sfx": [
+    [
+     "coin",
+     "kinkajú."
+    ]
+   ],
+   "start": 0.0,
+   "dur": 11.195,
+   "text": "Si tu tío Claudio vuelve de Honduras y te regala un peluche dorado, con ojos enormes y una cola que se agarra a todo como si fuera una mano… felicidades, tienes un kinkajú.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.285,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.285,
+     "e": 0.405,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.405,
+     "e": 0.585,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.585,
+     "e": 1.025,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.025,
+     "e": 1.405,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.405,
+     "e": 1.545,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.545,
+     "e": 1.865,
+     "w": "Honduras",
+     "a": [
+      "honduras"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.865,
+     "e": 2.145,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.145,
+     "e": 2.265,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.265,
+     "e": 2.585,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.585,
+     "e": 2.805,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.805,
+     "e": 3.365,
+     "w": "peluche",
+     "a": [
+      "peluche"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.365,
+     "e": 3.905,
+     "w": "dorado,",
+     "a": [
+      "dorado"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.125,
+     "e": 4.265,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.265,
+     "e": 4.505,
+     "w": "ojos",
+     "a": [
+      "ojos"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.505,
+     "e": 5.305,
+     "w": "enormes",
+     "a": [
+      "enormes"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.305,
+     "e": 5.485,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.485,
+     "e": 5.665,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.665,
+     "e": 5.905,
+     "w": "cola",
+     "a": [
+      "cola"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.905,
+     "e": 6.085,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.085,
+     "e": 6.205,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.205,
+     "e": 6.585,
+     "w": "agarra",
+     "a": [
+      "agarra"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.585,
+     "e": 6.705,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.705,
+     "e": 7.045,
+     "w": "todo",
+     "a": [
+      "todo"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.045,
+     "e": 7.365,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.365,
+     "e": 7.525,
+     "w": "si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.525,
+     "e": 7.765,
+     "w": "fuera",
+     "a": [
+      "fuera"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.765,
+     "e": 7.945,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.945,
+     "e": 8.225,
+     "w": "mano…",
+     "a": [
+      "mano"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.505,
+     "e": 9.265,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.68,
+     "e": 10.125,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.125,
+     "e": 10.265,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.265,
+     "e": 10.865,
+     "w": "kinkajú.",
+     "a": [
+      "kinkajú"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "kinkaju2",
+   "sfx": [],
+   "start": 11.195,
+   "dur": 3.005,
+   "text": "Lo pones en tu cuarto, le das fruta y listo.",
+   "words": [
+    {
+     "t": 11.315,
+     "e": 11.435,
+     "w": "Lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.435,
+     "e": 11.635,
+     "w": "pones",
+     "a": [
+      "pones"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.635,
+     "e": 11.835,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.835,
+     "e": 11.935,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.935,
+     "e": 12.215,
+     "w": "cuarto,",
+     "a": [
+      "cuarto"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.595,
+     "e": 12.675,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.675,
+     "e": 12.835,
+     "w": "das",
+     "a": [
+      "das"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.835,
+     "e": 13.175,
+     "w": "fruta",
+     "a": [
+      "fruta"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.175,
+     "e": 13.575,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.575,
+     "e": 14.32,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "kinkaju3",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 14.2,
+   "dur": 3.845,
+   "text": "Pero de día no se mueve y si lo despiertas te muerde.",
+   "words": [
+    {
+     "t": 14.32,
+     "e": 14.475,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.475,
+     "e": 14.595,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.595,
+     "e": 14.815,
+     "w": "día",
+     "a": [
+      "día"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.815,
+     "e": 15.175,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.175,
+     "e": 15.395,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.395,
+     "e": 15.735,
+     "w": "mueve",
+     "a": [
+      "mueve"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.735,
+     "e": 16.005,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.005,
+     "e": 16.165,
+     "w": "si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.165,
+     "e": 16.305,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.305,
+     "e": 16.905,
+     "w": "despiertas",
+     "a": [
+      "despiertas"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.905,
+     "e": 17.205,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.205,
+     "e": 17.725,
+     "w": "muerde.",
+     "a": [
+      "muerde"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "kinkaju4",
+   "sfx": [
+    [
+     "stamp",
+     "cama."
+    ]
+   ],
+   "start": 18.045,
+   "dur": 11.1,
+   "text": "Es que vive de noche, en lo alto de los árboles. De día duerme hecho bolita en un hueco. Si lo despiertas, para él son las tres de la mañana. Esa es su cama.",
+   "words": [
+    {
+     "t": 18.165,
+     "e": 18.305,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.305,
+     "e": 18.465,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.465,
+     "e": 18.845,
+     "w": "vive",
+     "a": [
+      "vive"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.845,
+     "e": 19.045,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.045,
+     "e": 19.305,
+     "w": "noche,",
+     "a": [
+      "noche"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.305,
+     "e": 19.745,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.745,
+     "e": 19.925,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.925,
+     "e": 20.265,
+     "w": "alto",
+     "a": [
+      "alto"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.265,
+     "e": 20.445,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.445,
+     "e": 20.585,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.585,
+     "e": 20.945,
+     "w": "árboles.",
+     "a": [
+      "árboles"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.515,
+     "e": 21.675,
+     "w": "De",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.675,
+     "e": 21.915,
+     "w": "día",
+     "a": [
+      "día"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.915,
+     "e": 22.415,
+     "w": "duerme",
+     "a": [
+      "duerme"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.415,
+     "e": 22.975,
+     "w": "hecho",
+     "a": [
+      "hecho"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.975,
+     "e": 23.515,
+     "w": "bolita",
+     "a": [
+      "bolita"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.515,
+     "e": 23.635,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.635,
+     "e": 23.755,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.755,
+     "e": 24.075,
+     "w": "hueco.",
+     "a": [
+      "hueco"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.37,
+     "e": 24.535,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.535,
+     "e": 24.655,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.655,
+     "e": 25.275,
+     "w": "despiertas,",
+     "a": [
+      "despiertas"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.475,
+     "e": 25.675,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.675,
+     "e": 25.895,
+     "w": "él",
+     "a": [
+      "él"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.895,
+     "e": 26.135,
+     "w": "son",
+     "a": [
+      "son"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.135,
+     "e": 26.435,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.435,
+     "e": 26.775,
+     "w": "tres",
+     "a": [
+      "tres"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.775,
+     "e": 26.975,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.975,
+     "e": 27.075,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.075,
+     "e": 27.375,
+     "w": "mañana.",
+     "a": [
+      "mañana"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.82,
+     "e": 28.235,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.235,
+     "e": 28.375,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.375,
+     "e": 28.535,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.535,
+     "e": 28.795,
+     "w": "cama.",
+     "a": [
+      "cama"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "kinkaju5",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 29.145,
+   "dur": 6.95,
+   "text": "Pero de noche desarma todo: abre los cajones, tira las cortinas y se cuelga de la lámpara.",
+   "words": [
+    {
+     "t": 29.265,
+     "e": 29.465,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.465,
+     "e": 29.605,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.605,
+     "e": 29.845,
+     "w": "noche",
+     "a": [
+      "noche"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.845,
+     "e": 30.785,
+     "w": "desarma",
+     "a": [
+      "desarma"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.785,
+     "e": 31.315,
+     "w": "todo:",
+     "a": [
+      "todo"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.775,
+     "e": 31.975,
+     "w": "abre",
+     "a": [
+      "abre"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.975,
+     "e": 32.175,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.175,
+     "e": 32.735,
+     "w": "cajones,",
+     "a": [
+      "cajones"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.075,
+     "e": 33.275,
+     "w": "tira",
+     "a": [
+      "tira"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.275,
+     "e": 33.495,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.495,
+     "e": 33.995,
+     "w": "cortinas",
+     "a": [
+      "cortinas"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.995,
+     "e": 34.375,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.375,
+     "e": 34.555,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.555,
+     "e": 35.075,
+     "w": "cuelga",
+     "a": [
+      "cuelga"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.075,
+     "e": 35.235,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.235,
+     "e": 35.335,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.335,
+     "e": 35.655,
+     "w": "lámpara.",
+     "a": [
+      "lámpara"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "kinkaju6",
+   "sfx": [
+    [
+     "stamp",
+     "árbol."
+    ]
+   ],
+   "start": 36.095,
+   "dur": 9.67,
+   "text": "Es que en la selva casi nunca baja al suelo. Necesita ramas, cuerdas y altura para trepar todo el tiempo. Ese es su árbol.",
+   "words": [
+    {
+     "t": 36.215,
+     "e": 36.375,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.375,
+     "e": 36.535,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.535,
+     "e": 36.815,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.815,
+     "e": 36.935,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.935,
+     "e": 37.275,
+     "w": "selva",
+     "a": [
+      "selva"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.275,
+     "e": 37.695,
+     "w": "casi",
+     "a": [
+      "casi"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.695,
+     "e": 38.195,
+     "w": "nunca",
+     "a": [
+      "nunca"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.195,
+     "e": 38.635,
+     "w": "baja",
+     "a": [
+      "baja"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.635,
+     "e": 38.795,
+     "w": "al",
+     "a": [
+      "al"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.795,
+     "e": 39.075,
+     "w": "suelo.",
+     "a": [
+      "suelo"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.43,
+     "e": 39.925,
+     "w": "Necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.925,
+     "e": 40.585,
+     "w": "ramas,",
+     "a": [
+      "ramas"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.845,
+     "e": 41.305,
+     "w": "cuerdas",
+     "a": [
+      "cuerdas"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.305,
+     "e": 41.605,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.605,
+     "e": 42.145,
+     "w": "altura",
+     "a": [
+      "altura"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.145,
+     "e": 42.485,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.485,
+     "e": 42.885,
+     "w": "trepar",
+     "a": [
+      "trepar"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.885,
+     "e": 43.395,
+     "w": "todo",
+     "a": [
+      "todo"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.395,
+     "e": 43.695,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.695,
+     "e": 43.995,
+     "w": "tiempo.",
+     "a": [
+      "tiempo"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.38,
+     "e": 44.795,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.795,
+     "e": 44.995,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.995,
+     "e": 45.155,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.155,
+     "e": 45.435,
+     "w": "árbol.",
+     "a": [
+      "árbol"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "kinkaju7",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 45.765,
+   "dur": 3.05,
+   "text": "Pero lo ves metiendo la lengua en el azucarero.",
+   "words": [
+    {
+     "t": 45.885,
+     "e": 46.165,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.165,
+     "e": 46.605,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.605,
+     "e": 46.845,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.845,
+     "e": 47.285,
+     "w": "metiendo",
+     "a": [
+      "metiendo"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.285,
+     "e": 47.505,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.505,
+     "e": 47.865,
+     "w": "lengua",
+     "a": [
+      "lengua"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.865,
+     "e": 47.965,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.965,
+     "e": 48.065,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.065,
+     "e": 48.585,
+     "w": "azucarero.",
+     "a": [
+      "azucarero"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "kinkaju8",
+   "sfx": [
+    [
+     "stamp",
+     "comida."
+    ]
+   ],
+   "start": 48.815,
+   "dur": 16.11,
+   "text": "Es que su lengua es larguísima y la usa para sacar néctar de las flores y miel de las colmenas. Le encanta lo dulce… pero en casa con azúcar, dulces y galletas se enferma. Esa es su golosina, no su comida.",
+   "words": [
+    {
+     "t": 48.935,
+     "e": 49.115,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.115,
+     "e": 49.255,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.255,
+     "e": 49.455,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.455,
+     "e": 49.855,
+     "w": "lengua",
+     "a": [
+      "lengua"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.855,
+     "e": 50.035,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.035,
+     "e": 51.155,
+     "w": "larguísima",
+     "a": [
+      "larguísima"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.155,
+     "e": 51.475,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.475,
+     "e": 51.615,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.615,
+     "e": 51.815,
+     "w": "usa",
+     "a": [
+      "usa"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.815,
+     "e": 52.055,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.055,
+     "e": 52.315,
+     "w": "sacar",
+     "a": [
+      "sacar"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.315,
+     "e": 52.895,
+     "w": "néctar",
+     "a": [
+      "néctar"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.895,
+     "e": 53.075,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.075,
+     "e": 53.235,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.235,
+     "e": 53.575,
+     "w": "flores",
+     "a": [
+      "flores"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.575,
+     "e": 53.935,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.935,
+     "e": 54.355,
+     "w": "miel",
+     "a": [
+      "miel"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.355,
+     "e": 54.475,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.475,
+     "e": 54.635,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.635,
+     "e": 55.195,
+     "w": "colmenas.",
+     "a": [
+      "colmenas"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.555,
+     "e": 55.895,
+     "w": "Le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.895,
+     "e": 56.495,
+     "w": "encanta",
+     "a": [
+      "encanta"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.495,
+     "e": 56.875,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.875,
+     "e": 57.235,
+     "w": "dulce…",
+     "a": [
+      "dulce"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.73,
+     "e": 57.935,
+     "w": "pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.935,
+     "e": 58.395,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.395,
+     "e": 58.615,
+     "w": "casa",
+     "a": [
+      "casa"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.615,
+     "e": 58.875,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.875,
+     "e": 59.415,
+     "w": "azúcar,",
+     "a": [
+      "azúcar"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.735,
+     "e": 60.155,
+     "w": "dulces",
+     "a": [
+      "dulces"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.155,
+     "e": 60.335,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.335,
+     "e": 60.775,
+     "w": "galletas",
+     "a": [
+      "galletas"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.775,
+     "e": 61.215,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.215,
+     "e": 61.755,
+     "w": "enferma.",
+     "a": [
+      "enferma"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.08,
+     "e": 62.495,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.495,
+     "e": 62.635,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.635,
+     "e": 62.775,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.775,
+     "e": 63.275,
+     "w": "golosina,",
+     "a": [
+      "golosina"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.555,
+     "e": 63.915,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.915,
+     "e": 64.135,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.135,
+     "e": 64.455,
+     "w": "comida.",
+     "a": [
+      "comida"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "kinkaju9",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 64.925,
+   "dur": 3.22,
+   "text": "Pero lo más importante no es la comida.",
+   "words": [
+    {
+     "t": 65.045,
+     "e": 65.305,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.305,
+     "e": 65.665,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.665,
+     "e": 65.905,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.905,
+     "e": 66.385,
+     "w": "importante",
+     "a": [
+      "importante"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.385,
+     "e": 66.985,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.985,
+     "e": 67.305,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.305,
+     "e": 67.445,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.445,
+     "e": 67.745,
+     "w": "comida.",
+     "a": [
+      "comida"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "kinkaju10",
+   "sfx": [],
+   "start": 68.145,
+   "dur": 7.2,
+   "text": "Es que un kinkajú puede vivir más de veinte años, y en muchos países tenerlo es ilegal.",
+   "words": [
+    {
+     "t": 68.265,
+     "e": 68.425,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.425,
+     "e": 68.585,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.585,
+     "e": 68.945,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.945,
+     "e": 69.485,
+     "w": "kinkajú",
+     "a": [
+      "kinkajú"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.485,
+     "e": 69.865,
+     "w": "puede",
+     "a": [
+      "puede"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.865,
+     "e": 70.125,
+     "w": "vivir",
+     "a": [
+      "vivir"
+     ],
+     "k": false
+    },
+    {
+     "t": 70.125,
+     "e": 70.525,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 70.525,
+     "e": 70.765,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 70.765,
+     "e": 71.325,
+     "w": "20",
+     "a": [
+      "veinte",
+      "20"
+     ],
+     "k": false
+    },
+    {
+     "t": 71.325,
+     "e": 71.865,
+     "w": "años,",
+     "a": [
+      "años"
+     ],
+     "k": false
+    },
+    {
+     "t": 71.865,
+     "e": 72.305,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 72.305,
+     "e": 72.465,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 72.465,
+     "e": 72.825,
+     "w": "muchos",
+     "a": [
+      "muchos"
+     ],
+     "k": false
+    },
+    {
+     "t": 72.825,
+     "e": 73.325,
+     "w": "países",
+     "a": [
+      "países"
+     ],
+     "k": false
+    },
+    {
+     "t": 73.325,
+     "e": 74.165,
+     "w": "tenerlo",
+     "a": [
+      "tenerlo"
+     ],
+     "k": false
+    },
+    {
+     "t": 74.165,
+     "e": 74.545,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 74.545,
+     "e": 75.005,
+     "w": "ilegal.",
+     "a": [
+      "ilegal"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "kinkaju11",
+   "sfx": [
+    [
+     "coin",
+     "feliz."
+    ]
+   ],
+   "start": 75.345,
+   "dur": 9.065,
+   "text": "Ahora sí, tienes un kinkajú feliz. Aunque en realidad su casa siempre va a estar allá arriba, en la selva.",
+   "words": [
+    {
+     "t": 75.465,
+     "e": 75.865,
+     "w": "Ahora",
+     "a": [
+      "ahora"
+     ],
+     "k": false
+    },
+    {
+     "t": 75.865,
+     "e": 76.145,
+     "w": "sí,",
+     "a": [
+      "sí"
+     ],
+     "k": false
+    },
+    {
+     "t": 76.385,
+     "e": 76.685,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 76.685,
+     "e": 76.945,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 76.945,
+     "e": 77.705,
+     "w": "kinkajú",
+     "a": [
+      "kinkajú"
+     ],
+     "k": false
+    },
+    {
+     "t": 77.705,
+     "e": 78.005,
+     "w": "feliz.",
+     "a": [
+      "feliz"
+     ],
+     "k": false
+    },
+    {
+     "t": 78.34,
+     "e": 78.575,
+     "w": "Aunque",
+     "a": [
+      "aunque"
+     ],
+     "k": false
+    },
+    {
+     "t": 78.575,
+     "e": 79.035,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 79.035,
+     "e": 79.435,
+     "w": "realidad",
+     "a": [
+      "realidad"
+     ],
+     "k": false
+    },
+    {
+     "t": 79.435,
+     "e": 79.875,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 79.875,
+     "e": 80.115,
+     "w": "casa",
+     "a": [
+      "casa"
+     ],
+     "k": false
+    },
+    {
+     "t": 80.115,
+     "e": 80.755,
+     "w": "siempre",
+     "a": [
+      "siempre"
+     ],
+     "k": false
+    },
+    {
+     "t": 80.755,
+     "e": 81.175,
+     "w": "va",
+     "a": [
+      "va"
+     ],
+     "k": false
+    },
+    {
+     "t": 81.175,
+     "e": 81.255,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 81.255,
+     "e": 81.435,
+     "w": "estar",
+     "a": [
+      "estar"
+     ],
+     "k": false
+    },
+    {
+     "t": 81.435,
+     "e": 81.695,
+     "w": "allá",
+     "a": [
+      "allá"
+     ],
+     "k": false
+    },
+    {
+     "t": 81.695,
+     "e": 82.035,
+     "w": "arriba,",
+     "a": [
+      "arriba"
+     ],
+     "k": false
+    },
+    {
+     "t": 82.395,
+     "e": 82.515,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 82.515,
+     "e": 82.675,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 82.675,
+     "e": 83.075,
+     "w": "selva.",
+     "a": [
+      "selva"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}

@@ -1,0 +1,2163 @@
+{
+ "id": "dragon",
+ "duration": 84.27,
+ "beats": [
+  {
+   "scene": "dragon1",
+   "sfx": [
+    [
+     "coin",
+     "barbudo."
+    ]
+   ],
+   "start": 0.0,
+   "dur": 11.915,
+   "text": "Si tu tío Claudio vuelve de Australia y te regala un lagarto chato, con espinas a los costados y una papada que se le pone negra cuando se enoja… felicidades, tienes un dragón barbudo.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.285,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.285,
+     "e": 0.405,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.405,
+     "e": 0.585,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.585,
+     "e": 1.005,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.005,
+     "e": 1.385,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.385,
+     "e": 1.505,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.505,
+     "e": 1.925,
+     "w": "Australia",
+     "a": [
+      "australia"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.925,
+     "e": 2.265,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.265,
+     "e": 2.385,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.385,
+     "e": 2.685,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.685,
+     "e": 2.905,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.905,
+     "e": 3.325,
+     "w": "lagarto",
+     "a": [
+      "lagarto"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.325,
+     "e": 3.945,
+     "w": "chato,",
+     "a": [
+      "chato"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.945,
+     "e": 4.335,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.335,
+     "e": 4.775,
+     "w": "espinas",
+     "a": [
+      "espinas"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.775,
+     "e": 4.955,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.955,
+     "e": 5.055,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.055,
+     "e": 5.555,
+     "w": "costados",
+     "a": [
+      "costados"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.555,
+     "e": 5.795,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.795,
+     "e": 5.995,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.995,
+     "e": 6.535,
+     "w": "papada",
+     "a": [
+      "papada"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.535,
+     "e": 6.675,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.675,
+     "e": 6.795,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.795,
+     "e": 6.895,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.895,
+     "e": 7.115,
+     "w": "pone",
+     "a": [
+      "pone"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.115,
+     "e": 7.695,
+     "w": "negra",
+     "a": [
+      "negra"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.695,
+     "e": 7.895,
+     "w": "cuando",
+     "a": [
+      "cuando"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.895,
+     "e": 8.155,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.155,
+     "e": 8.515,
+     "w": "enoja…",
+     "a": [
+      "enoja"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.785,
+     "e": 9.585,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.99,
+     "e": 10.365,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.365,
+     "e": 10.505,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.505,
+     "e": 11.085,
+     "w": "dragón",
+     "a": [
+      "dragón"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.085,
+     "e": 11.505,
+     "w": "barbudo.",
+     "a": [
+      "barbudo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "dragon2",
+   "sfx": [],
+   "start": 11.915,
+   "dur": 3.88,
+   "text": "Lo pones en una pecera con arena, una lámpara común y listo.",
+   "words": [
+    {
+     "t": 12.035,
+     "e": 12.135,
+     "w": "Lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.135,
+     "e": 12.355,
+     "w": "pones",
+     "a": [
+      "pones"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.355,
+     "e": 12.535,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.535,
+     "e": 12.675,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.675,
+     "e": 13.035,
+     "w": "pecera",
+     "a": [
+      "pecera"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.035,
+     "e": 13.235,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.235,
+     "e": 13.455,
+     "w": "arena,",
+     "a": [
+      "arena"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.895,
+     "e": 14.015,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.015,
+     "e": 14.335,
+     "w": "lámpara",
+     "a": [
+      "lámpara"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.335,
+     "e": 14.715,
+     "w": "común",
+     "a": [
+      "común"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.715,
+     "e": 15.145,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.145,
+     "e": 15.89,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "dragon3",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 15.795,
+   "dur": 4.43,
+   "text": "Pero a los días la papada se le pone negra y ya no se le quita.",
+   "words": [
+    {
+     "t": 15.915,
+     "e": 16.095,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.095,
+     "e": 16.195,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.195,
+     "e": 16.355,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.355,
+     "e": 16.575,
+     "w": "días",
+     "a": [
+      "días"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.575,
+     "e": 16.975,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.975,
+     "e": 17.335,
+     "w": "papada",
+     "a": [
+      "papada"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.335,
+     "e": 17.555,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.555,
+     "e": 17.675,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.675,
+     "e": 17.875,
+     "w": "pone",
+     "a": [
+      "pone"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.875,
+     "e": 18.515,
+     "w": "negra",
+     "a": [
+      "negra"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.515,
+     "e": 18.815,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.815,
+     "e": 19.135,
+     "w": "ya",
+     "a": [
+      "ya"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.135,
+     "e": 19.315,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.315,
+     "e": 19.475,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.475,
+     "e": 19.575,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.575,
+     "e": 19.895,
+     "w": "quita.",
+     "a": [
+      "quita"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "dragon4",
+   "sfx": [
+    [
+     "stamp",
+     "casa."
+    ]
+   ],
+   "start": 20.225,
+   "dur": 13.82,
+   "text": "Es que esa papada es su termómetro de humor. Negra significa frío, estrés o miedo. Necesita un rincón a cuarenta grados para calentarse y otro más fresco para descansar. Esa es su casa.",
+   "words": [
+    {
+     "t": 20.345,
+     "e": 20.545,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.545,
+     "e": 20.685,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.685,
+     "e": 21.045,
+     "w": "esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.045,
+     "e": 21.545,
+     "w": "papada",
+     "a": [
+      "papada"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.545,
+     "e": 21.845,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.845,
+     "e": 22.065,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.065,
+     "e": 22.805,
+     "w": "termómetro",
+     "a": [
+      "termómetro"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.805,
+     "e": 22.985,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.985,
+     "e": 23.185,
+     "w": "humor.",
+     "a": [
+      "humor"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.56,
+     "e": 24.005,
+     "w": "Negra",
+     "a": [
+      "negra"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.005,
+     "e": 24.365,
+     "w": "significa",
+     "a": [
+      "significa"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.365,
+     "e": 25.185,
+     "w": "frío,",
+     "a": [
+      "frío"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.505,
+     "e": 26.005,
+     "w": "estrés",
+     "a": [
+      "estrés"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.005,
+     "e": 26.365,
+     "w": "o",
+     "a": [
+      "o"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.365,
+     "e": 26.785,
+     "w": "miedo.",
+     "a": [
+      "miedo"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.175,
+     "e": 27.715,
+     "w": "Necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.715,
+     "e": 27.875,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.875,
+     "e": 28.195,
+     "w": "rincón",
+     "a": [
+      "rincón"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.195,
+     "e": 28.375,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.375,
+     "e": 28.955,
+     "w": "40",
+     "a": [
+      "cuarenta",
+      "40"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.955,
+     "e": 29.415,
+     "w": "grados",
+     "a": [
+      "grados"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.415,
+     "e": 29.595,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.595,
+     "e": 30.195,
+     "w": "calentarse",
+     "a": [
+      "calentarse"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.195,
+     "e": 30.565,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.565,
+     "e": 30.765,
+     "w": "otro",
+     "a": [
+      "otro"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.765,
+     "e": 31.185,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.185,
+     "e": 31.625,
+     "w": "fresco",
+     "a": [
+      "fresco"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.625,
+     "e": 31.825,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.825,
+     "e": 32.425,
+     "w": "descansar.",
+     "a": [
+      "descansar"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.745,
+     "e": 33.145,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.145,
+     "e": 33.285,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.285,
+     "e": 33.425,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.425,
+     "e": 33.665,
+     "w": "casa.",
+     "a": [
+      "casa"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "dragon5",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 34.045,
+   "dur": 4.38,
+   "text": "Pero luego notas que camina raro y le tiemblan las patas.",
+   "words": [
+    {
+     "t": 34.165,
+     "e": 34.405,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.405,
+     "e": 34.865,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.865,
+     "e": 35.265,
+     "w": "notas",
+     "a": [
+      "notas"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.265,
+     "e": 35.425,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.425,
+     "e": 35.925,
+     "w": "camina",
+     "a": [
+      "camina"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.925,
+     "e": 36.465,
+     "w": "raro",
+     "a": [
+      "raro"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.465,
+     "e": 36.805,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.805,
+     "e": 37.005,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.005,
+     "e": 37.445,
+     "w": "tiemblan",
+     "a": [
+      "tiemblan"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.445,
+     "e": 37.665,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.665,
+     "e": 38.065,
+     "w": "patas.",
+     "a": [
+      "patas"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "dragon6",
+   "sfx": [
+    [
+     "stamp",
+     "sol."
+    ]
+   ],
+   "start": 38.425,
+   "dur": 8.48,
+   "text": "Es que sus huesos necesitan luz ultravioleta para usar el calcio, y una lámpara común no la tiene. Esa es su luz del sol.",
+   "words": [
+    {
+     "t": 38.545,
+     "e": 38.665,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.665,
+     "e": 38.805,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.805,
+     "e": 39.145,
+     "w": "sus",
+     "a": [
+      "sus"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.145,
+     "e": 39.645,
+     "w": "huesos",
+     "a": [
+      "huesos"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.645,
+     "e": 40.285,
+     "w": "necesitan",
+     "a": [
+      "necesitan"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.285,
+     "e": 40.665,
+     "w": "luz",
+     "a": [
+      "luz"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.665,
+     "e": 41.445,
+     "w": "ultravioleta",
+     "a": [
+      "ultravioleta"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.445,
+     "e": 41.665,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.665,
+     "e": 41.945,
+     "w": "usar",
+     "a": [
+      "usar"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.945,
+     "e": 42.105,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.105,
+     "e": 42.485,
+     "w": "calcio,",
+     "a": [
+      "calcio"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.485,
+     "e": 42.765,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.765,
+     "e": 42.945,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.945,
+     "e": 43.265,
+     "w": "lámpara",
+     "a": [
+      "lámpara"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.265,
+     "e": 43.625,
+     "w": "común",
+     "a": [
+      "común"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.625,
+     "e": 44.125,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.125,
+     "e": 44.285,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.285,
+     "e": 44.545,
+     "w": "tiene.",
+     "a": [
+      "tiene"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.91,
+     "e": 45.325,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.325,
+     "e": 45.645,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.645,
+     "e": 45.865,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.865,
+     "e": 46.205,
+     "w": "luz",
+     "a": [
+      "luz"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.205,
+     "e": 46.385,
+     "w": "del",
+     "a": [
+      "del"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.385,
+     "e": 46.625,
+     "w": "sol.",
+     "a": [
+      "sol"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "dragon7",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 46.905,
+   "dur": 5.56,
+   "text": "Pero un día lo ves levantando una patita y haciéndote señas en cámara lenta.",
+   "words": [
+    {
+     "t": 47.025,
+     "e": 47.345,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.345,
+     "e": 47.685,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.685,
+     "e": 47.925,
+     "w": "día",
+     "a": [
+      "día"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.925,
+     "e": 48.265,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.265,
+     "e": 48.445,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.445,
+     "e": 49.145,
+     "w": "levantando",
+     "a": [
+      "levantando"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.145,
+     "e": 49.325,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.325,
+     "e": 49.885,
+     "w": "patita",
+     "a": [
+      "patita"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.885,
+     "e": 50.145,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.145,
+     "e": 50.625,
+     "w": "haciéndote",
+     "a": [
+      "haciéndote"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.625,
+     "e": 51.285,
+     "w": "señas",
+     "a": [
+      "señas"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.285,
+     "e": 51.425,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.425,
+     "e": 51.685,
+     "w": "cámara",
+     "a": [
+      "cámara"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.685,
+     "e": 52.105,
+     "w": "lenta.",
+     "a": [
+      "lenta"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "dragon8",
+   "sfx": [
+    [
+     "stamp",
+     "rendirse."
+    ]
+   ],
+   "start": 52.465,
+   "dur": 7.97,
+   "text": "Es que no te está saludando. Te está diciendo: \"tranquilo, no quiero pelear\". Esa es su forma de rendirse.",
+   "words": [
+    {
+     "t": 52.585,
+     "e": 52.765,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.765,
+     "e": 52.945,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.945,
+     "e": 53.405,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.405,
+     "e": 53.585,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.585,
+     "e": 53.845,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.845,
+     "e": 54.405,
+     "w": "saludando.",
+     "a": [
+      "saludando"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.745,
+     "e": 54.845,
+     "w": "Te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.845,
+     "e": 55.065,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.065,
+     "e": 55.405,
+     "w": "diciendo:",
+     "a": [
+      "diciendo"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.405,
+     "e": 56.505,
+     "w": "\"tranquilo,",
+     "a": [
+      "tranquilo"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.785,
+     "e": 56.985,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.985,
+     "e": 57.365,
+     "w": "quiero",
+     "a": [
+      "quiero"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.365,
+     "e": 57.765,
+     "w": "pelear\".",
+     "a": [
+      "pelear"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.15,
+     "e": 58.585,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.585,
+     "e": 58.865,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.865,
+     "e": 59.065,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.065,
+     "e": 59.485,
+     "w": "forma",
+     "a": [
+      "forma"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.485,
+     "e": 59.665,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.665,
+     "e": 60.085,
+     "w": "rendirse.",
+     "a": [
+      "rendirse"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "dragon9",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 60.435,
+   "dur": 4.6,
+   "text": "Pero en invierno se esconde y duerme semanas sin comer.",
+   "words": [
+    {
+     "t": 60.555,
+     "e": 60.875,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.875,
+     "e": 61.195,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.195,
+     "e": 61.655,
+     "w": "invierno",
+     "a": [
+      "invierno"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.655,
+     "e": 61.955,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.955,
+     "e": 62.575,
+     "w": "esconde",
+     "a": [
+      "esconde"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.575,
+     "e": 62.835,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.835,
+     "e": 63.175,
+     "w": "duerme",
+     "a": [
+      "duerme"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.175,
+     "e": 64.015,
+     "w": "semanas",
+     "a": [
+      "semanas"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.015,
+     "e": 64.355,
+     "w": "sin",
+     "a": [
+      "sin"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.355,
+     "e": 64.615,
+     "w": "comer.",
+     "a": [
+      "comer"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "dragon10",
+   "sfx": [],
+   "start": 65.035,
+   "dur": 8.29,
+   "text": "Es que en Australia, cuando hace frío, se entierra y descansa hasta la primavera. No está enfermo: está en pausa.",
+   "words": [
+    {
+     "t": 65.155,
+     "e": 65.275,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.275,
+     "e": 65.435,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.435,
+     "e": 65.695,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.695,
+     "e": 66.135,
+     "w": "Australia,",
+     "a": [
+      "australia"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.455,
+     "e": 66.555,
+     "w": "cuando",
+     "a": [
+      "cuando"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.555,
+     "e": 66.835,
+     "w": "hace",
+     "a": [
+      "hace"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.835,
+     "e": 67.215,
+     "w": "frío,",
+     "a": [
+      "frío"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.475,
+     "e": 67.595,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.595,
+     "e": 68.155,
+     "w": "entierra",
+     "a": [
+      "entierra"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.155,
+     "e": 68.475,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.475,
+     "e": 69.175,
+     "w": "descansa",
+     "a": [
+      "descansa"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.175,
+     "e": 69.415,
+     "w": "hasta",
+     "a": [
+      "hasta"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.415,
+     "e": 69.555,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.555,
+     "e": 70.115,
+     "w": "primavera.",
+     "a": [
+      "primavera"
+     ],
+     "k": false
+    },
+    {
+     "t": 70.425,
+     "e": 70.665,
+     "w": "No",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 70.665,
+     "e": 70.905,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 70.905,
+     "e": 71.425,
+     "w": "enfermo:",
+     "a": [
+      "enfermo"
+     ],
+     "k": false
+    },
+    {
+     "t": 71.705,
+     "e": 72.165,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 72.165,
+     "e": 72.585,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 72.585,
+     "e": 73.065,
+     "w": "pausa.",
+     "a": [
+      "pausa"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "dragon11",
+   "sfx": [
+    [
+     "coin",
+     "feliz."
+    ]
+   ],
+   "start": 73.325,
+   "dur": 10.945,
+   "text": "Ahora sí, tienes un dragón barbudo feliz. Y un día te va a mirar fijo, con esa cara de abuelo serio… y vas a sentir que te está juzgando.",
+   "words": [
+    {
+     "t": 73.445,
+     "e": 73.785,
+     "w": "Ahora",
+     "a": [
+      "ahora"
+     ],
+     "k": false
+    },
+    {
+     "t": 73.785,
+     "e": 74.085,
+     "w": "sí,",
+     "a": [
+      "sí"
+     ],
+     "k": false
+    },
+    {
+     "t": 74.31,
+     "e": 74.535,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 74.535,
+     "e": 74.795,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 74.795,
+     "e": 75.475,
+     "w": "dragón",
+     "a": [
+      "dragón"
+     ],
+     "k": false
+    },
+    {
+     "t": 75.475,
+     "e": 75.935,
+     "w": "barbudo",
+     "a": [
+      "barbudo"
+     ],
+     "k": false
+    },
+    {
+     "t": 75.935,
+     "e": 76.255,
+     "w": "feliz.",
+     "a": [
+      "feliz"
+     ],
+     "k": false
+    },
+    {
+     "t": 76.255,
+     "e": 76.675,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 76.675,
+     "e": 76.835,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 76.835,
+     "e": 77.055,
+     "w": "día",
+     "a": [
+      "día"
+     ],
+     "k": false
+    },
+    {
+     "t": 77.055,
+     "e": 77.335,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 77.335,
+     "e": 77.495,
+     "w": "va",
+     "a": [
+      "va"
+     ],
+     "k": false
+    },
+    {
+     "t": 77.495,
+     "e": 77.535,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 77.535,
+     "e": 77.835,
+     "w": "mirar",
+     "a": [
+      "mirar"
+     ],
+     "k": false
+    },
+    {
+     "t": 77.835,
+     "e": 78.435,
+     "w": "fijo,",
+     "a": [
+      "fijo"
+     ],
+     "k": false
+    },
+    {
+     "t": 78.435,
+     "e": 78.735,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 78.735,
+     "e": 78.955,
+     "w": "esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 78.955,
+     "e": 79.445,
+     "w": "cara",
+     "a": [
+      "cara"
+     ],
+     "k": false
+    },
+    {
+     "t": 79.445,
+     "e": 79.625,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 79.625,
+     "e": 80.005,
+     "w": "abuelo",
+     "a": [
+      "abuelo"
+     ],
+     "k": false
+    },
+    {
+     "t": 80.005,
+     "e": 80.285,
+     "w": "serio…",
+     "a": [
+      "serio"
+     ],
+     "k": false
+    },
+    {
+     "t": 80.285,
+     "e": 80.675,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 80.675,
+     "e": 80.855,
+     "w": "vas",
+     "a": [
+      "vas"
+     ],
+     "k": false
+    },
+    {
+     "t": 80.855,
+     "e": 80.975,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 80.975,
+     "e": 81.335,
+     "w": "sentir",
+     "a": [
+      "sentir"
+     ],
+     "k": false
+    },
+    {
+     "t": 81.335,
+     "e": 81.675,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 81.675,
+     "e": 81.895,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 81.895,
+     "e": 82.295,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 82.295,
+     "e": 82.895,
+     "w": "juzgando.",
+     "a": [
+      "juzgando"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}

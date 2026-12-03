@@ -1,0 +1,2041 @@
+{
+ "id": "piton",
+ "duration": 71.61,
+ "beats": [
+  {
+   "scene": "piton1",
+   "sfx": [
+    [
+     "coin",
+     "real."
+    ]
+   ],
+   "start": 0.0,
+   "dur": 10.68,
+   "text": "Si tu tío Claudio vuelve de Ghana y te regala una serpiente gorda, con manchas como camuflaje, que se hace bolita cuando la asustas… felicidades, tienes una pitón real.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.285,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.285,
+     "e": 0.405,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.405,
+     "e": 0.585,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.585,
+     "e": 1.085,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.085,
+     "e": 1.505,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.505,
+     "e": 1.665,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.665,
+     "e": 1.945,
+     "w": "Ghana",
+     "a": [
+      "ghana"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.945,
+     "e": 2.205,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.205,
+     "e": 2.345,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.345,
+     "e": 2.645,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.645,
+     "e": 2.825,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.825,
+     "e": 3.285,
+     "w": "serpiente",
+     "a": [
+      "serpiente"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.285,
+     "e": 4.16,
+     "w": "gorda,",
+     "a": [
+      "gorda"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.195,
+     "e": 4.295,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.295,
+     "e": 4.695,
+     "w": "manchas",
+     "a": [
+      "manchas"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.695,
+     "e": 4.935,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.935,
+     "e": 5.595,
+     "w": "camuflaje,",
+     "a": [
+      "camuflaje"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.915,
+     "e": 5.935,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.935,
+     "e": 6.055,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.055,
+     "e": 6.195,
+     "w": "hace",
+     "a": [
+      "hace"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.195,
+     "e": 6.675,
+     "w": "bolita",
+     "a": [
+      "bolita"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.675,
+     "e": 6.875,
+     "w": "cuando",
+     "a": [
+      "cuando"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.875,
+     "e": 7.115,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.115,
+     "e": 7.615,
+     "w": "asustas…",
+     "a": [
+      "asustas"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.87,
+     "e": 8.575,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.95,
+     "e": 9.195,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.195,
+     "e": 9.475,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.475,
+     "e": 10.035,
+     "w": "pitón",
+     "a": [
+      "pitón"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.035,
+     "e": 10.375,
+     "w": "real.",
+     "a": [
+      "real"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "piton2",
+   "sfx": [],
+   "start": 10.68,
+   "dur": 3.63,
+   "text": "La pones en una pecera de vidrio, sin nada adentro y listo.",
+   "words": [
+    {
+     "t": 10.8,
+     "e": 10.935,
+     "w": "La",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.935,
+     "e": 11.135,
+     "w": "pones",
+     "a": [
+      "pones"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.135,
+     "e": 11.315,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.315,
+     "e": 11.455,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.455,
+     "e": 11.795,
+     "w": "pecera",
+     "a": [
+      "pecera"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.795,
+     "e": 11.955,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.955,
+     "e": 12.335,
+     "w": "vidrio,",
+     "a": [
+      "vidrio"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.495,
+     "e": 12.715,
+     "w": "sin",
+     "a": [
+      "sin"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.715,
+     "e": 13.015,
+     "w": "nada",
+     "a": [
+      "nada"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.015,
+     "e": 13.535,
+     "w": "adentro",
+     "a": [
+      "adentro"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.535,
+     "e": 13.785,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.785,
+     "e": 14.43,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "piton3",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 14.31,
+   "dur": 2.97,
+   "text": "Pero a la semana sigue hecha bolita y no come.",
+   "words": [
+    {
+     "t": 14.43,
+     "e": 14.575,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.575,
+     "e": 14.695,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.695,
+     "e": 14.755,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.755,
+     "e": 15.155,
+     "w": "semana",
+     "a": [
+      "semana"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.155,
+     "e": 15.595,
+     "w": "sigue",
+     "a": [
+      "sigue"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.595,
+     "e": 15.855,
+     "w": "hecha",
+     "a": [
+      "hecha"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.855,
+     "e": 16.355,
+     "w": "bolita",
+     "a": [
+      "bolita"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.355,
+     "e": 16.615,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.615,
+     "e": 16.775,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.775,
+     "e": 17.075,
+     "w": "come.",
+     "a": [
+      "come"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "piton4",
+   "sfx": [
+    [
+     "stamp",
+     "cueva."
+    ]
+   ],
+   "start": 17.28,
+   "dur": 14.915,
+   "text": "Es que en la naturaleza vive escondida en cuevas y madrigueras. Si no tiene dónde esconderse, siente que todos la ven y se estresa tanto que deja de comer. Por eso necesita dos escondites, uno caliente y uno fresco. Esa es su cueva.",
+   "words": [
+    {
+     "t": 17.4,
+     "e": 17.525,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.525,
+     "e": 17.625,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.625,
+     "e": 17.725,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.725,
+     "e": 17.805,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.805,
+     "e": 18.445,
+     "w": "naturaleza",
+     "a": [
+      "naturaleza"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.445,
+     "e": 18.685,
+     "w": "vive",
+     "a": [
+      "vive"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.685,
+     "e": 19.285,
+     "w": "escondida",
+     "a": [
+      "escondida"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.285,
+     "e": 19.425,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.425,
+     "e": 19.925,
+     "w": "cuevas",
+     "a": [
+      "cuevas"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.925,
+     "e": 20.065,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.065,
+     "e": 20.745,
+     "w": "madrigueras.",
+     "a": [
+      "madrigueras"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.06,
+     "e": 21.205,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.205,
+     "e": 21.325,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.325,
+     "e": 21.545,
+     "w": "tiene",
+     "a": [
+      "tiene"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.545,
+     "e": 21.765,
+     "w": "dónde",
+     "a": [
+      "dónde"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.765,
+     "e": 22.485,
+     "w": "esconderse,",
+     "a": [
+      "esconderse"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.765,
+     "e": 23.005,
+     "w": "siente",
+     "a": [
+      "siente"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.005,
+     "e": 23.205,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.205,
+     "e": 23.565,
+     "w": "todos",
+     "a": [
+      "todos"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.565,
+     "e": 23.865,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.865,
+     "e": 24.045,
+     "w": "ven",
+     "a": [
+      "ven"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.045,
+     "e": 24.345,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.345,
+     "e": 24.485,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.485,
+     "e": 24.925,
+     "w": "estresa",
+     "a": [
+      "estresa"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.925,
+     "e": 25.325,
+     "w": "tanto",
+     "a": [
+      "tanto"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.325,
+     "e": 25.705,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.705,
+     "e": 25.965,
+     "w": "deja",
+     "a": [
+      "deja"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.965,
+     "e": 26.105,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.105,
+     "e": 26.365,
+     "w": "comer.",
+     "a": [
+      "comer"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.67,
+     "e": 26.815,
+     "w": "Por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.815,
+     "e": 27.015,
+     "w": "eso",
+     "a": [
+      "eso"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.015,
+     "e": 27.535,
+     "w": "necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.535,
+     "e": 27.955,
+     "w": "dos",
+     "a": [
+      "dos"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.955,
+     "e": 28.555,
+     "w": "escondites,",
+     "a": [
+      "escondites"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.86,
+     "e": 29.045,
+     "w": "uno",
+     "a": [
+      "uno"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.045,
+     "e": 29.525,
+     "w": "caliente",
+     "a": [
+      "caliente"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.525,
+     "e": 29.885,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.885,
+     "e": 30.045,
+     "w": "uno",
+     "a": [
+      "uno"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.045,
+     "e": 30.505,
+     "w": "fresco.",
+     "a": [
+      "fresco"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.77,
+     "e": 31.125,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.125,
+     "e": 31.365,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.365,
+     "e": 31.525,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.525,
+     "e": 31.925,
+     "w": "cueva.",
+     "a": [
+      "cueva"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "piton5",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 32.195,
+   "dur": 2.705,
+   "text": "Pero luego notas que se le ponen los ojos azules.",
+   "words": [
+    {
+     "t": 32.315,
+     "e": 32.315,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.315,
+     "e": 32.615,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.615,
+     "e": 32.995,
+     "w": "notas",
+     "a": [
+      "notas"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.995,
+     "e": 33.135,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.135,
+     "e": 33.255,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.255,
+     "e": 33.355,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.355,
+     "e": 33.635,
+     "w": "ponen",
+     "a": [
+      "ponen"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.635,
+     "e": 33.795,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.795,
+     "e": 34.075,
+     "w": "ojos",
+     "a": [
+      "ojos"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.075,
+     "e": 34.495,
+     "w": "azules.",
+     "a": [
+      "azules"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "piton6",
+   "sfx": [
+    [
+     "stamp",
+     "nueva."
+    ]
+   ],
+   "start": 34.9,
+   "dur": 9.15,
+   "text": "Es que está por cambiar la piel. Y para soltarla entera necesita humedad. Si el aire está seco, se le queda pegada a pedazos. Esa es su ropa nueva.",
+   "words": [
+    {
+     "t": 35.02,
+     "e": 35.155,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.155,
+     "e": 35.275,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.275,
+     "e": 35.495,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.495,
+     "e": 35.715,
+     "w": "por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.715,
+     "e": 36.035,
+     "w": "cambiar",
+     "a": [
+      "cambiar"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.035,
+     "e": 36.295,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.295,
+     "e": 36.535,
+     "w": "piel.",
+     "a": [
+      "piel"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.955,
+     "e": 37.055,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.055,
+     "e": 37.215,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.215,
+     "e": 37.715,
+     "w": "soltarla",
+     "a": [
+      "soltarla"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.715,
+     "e": 38.075,
+     "w": "entera",
+     "a": [
+      "entera"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.075,
+     "e": 38.495,
+     "w": "necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.495,
+     "e": 39.48,
+     "w": "humedad.",
+     "a": [
+      "humedad"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.48,
+     "e": 39.635,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.635,
+     "e": 39.755,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.755,
+     "e": 39.855,
+     "w": "aire",
+     "a": [
+      "aire"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.855,
+     "e": 40.135,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.135,
+     "e": 40.535,
+     "w": "seco,",
+     "a": [
+      "seco"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.695,
+     "e": 40.775,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.775,
+     "e": 40.875,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.875,
+     "e": 41.075,
+     "w": "queda",
+     "a": [
+      "queda"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.075,
+     "e": 41.595,
+     "w": "pegada",
+     "a": [
+      "pegada"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.595,
+     "e": 41.735,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.735,
+     "e": 42.195,
+     "w": "pedazos.",
+     "a": [
+      "pedazos"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.45,
+     "e": 42.795,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.795,
+     "e": 43.035,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.035,
+     "e": 43.195,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.195,
+     "e": 43.515,
+     "w": "ropa",
+     "a": [
+      "ropa"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.515,
+     "e": 43.795,
+     "w": "nueva.",
+     "a": [
+      "nueva"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "piton7",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 44.05,
+   "dur": 3.865,
+   "text": "Pero un día le das una rata viva y la serpiente sale lastimada.",
+   "words": [
+    {
+     "t": 44.17,
+     "e": 44.315,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.315,
+     "e": 44.495,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.495,
+     "e": 44.695,
+     "w": "día",
+     "a": [
+      "día"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.695,
+     "e": 44.875,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.875,
+     "e": 45.055,
+     "w": "das",
+     "a": [
+      "das"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.055,
+     "e": 45.235,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.235,
+     "e": 45.575,
+     "w": "rata",
+     "a": [
+      "rata"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.575,
+     "e": 45.935,
+     "w": "viva",
+     "a": [
+      "viva"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.935,
+     "e": 46.155,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.155,
+     "e": 46.275,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.275,
+     "e": 46.715,
+     "w": "serpiente",
+     "a": [
+      "serpiente"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.715,
+     "e": 47.095,
+     "w": "sale",
+     "a": [
+      "sale"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.095,
+     "e": 47.715,
+     "w": "lastimada.",
+     "a": [
+      "lastimada"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "piton8",
+   "sfx": [],
+   "start": 47.915,
+   "dur": 6.755,
+   "text": "Es que una rata asustada muerde. Por eso se le da comida ya muerta y descongelada. Así no corre peligro.",
+   "words": [
+    {
+     "t": 48.035,
+     "e": 48.155,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.155,
+     "e": 48.275,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.275,
+     "e": 48.435,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.435,
+     "e": 48.755,
+     "w": "rata",
+     "a": [
+      "rata"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.755,
+     "e": 49.295,
+     "w": "asustada",
+     "a": [
+      "asustada"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.295,
+     "e": 49.815,
+     "w": "muerde.",
+     "a": [
+      "muerde"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.12,
+     "e": 50.265,
+     "w": "Por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.265,
+     "e": 50.485,
+     "w": "eso",
+     "a": [
+      "eso"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.485,
+     "e": 50.685,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.685,
+     "e": 50.765,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.765,
+     "e": 50.885,
+     "w": "da",
+     "a": [
+      "da"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.885,
+     "e": 51.205,
+     "w": "comida",
+     "a": [
+      "comida"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.205,
+     "e": 51.525,
+     "w": "ya",
+     "a": [
+      "ya"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.525,
+     "e": 51.965,
+     "w": "muerta",
+     "a": [
+      "muerta"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.965,
+     "e": 52.205,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.205,
+     "e": 52.925,
+     "w": "descongelada.",
+     "a": [
+      "descongelada"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.25,
+     "e": 53.505,
+     "w": "Así",
+     "a": [
+      "así"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.505,
+     "e": 53.845,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.845,
+     "e": 54.085,
+     "w": "corre",
+     "a": [
+      "corre"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.085,
+     "e": 54.79,
+     "w": "peligro.",
+     "a": [
+      "peligro"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "piton9",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 54.67,
+   "dur": 2.605,
+   "text": "Pero en invierno pasa meses sin comer.",
+   "words": [
+    {
+     "t": 54.79,
+     "e": 54.925,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.925,
+     "e": 55.065,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.065,
+     "e": 55.545,
+     "w": "invierno",
+     "a": [
+      "invierno"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.545,
+     "e": 55.905,
+     "w": "pasa",
+     "a": [
+      "pasa"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.905,
+     "e": 56.425,
+     "w": "meses",
+     "a": [
+      "meses"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.425,
+     "e": 56.725,
+     "w": "sin",
+     "a": [
+      "sin"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.725,
+     "e": 57.065,
+     "w": "comer.",
+     "a": [
+      "comer"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "piton10",
+   "sfx": [],
+   "start": 57.275,
+   "dur": 4.755,
+   "text": "Es que a veces simplemente ayuna. No está enferma: lo hace en la naturaleza también.",
+   "words": [
+    {
+     "t": 57.395,
+     "e": 57.475,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.475,
+     "e": 57.595,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.595,
+     "e": 57.655,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.655,
+     "e": 57.875,
+     "w": "veces",
+     "a": [
+      "veces"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.875,
+     "e": 58.455,
+     "w": "simplemente",
+     "a": [
+      "simplemente"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.455,
+     "e": 59.035,
+     "w": "ayuna.",
+     "a": [
+      "ayuna"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.375,
+     "e": 59.515,
+     "w": "No",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.515,
+     "e": 59.655,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.655,
+     "e": 60.155,
+     "w": "enferma:",
+     "a": [
+      "enferma"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.435,
+     "e": 60.555,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.555,
+     "e": 60.755,
+     "w": "hace",
+     "a": [
+      "hace"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.755,
+     "e": 60.855,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.855,
+     "e": 60.955,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.955,
+     "e": 61.535,
+     "w": "naturaleza",
+     "a": [
+      "naturaleza"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.535,
+     "e": 61.795,
+     "w": "también.",
+     "a": [
+      "también"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "piton11",
+   "sfx": [
+    [
+     "coin",
+     "feliz."
+    ]
+   ],
+   "start": 62.03,
+   "dur": 9.58,
+   "text": "Ahora sí, tienes una pitón real feliz. Y prepárate: vive más de treinta años. Y si encuentra una rendija… se escapa.",
+   "words": [
+    {
+     "t": 62.15,
+     "e": 62.405,
+     "w": "Ahora",
+     "a": [
+      "ahora"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.405,
+     "e": 62.705,
+     "w": "sí,",
+     "a": [
+      "sí"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.94,
+     "e": 63.155,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.155,
+     "e": 63.475,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.475,
+     "e": 63.795,
+     "w": "pitón",
+     "a": [
+      "pitón"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.795,
+     "e": 64.115,
+     "w": "real",
+     "a": [
+      "real"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.115,
+     "e": 64.575,
+     "w": "feliz.",
+     "a": [
+      "feliz"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.015,
+     "e": 65.095,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.095,
+     "e": 65.595,
+     "w": "prepárate:",
+     "a": [
+      "prepárate"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.93,
+     "e": 66.165,
+     "w": "vive",
+     "a": [
+      "vive"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.165,
+     "e": 66.465,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.465,
+     "e": 66.685,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.685,
+     "e": 67.165,
+     "w": "30",
+     "a": [
+      "treinta",
+      "30"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.165,
+     "e": 67.665,
+     "w": "años.",
+     "a": [
+      "años"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.015,
+     "e": 68.095,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.095,
+     "e": 68.215,
+     "w": "si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.215,
+     "e": 68.595,
+     "w": "encuentra",
+     "a": [
+      "encuentra"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.595,
+     "e": 68.775,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.775,
+     "e": 69.275,
+     "w": "rendija…",
+     "a": [
+      "rendija"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.68,
+     "e": 69.875,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.875,
+     "e": 70.315,
+     "w": "escapa.",
+     "a": [
+      "escapa"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}

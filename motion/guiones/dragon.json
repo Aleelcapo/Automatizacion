@@ -1,0 +1,119 @@
+{
+ "id": "dragon",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "dragon1",
+   "text": "Si tu tío Claudio vuelve de Australia y te regala un lagarto chato, con espinas a los costados y una papada que se le pone negra cuando se enoja… felicidades, tienes un dragón barbudo.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "barbudo."
+    ]
+   ]
+  },
+  {
+   "scene": "dragon2",
+   "text": "Lo pones en una pecera con arena, una lámpara común y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "dragon3",
+   "text": "Pero a los días la papada se le pone negra y ya no se le quita.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "dragon4",
+   "text": "Es que esa papada es su termómetro de humor. Negra significa frío, estrés o miedo. Necesita un rincón a cuarenta grados para calentarse y otro más fresco para descansar. Esa es su casa.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "casa."
+    ]
+   ]
+  },
+  {
+   "scene": "dragon5",
+   "text": "Pero luego notas que camina raro y le tiemblan las patas.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "dragon6",
+   "text": "Es que sus huesos necesitan luz ultravioleta para usar el calcio, y una lámpara común no la tiene. Esa es su luz del sol.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "sol."
+    ]
+   ]
+  },
+  {
+   "scene": "dragon7",
+   "text": "Pero un día lo ves levantando una patita y haciéndote señas en cámara lenta.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "dragon8",
+   "text": "Es que no te está saludando. Te está diciendo: \"tranquilo, no quiero pelear\". Esa es su forma de rendirse.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "rendirse."
+    ]
+   ]
+  },
+  {
+   "scene": "dragon9",
+   "text": "Pero en invierno se esconde y duerme semanas sin comer.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "dragon10",
+   "text": "Es que en Australia, cuando hace frío, se entierra y descansa hasta la primavera. No está enfermo: está en pausa.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "dragon11",
+   "text": "Ahora sí, tienes un dragón barbudo feliz. Y un día te va a mirar fijo, con esa cara de abuelo serio… y vas a sentir que te está juzgando.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "feliz."
+    ]
+   ]
+  }
+ ]
+}

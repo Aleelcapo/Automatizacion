@@ -1,0 +1,2076 @@
+{
+ "id": "coati",
+ "duration": 71.74,
+ "beats": [
+  {
+   "scene": "coati1",
+   "sfx": [
+    [
+     "coin",
+     "coatí."
+    ]
+   ],
+   "start": 0.0,
+   "dur": 11.605,
+   "text": "Si tu tío Claudio vuelve de Argentina y te regala un animal con un hocico largo que mueve como aspiradora y una cola con anillos siempre parada como antena… felicidades, tienes un coatí.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.305,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.305,
+     "e": 0.425,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.425,
+     "e": 0.605,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.605,
+     "e": 1.045,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.045,
+     "e": 1.445,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.445,
+     "e": 1.585,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.585,
+     "e": 2.065,
+     "w": "Argentina",
+     "a": [
+      "argentina"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.065,
+     "e": 2.465,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.465,
+     "e": 2.585,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.585,
+     "e": 2.885,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.885,
+     "e": 3.065,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.065,
+     "e": 3.405,
+     "w": "animal",
+     "a": [
+      "animal"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.405,
+     "e": 3.685,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.685,
+     "e": 3.865,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.865,
+     "e": 4.185,
+     "w": "hocico",
+     "a": [
+      "hocico"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.185,
+     "e": 4.685,
+     "w": "largo",
+     "a": [
+      "largo"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.685,
+     "e": 4.945,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.945,
+     "e": 5.245,
+     "w": "mueve",
+     "a": [
+      "mueve"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.245,
+     "e": 5.445,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.445,
+     "e": 6.045,
+     "w": "aspiradora",
+     "a": [
+      "aspiradora"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.045,
+     "e": 6.385,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.385,
+     "e": 6.565,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.565,
+     "e": 6.805,
+     "w": "cola",
+     "a": [
+      "cola"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.805,
+     "e": 7.045,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.045,
+     "e": 7.365,
+     "w": "anillos",
+     "a": [
+      "anillos"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.365,
+     "e": 7.785,
+     "w": "siempre",
+     "a": [
+      "siempre"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.785,
+     "e": 8.365,
+     "w": "parada",
+     "a": [
+      "parada"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.365,
+     "e": 8.605,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.605,
+     "e": 9.065,
+     "w": "antena…",
+     "a": [
+      "antena"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.28,
+     "e": 9.945,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.435,
+     "e": 10.775,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.775,
+     "e": 10.915,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.915,
+     "e": 11.375,
+     "w": "coatí.",
+     "a": [
+      "coatí"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "coati2",
+   "sfx": [],
+   "start": 11.605,
+   "dur": 2.935,
+   "text": "Lo pones en el patio, le das croquetas y listo.",
+   "words": [
+    {
+     "t": 11.725,
+     "e": 11.825,
+     "w": "Lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.825,
+     "e": 12.025,
+     "w": "pones",
+     "a": [
+      "pones"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.025,
+     "e": 12.205,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.205,
+     "e": 12.325,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.325,
+     "e": 12.565,
+     "w": "patio,",
+     "a": [
+      "patio"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.935,
+     "e": 13.015,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.015,
+     "e": 13.155,
+     "w": "das",
+     "a": [
+      "das"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.155,
+     "e": 13.815,
+     "w": "croquetas",
+     "a": [
+      "croquetas"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.815,
+     "e": 14.025,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.025,
+     "e": 14.66,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "coati3",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 14.54,
+   "dur": 4.66,
+   "text": "Pero a los días encuentras los cajones abiertos y la basura por todo el piso.",
+   "words": [
+    {
+     "t": 14.66,
+     "e": 14.805,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.805,
+     "e": 14.925,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.925,
+     "e": 15.085,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.085,
+     "e": 15.305,
+     "w": "días",
+     "a": [
+      "días"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.305,
+     "e": 16.045,
+     "w": "encuentras",
+     "a": [
+      "encuentras"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.045,
+     "e": 16.225,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.225,
+     "e": 16.585,
+     "w": "cajones",
+     "a": [
+      "cajones"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.585,
+     "e": 17.305,
+     "w": "abiertos",
+     "a": [
+      "abiertos"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.305,
+     "e": 17.465,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.465,
+     "e": 17.565,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.565,
+     "e": 17.945,
+     "w": "basura",
+     "a": [
+      "basura"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.945,
+     "e": 18.165,
+     "w": "por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.165,
+     "e": 18.495,
+     "w": "todo",
+     "a": [
+      "todo"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.495,
+     "e": 18.715,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.715,
+     "e": 18.995,
+     "w": "piso.",
+     "a": [
+      "piso"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "coati4",
+   "sfx": [
+    [
+     "stamp",
+     "comida."
+    ]
+   ],
+   "start": 19.2,
+   "dur": 11.72,
+   "text": "Es que ese hocico es un detector. Lo mete en todos los huecos buscando insectos, frutas y lo que sea que se coma. Y con esas garras abre lo que sea. Esa es su forma de buscar comida.",
+   "words": [
+    {
+     "t": 19.32,
+     "e": 19.465,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.465,
+     "e": 19.605,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.605,
+     "e": 19.825,
+     "w": "ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.825,
+     "e": 20.225,
+     "w": "hocico",
+     "a": [
+      "hocico"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.225,
+     "e": 20.545,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.545,
+     "e": 20.705,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.705,
+     "e": 21.085,
+     "w": "detector.",
+     "a": [
+      "detector"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.605,
+     "e": 21.725,
+     "w": "Lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.725,
+     "e": 21.905,
+     "w": "mete",
+     "a": [
+      "mete"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.905,
+     "e": 22.125,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.125,
+     "e": 22.405,
+     "w": "todos",
+     "a": [
+      "todos"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.405,
+     "e": 22.685,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.685,
+     "e": 23.065,
+     "w": "huecos",
+     "a": [
+      "huecos"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.065,
+     "e": 23.425,
+     "w": "buscando",
+     "a": [
+      "buscando"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.425,
+     "e": 24.305,
+     "w": "insectos,",
+     "a": [
+      "insectos"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.525,
+     "e": 24.925,
+     "w": "frutas",
+     "a": [
+      "frutas"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.925,
+     "e": 25.225,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.225,
+     "e": 25.365,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.365,
+     "e": 25.505,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.505,
+     "e": 25.745,
+     "w": "sea",
+     "a": [
+      "sea"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.745,
+     "e": 25.905,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.905,
+     "e": 26.025,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.025,
+     "e": 26.285,
+     "w": "coma.",
+     "a": [
+      "coma"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.59,
+     "e": 26.705,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.705,
+     "e": 26.865,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.865,
+     "e": 27.045,
+     "w": "esas",
+     "a": [
+      "esas"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.045,
+     "e": 27.545,
+     "w": "garras",
+     "a": [
+      "garras"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.545,
+     "e": 27.885,
+     "w": "abre",
+     "a": [
+      "abre"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.885,
+     "e": 28.085,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.085,
+     "e": 28.245,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.245,
+     "e": 28.565,
+     "w": "sea.",
+     "a": [
+      "sea"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.88,
+     "e": 29.235,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.235,
+     "e": 29.455,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.455,
+     "e": 29.595,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.595,
+     "e": 29.875,
+     "w": "forma",
+     "a": [
+      "forma"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.875,
+     "e": 30.055,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.055,
+     "e": 30.295,
+     "w": "buscar",
+     "a": [
+      "buscar"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.295,
+     "e": 30.675,
+     "w": "comida.",
+     "a": [
+      "comida"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "coati5",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 30.92,
+   "dur": 2.91,
+   "text": "Pero luego notas que la cola siempre va parada.",
+   "words": [
+    {
+     "t": 31.04,
+     "e": 31.185,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.185,
+     "e": 31.505,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.505,
+     "e": 31.965,
+     "w": "notas",
+     "a": [
+      "notas"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.965,
+     "e": 32.105,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.105,
+     "e": 32.265,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.265,
+     "e": 32.465,
+     "w": "cola",
+     "a": [
+      "cola"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.465,
+     "e": 32.905,
+     "w": "siempre",
+     "a": [
+      "siempre"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.905,
+     "e": 33.265,
+     "w": "va",
+     "a": [
+      "va"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.265,
+     "e": 33.645,
+     "w": "parada.",
+     "a": [
+      "parada"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "coati6",
+   "sfx": [
+    [
+     "stamp",
+     "familia."
+    ]
+   ],
+   "start": 33.83,
+   "dur": 8.94,
+   "text": "Es que en la selva caminan en grupos entre la vegetación alta, y la cola levantada es como una bandera para no perderse. Esa es su forma de seguir a la familia.",
+   "words": [
+    {
+     "t": 33.95,
+     "e": 34.095,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.095,
+     "e": 34.195,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.195,
+     "e": 34.275,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.275,
+     "e": 34.375,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.375,
+     "e": 34.755,
+     "w": "selva",
+     "a": [
+      "selva"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.755,
+     "e": 35.215,
+     "w": "caminan",
+     "a": [
+      "caminan"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.215,
+     "e": 35.375,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.375,
+     "e": 35.675,
+     "w": "grupos",
+     "a": [
+      "grupos"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.675,
+     "e": 35.995,
+     "w": "entre",
+     "a": [
+      "entre"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.995,
+     "e": 36.155,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.155,
+     "e": 36.635,
+     "w": "vegetación",
+     "a": [
+      "vegetación"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.635,
+     "e": 36.955,
+     "w": "alta,",
+     "a": [
+      "alta"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.955,
+     "e": 37.245,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.245,
+     "e": 37.365,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.365,
+     "e": 37.545,
+     "w": "cola",
+     "a": [
+      "cola"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.545,
+     "e": 38.145,
+     "w": "levantada",
+     "a": [
+      "levantada"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.145,
+     "e": 38.405,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.405,
+     "e": 38.605,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.605,
+     "e": 38.825,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.825,
+     "e": 39.285,
+     "w": "bandera",
+     "a": [
+      "bandera"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.285,
+     "e": 39.525,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.525,
+     "e": 39.705,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.705,
+     "e": 40.245,
+     "w": "perderse.",
+     "a": [
+      "perderse"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.52,
+     "e": 40.875,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.875,
+     "e": 41.095,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.095,
+     "e": 41.255,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.255,
+     "e": 41.555,
+     "w": "forma",
+     "a": [
+      "forma"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.555,
+     "e": 41.735,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.735,
+     "e": 41.975,
+     "w": "seguir",
+     "a": [
+      "seguir"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.975,
+     "e": 42.075,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.075,
+     "e": 42.175,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.175,
+     "e": 42.515,
+     "w": "familia.",
+     "a": [
+      "familia"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "coati7",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 42.77,
+   "dur": 2.61,
+   "text": "Pero tampoco puede vivir solo de croquetas.",
+   "words": [
+    {
+     "t": 42.89,
+     "e": 43.035,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.035,
+     "e": 43.375,
+     "w": "tampoco",
+     "a": [
+      "tampoco"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.375,
+     "e": 43.775,
+     "w": "puede",
+     "a": [
+      "puede"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.775,
+     "e": 44.055,
+     "w": "vivir",
+     "a": [
+      "vivir"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.055,
+     "e": 44.415,
+     "w": "solo",
+     "a": [
+      "solo"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.415,
+     "e": 44.575,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.575,
+     "e": 45.135,
+     "w": "croquetas.",
+     "a": [
+      "croquetas"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "coati8",
+   "sfx": [],
+   "start": 45.38,
+   "dur": 6.76,
+   "text": "Es que en la naturaleza come escarabajos, arañas, lagartijas, huevos y fruta. Necesita variedad.",
+   "words": [
+    {
+     "t": 45.5,
+     "e": 45.625,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.625,
+     "e": 45.725,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.725,
+     "e": 45.805,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.805,
+     "e": 45.885,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.885,
+     "e": 46.525,
+     "w": "naturaleza",
+     "a": [
+      "naturaleza"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.525,
+     "e": 46.825,
+     "w": "come",
+     "a": [
+      "come"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.825,
+     "e": 47.745,
+     "w": "escarabajos,",
+     "a": [
+      "escarabajos"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.905,
+     "e": 48.345,
+     "w": "arañas,",
+     "a": [
+      "arañas"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.645,
+     "e": 49.365,
+     "w": "lagartijas,",
+     "a": [
+      "lagartijas"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.585,
+     "e": 50.025,
+     "w": "huevos",
+     "a": [
+      "huevos"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.025,
+     "e": 50.225,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.225,
+     "e": 50.645,
+     "w": "fruta.",
+     "a": [
+      "fruta"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.975,
+     "e": 51.495,
+     "w": "Necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.495,
+     "e": 52.26,
+     "w": "variedad.",
+     "a": [
+      "variedad"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "coati9",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 52.14,
+   "dur": 2.91,
+   "text": "Pero un día, ya grande, te muerde fuerte.",
+   "words": [
+    {
+     "t": 52.26,
+     "e": 52.395,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.395,
+     "e": 52.595,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.595,
+     "e": 52.815,
+     "w": "día,",
+     "a": [
+      "día"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.04,
+     "e": 53.255,
+     "w": "ya",
+     "a": [
+      "ya"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.255,
+     "e": 53.595,
+     "w": "grande,",
+     "a": [
+      "grande"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.925,
+     "e": 54.025,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.025,
+     "e": 54.465,
+     "w": "muerde",
+     "a": [
+      "muerde"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.465,
+     "e": 54.825,
+     "w": "fuerte.",
+     "a": [
+      "fuerte"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "coati10",
+   "sfx": [],
+   "start": 55.05,
+   "dur": 9.765,
+   "text": "Es que cuando crecen los machos se vuelven solitarios y defienden su territorio. Y tienen colmillos como de perro. Lo que de chiquito era juego, de grande es pelea.",
+   "words": [
+    {
+     "t": 55.17,
+     "e": 55.275,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.275,
+     "e": 55.375,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.375,
+     "e": 55.595,
+     "w": "cuando",
+     "a": [
+      "cuando"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.595,
+     "e": 56.195,
+     "w": "crecen",
+     "a": [
+      "crecen"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.195,
+     "e": 56.515,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.515,
+     "e": 56.975,
+     "w": "machos",
+     "a": [
+      "machos"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.975,
+     "e": 57.135,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.135,
+     "e": 57.415,
+     "w": "vuelven",
+     "a": [
+      "vuelven"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.415,
+     "e": 58.155,
+     "w": "solitarios",
+     "a": [
+      "solitarios"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.155,
+     "e": 58.315,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.315,
+     "e": 58.795,
+     "w": "defienden",
+     "a": [
+      "defienden"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.795,
+     "e": 58.975,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.975,
+     "e": 59.67,
+     "w": "territorio.",
+     "a": [
+      "territorio"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.67,
+     "e": 59.755,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.755,
+     "e": 60.035,
+     "w": "tienen",
+     "a": [
+      "tienen"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.035,
+     "e": 60.755,
+     "w": "colmillos",
+     "a": [
+      "colmillos"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.755,
+     "e": 60.975,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.975,
+     "e": 61.155,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.155,
+     "e": 61.77,
+     "w": "perro.",
+     "a": [
+      "perro"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.77,
+     "e": 61.895,
+     "w": "Lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.895,
+     "e": 61.995,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.995,
+     "e": 62.095,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.095,
+     "e": 62.495,
+     "w": "chiquito",
+     "a": [
+      "chiquito"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.495,
+     "e": 62.655,
+     "w": "era",
+     "a": [
+      "era"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.655,
+     "e": 63.015,
+     "w": "juego,",
+     "a": [
+      "juego"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.015,
+     "e": 63.455,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.455,
+     "e": 63.815,
+     "w": "grande",
+     "a": [
+      "grande"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.815,
+     "e": 64.215,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.215,
+     "e": 64.655,
+     "w": "pelea.",
+     "a": [
+      "pelea"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "coati11",
+   "sfx": [
+    [
+     "coin",
+     "feliz."
+    ]
+   ],
+   "start": 64.815,
+   "dur": 6.925,
+   "text": "Ahora sí, tienes un coatí feliz. Pero si lo quieres de verdad, lo mejor es verlo en libertad.",
+   "words": [
+    {
+     "t": 64.935,
+     "e": 65.175,
+     "w": "Ahora",
+     "a": [
+      "ahora"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.175,
+     "e": 65.515,
+     "w": "sí,",
+     "a": [
+      "sí"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.75,
+     "e": 65.995,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.995,
+     "e": 66.235,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.235,
+     "e": 66.695,
+     "w": "coatí",
+     "a": [
+      "coatí"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.695,
+     "e": 66.935,
+     "w": "feliz.",
+     "a": [
+      "feliz"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.3,
+     "e": 67.445,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.445,
+     "e": 67.585,
+     "w": "si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.585,
+     "e": 67.725,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.725,
+     "e": 67.905,
+     "w": "quieres",
+     "a": [
+      "quieres"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.905,
+     "e": 68.105,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.105,
+     "e": 68.425,
+     "w": "verdad,",
+     "a": [
+      "verdad"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.835,
+     "e": 68.895,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.895,
+     "e": 69.275,
+     "w": "mejor",
+     "a": [
+      "mejor"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.275,
+     "e": 69.595,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.595,
+     "e": 69.935,
+     "w": "verlo",
+     "a": [
+      "verlo"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.935,
+     "e": 70.015,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 70.015,
+     "e": 70.49,
+     "w": "libertad.",
+     "a": [
+      "libertad"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "id": "coati",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "coati1",
+   "text": "Si tu tío Claudio vuelve de Argentina y te regala un animal con un hocico largo que mueve como aspiradora y una cola con anillos siempre parada como antena… felicidades, tienes un coatí.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "coatí."
+    ]
+   ]
+  },
+  {
+   "scene": "coati2",
+   "text": "Lo pones en el patio, le das croquetas y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "coati3",
+   "text": "Pero a los días encuentras los cajones abiertos y la basura por todo el piso.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "coati4",
+   "text": "Es que ese hocico es un detector. Lo mete en todos los huecos buscando insectos, frutas y lo que sea que se coma. Y con esas garras abre lo que sea. Esa es su forma de buscar comida.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "comida."
+    ]
+   ]
+  },
+  {
+   "scene": "coati5",
+   "text": "Pero luego notas que la cola siempre va parada.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "coati6",
+   "text": "Es que en la selva caminan en grupos entre la vegetación alta, y la cola levantada es como una bandera para no perderse. Esa es su forma de seguir a la familia.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "familia."
+    ]
+   ]
+  },
+  {
+   "scene": "coati7",
+   "text": "Pero tampoco puede vivir solo de croquetas.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "coati8",
+   "text": "Es que en la naturaleza come escarabajos, arañas, lagartijas, huevos y fruta. Necesita variedad.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "coati9",
+   "text": "Pero un día, ya grande, te muerde fuerte.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "coati10",
+   "text": "Es que cuando crecen los machos se vuelven solitarios y defienden su territorio. Y tienen colmillos como de perro. Lo que de chiquito era juego, de grande es pelea.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "coati11",
+   "text": "Ahora sí, tienes un coatí feliz. Pero si lo quieres de verdad, lo mejor es verlo en libertad.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "feliz."
+    ]
+   ]
+  }
+ ]
+}
