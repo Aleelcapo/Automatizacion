@@ -256,7 +256,7 @@ const Cerca: React.FC<{marcas: number}> = ({marcas}) => (
       ))}
   </group>
 );
-const PUERTA_X = -2.95;
+export const PUERTA_X = -2.95;
 const Casa: React.FC<{marcas: number}> = ({marcas}) => (
   <group>
     <Plano w={8} h={3} color="#f1dcc2" position={[PUERTA_X - 0.05, 1.5, 0]} rotation={[0, Math.PI / 2, 0]} />
@@ -337,7 +337,7 @@ const Popo: React.FC<{blando?: boolean; n?: number}> = ({blando, n = 7}) => (
     ))}
   </group>
 );
-const Patio: React.FC<{t: number; pileta: boolean; marcas: [number, number, number]}> = ({pileta, marcas}) => (
+export const Patio: React.FC<{t: number; pileta: boolean; marcas: [number, number, number]}> = ({pileta, marcas}) => (
   <group>
     <Plano w={16} h={12} tex={texPasto2()} rotation={[-Math.PI / 2, 0, 0]} />
     <mesh position={[0, 3, -6]}>
