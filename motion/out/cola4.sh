@@ -16,7 +16,7 @@ for item in $LISTA; do
     if [ ! -f out/${c}_hq$p.mp4 ]; then
       a=$(( (p-1)*TROZO )); b=$(( p*TROZO-1 )); [ $b -ge $dur ] && b=$((dur-1))
       npx remotion render src/index.ts $c out/${c}_tmp.mp4 --frames=$a-$b --gl=swangle --scale=2 --crf=14 --timeout=240000 --log=error > out/${c}_hq$p.txt 2>&1 \
-        && mv out/${c}_tmp.mp4 out/${c}_hq$p.mp4 && echo "PARTE $c $p/$np ($a-$b)" || echo "FALLO $c $p"
+        && mv out/${c}_tmp.mp4 out/${c}_hq$p.mp4 && echo "PARTE $c $p/$np ($a-$b)" || { cp out/${c}_hq$p.txt out/${c}_hq$p.fallo_$(date +%H%M).txt; echo "FALLO $c $p"; }
       exit 0
     fi
   done
