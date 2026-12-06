@@ -42,6 +42,7 @@ import {DURACION_TARANTULA, TarantulaVideo} from './ilustra/Tarantula';
 import {DURACION_TITI, TitiVideo} from './ilustra/Titi';
 import {DURACION_COATI, CoatiVideo} from './ilustra/Coati';
 import {DURACION_CACATUA, CacatuaVideo} from './ilustra/Cacatua';
+import {DURACION_MEGALODON, MegalodonVideo} from './ilustra/Megalodon';
 import {DURACION_CAPIBARA, CapibaraVideo} from './ilustra/Capibara';
 
 for (const [archivo, peso] of [
@@ -104,6 +105,7 @@ export const Root: React.FC = () => (
     <Composition id="titi" component={TitiVideo} durationInFrames={Math.ceil(DURACION_TITI * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="coati" component={CoatiVideo} durationInFrames={Math.ceil(DURACION_COATI * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="cacatua" component={CacatuaVideo} durationInFrames={Math.ceil(DURACION_CACATUA * FPS)} fps={FPS} width={W} height={H} />
+    <Composition id="megalodon" component={MegalodonVideo} durationInFrames={Math.ceil(DURACION_MEGALODON * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="capibara" component={CapibaraVideo} durationInFrames={Math.ceil(DURACION_CAPIBARA * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="extintor" component={ExtintorVideo} durationInFrames={Math.ceil(DURACION_EXTINTOR * FPS)} fps={FPS} width={W} height={H} />
   </>

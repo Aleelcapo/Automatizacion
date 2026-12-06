@@ -1,0 +1,109 @@
+{
+ "id": "megalodon",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "megalodon1",
+   "text": "Si tu tío Claudio vuelve de una expedición al fondo del mar y te regala una cría de tiburón gris, con dientes del tamaño de tu mano… felicidades, tienes un megalodón.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "megalodón."
+    ]
+   ]
+  },
+  {
+   "scene": "megalodon2",
+   "text": "Lo pones en la bañera, le das un pescado y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "megalodon3",
+   "text": "Pero a la semana ya no entra en la bañera.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "megalodon4",
+   "text": "Es que un megalodón nace midiendo unos dos metros, y de grande pasa los quince: más largo que un autobús. No necesita una pecera, ni una piscina. Necesita el océano entero. Esa es su casa.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "casa."
+    ]
+   ]
+  },
+  {
+   "scene": "megalodon5",
+   "text": "Pero luego empiezas a encontrar dientes por todas partes: en la alfombra, en el sillón, en tu zapato.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "megalodon6",
+   "text": "Es que los tiburones cambian los dientes toda la vida. Se le cae uno y atrás ya viene otro. En toda su vida suelta miles. Y como su esqueleto es de cartílago y casi no queda, por esos dientes sabemos que existió.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "megalodon7",
+   "text": "Pero por más pescado que le des, nunca se llena.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "megalodon8",
+   "text": "Es que su cuerpo era más caliente que el agua a su alrededor. Eso lo hacía rápido y fuerte, pero gastaba muchísima energía. Por eso comía ballenas. Y tenía una de las mordidas más fuertes de la historia.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "megalodon9",
+   "text": "Pero lo más importante no es la comida.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "megalodon10",
+   "text": "Es que el megalodón desapareció hace más de tres millones de años. El mar se enfrió, las ballenas se fueron a aguas más frías, y apareció un competidor nuevo: el tiburón blanco.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "megalodon11",
+   "text": "Así que si tu tío te regala un megalodón… revisa bien. Lo más seguro es que sea solo un diente.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "diente."
+    ]
+   ]
+  }
+ ]
+}

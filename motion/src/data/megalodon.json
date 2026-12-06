@@ -1,0 +1,2450 @@
+{
+ "id": "megalodon",
+ "duration": 78.91,
+ "beats": [
+  {
+   "scene": "megalodon1",
+   "sfx": [
+    [
+     "coin",
+     "megalodón."
+    ]
+   ],
+   "start": 0.0,
+   "dur": 9.34,
+   "text": "Si tu tío Claudio vuelve de una expedición al fondo del mar y te regala una cría de tiburón gris, con dientes del tamaño de tu mano… felicidades, tienes un megalodón.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.285,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.285,
+     "e": 0.405,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.405,
+     "e": 0.565,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.565,
+     "e": 1.025,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.025,
+     "e": 1.385,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.385,
+     "e": 1.485,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.485,
+     "e": 1.605,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.605,
+     "e": 2.165,
+     "w": "expedición",
+     "a": [
+      "expedición"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.165,
+     "e": 2.365,
+     "w": "al",
+     "a": [
+      "al"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.365,
+     "e": 2.585,
+     "w": "fondo",
+     "a": [
+      "fondo"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.585,
+     "e": 2.845,
+     "w": "del",
+     "a": [
+      "del"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.845,
+     "e": 3.065,
+     "w": "mar",
+     "a": [
+      "mar"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.065,
+     "e": 3.285,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.285,
+     "e": 3.385,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.385,
+     "e": 3.685,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.685,
+     "e": 3.845,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.845,
+     "e": 4.185,
+     "w": "cría",
+     "a": [
+      "cría"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.185,
+     "e": 4.305,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.305,
+     "e": 4.705,
+     "w": "tiburón",
+     "a": [
+      "tiburón"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.705,
+     "e": 5.125,
+     "w": "gris,",
+     "a": [
+      "gris"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.125,
+     "e": 5.475,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.475,
+     "e": 5.815,
+     "w": "dientes",
+     "a": [
+      "dientes"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.815,
+     "e": 6.055,
+     "w": "del",
+     "a": [
+      "del"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.055,
+     "e": 6.415,
+     "w": "tamaño",
+     "a": [
+      "tamaño"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.415,
+     "e": 6.535,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.535,
+     "e": 6.675,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.675,
+     "e": 6.915,
+     "w": "mano…",
+     "a": [
+      "mano"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.265,
+     "e": 7.785,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.24,
+     "e": 8.565,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.565,
+     "e": 8.685,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.685,
+     "e": 9.46,
+     "w": "megalodón.",
+     "a": [
+      "megalodón"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "megalodon2",
+   "sfx": [],
+   "start": 9.34,
+   "dur": 2.78,
+   "text": "Lo pones en la bañera, le das un pescado y listo.",
+   "words": [
+    {
+     "t": 9.46,
+     "e": 9.585,
+     "w": "Lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.585,
+     "e": 9.785,
+     "w": "pones",
+     "a": [
+      "pones"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.785,
+     "e": 9.985,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.985,
+     "e": 10.085,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.085,
+     "e": 10.485,
+     "w": "bañera,",
+     "a": [
+      "bañera"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.765,
+     "e": 10.845,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.845,
+     "e": 10.985,
+     "w": "das",
+     "a": [
+      "das"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.985,
+     "e": 11.125,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.125,
+     "e": 11.625,
+     "w": "pescado",
+     "a": [
+      "pescado"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.625,
+     "e": 11.905,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.905,
+     "e": 12.24,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "megalodon3",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 12.12,
+   "dur": 2.21,
+   "text": "Pero a la semana ya no entra en la bañera.",
+   "words": [
+    {
+     "t": 12.24,
+     "e": 12.355,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.355,
+     "e": 12.455,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.455,
+     "e": 12.535,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.535,
+     "e": 12.855,
+     "w": "semana",
+     "a": [
+      "semana"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.855,
+     "e": 13.115,
+     "w": "ya",
+     "a": [
+      "ya"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.115,
+     "e": 13.295,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.295,
+     "e": 13.595,
+     "w": "entra",
+     "a": [
+      "entra"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.595,
+     "e": 13.715,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.715,
+     "e": 13.795,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.795,
+     "e": 14.175,
+     "w": "bañera.",
+     "a": [
+      "bañera"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "megalodon4",
+   "sfx": [
+    [
+     "stamp",
+     "casa."
+    ]
+   ],
+   "start": 14.33,
+   "dur": 11.43,
+   "text": "Es que un megalodón nace midiendo unos dos metros, y de grande pasa los quince: más largo que un autobús. No necesita una pecera, ni una piscina. Necesita el océano entero. Esa es su casa.",
+   "words": [
+    {
+     "t": 14.45,
+     "e": 14.565,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.565,
+     "e": 14.665,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.665,
+     "e": 14.785,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.785,
+     "e": 15.305,
+     "w": "megalodón",
+     "a": [
+      "megalodón"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.305,
+     "e": 15.565,
+     "w": "nace",
+     "a": [
+      "nace"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.565,
+     "e": 16.025,
+     "w": "midiendo",
+     "a": [
+      "midiendo"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.025,
+     "e": 16.245,
+     "w": "unos",
+     "a": [
+      "unos"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.245,
+     "e": 16.545,
+     "w": "dos",
+     "a": [
+      "dos"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.545,
+     "e": 16.905,
+     "w": "metros,",
+     "a": [
+      "metros"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.905,
+     "e": 17.305,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.305,
+     "e": 17.405,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.405,
+     "e": 17.585,
+     "w": "grande",
+     "a": [
+      "grande"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.585,
+     "e": 17.905,
+     "w": "pasa",
+     "a": [
+      "pasa"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.905,
+     "e": 18.085,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.085,
+     "e": 18.505,
+     "w": "quince:",
+     "a": [
+      "quince"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.745,
+     "e": 18.985,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.985,
+     "e": 19.325,
+     "w": "largo",
+     "a": [
+      "largo"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.325,
+     "e": 19.485,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.485,
+     "e": 19.585,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.585,
+     "e": 20.005,
+     "w": "autobús.",
+     "a": [
+      "autobús"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.39,
+     "e": 20.545,
+     "w": "No",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.545,
+     "e": 20.945,
+     "w": "necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.945,
+     "e": 21.145,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.145,
+     "e": 21.545,
+     "w": "pecera,",
+     "a": [
+      "pecera"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.545,
+     "e": 21.965,
+     "w": "ni",
+     "a": [
+      "ni"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.965,
+     "e": 22.125,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.125,
+     "e": 22.585,
+     "w": "piscina.",
+     "a": [
+      "piscina"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.88,
+     "e": 23.365,
+     "w": "Necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.365,
+     "e": 23.505,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.505,
+     "e": 23.985,
+     "w": "océano",
+     "a": [
+      "océano"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.985,
+     "e": 24.405,
+     "w": "entero.",
+     "a": [
+      "entero"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.71,
+     "e": 25.025,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.025,
+     "e": 25.125,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.125,
+     "e": 25.265,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.265,
+     "e": 25.525,
+     "w": "casa.",
+     "a": [
+      "casa"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "megalodon5",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 25.76,
+   "dur": 6.35,
+   "text": "Pero luego empiezas a encontrar dientes por todas partes: en la alfombra, en el sillón, en tu zapato.",
+   "words": [
+    {
+     "t": 25.88,
+     "e": 26.025,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.025,
+     "e": 26.245,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.245,
+     "e": 26.685,
+     "w": "empiezas",
+     "a": [
+      "empiezas"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.685,
+     "e": 26.745,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.745,
+     "e": 27.165,
+     "w": "encontrar",
+     "a": [
+      "encontrar"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.165,
+     "e": 27.605,
+     "w": "dientes",
+     "a": [
+      "dientes"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.605,
+     "e": 27.905,
+     "w": "por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.905,
+     "e": 28.165,
+     "w": "todas",
+     "a": [
+      "todas"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.165,
+     "e": 28.625,
+     "w": "partes:",
+     "a": [
+      "partes"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.995,
+     "e": 29.115,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.115,
+     "e": 29.195,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.195,
+     "e": 29.735,
+     "w": "alfombra,",
+     "a": [
+      "alfombra"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.015,
+     "e": 30.115,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.115,
+     "e": 30.235,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.235,
+     "e": 30.735,
+     "w": "sillón,",
+     "a": [
+      "sillón"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.115,
+     "e": 31.255,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.255,
+     "e": 31.355,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.355,
+     "e": 31.815,
+     "w": "zapato.",
+     "a": [
+      "zapato"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "megalodon6",
+   "sfx": [],
+   "start": 32.11,
+   "dur": 12.56,
+   "text": "Es que los tiburones cambian los dientes toda la vida. Se le cae uno y atrás ya viene otro. En toda su vida suelta miles. Y como su esqueleto es de cartílago y casi no queda, por esos dientes sabemos que existió.",
+   "words": [
+    {
+     "t": 32.23,
+     "e": 32.355,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.355,
+     "e": 32.455,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.455,
+     "e": 32.575,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.575,
+     "e": 33.035,
+     "w": "tiburones",
+     "a": [
+      "tiburones"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.035,
+     "e": 33.495,
+     "w": "cambian",
+     "a": [
+      "cambian"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.495,
+     "e": 33.655,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.655,
+     "e": 34.015,
+     "w": "dientes",
+     "a": [
+      "dientes"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.015,
+     "e": 34.455,
+     "w": "toda",
+     "a": [
+      "toda"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.455,
+     "e": 34.635,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.635,
+     "e": 34.855,
+     "w": "vida.",
+     "a": [
+      "vida"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.215,
+     "e": 35.335,
+     "w": "Se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.335,
+     "e": 35.455,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.455,
+     "e": 35.675,
+     "w": "cae",
+     "a": [
+      "cae"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.675,
+     "e": 35.915,
+     "w": "uno",
+     "a": [
+      "uno"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.915,
+     "e": 36.275,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.275,
+     "e": 36.575,
+     "w": "atrás",
+     "a": [
+      "atrás"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.575,
+     "e": 36.775,
+     "w": "ya",
+     "a": [
+      "ya"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.775,
+     "e": 36.975,
+     "w": "viene",
+     "a": [
+      "viene"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.975,
+     "e": 37.255,
+     "w": "otro.",
+     "a": [
+      "otro"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.6,
+     "e": 37.785,
+     "w": "En",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.785,
+     "e": 38.045,
+     "w": "toda",
+     "a": [
+      "toda"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.045,
+     "e": 38.285,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.285,
+     "e": 38.505,
+     "w": "vida",
+     "a": [
+      "vida"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.505,
+     "e": 39.045,
+     "w": "suelta",
+     "a": [
+      "suelta"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.045,
+     "e": 39.365,
+     "w": "miles.",
+     "a": [
+      "miles"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.94,
+     "e": 40.045,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.045,
+     "e": 40.205,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.205,
+     "e": 40.345,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.345,
+     "e": 40.825,
+     "w": "esqueleto",
+     "a": [
+      "esqueleto"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.825,
+     "e": 40.925,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.925,
+     "e": 41.025,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.025,
+     "e": 41.565,
+     "w": "cartílago",
+     "a": [
+      "cartílago"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.565,
+     "e": 41.725,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.725,
+     "e": 41.965,
+     "w": "casi",
+     "a": [
+      "casi"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.965,
+     "e": 42.165,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.165,
+     "e": 42.405,
+     "w": "queda,",
+     "a": [
+      "queda"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.735,
+     "e": 42.855,
+     "w": "por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.855,
+     "e": 43.015,
+     "w": "esos",
+     "a": [
+      "esos"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.015,
+     "e": 43.375,
+     "w": "dientes",
+     "a": [
+      "dientes"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.375,
+     "e": 43.795,
+     "w": "sabemos",
+     "a": [
+      "sabemos"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.795,
+     "e": 44.055,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.055,
+     "e": 44.515,
+     "w": "existió.",
+     "a": [
+      "existió"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "megalodon7",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 44.67,
+   "dur": 3.04,
+   "text": "Pero por más pescado que le des, nunca se llena.",
+   "words": [
+    {
+     "t": 44.79,
+     "e": 44.975,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.975,
+     "e": 45.275,
+     "w": "por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.275,
+     "e": 45.495,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.495,
+     "e": 45.915,
+     "w": "pescado",
+     "a": [
+      "pescado"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.915,
+     "e": 46.075,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.075,
+     "e": 46.175,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.175,
+     "e": 46.355,
+     "w": "des,",
+     "a": [
+      "des"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.815,
+     "e": 47.035,
+     "w": "nunca",
+     "a": [
+      "nunca"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.035,
+     "e": 47.275,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.275,
+     "e": 47.515,
+     "w": "llena.",
+     "a": [
+      "llena"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "megalodon8",
+   "sfx": [],
+   "start": 47.71,
+   "dur": 11.82,
+   "text": "Es que su cuerpo era más caliente que el agua a su alrededor. Eso lo hacía rápido y fuerte, pero gastaba muchísima energía. Por eso comía ballenas. Y tenía una de las mordidas más fuertes de la historia.",
+   "words": [
+    {
+     "t": 47.83,
+     "e": 47.955,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.955,
+     "e": 48.035,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.035,
+     "e": 48.195,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.195,
+     "e": 48.455,
+     "w": "cuerpo",
+     "a": [
+      "cuerpo"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.455,
+     "e": 48.715,
+     "w": "era",
+     "a": [
+      "era"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.715,
+     "e": 49.035,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.035,
+     "e": 49.515,
+     "w": "caliente",
+     "a": [
+      "caliente"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.515,
+     "e": 49.735,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.735,
+     "e": 49.875,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.875,
+     "e": 50.095,
+     "w": "agua",
+     "a": [
+      "agua"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.095,
+     "e": 50.235,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.235,
+     "e": 50.275,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.275,
+     "e": 50.595,
+     "w": "alrededor.",
+     "a": [
+      "alrededor"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.1,
+     "e": 51.265,
+     "w": "Eso",
+     "a": [
+      "eso"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.265,
+     "e": 51.405,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.405,
+     "e": 51.585,
+     "w": "hacía",
+     "a": [
+      "hacía"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.585,
+     "e": 52.065,
+     "w": "rápido",
+     "a": [
+      "rápido"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.065,
+     "e": 52.265,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.265,
+     "e": 52.645,
+     "w": "fuerte,",
+     "a": [
+      "fuerte"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.645,
+     "e": 53.035,
+     "w": "pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.035,
+     "e": 53.495,
+     "w": "gastaba",
+     "a": [
+      "gastaba"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.495,
+     "e": 54.275,
+     "w": "muchísima",
+     "a": [
+      "muchísima"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.275,
+     "e": 54.595,
+     "w": "energía.",
+     "a": [
+      "energía"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.03,
+     "e": 55.125,
+     "w": "Por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.125,
+     "e": 55.345,
+     "w": "eso",
+     "a": [
+      "eso"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.345,
+     "e": 55.685,
+     "w": "comía",
+     "a": [
+      "comía"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.685,
+     "e": 56.085,
+     "w": "ballenas.",
+     "a": [
+      "ballenas"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.605,
+     "e": 56.645,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.645,
+     "e": 56.905,
+     "w": "tenía",
+     "a": [
+      "tenía"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.905,
+     "e": 57.185,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.185,
+     "e": 57.285,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.285,
+     "e": 57.405,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.405,
+     "e": 57.865,
+     "w": "mordidas",
+     "a": [
+      "mordidas"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.865,
+     "e": 58.245,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.245,
+     "e": 58.805,
+     "w": "fuertes",
+     "a": [
+      "fuertes"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.805,
+     "e": 58.905,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.905,
+     "e": 58.985,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.985,
+     "e": 59.305,
+     "w": "historia.",
+     "a": [
+      "historia"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "megalodon9",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 59.53,
+   "dur": 2.265,
+   "text": "Pero lo más importante no es la comida.",
+   "words": [
+    {
+     "t": 59.65,
+     "e": 59.785,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.785,
+     "e": 59.885,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.885,
+     "e": 60.025,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.025,
+     "e": 60.485,
+     "w": "importante",
+     "a": [
+      "importante"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.485,
+     "e": 60.945,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.945,
+     "e": 61.105,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.105,
+     "e": 61.245,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.245,
+     "e": 61.525,
+     "w": "comida.",
+     "a": [
+      "comida"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "megalodon10",
+   "sfx": [],
+   "start": 61.795,
+   "dur": 10.615,
+   "text": "Es que el megalodón desapareció hace más de tres millones de años. El mar se enfrió, las ballenas se fueron a aguas más frías, y apareció un competidor nuevo: el tiburón blanco.",
+   "words": [
+    {
+     "t": 61.915,
+     "e": 62.035,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.035,
+     "e": 62.135,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.135,
+     "e": 62.255,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.255,
+     "e": 62.815,
+     "w": "megalodón",
+     "a": [
+      "megalodón"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.815,
+     "e": 63.475,
+     "w": "desapareció",
+     "a": [
+      "desapareció"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.475,
+     "e": 63.675,
+     "w": "hace",
+     "a": [
+      "hace"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.675,
+     "e": 63.955,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.955,
+     "e": 64.175,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.175,
+     "e": 64.595,
+     "w": "3",
+     "a": [
+      "tres",
+      "3"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.595,
+     "e": 64.995,
+     "w": "millones",
+     "a": [
+      "millones"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.995,
+     "e": 65.335,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.335,
+     "e": 65.69,
+     "w": "años.",
+     "a": [
+      "años"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.06,
+     "e": 66.185,
+     "w": "El",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.185,
+     "e": 66.325,
+     "w": "mar",
+     "a": [
+      "mar"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.325,
+     "e": 66.505,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.505,
+     "e": 66.845,
+     "w": "enfrió,",
+     "a": [
+      "enfrió"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.31,
+     "e": 67.485,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.485,
+     "e": 67.825,
+     "w": "ballenas",
+     "a": [
+      "ballenas"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.825,
+     "e": 67.985,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.985,
+     "e": 68.205,
+     "w": "fueron",
+     "a": [
+      "fueron"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.205,
+     "e": 68.385,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.385,
+     "e": 68.685,
+     "w": "aguas",
+     "a": [
+      "aguas"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.685,
+     "e": 68.825,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.825,
+     "e": 69.245,
+     "w": "frías,",
+     "a": [
+      "frías"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.245,
+     "e": 69.595,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.595,
+     "e": 70.015,
+     "w": "apareció",
+     "a": [
+      "apareció"
+     ],
+     "k": false
+    },
+    {
+     "t": 70.015,
+     "e": 70.135,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 70.135,
+     "e": 70.675,
+     "w": "competidor",
+     "a": [
+      "competidor"
+     ],
+     "k": false
+    },
+    {
+     "t": 70.675,
+     "e": 70.915,
+     "w": "nuevo:",
+     "a": [
+      "nuevo"
+     ],
+     "k": false
+    },
+    {
+     "t": 71.225,
+     "e": 71.365,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 71.365,
+     "e": 71.845,
+     "w": "tiburón",
+     "a": [
+      "tiburón"
+     ],
+     "k": false
+    },
+    {
+     "t": 71.845,
+     "e": 72.245,
+     "w": "blanco.",
+     "a": [
+      "blanco"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "megalodon11",
+   "sfx": [
+    [
+     "coin",
+     "diente."
+    ]
+   ],
+   "start": 72.41,
+   "dur": 6.5,
+   "text": "Así que si tu tío te regala un megalodón… revisa bien. Lo más seguro es que sea solo un diente.",
+   "words": [
+    {
+     "t": 72.53,
+     "e": 72.665,
+     "w": "Así",
+     "a": [
+      "así"
+     ],
+     "k": false
+    },
+    {
+     "t": 72.665,
+     "e": 72.825,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 72.825,
+     "e": 72.945,
+     "w": "si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 72.945,
+     "e": 73.085,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 73.085,
+     "e": 73.305,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 73.305,
+     "e": 73.465,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 73.465,
+     "e": 73.765,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 73.765,
+     "e": 73.905,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 73.905,
+     "e": 74.565,
+     "w": "megalodón…",
+     "a": [
+      "megalodón"
+     ],
+     "k": false
+    },
+    {
+     "t": 74.945,
+     "e": 75.205,
+     "w": "revisa",
+     "a": [
+      "revisa"
+     ],
+     "k": false
+    },
+    {
+     "t": 75.205,
+     "e": 75.385,
+     "w": "bien.",
+     "a": [
+      "bien"
+     ],
+     "k": false
+    },
+    {
+     "t": 75.795,
+     "e": 75.875,
+     "w": "Lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 75.875,
+     "e": 76.015,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 76.015,
+     "e": 76.275,
+     "w": "seguro",
+     "a": [
+      "seguro"
+     ],
+     "k": false
+    },
+    {
+     "t": 76.275,
+     "e": 76.435,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 76.435,
+     "e": 76.555,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 76.555,
+     "e": 76.795,
+     "w": "sea",
+     "a": [
+      "sea"
+     ],
+     "k": false
+    },
+    {
+     "t": 76.795,
+     "e": 77.135,
+     "w": "solo",
+     "a": [
+      "solo"
+     ],
+     "k": false
+    },
+    {
+     "t": 77.135,
+     "e": 77.295,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 77.295,
+     "e": 77.575,
+     "w": "diente.",
+     "a": [
+      "diente"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}
