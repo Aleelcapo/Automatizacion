@@ -43,6 +43,12 @@ const ev = {
   oceano: T('océano'),
   casa: T('casa'),
   pero2: T('pero', 2),
+  dientes2: T('dientes', 2),
+  partes: T('partes'),
+  alfombra: T('alfombra'),
+  sillon: T('sillón'),
+  zapato: T('zapato'),
+  es2: T('tiburones') - 0.45,
 };
 
 // ---------- megalodón ----------
@@ -423,8 +429,9 @@ const Tanque: React.FC<{t: number}> = ({t}) => {
 /** Punto del cuerpo de la cría (coordenadas del modelo) → mundo, con el tío en TIO_X mirando a +Z. */
 const enBrazos = (lx: number, ly: number): V3 => [TIO_X + Math.cos(CRIA_RY) * lx * CRIA, TQ[1] + ly * CRIA, TQ[2] - Math.sin(CRIA_RY) * lx * CRIA];
 
-type Tramo = 'tio' | 'banera' | 'crece' | 'resto';
-const tramo = (t: number): Tramo => (t < ev.pones - 0.3 ? 'tio' : t < ev.es1 - 0.15 ? 'banera' : t < ev.pero2 - 0.15 ? 'crece' : 'resto');
+type Tramo = 'tio' | 'banera' | 'crece' | 'dientes' | 'resto';
+const tramo = (t: number): Tramo =>
+  t < ev.pones - 0.3 ? 'tio' : t < ev.es1 - 0.15 ? 'banera' : t < ev.pero2 - 0.15 ? 'crece' : t < ev.es2 ? 'dientes' : 'resto';
 const enMar = (tr: Tramo) => tr === 'crece';
 
 // ---------- océano (1 unidad = 4 m) ----------
@@ -529,6 +536,69 @@ const gradienteSuaveM = () => {
   return tx;
 };
 const BUS: V3 = [OX + 0.2, -0.04, -0.9];
+
+// ---------- dientes por toda la casa ----------
+const Zapatilla: React.FC = () => (
+  <group>
+    <P geo={cajaR(0.3, 0.04, 0.11, 0.018)} color="#f6f4ee" position={[0, 0.02, 0]} />
+    <P geo={cajaR(0.27, 0.085, 0.1, 0.04)} color="#e0453a" position={[-0.005, 0.075, 0]} />
+    <P geo={esf(0.05, 14)} color="#e0453a" position={[0.1, 0.06, 0]} scale={[1.2, 0.8, 1]} />
+    <P geo={cajaR(0.1, 0.03, 0.08, 0.012)} color="#2a2220" position={[-0.07, 0.115, 0]} linea={0} />
+    {[0, 1, 2].map((i) => (
+      <P key={i} geo={cajaR(0.012, 0.006, 0.07, 0.003)} color="#ffffff" position={[0.0 + i * 0.03, 0.118 - i * 0.008, 0]} linea={0} silueta={0.5} />
+    ))}
+  </group>
+);
+type DienteCasa = {p: V3; rot: V3; t0: number; s?: number};
+const DIENTES_CASA = (): DienteCasa[] => [
+  {p: [-0.3, 0.012, 0.3], rot: [-Math.PI / 2, 0, 0.6], t0: ev.dientes2 - 0.1, s: 1.5},
+  {p: [1.15, 0.012, 0.45], rot: [-Math.PI / 2, 0, -1.2], t0: ev.dientes2 + 0.15, s: 1.5},
+  {p: [0.25, 0.012, -1.45], rot: [-Math.PI / 2, 0, 2.2], t0: ev.partes - 0.2, s: 1.5},
+  {p: [0.55, 0.028, -0.25], rot: [-Math.PI / 2, 0, 0.3], t0: ev.alfombra - 0.35},
+  {p: [1.25, 0.028, -0.75], rot: [-Math.PI / 2, 0, -0.9], t0: ev.alfombra - 0.2},
+  {p: [1.55, 0.028, -0.2], rot: [-Math.PI / 2, 0, 2.0], t0: ev.alfombra - 0.05},
+  {p: [0.85, 0.028, -0.95], rot: [-Math.PI / 2, 0, 1.2], t0: ev.alfombra + 0.1},
+  {p: [-1.85, 0.56, -1.34], rot: [0.15, 0.3, 0.2], t0: ev.sillon - 0.35, s: 1.1},
+  {p: [-1.3, 0.578, -1.38], rot: [-Math.PI / 2, 0, -0.5], t0: ev.sillon - 0.15},
+  {p: [0.22, 0.09, 0.53], rot: [0.1, 0.5, -0.15], t0: ev.zapato - 0.45, s: 0.9},
+];
+const ZAP: V3 = [0.25, 0, 0.55];
+const EscenaDientes: React.FC<{t: number}> = ({t}) => {
+  const cam = poseCamara(
+    t,
+    [
+      orbP(ev.pero2 - 0.15, [0.1, 0.95, -0.4], 6.2, 0.12, 0.36, 40),
+      orbP(ev.alfombra - 0.45, [1.05, 0.03, -0.55], 2.5, 0.12, 0.85, 36),
+      orbP(ev.sillon - 0.4, [-1.58, 0.58, -1.38], 1.8, 0.22, 0.32, 36),
+      orbP(ev.zapato - 0.45, [0.25, 0.09, 0.55], 1.05, 0.55, 0.32, 34),
+    ],
+    0.6,
+  );
+  return (
+    <ConAcabado>
+      <Camara {...tele(cam, 1.9)} />
+      <LucesSuaves area={4} centro={[-0.6, 0.8, -0.6]} dir={[0.5, 1, 0.6]} sol={1.25} cielo={2.3} tono="#fff4e2" />
+      <PostAO radio={0.4} fuerza={0.35} />
+      <Sala t={t} noche={0} sinCama sinComida />
+      <group position={[-0.75, 0, -0.85]} rotation={[0, 0.35, 0]}>
+        <TioBuzo t={t} anda={0} brazos={0.2} saluda={0} susto={ventana(t, ev.partes - 0.3, ev.alfombra - 0.4, 0.25) * 0.6} />
+      </group>
+      <group position={ZAP} rotation={[0, 0.5, 0]}>
+        <Zapatilla />
+      </group>
+      {DIENTES_CASA().map((d, i) => {
+        const k = r(t, d.t0, 0.3);
+        if (k <= 0) return null;
+        const pop = k + Math.sin(k * Math.PI) * 0.35;
+        return (
+          <group key={i} position={d.p} rotation={d.rot} scale={0.15 * (d.s ?? 1) * pop}>
+            <Diente />
+          </group>
+        );
+      })}
+    </ConAcabado>
+  );
+};
 
 const EscenaMar: React.FC<{t: number}> = ({t}) => {
   // tamaño: 2 m al nacer, 16 m de grande
@@ -800,6 +870,7 @@ const Escena: React.FC<{t: number}> = ({t}) => {
   const tr = tramo(t);
   if (tr === 'tio') return <EscenaTio t={t} />;
   if (tr === 'banera') return <EscenaBano t={t} />;
+  if (tr === 'dientes') return <EscenaDientes t={t} />;
   return <EscenaMar t={t} />;
 };
 
@@ -908,6 +979,13 @@ const NombreFlecha: React.FC<{t: number; t0: number; texto: string; x: number; y
 };
 
 Object.assign(ICONOS, {
+  zapato: (
+    <g>
+      <path d="M10 70 L10 46 C10 38 30 36 40 44 L60 56 C76 58 90 62 90 72 L90 78 L10 78Z" fill="#e0453a" stroke="#16171c" strokeWidth={4} strokeLinejoin="round" />
+      <path d="M10 72 L90 72" stroke="#f6f4ee" strokeWidth={6} />
+      <path d="M40 50 L48 46 M46 55 L54 50 M52 60 L60 55" stroke="#ffffff" strokeWidth={3} />
+    </g>
+  ),
   autobus: (
     <g>
       <rect x={8} y={30} width={84} height={44} rx={8} fill="#f4b63a" stroke="#16171c" strokeWidth={4} />
@@ -935,6 +1013,8 @@ const IZQ: Ic[] = [
   [ev.dos - 0.05, 'regla', 'nace: 2 metros'],
   [ev.pecera - 0.05, 'pecera', 'una pecera', 'no', ev.pecera + 0.3],
   [ev.oceano - 0.05, 'oceano', 'el océano entero', 'ok', ev.casa],
+  [ev.dientes2 - 0.05, 'diente', 'dientes por todas partes'],
+  [ev.sillon - 0.05, 'sillon', 'en el sillón'],
 ];
 const DER: Ic[] = [
   [ev.cria - 0.05, 'megalodon', 'cría de tiburón'],
@@ -945,9 +1025,11 @@ const DER: Ic[] = [
   [ev.quince - 0.05, 'regla', 'de grande: +15 m'],
   [ev.autobus - 0.05, 'autobus', 'más largo que un autobús'],
   [ev.piscina - 0.05, 'pileta', 'una piscina', 'no', ev.piscina + 0.3],
+  [ev.alfombra - 0.05, 'diente', 'en la alfombra'],
+  [ev.zapato - 0.05, 'zapato', 'en tu zapato'],
 ];
 
-const ROJAS = new Set(['expedición', 'fondo', 'mar', 'cría', 'tiburón', 'gris', 'dientes', 'tamaño', 'mano', 'felicidades', 'megalodón', 'bañera', 'pescado', 'listo', 'semana', 'entra', 'nace', 'dos', 'metros', 'quince', 'autobús', 'pecera', 'piscina', 'océano', 'entero', 'casa']);
+const ROJAS = new Set(['expedición', 'fondo', 'mar', 'cría', 'tiburón', 'gris', 'dientes', 'tamaño', 'mano', 'felicidades', 'megalodón', 'bañera', 'pescado', 'listo', 'semana', 'entra', 'nace', 'dos', 'metros', 'quince', 'autobús', 'pecera', 'piscina', 'océano', 'entero', 'casa', 'dientes', 'partes', 'alfombra', 'sillón', 'zapato']);
 const Subtitulo = crearSubtitulo(datos, ROJAS);
 
 export const MegalodonVideo: React.FC = () => {
