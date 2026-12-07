@@ -3,9 +3,9 @@ import * as THREE from 'three';
 import {AbsoluteFill, Audio, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {ThreeCanvas} from '@remotion/three';
 import datos from '../data/megalodon.json';
-import {Camara, G, P, Pose, cil, cl, cuerpoSecciones, esf, lerp, poseCamara, r, ventana, tiemposPalabras} from './kit';
+import {Camara, G, P, Pose, canvasTex, cil, cl, cuerpoSecciones, esf, lerp, poseCamara, r, rnd, ventana, tiemposPalabras} from './kit';
 import {Confeti, ICONOS, Ic, Ranura, crearSubtitulo} from './mascotas';
-import {ConAcabado, LucesSuaves, PostAO, cajaR, capsula, toro} from './acabado';
+import {ConAcabado, LucesSuaves, PostAO, Plano, cajaR, capsula, toro} from './acabado';
 import {Sala, tele} from './Fenec';
 import {FUENTE} from '../serie/tema';
 
@@ -23,6 +23,11 @@ const ev = {
   felicidades: T('felicidades'),
   megalodon1: T('megalodón', 1),
   pones: T('pones'),
+  banera1: T('bañera', 1),
+  das: T('das'),
+  pescado1: T('pescado', 1),
+  listo: T('listo'),
+  pero1: T('pero', 1),
 };
 
 // ---------- megalodón ----------
@@ -401,10 +406,208 @@ const Tanque: React.FC<{t: number}> = ({t}) => {
 /** Punto del cuerpo de la cría (coordenadas del modelo) → mundo, con el tío en TIO_X mirando a +Z. */
 const enBrazos = (lx: number, ly: number): V3 => [TIO_X + Math.cos(CRIA_RY) * lx * CRIA, TQ[1] + ly * CRIA, TQ[2] - Math.sin(CRIA_RY) * lx * CRIA];
 
-type Tramo = 'tio' | 'resto';
-const tramo = (t: number): Tramo => (t < ev.pones - 0.3 ? 'tio' : 'resto');
+type Tramo = 'tio' | 'banera' | 'resto';
+const tramo = (t: number): Tramo => (t < ev.pones - 0.3 ? 'tio' : t < ev.pero1 - 0.15 ? 'banera' : 'resto');
 
-const Escena: React.FC<{t: number}> = ({t}) => {
+// ---------- baño ----------
+const BX = 20;
+const TUB: V3 = [BX, 0, -0.15];
+const TUB_L = 1.7;
+const TUB_D = 0.82;
+const TUB_H = 0.56;
+const AGUA_Y = 0.44;
+const PARED = 0.08;
+let _azulejo: THREE.CanvasTexture | null = null;
+const texAzulejo = () =>
+  (_azulejo ??= canvasTex(
+    512,
+    512,
+    (g) => {
+      g.fillStyle = '#f4f7f6';
+      g.fillRect(0, 0, 512, 512);
+      for (let i = 0; i < 4; i++)
+        for (let j = 0; j < 4; j++) {
+          g.fillStyle = (i + j) % 2 ? '#bfe3e4' : '#cfeaea';
+          g.fillRect(i * 128 + 5, j * 128 + 5, 118, 118);
+          g.fillStyle = 'rgba(255,255,255,0.45)';
+          g.fillRect(i * 128 + 14, j * 128 + 12, 40, 10);
+        }
+    },
+    [6, 3],
+  ));
+let _baldosa: THREE.CanvasTexture | null = null;
+const texBaldosa = () =>
+  (_baldosa ??= canvasTex(
+    512,
+    512,
+    (g) => {
+      for (let i = 0; i < 4; i++)
+        for (let j = 0; j < 4; j++) {
+          g.fillStyle = (i + j) % 2 ? '#e9e4da' : '#8fb7c4';
+          g.fillRect(i * 128, j * 128, 128, 128);
+        }
+      g.strokeStyle = 'rgba(60,70,80,0.25)';
+      g.lineWidth = 4;
+      for (let k = 0; k <= 4; k++) {
+        g.beginPath();
+        g.moveTo(k * 128, 0);
+        g.lineTo(k * 128, 512);
+        g.moveTo(0, k * 128);
+        g.lineTo(512, k * 128);
+        g.stroke();
+      }
+    },
+    [5, 4],
+  ));
+const Patito: React.FC = () => (
+  <group>
+    <P geo={esf(0.07, 18)} color="#ffd23a" scale={[1.25, 0.8, 1]} />
+    <P geo={esf(0.045, 16)} color="#ffd23a" position={[0.06, 0.07, 0]} />
+    <P geo={esf(0.022, 10)} color="#f08a2a" position={[0.105, 0.065, 0]} scale={[1.3, 0.5, 1]} />
+    {[-1, 1].map((s) => (
+      <P key={s} geo={esf(0.008, 6)} color="#16171c" position={[0.085, 0.085, s * 0.025]} linea={0} silueta={0} />
+    ))}
+  </group>
+);
+/** Bañera hueca (se ve adentro), con agua semitransparente. */
+const Banera: React.FC<{t: number; agua?: number}> = ({t, agua = 1}) => {
+  const iL = TUB_L - PARED * 2;
+  const iD = TUB_D - PARED * 2;
+  return (
+    <group position={TUB}>
+      <P geo={cajaR(TUB_L, PARED, TUB_D, 0.03)} color="#fbfaf6" position={[0, 0.12, 0]} />
+      {[-1, 1].map((s) => (
+        <P key={`l${s}`} geo={cajaR(PARED, TUB_H, TUB_D, 0.035)} color="#fbfaf6" position={[(s * (TUB_L - PARED)) / 2, 0.08 + TUB_H / 2, 0]} />
+      ))}
+      {[-1, 1].map((s) => (
+        <P key={`f${s}`} geo={cajaR(TUB_L, TUB_H, PARED, 0.035)} color="#fbfaf6" position={[0, 0.08 + TUB_H / 2, (s * (TUB_D - PARED)) / 2]} />
+      ))}
+      {/* patas doradas */}
+      {[-1, 1].map((sx) =>
+        [-1, 1].map((sz) => <P key={`${sx}${sz}`} geo={esf(0.06, 12)} color="#e2b54a" position={[sx * (TUB_L / 2 - 0.15), 0.05, sz * (TUB_D / 2 - 0.12)]} scale={[1, 0.9, 1]} />),
+      )}
+      {/* agua */}
+      {agua > 0 && (
+        <>
+          <P geo={cajaR(iL, AGUA_Y - 0.15, iD, 0.01)} color="#7fd0f2" position={[0, 0.15 + (AGUA_Y - 0.15) / 2, 0]} opacity={0.42} linea={0} silueta={0} sombra={false} />
+          <mesh position={[0, AGUA_Y + Math.sin(t * 3) * 0.004, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+            <planeGeometry args={[iL, iD]} />
+            <meshBasicMaterial color="#c8f0ff" transparent opacity={0.28} depthWrite={false} />
+          </mesh>
+        </>
+      )}
+      {/* grifo */}
+      <group position={[-TUB_L / 2 + 0.12, 0.08 + TUB_H, -TUB_D / 2 + 0.08]}>
+        <P geo={cil(0.025, 0.025, 0.22, 12)} color="#c8ccd4" position={[0, 0.11, 0]} />
+        <P geo={capsula(0.022, 0.16, 10)} color="#c8ccd4" position={[0.08, 0.22, 0]} rotation={[0, 0, Math.PI / 2]} />
+        {[-1, 1].map((s) => (
+          <P key={s} geo={esf(0.035, 12)} color="#e8ecf2" position={[0, 0.16, s * 0.07]} />
+        ))}
+      </group>
+    </group>
+  );
+};
+const Bano: React.FC<{t: number}> = ({t}) => (
+  <group>
+    <Plano w={10} h={8} tex={texBaldosa()} position={[BX, 0, 1]} rotation={[-Math.PI / 2, 0, 0]} />
+    <Plano w={10} h={4} tex={texAzulejo()} position={[BX, 2, -1.55]} />
+    <Plano w={8} h={4} tex={texAzulejo()} position={[BX - 2.2, 2, 2]} rotation={[0, Math.PI / 2, 0]} />
+    <Banera t={t} />
+    {/* toallero con toalla */}
+    <group position={[BX + 1.55, 1.25, -1.51]}>
+      <P geo={cil(0.015, 0.015, 0.6, 8)} color="#c8ccd4" rotation={[0, 0, Math.PI / 2]} />
+      <P geo={cajaR(0.42, 0.62, 0.05, 0.03)} color="#f07a6a" position={[0, -0.3, 0.03]} />
+      <P geo={cajaR(0.42, 0.06, 0.055, 0.02)} color="#ffffff" position={[0, -0.5, 0.03]} />
+    </group>
+    {/* repisa con frascos */}
+    <group position={[BX - 0.75, 1.15, -1.49]}>
+      <P geo={cajaR(0.6, 0.04, 0.14, 0.015)} color="#f6f2ea" />
+      {[
+        ['#7fc8f0', -0.2, 0.18],
+        ['#f2b632', -0.04, 0.14],
+        ['#9ad07a', 0.12, 0.2],
+      ].map(([c, x, h], i) => (
+        <P key={i} geo={cajaR(0.08, h as number, 0.07, 0.025)} color={c as string} position={[x as number, 0.02 + (h as number) / 2, 0]} />
+      ))}
+    </group>
+    {/* alfombrita */}
+    <P geo={cajaR(0.9, 0.02, 0.5, 0.01)} color="#f2c0c8" position={[BX + 0.1, 0.01, 0.62]} linea={0} />
+    {/* patito */}
+    <group position={[TUB[0] - 0.45 + Math.sin(t * 0.8) * 0.06, AGUA_Y + 0.02 + Math.sin(t * 3) * 0.006, TUB[2] + 0.18]} rotation={[0, 0.6 + Math.sin(t) * 0.2, Math.sin(t * 2) * 0.08]}>
+      <Patito />
+    </group>
+  </group>
+);
+/** Pescado chico (mira a +X). */
+const Pez: React.FC = () => (
+  <group>
+    <P geo={esf(0.05, 16)} color="#f28a3a" scale={[1.6, 0.8, 0.5]} />
+    <P geo={G('colaPez', () => new THREE.ConeGeometry(0.04, 0.06, 3))} color="#f28a3a" position={[-0.09, 0, 0]} rotation={[0, 0, Math.PI / 2]} scale={[1, 1, 0.4]} />
+    <P geo={esf(0.009, 8)} color="#16171c" position={[0.055, 0.012, 0.018]} linea={0} silueta={0} />
+  </group>
+);
+const TIO_B: V3 = [BX + 0.25, 0, -1.0];
+const TIO_B_RY = 0;
+const MANO_B: V3 = [TIO_B[0] + 0.68 * Math.sin(TIO_B_RY), 1.38, TIO_B[2] + 0.68 * Math.cos(TIO_B_RY)];
+const SH_B: V3 = [TUB[0] + 0.05, AGUA_Y - 0.035, TUB[2] + 0.02];
+
+/** Bezier simple para arcos de lanzamiento. */
+const arcoP = (a: V3, b: V3, u: number, alto: number): V3 => [lerp(a[0], b[0], u), lerp(a[1], b[1], u) + Math.sin(u * Math.PI) * alto, lerp(a[2], b[2], u)];
+
+const EscenaBano: React.FC<{t: number}> = ({t}) => {
+  // la cría cae a la bañera
+  const cae = r(t, ev.pones - 0.05, 0.55);
+  const nadaX = Math.sin(t * 1.1) * 0.22 * cae;
+  const pos: V3 = cae < 1 ? arcoP(MANO_B, SH_B, cae, 0.35) : [SH_B[0] + nadaX, SH_B[1] + Math.sin(t * 2) * 0.01, SH_B[2]];
+  const salpica = ventana(t, ev.pones + 0.45, ev.pones + 1.2, 0.15);
+  // pescado
+  const tiro = (t - (ev.pescado1 - 0.15)) / 0.55;
+  const bocaW: V3 = [pos[0] - 0.4 * CRIA, pos[1] + 0.02, pos[2]];
+  const pez = tiro > 0 && tiro < 1 ? arcoP(MANO_B, bocaW, tiro, 0.45) : null;
+  const boca = ventana(t, ev.pescado1 + 0.05, ev.pescado1 + 0.75, 0.12) * (tiro > 1 ? Math.abs(Math.sin((t - ev.pescado1) * 14)) : 1);
+  const cam = poseCamara(
+    t,
+    [
+      orbP(ev.pones - 0.3, [BX, 0.95, -0.45], 5.0, 0.3, 0.5, 40),
+      orbP(ev.das - 0.3, [BX - 0.05, 0.9, -0.4], 4.7, 0.32, 0.55, 40),
+      orbP(ev.listo - 0.4, [BX, 0.95, -0.45], 5.0, 0.28, 0.5, 40),
+    ],
+    0.9,
+  );
+  return (
+    <ConAcabado>
+      <Camara {...tele(cam, 1.9)} />
+      <LucesSuaves area={4} centro={[BX, 0.6, -0.4]} dir={[0.5, 1, 0.6]} sol={1.25} cielo={2.3} tono="#fff4e2" />
+      <PostAO radio={0.4} fuerza={0.35} />
+      <Bano t={t} />
+      <group position={TIO_B} rotation={[0, TIO_B_RY, 0]}>
+        <TioBuzo t={t} anda={0} brazos={lerp(1, 0.4, r(t, ev.pones + 0.3, 0.4)) + ventana(t, ev.pescado1 - 0.6, ev.pescado1 + 0.2, 0.2) * 0.8} saluda={0} gotas={1} />
+      </group>
+      <group position={pos} rotation={[0, Math.PI - 0.15 + (cae < 1 ? 0 : Math.cos(t * 1.1) * 0.2), cae < 1 ? (cae - 1) * 0.6 : 0]} scale={CRIA}>
+        <group>
+          <Megalodon t={t} nada={0.6} boca={boca} />
+        </group>
+      </group>
+      {pez && (
+        <group position={pez} rotation={[0, 0, (tiro - 0.5) * -2]} scale={1.6}>
+          <Pez />
+        </group>
+      )}
+      {salpica > 0 &&
+        Array.from({length: 10}, (_, i) => {
+          const u = r(t, ev.pones + 0.45, 0.7);
+          const a = (i / 10) * Math.PI * 2;
+          return (
+            <P key={i} geo={esf(0.025, 8)} color="#9fdcf6" position={[SH_B[0] + Math.cos(a) * (0.1 + u * 0.35), AGUA_Y + Math.sin(u * Math.PI) * (0.25 + rnd(i) * 0.15), SH_B[2] + Math.sin(a) * (0.08 + u * 0.2)]} scale={salpica} linea={0} silueta={0.6} sombra={false} />
+          );
+        })}
+    </ConAcabado>
+  );
+};
+
+const Escena: React.FC<{t: number}> = ({t}) => (tramo(t) === 'tio' ? <EscenaTio t={t} /> : <EscenaBano t={t} />);
+
+const EscenaTio: React.FC<{t: number}> = ({t}) => {
   const camina = r(t, 0, 2.3);
   const tioX = lerp(-2.7, TIO_X, camina);
   const giro = lerp(Math.PI / 2, 0, r(t, 2.0, 0.7));
@@ -468,13 +671,13 @@ Object.assign(ICONOS, {
 
 
 /** Flecha corta que apunta al animal y nombre que salta con rebote. */
-const NombreFlecha: React.FC<{t: number; t0: number; texto: string; x: number; y: number; desde: [number, number]; punta: [number, number]}> = ({t, t0, texto, x, y, desde, punta}) => {
+const NombreFlecha: React.FC<{t: number; t0: number; texto: string; x: number; y: number; desde: [number, number]; punta: [number, number]; hasta: number}> = ({t, t0, texto, x, y, desde, punta, hasta}) => {
   const dt = t - t0;
   if (dt < 0) return null;
   const traza = cl(dt / 0.3);
   const k = cl((dt - 0.18) / 0.45);
   const rebote = k <= 0 ? 0 : 1 + Math.sin(k * Math.PI * 2.2) * Math.exp(-k * 4) * 0.45 - (1 - k) * (1 - k) * 0.9;
-  const fuera = 1 - cl((dt - 2.4) / 0.3);
+  const fuera = 1 - cl((t - hasta) / 0.2);
   const [px, py] = punta;
   const [sx, sy] = desde;
   const cx = (sx + px) / 2 + 110;
@@ -508,18 +711,30 @@ const NombreFlecha: React.FC<{t: number; t0: number; texto: string; x: number; y
   );
 };
 
+Object.assign(ICONOS, {
+  banera: (
+    <g>
+      <path d="M10 44 L90 44 L84 70 C80 80 20 80 16 70Z" fill="#ffffff" stroke="#16171c" strokeWidth={4} strokeLinejoin="round" />
+      <path d="M16 50 L84 50" stroke="#7fd0f2" strokeWidth={6} />
+      <path d="M24 44 L24 18 C24 10 38 10 38 18" fill="none" stroke="#16171c" strokeWidth={4} />
+      <path d="M24 82 L20 90 M76 82 L80 90" stroke="#e2b54a" strokeWidth={5} strokeLinecap="round" />
+    </g>
+  ),
+});
 const IZQ: Ic[] = [
   [ev.mar - 0.05, 'oceano', 'fondo del mar'],
   [ev.dientes1 - 0.05, 'diente', 'dientes enormes'],
   [ev.megalodon1 - 0.05, 'megalodon', 'megalodón', 'ok', ev.megalodon1 + 0.3],
+  [ev.banera1 - 0.05, 'banera', 'en la bañera', 'ok', ev.listo],
 ];
 const DER: Ic[] = [
   [ev.cria - 0.05, 'megalodon', 'cría de tiburón'],
   [ev.mano - 0.05, 'mano', 'del tamaño de tu mano'],
   [ev.felicidades + 0.3, '', ''],
+  [ev.pescado1 - 0.05, 'pez', 'un pescado', 'ok', ev.listo],
 ];
 
-const ROJAS = new Set(['expedición', 'fondo', 'mar', 'cría', 'tiburón', 'gris', 'dientes', 'tamaño', 'mano', 'felicidades', 'megalodón']);
+const ROJAS = new Set(['expedición', 'fondo', 'mar', 'cría', 'tiburón', 'gris', 'dientes', 'tamaño', 'mano', 'felicidades', 'megalodón', 'bañera', 'pescado', 'listo']);
 const Subtitulo = crearSubtitulo(datos, ROJAS);
 
 export const MegalodonVideo: React.FC = () => {
@@ -536,7 +751,7 @@ export const MegalodonVideo: React.FC = () => {
       <Subtitulo t={t} />
       <Ranura t={t} lista={IZQ} x={250} />
       <Ranura t={t} lista={DER} x={830} />
-      <NombreFlecha t={t} t0={ev.megalodon1 - 0.05} texto="MEGALODÓN" x={540} y={1150} desde={[700, 1080]} punta={[610, 900]} />
+      <NombreFlecha t={t} t0={ev.megalodon1 - 0.05} texto="MEGALODÓN" x={540} y={1150} desde={[700, 1080]} punta={[610, 900]} hasta={ev.pones - 0.5} />
       <Audio src={staticFile('megalodon/voz.wav')} />
       <Audio src={staticFile('megalodon/musica.wav')} />
     </AbsoluteFill>
