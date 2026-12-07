@@ -3,9 +3,9 @@ import * as THREE from 'three';
 import {AbsoluteFill, Audio, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {ThreeCanvas} from '@remotion/three';
 import datos from '../data/megalodon.json';
-import {Camara, G, P, Pose, canvasTex, cil, cl, cuerpoSecciones, esf, lerp, poseCamara, r, rnd, ventana, tiemposPalabras} from './kit';
+import {Camara, G, P, Pose, Titulo, canvasTex, texNube, cil, cl, cuerpoSecciones, esf, lerp, poseCamara, r, rnd, ventana, tiemposPalabras} from './kit';
 import {Confeti, ICONOS, Ic, Ranura, crearSubtitulo} from './mascotas';
-import {ConAcabado, LucesSuaves, PostAO, Plano, cajaR, capsula, toro} from './acabado';
+import {ConAcabado, LucesSuaves, PostAO, Plano, cajaR, capsula, texArena, toro} from './acabado';
 import {Sala, tele} from './Fenec';
 import {FUENTE} from '../serie/tema';
 
@@ -28,6 +28,21 @@ const ev = {
   pescado1: T('pescado', 1),
   listo: T('listo'),
   pero1: T('pero', 1),
+  semana: T('semana'),
+  entra: T('entra'),
+  banera2: T('bañera', 2),
+  es1: T('es', 1),
+  nace: T('nace'),
+  dos: T('dos'),
+  grande: T('grande'),
+  quince: T('quince'),
+  largo: T('largo'),
+  autobus: T('autobús'),
+  pecera: T('pecera'),
+  piscina: T('piscina'),
+  oceano: T('océano'),
+  casa: T('casa'),
+  pero2: T('pero', 2),
 };
 
 // ---------- megalodón ----------
@@ -253,7 +268,7 @@ export const Megalodon: React.FC<{
 // ---------- tío Claudio con traje de buzo ----------
 const NEO = '#24384a';
 const NEO2 = '#f2b632';
-export const TioBuzo: React.FC<{t: number; anda: number; brazos: number; saluda: number; gotas?: number}> = ({t, anda, brazos, saluda, gotas = 0}) => {
+export const TioBuzo: React.FC<{t: number; anda: number; brazos: number; saluda: number; gotas?: number; susto?: number}> = ({t, anda, brazos, saluda, gotas = 0, susto = 0}) => {
   const paso = Math.sin(t * 9) * 0.5 * anda;
   const PIEL = '#f0b694';
   const resp = Math.sin(t * 2.2) * 0.008;
@@ -288,8 +303,10 @@ export const TioBuzo: React.FC<{t: number; anda: number; brazos: number; saluda:
         <P geo={capsula(0.018, 0.3, 8)} color="#1a1b20" position={[0.2, 1.88, -0.2]} rotation={[0.9, 0, -0.3]} />
         {/* brazos */}
         {[-1, 1].map((s) => {
-          const ox = s > 0 && saluda > 0 ? -2.6 * saluda : -1.25 * brazos;
-          const oz = s > 0 && saluda > 0 ? -0.35 * saluda + Math.sin(t * 10) * 0.25 * saluda : s * paso * 0.4 * (1 - brazos);
+          const ox0 = s > 0 && saluda > 0 ? -2.6 * saluda : -1.25 * brazos;
+          const oz0 = s > 0 && saluda > 0 ? -0.35 * saluda + Math.sin(t * 10) * 0.25 * saluda : s * paso * 0.4 * (1 - brazos);
+          const ox = lerp(ox0, -2.5 + Math.sin(t * 18 + s) * 0.08, susto);
+          const oz = lerp(oz0, -0.45, susto);
           return (
             <group key={s} position={[s * 0.37, 1.64, 0]} rotation={[ox, 0, s * 0.12 + oz * s]}>
               <P geo={capsula(0.085, 0.3)} color={NEO} position={[0, -0.18, 0]} />
@@ -406,8 +423,148 @@ const Tanque: React.FC<{t: number}> = ({t}) => {
 /** Punto del cuerpo de la cría (coordenadas del modelo) → mundo, con el tío en TIO_X mirando a +Z. */
 const enBrazos = (lx: number, ly: number): V3 => [TIO_X + Math.cos(CRIA_RY) * lx * CRIA, TQ[1] + ly * CRIA, TQ[2] - Math.sin(CRIA_RY) * lx * CRIA];
 
-type Tramo = 'tio' | 'banera' | 'resto';
-const tramo = (t: number): Tramo => (t < ev.pones - 0.3 ? 'tio' : t < ev.pero1 - 0.15 ? 'banera' : 'resto');
+type Tramo = 'tio' | 'banera' | 'crece' | 'resto';
+const tramo = (t: number): Tramo => (t < ev.pones - 0.3 ? 'tio' : t < ev.es1 - 0.15 ? 'banera' : t < ev.pero2 - 0.15 ? 'crece' : 'resto');
+const enMar = (tr: Tramo) => tr === 'crece';
+
+// ---------- océano (1 unidad = 4 m) ----------
+const OX = 60;
+const M = 0.25; // unidades por metro
+const Alga: React.FC<{t: number; i: number; h: number}> = ({t, i, h}) => (
+  <group>
+    {[0, 1, 2].map((k) => {
+      const n = 5;
+      return (
+        <group key={k} position={[(k - 1) * 0.12, 0, (rnd(i + k) - 0.5) * 0.15]}>
+          {Array.from({length: n}, (_, j) => {
+            const sw = Math.sin(t * 1.2 + i + j * 0.5 + k) * 0.12 * (j / n);
+            return <P key={j} geo={capsula(0.035, (h / n) * 0.9, 8)} color={k % 2 ? '#3f9a6a' : '#58b07a'} position={[sw, (j + 0.5) * (h / n), 0]} rotation={[0, 0, -sw]} linea={0} silueta={0.8} />;
+          })}
+        </group>
+      );
+    })}
+  </group>
+);
+const Rayos: React.FC<{t: number; c: V3}> = ({t, c}) => (
+  <group>
+    {Array.from({length: 9}, (_, i) => (
+      <mesh key={i} position={[c[0] + (i - 4) * 2.6 + Math.sin(t * 0.3 + i) * 0.4, 9, c[2] - 3 - (i % 3) * 3]} rotation={[0, 0, 0.32]}>
+        <planeGeometry args={[0.9 + rnd(i) * 0.9, 22]} />
+        <meshBasicMaterial color="#e8f8ff" transparent opacity={0.07 + 0.03 * Math.sin(t * 0.8 + i)} depthWrite={false} blending={THREE.AdditiveBlending} />
+      </mesh>
+    ))}
+  </group>
+);
+const Particulas: React.FC<{t: number; c: V3}> = ({t, c}) => (
+  <group>
+    {Array.from({length: 60}, (_, i) => {
+      const y = ((rnd(i) * 8 + t * 0.15) % 8) + 0.2;
+      return (
+        <sprite key={i} position={[c[0] + (rnd(i + 1) - 0.5) * 16, y, c[2] + (rnd(i + 2) - 0.5) * 14]} scale={[0.06, 0.06, 1]}>
+          <spriteMaterial map={texNube()} color="#ffffff" transparent opacity={0.4} depthWrite={false} />
+        </sprite>
+      );
+    })}
+  </group>
+);
+const Cardumen: React.FC<{t: number; c: V3}> = ({t, c}) => (
+  <group>
+    {Array.from({length: 12}, (_, i) => {
+      const a = t * 0.5 + (i / 12) * 1.2;
+      const R = 3 + (i % 3) * 0.25;
+      return (
+        <group key={i} position={[c[0] + Math.cos(a) * R, c[1] + (i % 4) * 0.18 + Math.sin(t + i) * 0.05, c[2] + Math.sin(a) * R]} rotation={[0, -a - Math.PI / 2, 0]} scale={1.6}>
+          <Pez />
+        </group>
+      );
+    })}
+  </group>
+);
+const Oceano: React.FC<{t: number}> = ({t}) => (
+  <group>
+    <mesh position={[OX, 0, 0]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow>
+      <planeGeometry args={[220, 220]} />
+      <meshToonMaterial color="#9cc8c4" map={texArena()} gradientMap={gradienteSuaveM()} />
+    </mesh>
+    {Array.from({length: 16}, (_, i) => {
+      const x = OX + (rnd(i) - 0.5) * 34;
+      const z = (rnd(i + 7) - 0.7) * 26;
+      return <P key={i} geo={esf(0.5 + rnd(i + 3) * 0.7, 14)} color={i % 2 ? '#6f8f8a' : '#7f9a8c'} position={[x, 0, z]} scale={[1.4, 0.6, 1]} />;
+    })}
+    {Array.from({length: 22}, (_, i) => (
+      <group key={i} position={[OX + (rnd(i + 11) - 0.5) * 30, 0, (rnd(i + 13) - 0.75) * 22]}>
+        <Alga t={t} i={i} h={0.8 + rnd(i + 2) * 1.4} />
+      </group>
+    ))}
+    <Rayos t={t} c={[OX, 0, 0]} />
+    <Particulas t={t} c={[OX, 0, 0]} />
+  </group>
+);
+const Autobus: React.FC = () => (
+  <group>
+    <P geo={cajaR(3, 0.62, 0.66, 0.08)} color="#f4b63a" position={[0, 0.45, 0]} />
+    <P geo={cajaR(2.62, 0.22, 0.68, 0.04)} color="#2c4a6a" position={[-0.1, 0.6, 0]} />
+    <P geo={cajaR(0.05, 0.3, 0.56, 0.02)} color="#2c4a6a" position={[1.5, 0.58, 0]} />
+    <P geo={cajaR(2.9, 0.05, 0.67, 0.02)} color="#2a2b30" position={[0, 0.3, 0]} />
+    {[-1, 1].map((sx) =>
+      [-1, 1].map((sz) => <P key={`${sx}${sz}`} geo={cil(0.14, 0.14, 0.09, 18)} color="#222328" position={[sx * 1.0, 0.14, sz * 0.33]} rotation={[Math.PI / 2, 0, 0]} />),
+    )}
+    {[-1, 1].map((sz) => (
+      <P key={sz} geo={esf(0.05, 10)} color="#fff1b0" position={[1.5, 0.3, sz * 0.24]} />
+    ))}
+    {/* algas encima: está hundido */}
+    <group position={[0.4, 0.76, 0.1]} scale={0.4}>
+      <Alga t={0} i={3} h={1} />
+    </group>
+  </group>
+);
+let _grad: THREE.Texture | null = null;
+const gradienteSuaveM = () => {
+  if (_grad) return _grad;
+  const d = new Uint8Array([90, 160, 220, 255]);
+  const tx = new THREE.DataTexture(d, 4, 1, THREE.RedFormat);
+  tx.minFilter = tx.magFilter = THREE.LinearFilter;
+  tx.needsUpdate = true;
+  _grad = tx;
+  return tx;
+};
+const BUS: V3 = [OX + 0.2, -0.04, -0.9];
+
+const EscenaMar: React.FC<{t: number}> = ({t}) => {
+  // tamaño: 2 m al nacer, 16 m de grande
+  const g = r(t, ev.grande - 0.25, 1.5);
+  const largo = lerp(2, 16, g) * M;
+  const avance = (t - ev.es1) * lerp(0.12, 0.16, g);
+  const sh: V3 = [lerp(OX - 1.6, OX - 1.2, g) + avance, lerp(1.0, 1.45, g), lerp(0.4, -0.75, g)];
+  const lejos = r(t, ev.oceano - 0.7, 2.2);
+  const cam = poseCamara(
+    t,
+    [
+      orbP(ev.es1 - 0.15, [OX - 1.6, 1.0, 0.4], 2.2, 0.45, 0.06, 36),
+      orbP(ev.grande - 0.2, [OX - 0.3, 1.2, -0.5], 12, 0.4, 0.08, 40),
+      orbP(ev.largo - 0.4, [OX + 0.35, 1.0, -0.8], 11.5, 0.28, 0.12, 40),
+      orbP(ev.pecera - 0.4, [OX + 0.6, 1.3, -0.8], 12, 0.4, 0.1, 40),
+      orbP(ev.oceano - 0.7, [OX + 2, 2.2, -2], 22, 0.45, 0.22, 44),
+    ],
+    1.0,
+  );
+  const c = tele(cam, 1.3);
+  return (
+    <ConAcabado>
+      <Camara {...c} />
+      <fog attach="fog" args={['#2f86b8', 14, lerp(55, 75, lejos)]} />
+      <LucesSuaves area={10} centro={[OX, 0.5, -0.5]} dir={[0.3, 1, 0.4]} sol={1.2} cielo={2.0} tono="#d8f0ff" />
+      <Oceano t={t} />
+      <group position={BUS} rotation={[0.04, -0.12, 0.05]}>
+        <Autobus />
+      </group>
+      <Cardumen t={t} c={[OX + 3, 1.4, -4]} />
+      <group position={sh} rotation={[0, 0.15, 0]} scale={largo}>
+        <Megalodon t={t} nada={1} />
+      </group>
+    </ConAcabado>
+  );
+};
 
 // ---------- baño ----------
 const BX = 20;
@@ -558,11 +715,19 @@ const EscenaBano: React.FC<{t: number}> = ({t}) => {
   // la cría cae a la bañera
   const cae = r(t, ev.pones - 0.05, 0.55);
   const nadaX = Math.sin(t * 1.1) * 0.22 * cae;
-  const pos: V3 = cae < 1 ? arcoP(MANO_B, SH_B, cae, 0.35) : [SH_B[0] + nadaX, SH_B[1] + Math.sin(t * 2) * 0.01, SH_B[2]];
+  const crece = r(t, ev.semana - 0.05, 0.9);
+  const esc = lerp(CRIA, 2.55, crece);
+  const tiembla = crece > 0 && crece < 1 ? Math.sin(t * 60) * 0.012 : 0;
+  const pos: V3 =
+    cae < 1
+      ? arcoP(MANO_B, SH_B, cae, 0.35)
+      : [SH_B[0] + nadaX * (1 - crece) + tiembla, lerp(SH_B[1] + Math.sin(t * 2) * 0.01, 0.17 + 0.095 * esc, crece), SH_B[2]];
+  const rebalsa = r(t, ev.semana + 0.15, 0.5);
   const salpica = ventana(t, ev.pones + 0.45, ev.pones + 1.2, 0.15);
   // pescado
   const tiro = (t - (ev.pescado1 - 0.15)) / 0.55;
   const bocaW: V3 = [pos[0] - 0.4 * CRIA, pos[1] + 0.02, pos[2]];
+  const bocaG = crece > 0.5 ? 0.35 + 0.35 * Math.abs(Math.sin(t * 5)) : 0;
   const pez = tiro > 0 && tiro < 1 ? arcoP(MANO_B, bocaW, tiro, 0.45) : null;
   const boca = ventana(t, ev.pescado1 + 0.05, ev.pescado1 + 0.75, 0.12) * (tiro > 1 ? Math.abs(Math.sin((t - ev.pescado1) * 14)) : 1);
   const cam = poseCamara(
@@ -571,6 +736,8 @@ const EscenaBano: React.FC<{t: number}> = ({t}) => {
       orbP(ev.pones - 0.3, [BX, 0.95, -0.45], 5.0, 0.3, 0.5, 40),
       orbP(ev.das - 0.3, [BX - 0.05, 0.9, -0.4], 4.7, 0.32, 0.55, 40),
       orbP(ev.listo - 0.4, [BX, 0.95, -0.45], 5.0, 0.28, 0.5, 40),
+      orbP(ev.pero1 - 0.15, [BX, 0.95, -0.3], 6.2, 0.3, 0.42, 40),
+      orbP(ev.semana + 0.2, [BX, 0.95, -0.25], 7.8, 0.25, 0.36, 40),
     ],
     0.9,
   );
@@ -581,17 +748,41 @@ const EscenaBano: React.FC<{t: number}> = ({t}) => {
       <PostAO radio={0.4} fuerza={0.35} />
       <Bano t={t} />
       <group position={TIO_B} rotation={[0, TIO_B_RY, 0]}>
-        <TioBuzo t={t} anda={0} brazos={lerp(1, 0.4, r(t, ev.pones + 0.3, 0.4)) + ventana(t, ev.pescado1 - 0.6, ev.pescado1 + 0.2, 0.2) * 0.8} saluda={0} gotas={1} />
+        <group position={[0, 0, -0.25 * r(t, ev.semana + 0.1, 0.4)]} rotation={[-0.12 * r(t, ev.semana + 0.1, 0.4), 0, 0]}>
+          <TioBuzo t={t} anda={0} brazos={lerp(1, 0.4, r(t, ev.pones + 0.3, 0.4)) + ventana(t, ev.pescado1 - 0.6, ev.pescado1 + 0.2, 0.2) * 0.8} saluda={0} gotas={1} susto={r(t, ev.semana + 0.1, 0.35)} />
+        </group>
       </group>
-      <group position={pos} rotation={[0, Math.PI - 0.15 + (cae < 1 ? 0 : Math.cos(t * 1.1) * 0.2), cae < 1 ? (cae - 1) * 0.6 : 0]} scale={CRIA}>
+      <group position={pos} rotation={[0, Math.PI - 0.15 * (1 - crece) + (cae < 1 ? 0 : Math.cos(t * 1.1) * 0.2 * (1 - crece)), cae < 1 ? (cae - 1) * 0.6 : 0]} scale={esc}>
         <group>
-          <Megalodon t={t} nada={0.6} boca={boca} />
+          <Megalodon t={t} nada={lerp(0.6, 0.25, crece)} boca={Math.max(boca, bocaG)} />
         </group>
       </group>
       {pez && (
         <group position={pez} rotation={[0, 0, (tiro - 0.5) * -2]} scale={1.6}>
           <Pez />
         </group>
+      )}
+      {rebalsa > 0 && (
+        <>
+          {Array.from({length: 18}, (_, i) => {
+            const ph = (t * 1.3 + rnd(i)) % 1;
+            const lado = i % 2 ? 1 : -1;
+            const x0 = TUB[0] + (rnd(i + 3) - 0.5) * TUB_L * 0.9;
+            return (
+              <P key={`r${i}`} geo={esf(0.03, 8)} color="#9fdcf6" position={[x0, TUB_H + 0.12 - ph * (TUB_H + 0.1) + Math.sin(ph * Math.PI) * 0.12, TUB[2] + lado * (TUB_D / 2 + 0.05 + ph * 0.25)]} scale={rebalsa} linea={0} silueta={0.6} sombra={false} />
+            );
+          })}
+          {[
+            [0.4, 0.75, 0.55],
+            [-0.5, 0.7, 0.45],
+            [1.1, 0.25, 0.4],
+          ].map(([x, z, rr], i) => (
+            <mesh key={`c${i}`} position={[TUB[0] + x, 0.012, TUB[2] + z]} rotation={[-Math.PI / 2, 0, 0]} scale={rebalsa * (0.6 + 0.4 * r(t, ev.semana + 0.3 + i * 0.2, 1))}>
+              <circleGeometry args={[rr, 28]} />
+              <meshBasicMaterial color="#8fd6f4" transparent opacity={0.7} depthWrite={false} />
+            </mesh>
+          ))}
+        </>
       )}
       {salpica > 0 &&
         Array.from({length: 10}, (_, i) => {
@@ -605,7 +796,12 @@ const EscenaBano: React.FC<{t: number}> = ({t}) => {
   );
 };
 
-const Escena: React.FC<{t: number}> = ({t}) => (tramo(t) === 'tio' ? <EscenaTio t={t} /> : <EscenaBano t={t} />);
+const Escena: React.FC<{t: number}> = ({t}) => {
+  const tr = tramo(t);
+  if (tr === 'tio') return <EscenaTio t={t} />;
+  if (tr === 'banera') return <EscenaBano t={t} />;
+  return <EscenaMar t={t} />;
+};
 
 const EscenaTio: React.FC<{t: number}> = ({t}) => {
   const camina = r(t, 0, 2.3);
@@ -712,6 +908,15 @@ const NombreFlecha: React.FC<{t: number; t0: number; texto: string; x: number; y
 };
 
 Object.assign(ICONOS, {
+  autobus: (
+    <g>
+      <rect x={8} y={30} width={84} height={44} rx={8} fill="#f4b63a" stroke="#16171c" strokeWidth={4} />
+      <rect x={14} y={38} width={56} height={14} rx={3} fill="#2c4a6a" />
+      <rect x={76} y={38} width={10} height={22} rx={2} fill="#2c4a6a" />
+      <circle cx={28} cy={76} r={8} fill="#222328" stroke="#16171c" strokeWidth={3} />
+      <circle cx={72} cy={76} r={8} fill="#222328" stroke="#16171c" strokeWidth={3} />
+    </g>
+  ),
   banera: (
     <g>
       <path d="M10 44 L90 44 L84 70 C80 80 20 80 16 70Z" fill="#ffffff" stroke="#16171c" strokeWidth={4} strokeLinejoin="round" />
@@ -726,28 +931,39 @@ const IZQ: Ic[] = [
   [ev.dientes1 - 0.05, 'diente', 'dientes enormes'],
   [ev.megalodon1 - 0.05, 'megalodon', 'megalodón', 'ok', ev.megalodon1 + 0.3],
   [ev.banera1 - 0.05, 'banera', 'en la bañera', 'ok', ev.listo],
+  [ev.semana - 0.05, 'calendario', 'a la semana'],
+  [ev.dos - 0.05, 'regla', 'nace: 2 metros'],
+  [ev.pecera - 0.05, 'pecera', 'una pecera', 'no', ev.pecera + 0.3],
+  [ev.oceano - 0.05, 'oceano', 'el océano entero', 'ok', ev.casa],
 ];
 const DER: Ic[] = [
   [ev.cria - 0.05, 'megalodon', 'cría de tiburón'],
   [ev.mano - 0.05, 'mano', 'del tamaño de tu mano'],
   [ev.felicidades + 0.3, '', ''],
   [ev.pescado1 - 0.05, 'pez', 'un pescado', 'ok', ev.listo],
+  [ev.entra - 0.05, 'banera', 'ya no entra', 'no', ev.banera2 + 0.2],
+  [ev.quince - 0.05, 'regla', 'de grande: +15 m'],
+  [ev.autobus - 0.05, 'autobus', 'más largo que un autobús'],
+  [ev.piscina - 0.05, 'pileta', 'una piscina', 'no', ev.piscina + 0.3],
 ];
 
-const ROJAS = new Set(['expedición', 'fondo', 'mar', 'cría', 'tiburón', 'gris', 'dientes', 'tamaño', 'mano', 'felicidades', 'megalodón', 'bañera', 'pescado', 'listo']);
+const ROJAS = new Set(['expedición', 'fondo', 'mar', 'cría', 'tiburón', 'gris', 'dientes', 'tamaño', 'mano', 'felicidades', 'megalodón', 'bañera', 'pescado', 'listo', 'semana', 'entra', 'nace', 'dos', 'metros', 'quince', 'autobús', 'pecera', 'piscina', 'océano', 'entero', 'casa']);
 const Subtitulo = crearSubtitulo(datos, ROJAS);
 
 export const MegalodonVideo: React.FC = () => {
   const frame = useCurrentFrame();
   const {fps, width, height} = useVideoConfig();
   const t = frame / fps;
-  void tramo;
+  const tr = tramo(t);
+  const fondo = enMar(tr) ? 'linear-gradient(#4aa6d8, #2f86b8 45%, #155a8a)' : 'linear-gradient(#a9dcf4, #e8f4f8 75%)';
   return (
-    <AbsoluteFill style={{background: 'linear-gradient(#a9dcf4, #e8f4f8 75%)'}}>
+    <AbsoluteFill style={{background: fondo}}>
       <ThreeCanvas width={width} height={height} shadows={{type: THREE.PCFSoftShadowMap}} flat camera={{fov: 40, near: 0.03, far: 120, position: [0, 1.6, 4]}} gl={{antialias: true, alpha: true}}>
         <Escena t={t} />
       </ThreeCanvas>
       <Confeti t={t} t0={ev.felicidades} />
+      <Titulo texto="2 METROS" color="#ffffff" o={ventana(t, ev.dos - 0.1, ev.grande - 0.2, 0.2)} y={430} size={130} fuente={FUENTE} />
+      <Titulo texto="+15 METROS" color="#ffd23a" o={ventana(t, ev.quince - 0.1, ev.pecera - 0.5, 0.2)} y={430} size={130} fuente={FUENTE} />
       <Subtitulo t={t} />
       <Ranura t={t} lista={IZQ} x={250} />
       <Ranura t={t} lista={DER} x={830} />
