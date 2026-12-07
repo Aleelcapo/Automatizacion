@@ -351,10 +351,55 @@ const orbP = (t: number, o: V3, d: number, az: number, el: number, fov: number):
   return [t, [c.pos.x, c.pos.y, c.pos.z], o, fov];
 };
 const TIO_X = -0.55;
-const CRIA = 0.95; // largo de la cría en brazos (m)
-const CRIA_RY = -0.55;
+const CRIA = 0.68; // largo de la cría (m)
+const CRIA_RY = -0.25;
+const TQ: V3 = [0, 1.57, 0.66]; // centro del tanque, relativo al tío
+const TQ_L = 0.92;
+const TQ_H = 0.38;
+const TQ_D = 0.4;
+/** Tanque de transporte: vidrio con marco, agua adentro y manijas. */
+const Tanque: React.FC<{t: number}> = ({t}) => {
+  const ola = Math.sin(t * 3) * 0.006;
+  const marco = '#2f5d7c';
+  const bordes: [V3, V3][] = [];
+  for (const sy of [-1, 1])
+    for (const sz of [-1, 1]) bordes.push([[0, (sy * TQ_H) / 2, (sz * TQ_D) / 2], [TQ_L + 0.03, 0.03, 0.03]]);
+  for (const sx of [-1, 1])
+    for (const sz of [-1, 1]) bordes.push([[(sx * TQ_L) / 2, 0, (sz * TQ_D) / 2], [0.03, TQ_H + 0.03, 0.03]]);
+  for (const sx of [-1, 1])
+    for (const sy of [-1, 1]) bordes.push([[(sx * TQ_L) / 2, (sy * TQ_H) / 2, 0], [0.03, 0.03, TQ_D + 0.03]]);
+  return (
+    <group>
+      {/* agua */}
+      <P geo={cajaR(TQ_L - 0.03, TQ_H * 0.8, TQ_D - 0.03, 0.01)} color="#6cc4ec" position={[0, -TQ_H * 0.09 + ola, 0]} opacity={0.4} linea={0} silueta={0} sombra={false} />
+      {/* superficie del agua */}
+      <mesh position={[0, TQ_H * 0.31 + ola, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+        <planeGeometry args={[TQ_L - 0.03, TQ_D - 0.03]} />
+        <meshBasicMaterial color="#bfe9ff" transparent opacity={0.45} depthWrite={false} side={THREE.DoubleSide} />
+      </mesh>
+      {/* vidrio */}
+      <P geo={cajaR(TQ_L, TQ_H, TQ_D, 0.012)} color="#e6f6ff" opacity={0.16} linea={0} silueta={0} sombra={false} />
+      {/* fondo */}
+      <P geo={cajaR(TQ_L + 0.02, 0.025, TQ_D + 0.02, 0.008)} color={marco} position={[0, -TQ_H / 2, 0]} />
+      {bordes.map(([pos, tam], i) => (
+        <P key={i} geo={cajaR(tam[0], tam[1], tam[2], 0.012)} color={marco} position={pos} linea={0} silueta={0.8} />
+      ))}
+      {/* manijas */}
+      {[-1, 1].map((s) => (
+        <P key={s} geo={toro(0.07, 0.016)} color="#1a1b20" position={[s * (TQ_L / 2 + 0.02), TQ_H / 2 - 0.04, 0]} rotation={[0, Math.PI / 2, 0]} scale={[1, 0.7, 1]} />
+      ))}
+      {/* reflejo del vidrio */}
+      {[-0.32, -0.22].map((x, i) => (
+        <mesh key={i} position={[x, 0.02, TQ_D / 2 + 0.002]} rotation={[0, 0, -0.5]}>
+          <planeGeometry args={[0.03 - i * 0.012, TQ_H * 0.9]} />
+          <meshBasicMaterial color="#ffffff" transparent opacity={0.45} depthWrite={false} />
+        </mesh>
+      ))}
+    </group>
+  );
+};
 /** Punto del cuerpo de la cría (coordenadas del modelo) → mundo, con el tío en TIO_X mirando a +Z. */
-const enBrazos = (lx: number, ly: number): V3 => [TIO_X + Math.cos(CRIA_RY) * lx * CRIA, 1.1 + ly * CRIA, 0.66 - Math.sin(CRIA_RY) * lx * CRIA];
+const enBrazos = (lx: number, ly: number): V3 => [TIO_X + Math.cos(CRIA_RY) * lx * CRIA, TQ[1] + ly * CRIA, TQ[2] - Math.sin(CRIA_RY) * lx * CRIA];
 
 type Tramo = 'tio' | 'resto';
 const tramo = (t: number): Tramo => (t < ev.pones - 0.3 ? 'tio' : 'resto');
@@ -370,8 +415,8 @@ const Escena: React.FC<{t: number}> = ({t}) => {
     t,
     [
       [0, [-0.7, 1.6, 5.4], [-1.2, 1.2, 0], 42],
-      orbP(ev.cria - 0.5, cuerpo, 2.3, 0.5, 0.12, 34),
-      orbP(ev.dientes1 - 0.35, enBrazos(0.12, -0.02), 1.55, 0.8, 0.0, 30),
+      orbP(ev.cria - 0.5, cuerpo, 3.1, 0.5, 0.1, 34),
+      orbP(ev.dientes1 - 0.35, enBrazos(-0.04, -0.02), 3.1, 0.95, 0.04, 30),
       [ev.felicidades - 0.25, [-0.4, 1.55, 4.6], [-0.55, 1.25, 0], 42],
     ],
     0.8,
@@ -384,8 +429,11 @@ const Escena: React.FC<{t: number}> = ({t}) => {
       <Sala t={t} noche={0} sinCama sinComida />
       <group position={[tioX, 0, 0]} rotation={[0, giro, 0]}>
         <TioBuzo t={t} anda={t < 2.3 ? 1 : 0} brazos={1} saluda={saluda} gotas={1} />
-        <group position={[0, 1.1, 0.66]} rotation={[0, CRIA_RY, 0]} scale={CRIA}>
-          <Megalodon t={t} nada={0.35 + boca * 0.3} boca={boca} />
+        <group position={[TQ[0], TQ[1] + (t < 2.3 ? Math.abs(Math.sin(t * 9)) * 0.015 : 0), TQ[2]]} rotation={[0, CRIA_RY, 0]}>
+          <group position={[Math.sin(t * 1.3) * 0.04, -0.02, 0]} rotation={[0, Math.sin(t * 1.3 + 1.2) * 0.12, 0]} scale={CRIA}>
+            <Megalodon t={t} nada={0.5 + boca * 0.3} boca={boca} />
+          </group>
+          <Tanque t={t} />
         </group>
       </group>
     </ConAcabado>
@@ -488,7 +536,7 @@ export const MegalodonVideo: React.FC = () => {
       <Subtitulo t={t} />
       <Ranura t={t} lista={IZQ} x={250} />
       <Ranura t={t} lista={DER} x={830} />
-      <NombreFlecha t={t} t0={ev.megalodon1 - 0.05} texto="MEGALODÓN" x={540} y={1330} desde={[700, 1265]} punta={[620, 1125]} />
+      <NombreFlecha t={t} t0={ev.megalodon1 - 0.05} texto="MEGALODÓN" x={540} y={1150} desde={[700, 1080]} punta={[610, 900]} />
       <Audio src={staticFile('megalodon/voz.wav')} />
       <Audio src={staticFile('megalodon/musica.wav')} />
     </AbsoluteFill>
