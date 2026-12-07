@@ -182,7 +182,28 @@ def stamp():
     return 0.9 * thud() + np.concatenate([gavel(), np.zeros(len(thud()) - len(gavel()))]) * 0.5
 
 
-SFX = dict(coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
+def abismo():
+    """Golpe grave de profundidad + burbujas: para presentar al megalodón."""
+    d = 2.0; t = t_(d)
+    boom = np.sin(2 * np.pi * np.cumsum(38 + 70 * np.exp(-t * 5)) / SR) * np.exp(-t * 1.8)
+    boom = boom + 0.5 * np.sin(2 * np.pi * np.cumsum(57 + 90 * np.exp(-t * 5)) / SR) * np.exp(-t * 2.2)
+    rum = lowpass(rng.standard_normal(len(t)), 220) * np.exp(-t * 2.5)
+    rum = rum / (np.abs(rum).max() + 1e-9)
+    burb = np.zeros(len(t))
+    for k in range(14):
+        t0 = 0.05 + rng.random() * 0.9
+        dd = 0.05 + rng.random() * 0.05
+        tt = t_(dd)
+        f0 = 300 + rng.random() * 500
+        b = np.sin(2 * np.pi * np.cumsum(f0 * (1 + 2.5 * tt / dd)) / SR) * np.sin(np.pi * tt / dd)
+        i = int(t0 * SR)
+        burb[i:i + len(b)] += b[:len(burb) - i] * (0.6 - t0 * 0.4)
+    y = 0.9 * boom + 0.35 * rum + 0.18 * burb
+    y *= np.minimum(1, t / 0.008)
+    return 0.85 * y / (np.abs(y).max() + 1e-9)
+
+
+SFX = dict(abismo=abismo, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
            gavel=gavel, stamp=stamp)
 
 

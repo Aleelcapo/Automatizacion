@@ -3,10 +3,11 @@ import * as THREE from 'three';
 import {AbsoluteFill, Audio, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {ThreeCanvas} from '@remotion/three';
 import datos from '../data/megalodon.json';
-import {Camara, G, P, Pose, cuerpoSecciones, esf, lerp, poseCamara, r, ventana, tiemposPalabras} from './kit';
+import {Camara, G, P, Pose, cil, cl, cuerpoSecciones, esf, lerp, poseCamara, r, ventana, tiemposPalabras} from './kit';
 import {Confeti, ICONOS, Ic, Ranura, crearSubtitulo} from './mascotas';
-import {ConAcabado, LucesSuaves, PostAO, Tio2, capsula} from './acabado';
+import {ConAcabado, LucesSuaves, PostAO, cajaR, capsula, toro} from './acabado';
 import {Sala, tele} from './Fenec';
+import {FUENTE} from '../serie/tema';
 
 export const DURACION_MEGALODON = (datos as any).duration as number;
 const T = tiemposPalabras(datos);
@@ -243,6 +244,101 @@ export const Megalodon: React.FC<{
   );
 };
 
+
+// ---------- tío Claudio con traje de buzo ----------
+const NEO = '#24384a';
+const NEO2 = '#f2b632';
+export const TioBuzo: React.FC<{t: number; anda: number; brazos: number; saluda: number; gotas?: number}> = ({t, anda, brazos, saluda, gotas = 0}) => {
+  const paso = Math.sin(t * 9) * 0.5 * anda;
+  const PIEL = '#f0b694';
+  const resp = Math.sin(t * 2.2) * 0.008;
+  return (
+    <group>
+      {[-1, 1].map((s) => (
+        <group key={s} position={[s * 0.15, 0.95, 0]} rotation={[s * paso, 0, 0]}>
+          <P geo={capsula(0.1, 0.66)} color={NEO} position={[0, -0.43, 0]} />
+          <P geo={capsula(0.012, 0.6, 6)} color={NEO2} position={[s * 0.1, -0.43, 0]} linea={0} silueta={0} />
+          {/* aleta de buzo */}
+          <P geo={cajaR(0.22, 0.05, 0.62, 0.025)} color={NEO2} position={[0, -0.9, 0.2]} rotation={[0.06, 0, 0]} />
+          <P geo={cajaR(0.2, 0.1, 0.18, 0.04)} color="#1a2733" position={[0, -0.86, 0.02]} />
+        </group>
+      ))}
+      <group position={[0, resp, 0]}>
+        {/* torso de neopreno */}
+        <P geo={capsula(0.31, 0.42, 24)} color={NEO} position={[0, 1.38, 0]} scale={[1, 1, 0.86]} />
+        {[-1, 1].map((s) => (
+          <P key={s} geo={capsula(0.03, 0.5, 8)} color={NEO2} position={[s * 0.29, 1.38, 0.02]} scale={[1, 1, 0.8]} linea={0} />
+        ))}
+        <P geo={cajaR(0.02, 0.5, 0.02, 0.008)} color="#c8ccd4" position={[0, 1.42, 0.265]} linea={0} silueta={0} />
+        {/* cinturón de plomos */}
+        <P geo={toro(0.3, 0.04)} color="#1a1b20" position={[0, 1.0, 0]} rotation={[Math.PI / 2, 0, 0]} scale={[1, 0.86, 1]} />
+        <P geo={cajaR(0.11, 0.08, 0.03, 0.01)} color="#c8ccd4" position={[0, 1.0, 0.27]} />
+        {/* tanque en la espalda */}
+        {[-1, 1].map((s) => (
+          <group key={s} position={[s * 0.1, 1.42, -0.33]}>
+            <P geo={capsula(0.1, 0.42, 20)} color={NEO2} />
+            <P geo={cil(0.03, 0.03, 0.08, 10)} color="#9aa0a8" position={[0, 0.33, 0]} />
+          </group>
+        ))}
+        <P geo={capsula(0.018, 0.3, 8)} color="#1a1b20" position={[0.2, 1.88, -0.2]} rotation={[0.9, 0, -0.3]} />
+        {/* brazos */}
+        {[-1, 1].map((s) => {
+          const ox = s > 0 && saluda > 0 ? -2.6 * saluda : -1.25 * brazos;
+          const oz = s > 0 && saluda > 0 ? -0.35 * saluda + Math.sin(t * 10) * 0.25 * saluda : s * paso * 0.4 * (1 - brazos);
+          return (
+            <group key={s} position={[s * 0.37, 1.64, 0]} rotation={[ox, 0, s * 0.12 + oz * s]}>
+              <P geo={capsula(0.085, 0.3)} color={NEO} position={[0, -0.18, 0]} />
+              <P geo={capsula(0.068, 0.26)} color={NEO} position={[0, -0.5, 0]} />
+              <P geo={esf(0.085, 18)} color={PIEL} position={[0, -0.72, 0.01]} scale={[1, 1.1, 0.8]} />
+            </group>
+          );
+        })}
+        {/* cabeza */}
+        <group position={[0, 2.04, 0]}>
+          <P geo={esf(0.3, 36)} color={PIEL} scale={[1, 1.02, 0.96]} />
+          {[-1, 1].map((s) => (
+            <P key={s} geo={esf(0.07, 14)} color="#e7a585" position={[s * 0.29, 0.0, 0]} scale={[0.5, 1, 0.8]} />
+          ))}
+          <P geo={esf(0.072, 18)} color="#e8967a" position={[0, -0.02, 0.29]} scale={[1, 0.9, 0.9]} />
+          {[-1, 1].map((s) => (
+            <P key={s} geo={capsula(0.035, 0.09)} color="#4b3326" position={[s * 0.065, -0.105, 0.265]} rotation={[0, 0, s * 1.3]} />
+          ))}
+          {[-1, 1].map((s) => (
+            <mesh key={s} position={[s * 0.17, -0.06, 0.235]} rotation={[0, s * 0.6, 0]}>
+              <circleGeometry args={[0.05, 20]} />
+              <meshBasicMaterial color="#f08a7a" transparent opacity={0.35} depthWrite={false} />
+            </mesh>
+          ))}
+          {[-1, 1].map((s) => (
+            <group key={s}>
+              <P geo={esf(0.05, 16)} color="#ffffff" position={[s * 0.1, 0.07, 0.255]} scale={[1, 1.15, 0.7]} silueta={1.2} />
+              <P geo={esf(0.026, 12)} color="#1c1614" position={[s * 0.1, 0.065, 0.292]} linea={0} silueta={0} />
+              <P geo={esf(0.008, 6)} color="#ffffff" position={[s * 0.1 + 0.01, 0.077, 0.315]} linea={0} silueta={0} sombra={false} />
+            </group>
+          ))}
+          {/* capucha de neopreno */}
+          <P geo={G('capucha', () => new THREE.SphereGeometry(0.315, 36, 20, 0, Math.PI * 2, 0, Math.PI * 0.42))} color={NEO} position={[0, 0.01, -0.01]} rotation={[-0.35, 0, 0]} />
+          {/* máscara de buceo subida a la frente */}
+          <group position={[0, 0.2, 0.22]} rotation={[-0.75, 0, 0]}>
+            <P geo={cajaR(0.34, 0.15, 0.07, 0.05)} color="#1a1b20" />
+            <P geo={cajaR(0.29, 0.1, 0.02, 0.035)} color="#9fd8f2" position={[0, 0, 0.035]} linea={0} />
+            <P geo={esf(0.012, 6)} color="#ffffff" position={[-0.08, 0.025, 0.05]} linea={0} silueta={0} sombra={false} />
+          </group>
+          <P geo={toro(0.3, 0.018)} color="#1a1b20" position={[0, 0.12, -0.02]} rotation={[Math.PI / 2 - 0.5, 0, 0]} linea={0} />
+          {/* snorkel */}
+          <P geo={capsula(0.02, 0.36, 8)} color={NEO2} position={[0.3, 0.15, 0.02]} rotation={[0, 0, -0.12]} />
+        </group>
+      </group>
+      {/* gotitas que caen del traje */}
+      {gotas > 0 &&
+        [0, 1, 2, 3].map((i) => {
+          const ph = (t * 0.9 + i * 0.27) % 1;
+          return <P key={i} geo={esf(0.018, 8)} color="#7fc8f0" position={[(i - 1.5) * 0.18, 1.0 - ph * 0.95, 0.2 + (i % 2) * 0.1]} scale={[1, 1.4, 1]} linea={0} silueta={0.6} sombra={false} />;
+        })}
+    </group>
+  );
+};
+
 // ---------- escena ----------
 type V3 = [number, number, number];
 const orb = (o: V3, d: number, az: number, el: number, fov: number) => ({
@@ -270,14 +366,13 @@ const Escena: React.FC<{t: number}> = ({t}) => {
   const saluda = ventana(t, ev.felicidades - 0.1, ev.pones - 0.3, 0.3);
   const boca = ventana(t, ev.dientes1 - 0.25, ev.felicidades + 0.1, 0.25) * (0.75 + 0.25 * Math.sin(t * 6));
   const cuerpo = enBrazos(0, 0);
-  const cabeza = enBrazos(0.4, -0.03);
   const cam = poseCamara(
     t,
     [
-      [0, [-0.6, 1.75, 4.6], [-1.2, 1.25, 0], 40],
-      orbP(ev.cria - 0.5, cuerpo, 1.6, 0.25, 0.12, 32),
-      orbP(ev.dientes1 - 0.35, cabeza, 0.75, 0.45, -0.02, 28),
-      [ev.felicidades - 0.25, [-0.3, 1.7, 3.9], [-0.55, 1.35, 0], 40],
+      [0, [-0.7, 1.6, 5.4], [-1.2, 1.2, 0], 42],
+      orbP(ev.cria - 0.5, cuerpo, 2.3, 0.5, 0.12, 34),
+      orbP(ev.dientes1 - 0.35, enBrazos(0.12, -0.02), 1.55, 0.8, 0.0, 30),
+      [ev.felicidades - 0.25, [-0.4, 1.55, 4.6], [-0.55, 1.25, 0], 42],
     ],
     0.8,
   );
@@ -288,7 +383,7 @@ const Escena: React.FC<{t: number}> = ({t}) => {
       <PostAO radio={0.4} fuerza={0.35} />
       <Sala t={t} noche={0} sinCama sinComida />
       <group position={[tioX, 0, 0]} rotation={[0, giro, 0]}>
-        <Tio2 t={t} anda={t < 2.3 ? 1 : 0} brazos={1} saluda={saluda} />
+        <TioBuzo t={t} anda={t < 2.3 ? 1 : 0} brazos={1} saluda={saluda} gotas={1} />
         <group position={[0, 1.1, 0.66]} rotation={[0, CRIA_RY, 0]} scale={CRIA}>
           <Megalodon t={t} nada={0.35 + boca * 0.3} boca={boca} />
         </group>
@@ -323,6 +418,48 @@ Object.assign(ICONOS, {
   ),
 });
 
+
+/** Flecha corta que apunta al animal y nombre que salta con rebote. */
+const NombreFlecha: React.FC<{t: number; t0: number; texto: string; x: number; y: number; desde: [number, number]; punta: [number, number]}> = ({t, t0, texto, x, y, desde, punta}) => {
+  const dt = t - t0;
+  if (dt < 0) return null;
+  const traza = cl(dt / 0.3);
+  const k = cl((dt - 0.18) / 0.45);
+  const rebote = k <= 0 ? 0 : 1 + Math.sin(k * Math.PI * 2.2) * Math.exp(-k * 4) * 0.45 - (1 - k) * (1 - k) * 0.9;
+  const fuera = 1 - cl((dt - 2.4) / 0.3);
+  const [px, py] = punta;
+  const [sx, sy] = desde;
+  const cx = (sx + px) / 2 + 110;
+  const cy = (sy + py) / 2 + 10;
+  const largo = 520;
+  return (
+    <AbsoluteFill style={{opacity: fuera}}>
+      <svg width={1080} height={1920} style={{position: 'absolute', left: 0, top: 0}}>
+        <path d={`M${sx} ${sy} Q${cx} ${cy} ${px} ${py}`} fill="none" stroke="#16171c" strokeWidth={22} strokeLinecap="round" strokeDasharray={largo} strokeDashoffset={largo * (1 - traza)} />
+        <path d={`M${sx} ${sy} Q${cx} ${cy} ${px} ${py}`} fill="none" stroke="#ffd23a" strokeWidth={11} strokeLinecap="round" strokeDasharray={largo} strokeDashoffset={largo * (1 - traza)} />
+        {traza >= 1 && (() => {
+          const ang = Math.atan2(py - cy, px - cx);
+          const a1 = ang + Math.PI * 0.8;
+          const a2 = ang - Math.PI * 0.8;
+          const L = 48;
+          const d = `M${px + Math.cos(a1) * L} ${py + Math.sin(a1) * L} L${px} ${py} L${px + Math.cos(a2) * L} ${py + Math.sin(a2) * L}`;
+          return (
+            <>
+              <path d={d} fill="none" stroke="#16171c" strokeWidth={22} strokeLinecap="round" strokeLinejoin="round" />
+              <path d={d} fill="none" stroke="#ffd23a" strokeWidth={11} strokeLinecap="round" strokeLinejoin="round" />
+            </>
+          );
+        })()}
+      </svg>
+      {k > 0 && (
+        <div style={{position: 'absolute', left: x - 420, top: y - 60, width: 840, textAlign: 'center', transform: `scale(${Math.max(0, rebote)}) rotate(-6deg)`, transformOrigin: '50% 60%'}}>
+          <span style={{fontFamily: FUENTE, fontWeight: 900, fontSize: 118, color: '#ffffff', letterSpacing: 2, WebkitTextStroke: '14px #16171c', paintOrder: 'stroke fill', textShadow: '0 10px 0 rgba(0,0,0,0.25)'}}>{texto}</span>
+        </div>
+      )}
+    </AbsoluteFill>
+  );
+};
+
 const IZQ: Ic[] = [
   [ev.mar - 0.05, 'oceano', 'fondo del mar'],
   [ev.dientes1 - 0.05, 'diente', 'dientes enormes'],
@@ -351,6 +488,7 @@ export const MegalodonVideo: React.FC = () => {
       <Subtitulo t={t} />
       <Ranura t={t} lista={IZQ} x={250} />
       <Ranura t={t} lista={DER} x={830} />
+      <NombreFlecha t={t} t0={ev.megalodon1 - 0.05} texto="MEGALODÓN" x={540} y={1330} desde={[700, 1265]} punta={[620, 1125]} />
       <Audio src={staticFile('megalodon/voz.wav')} />
       <Audio src={staticFile('megalodon/musica.wav')} />
     </AbsoluteFill>
