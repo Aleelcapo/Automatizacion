@@ -203,7 +203,25 @@ def abismo():
     return 0.85 * y / (np.abs(y).max() + 1e-9)
 
 
-SFX = dict(abismo=abismo, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
+def crack():
+    """Quiebre de loza: golpe seco, crujido y pedacitos que caen."""
+    d = 1.2; t = t_(d)
+    golpe = np.sin(2 * np.pi * (70 + 120 * np.exp(-t * 25)) * t) * np.exp(-t * 10)
+    crujido = rng.standard_normal(len(t)) * np.exp(-t * 18)
+    crujido = crujido - lowpass(crujido, 1500)
+    trozos = np.zeros(len(t))
+    for k in range(10):
+        t0 = 0.08 + rng.random() * 0.8
+        f = 1800 + rng.random() * 2500
+        tt = t_(0.08)
+        c = np.sin(2 * np.pi * f * tt) * np.exp(-tt * 60)
+        i = int(t0 * SR)
+        trozos[i:i + len(c)] += c[:len(trozos) - i] * (0.5 - t0 * 0.3)
+    y = 0.8 * golpe + 0.6 * crujido + 0.35 * trozos
+    return 0.8 * y / (np.abs(y).max() + 1e-9)
+
+
+SFX = dict(abismo=abismo, crack=crack, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
            gavel=gavel, stamp=stamp)
 
 

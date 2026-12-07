@@ -1024,24 +1024,57 @@ const Patito: React.FC = () => (
   </group>
 );
 /** Bañera hueca (se ve adentro), con agua semitransparente. */
+/** Momento en que la bañera revienta (párrafo 3) y queda rota. */
+const rotura = (t: number) => r(t, ev.semana + 0.55, 0.35);
+const grieta = (t: number) => r(t, ev.semana + 0.15, 0.35);
 const Banera: React.FC<{t: number; agua?: number}> = ({t, agua = 1}) => {
   const iL = TUB_L - PARED * 2;
   const iD = TUB_D - PARED * 2;
+  const u = rotura(t);
+  const gr = grieta(t) * (1 - u);
+  const hy = 0.08 + TUB_H / 2;
   return (
     <group position={TUB}>
       <P geo={cajaR(TUB_L, PARED, TUB_D, 0.03)} color="#fbfaf6" position={[0, 0.12, 0]} />
+      {/* paredes de las puntas: se abren hacia afuera */}
       {[-1, 1].map((s) => (
-        <P key={`l${s}`} geo={cajaR(PARED, TUB_H, TUB_D, 0.035)} color="#fbfaf6" position={[(s * (TUB_L - PARED)) / 2, 0.08 + TUB_H / 2, 0]} />
+        <group key={`l${s}`} position={[(s * (TUB_L - PARED)) / 2 + s * u * 0.35, 0.08, 0]} rotation={[0, 0, -s * u * 1.35]}>
+          <P geo={cajaR(PARED, TUB_H, TUB_D, 0.035)} color="#fbfaf6" position={[0, TUB_H / 2, 0]} />
+        </group>
       ))}
-      {[-1, 1].map((s) => (
-        <P key={`f${s}`} geo={cajaR(TUB_L, TUB_H, PARED, 0.035)} color="#fbfaf6" position={[0, 0.08 + TUB_H / 2, (s * (TUB_D - PARED)) / 2]} />
+      {/* pared de adelante: se parte en dos y cae; la de atrás se inclina */}
+      {[-1, 1].map((k) => (
+        <group key={`fa${k}`} position={[k * (TUB_L / 4) + k * u * 0.25, 0.08, (TUB_D - PARED) / 2 + u * 0.12]} rotation={[u * 1.45, k * u * 0.25, 0]}>
+          <P geo={cajaR(TUB_L / 2 + 0.004, TUB_H, PARED, 0.035)} color="#fbfaf6" position={[0, TUB_H / 2, 0]} />
+        </group>
       ))}
+      <group position={[0, 0.08, -(TUB_D - PARED) / 2 - u * 0.06]} rotation={[-u * 0.35, 0, 0]}>
+        <P geo={cajaR(TUB_L, TUB_H, PARED, 0.035)} color="#fbfaf6" position={[0, TUB_H / 2, 0]} />
+      </group>
+      {/* grietas antes de reventar */}
+      {gr > 0.02 &&
+        [
+          [-0.05, 0.62, 0.35],
+          [0.06, 0.5, -0.5],
+          [-0.02, 0.38, 0.45],
+          [0.1, 0.27, -0.3],
+        ].map(([x, y, a], i) => (
+          <P key={`g${i}`} geo={capsula(0.006, 0.12 * gr, 4)} color="#2a2220" position={[x, y, TUB_D / 2 + 0.002]} rotation={[0, 0, a]} linea={0} silueta={0} sombra={false} />
+        ))}
+      {/* pedazos que salen volando */}
+      {u > 0 && u < 1 &&
+        Array.from({length: 9}, (_, i) => {
+          const a = (i / 9) * Math.PI * 2;
+          return (
+            <P key={`p${i}`} geo={cajaR(0.08, 0.05, 0.06, 0.015)} color="#fbfaf6" position={[Math.cos(a) * (0.4 + u * 0.9), hy + Math.sin(u * Math.PI) * 0.5, Math.sin(a) * 0.3 + u * 0.5]} rotation={[u * 6 + i, u * 4, i]} />
+          );
+        })}
       {/* patas doradas */}
       {[-1, 1].map((sx) =>
         [-1, 1].map((sz) => <P key={`${sx}${sz}`} geo={esf(0.06, 12)} color="#e2b54a" position={[sx * (TUB_L / 2 - 0.15), 0.05, sz * (TUB_D / 2 - 0.12)]} scale={[1, 0.9, 1]} />),
       )}
       {/* agua */}
-      {agua > 0 && (
+      {agua > 0 && u < 0.4 && (
         <>
           <P geo={cajaR(iL, AGUA_Y - 0.15, iD, 0.01)} color="#7fd0f2" position={[0, 0.15 + (AGUA_Y - 0.15) / 2, 0]} opacity={0.42} linea={0} silueta={0} sombra={false} />
           <mesh position={[0, AGUA_Y + Math.sin(t * 3) * 0.004, 0]} rotation={[-Math.PI / 2, 0, 0]}>
@@ -1197,7 +1230,7 @@ const EscenaBano: React.FC<{t: number}> = ({t}) => {
             [-0.5, 0.7, 0.45],
             [1.1, 0.25, 0.4],
           ].map(([x, z, rr], i) => (
-            <mesh key={`c${i}`} position={[TUB[0] + x, 0.012, TUB[2] + z]} rotation={[-Math.PI / 2, 0, 0]} scale={rebalsa * (0.6 + 0.4 * r(t, ev.semana + 0.3 + i * 0.2, 1))}>
+            <mesh key={`c${i}`} position={[TUB[0] + x, 0.012, TUB[2] + z]} rotation={[-Math.PI / 2, 0, 0]} scale={rebalsa * (0.6 + 0.4 * r(t, ev.semana + 0.3 + i * 0.2, 1)) * (1 + rotura(t) * 0.9)}>
               <circleGeometry args={[rr, 28]} />
               <meshBasicMaterial color="#8fd6f4" transparent opacity={0.7} depthWrite={false} />
             </mesh>
