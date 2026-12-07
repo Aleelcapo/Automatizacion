@@ -637,11 +637,11 @@ export const Confeti: React.FC<{t: number; t0: number}> = ({t, t0}) => {
   );
 };
 
-export const Sello: React.FC<{t: number; t0: number; texto: string; sub?: string; color?: string}> = ({t, t0, texto, sub, color = '#e0302a'}) => {
+export const Sello: React.FC<{t: number; t0: number; texto: string; sub?: string; color?: string; top?: number}> = ({t, t0, texto, sub, color = '#e0302a', top = 700}) => {
   const a = cl((t - t0 + 0.1) / 0.25);
   if (a <= 0) return null;
   return (
-    <div style={{position: 'absolute', top: 700, left: 0, right: 0, display: 'flex', justifyContent: 'center', opacity: Math.min(1, a * 1.5)}}>
+    <div style={{position: 'absolute', top, left: 0, right: 0, display: 'flex', justifyContent: 'center', opacity: Math.min(1, a * 1.5)}}>
       <div style={{transform: `rotate(-9deg) scale(${lerp(2.2, 1, a)})`, border: `12px solid ${color}`, borderRadius: 26, padding: '18px 40px', background: 'rgba(255,255,255,0.88)', fontFamily: FUENTE, fontWeight: 900, fontSize: 96, lineHeight: 1, color, textAlign: 'center', letterSpacing: -2}}>
         {texto}
         {sub && <div style={{fontSize: 56, letterSpacing: 0}}>{sub}</div>}
