@@ -1,0 +1,114 @@
+{
+ "id": "chinchilla",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "chinchilla1",
+   "text": "Si tu tío Claudio vuelve de Chile y te regala una bolita gris de pelo suavecito, con orejas redondas y una cola de ardilla… felicidades, tienes una chinchilla.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "chinchilla."
+    ]
+   ]
+  },
+  {
+   "scene": "chinchilla2",
+   "text": "La metes en una jaula en la sala, la bañas con agua y champú y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "chinchilla3",
+   "text": "Pero a los días le salen manchas peladas y huele a humedad.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "chinchilla4",
+   "text": "Es que su pelo es el más denso de todos los animales de tierra: de cada poro le salen más de cincuenta pelos. El agua se queda atrapada ahí adentro y le salen hongos. Por eso no se baña con agua: se revuelca en un polvo especial, como ceniza de volcán. Ese es su baño.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "baño."
+    ]
+   ]
+  },
+  {
+   "scene": "chinchilla5",
+   "text": "Pero en verano la encuentras tirada, respirando rápido.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "chinchilla6",
+   "text": "Es que viene de lo alto de los Andes, donde hace frío. Con ese abrigo, pasando los veinticinco grados se puede morir de calor. Necesita un cuarto fresco. Ese es su clima.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "clima."
+    ]
+   ]
+  },
+  {
+   "scene": "chinchilla7",
+   "text": "Pero un día la agarras y se te queda un mechón de pelo en la mano.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "chinchilla8",
+   "text": "Es que cuando un zorro la atrapa, suelta el pelo y se escapa. No está enferma: se asustó.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "chinchilla9",
+   "text": "Pero también muerde los barrotes, los cables y los muebles.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "chinchilla10",
+   "text": "Es que sus dientes nunca dejan de crecer. Necesita heno y ramitas para gastarlos.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "chinchilla11",
+   "text": "Ahora sí, tienes una chinchilla feliz. Y prepárate: puede vivir más de quince años.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "feliz."
+    ]
+   ]
+  }
+ ]
+}

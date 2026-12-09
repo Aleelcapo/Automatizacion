@@ -1,0 +1,2117 @@
+{
+ "id": "pinguino",
+ "duration": 63.0,
+ "beats": [
+  {
+   "scene": "pinguino1",
+   "sfx": [
+    [
+     "coin",
+     "pingüino."
+    ]
+   ],
+   "start": 0.0,
+   "dur": 8.65,
+   "text": "Si tu tío Claudio vuelve de Perú y te regala un pájaro blanco y negro, que camina balanceándose como si llevara traje… felicidades, tienes un pingüino.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.275,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.275,
+     "e": 0.395,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.395,
+     "e": 0.555,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.555,
+     "e": 1.035,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.035,
+     "e": 1.415,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.415,
+     "e": 1.535,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.535,
+     "e": 1.855,
+     "w": "Perú",
+     "a": [
+      "perú"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.855,
+     "e": 2.035,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.035,
+     "e": 2.155,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.155,
+     "e": 2.415,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.415,
+     "e": 2.615,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.615,
+     "e": 2.975,
+     "w": "pájaro",
+     "a": [
+      "pájaro"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.975,
+     "e": 3.415,
+     "w": "blanco",
+     "a": [
+      "blanco"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.415,
+     "e": 3.555,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.555,
+     "e": 3.875,
+     "w": "negro,",
+     "a": [
+      "negro"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.875,
+     "e": 4.255,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.255,
+     "e": 4.575,
+     "w": "camina",
+     "a": [
+      "camina"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.575,
+     "e": 5.515,
+     "w": "balanceándose",
+     "a": [
+      "balanceándose"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.515,
+     "e": 5.755,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.755,
+     "e": 5.895,
+     "w": "si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.895,
+     "e": 6.255,
+     "w": "llevara",
+     "a": [
+      "llevara"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.255,
+     "e": 6.655,
+     "w": "traje…",
+     "a": [
+      "traje"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.9,
+     "e": 7.395,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.395,
+     "e": 7.915,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.915,
+     "e": 8.135,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.135,
+     "e": 8.595,
+     "w": "pingüino.",
+     "a": [
+      "pingüino"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "pinguino2",
+   "sfx": [],
+   "start": 8.65,
+   "dur": 2.62,
+   "text": "Lo pones en el congelador con hielo y listo.",
+   "words": [
+    {
+     "t": 8.77,
+     "e": 8.905,
+     "w": "Lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.905,
+     "e": 9.125,
+     "w": "pones",
+     "a": [
+      "pones"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.125,
+     "e": 9.305,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.305,
+     "e": 9.405,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.405,
+     "e": 9.885,
+     "w": "congelador",
+     "a": [
+      "congelador"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.885,
+     "e": 10.125,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.125,
+     "e": 10.565,
+     "w": "hielo",
+     "a": [
+      "hielo"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.565,
+     "e": 10.735,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.735,
+     "e": 11.39,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "pinguino3",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 11.27,
+   "dur": 2.93,
+   "text": "Pero a los minutos lo ves temblando y queriendo salir.",
+   "words": [
+    {
+     "t": 11.39,
+     "e": 11.525,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.525,
+     "e": 11.605,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.605,
+     "e": 11.725,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.725,
+     "e": 12.065,
+     "w": "minutos",
+     "a": [
+      "minutos"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.065,
+     "e": 12.325,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.325,
+     "e": 12.485,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.485,
+     "e": 13.145,
+     "w": "temblando",
+     "a": [
+      "temblando"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.145,
+     "e": 13.305,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.305,
+     "e": 13.665,
+     "w": "queriendo",
+     "a": [
+      "queriendo"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.665,
+     "e": 14.005,
+     "w": "salir.",
+     "a": [
+      "salir"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "pinguino4",
+   "sfx": [
+    [
+     "stamp",
+     "casa."
+    ]
+   ],
+   "start": 14.2,
+   "dur": 11.95,
+   "text": "Es que no todos los pingüinos viven en el hielo. El de Humboldt vive en las costas de Perú y Chile, donde hace calor afuera y el mar es frío. No necesita nieve. Necesita agua fresca para nadar. Esa es su casa.",
+   "words": [
+    {
+     "t": 14.32,
+     "e": 14.435,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.435,
+     "e": 14.575,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.575,
+     "e": 14.755,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.755,
+     "e": 15.015,
+     "w": "todos",
+     "a": [
+      "todos"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.015,
+     "e": 15.215,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.215,
+     "e": 15.695,
+     "w": "pingüinos",
+     "a": [
+      "pingüinos"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.695,
+     "e": 16.055,
+     "w": "viven",
+     "a": [
+      "viven"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.055,
+     "e": 16.155,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.155,
+     "e": 16.275,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.275,
+     "e": 16.86,
+     "w": "hielo.",
+     "a": [
+      "hielo"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.86,
+     "e": 16.995,
+     "w": "El",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.995,
+     "e": 17.095,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.095,
+     "e": 17.715,
+     "w": "Humboldt",
+     "a": [
+      "humboldt"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.715,
+     "e": 17.815,
+     "w": "vive",
+     "a": [
+      "vive"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.815,
+     "e": 18.015,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.015,
+     "e": 18.155,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.155,
+     "e": 18.535,
+     "w": "costas",
+     "a": [
+      "costas"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.535,
+     "e": 18.695,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.695,
+     "e": 19.015,
+     "w": "Perú",
+     "a": [
+      "perú"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.015,
+     "e": 19.195,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.195,
+     "e": 19.475,
+     "w": "Chile,",
+     "a": [
+      "chile"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.775,
+     "e": 19.915,
+     "w": "donde",
+     "a": [
+      "donde"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.915,
+     "e": 20.195,
+     "w": "hace",
+     "a": [
+      "hace"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.195,
+     "e": 20.455,
+     "w": "calor",
+     "a": [
+      "calor"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.455,
+     "e": 20.915,
+     "w": "afuera",
+     "a": [
+      "afuera"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.915,
+     "e": 21.215,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.215,
+     "e": 21.375,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.375,
+     "e": 21.475,
+     "w": "mar",
+     "a": [
+      "mar"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.475,
+     "e": 21.675,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.675,
+     "e": 21.935,
+     "w": "frío.",
+     "a": [
+      "frío"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.23,
+     "e": 22.385,
+     "w": "No",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.385,
+     "e": 22.745,
+     "w": "necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.745,
+     "e": 23.125,
+     "w": "nieve.",
+     "a": [
+      "nieve"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.32,
+     "e": 23.765,
+     "w": "Necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.765,
+     "e": 24.045,
+     "w": "agua",
+     "a": [
+      "agua"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.045,
+     "e": 24.485,
+     "w": "fresca",
+     "a": [
+      "fresca"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.485,
+     "e": 24.705,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.705,
+     "e": 25.045,
+     "w": "nadar.",
+     "a": [
+      "nadar"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.3,
+     "e": 25.5,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.5,
+     "e": 25.62,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.62,
+     "e": 25.76,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.76,
+     "e": 26.05,
+     "w": "casa.",
+     "a": [
+      "casa"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "pinguino5",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 26.15,
+   "dur": 2.81,
+   "text": "Pero luego lo ves estornudando gotitas por la nariz.",
+   "words": [
+    {
+     "t": 26.3,
+     "e": 26.52,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.525,
+     "e": 26.645,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.645,
+     "e": 26.845,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.845,
+     "e": 27.005,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.005,
+     "e": 27.665,
+     "w": "estornudando",
+     "a": [
+      "estornudando"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.665,
+     "e": 28.145,
+     "w": "gotitas",
+     "a": [
+      "gotitas"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.145,
+     "e": 28.365,
+     "w": "por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.365,
+     "e": 28.505,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.505,
+     "e": 29.08,
+     "w": "nariz.",
+     "a": [
+      "nariz"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "pinguino6",
+   "sfx": [
+    [
+     "stamp",
+     "filtro."
+    ]
+   ],
+   "start": 28.96,
+   "dur": 7.02,
+   "text": "Es que toma agua de mar, y encima de los ojos tiene unas glándulas que le sacan la sal. Esas gotitas son sal. Ese es su filtro.",
+   "words": [
+    {
+     "t": 29.08,
+     "e": 29.175,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.175,
+     "e": 29.295,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.295,
+     "e": 29.495,
+     "w": "toma",
+     "a": [
+      "toma"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.495,
+     "e": 29.755,
+     "w": "agua",
+     "a": [
+      "agua"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.755,
+     "e": 29.895,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.895,
+     "e": 30.115,
+     "w": "mar,",
+     "a": [
+      "mar"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.115,
+     "e": 30.405,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.405,
+     "e": 30.665,
+     "w": "encima",
+     "a": [
+      "encima"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.665,
+     "e": 30.785,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.785,
+     "e": 30.925,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.925,
+     "e": 31.165,
+     "w": "ojos",
+     "a": [
+      "ojos"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.165,
+     "e": 31.425,
+     "w": "tiene",
+     "a": [
+      "tiene"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.425,
+     "e": 31.605,
+     "w": "unas",
+     "a": [
+      "unas"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.605,
+     "e": 32.085,
+     "w": "glándulas",
+     "a": [
+      "glándulas"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.085,
+     "e": 32.305,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.305,
+     "e": 32.425,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.425,
+     "e": 32.705,
+     "w": "sacan",
+     "a": [
+      "sacan"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.705,
+     "e": 32.865,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.865,
+     "e": 33.105,
+     "w": "sal.",
+     "a": [
+      "sal"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.4,
+     "e": 33.595,
+     "w": "Esas",
+     "a": [
+      "esas"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.595,
+     "e": 33.995,
+     "w": "gotitas",
+     "a": [
+      "gotitas"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.995,
+     "e": 34.255,
+     "w": "son",
+     "a": [
+      "son"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.255,
+     "e": 34.535,
+     "w": "sal.",
+     "a": [
+      "sal"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.9,
+     "e": 35.135,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.135,
+     "e": 35.275,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.275,
+     "e": 35.395,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.395,
+     "e": 35.795,
+     "w": "filtro.",
+     "a": [
+      "filtro"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "pinguino7",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 35.98,
+   "dur": 3.215,
+   "text": "Pero un día se le empiezan a caer todas las plumas y no quiere comer.",
+   "words": [
+    {
+     "t": 36.1,
+     "e": 36.215,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.215,
+     "e": 36.355,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.355,
+     "e": 36.515,
+     "w": "día",
+     "a": [
+      "día"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.515,
+     "e": 36.695,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.695,
+     "e": 36.755,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.755,
+     "e": 37.075,
+     "w": "empiezan",
+     "a": [
+      "empiezan"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.075,
+     "e": 37.175,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.175,
+     "e": 37.395,
+     "w": "caer",
+     "a": [
+      "caer"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.395,
+     "e": 37.655,
+     "w": "todas",
+     "a": [
+      "todas"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.655,
+     "e": 37.915,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.915,
+     "e": 38.295,
+     "w": "plumas",
+     "a": [
+      "plumas"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.295,
+     "e": 38.455,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.455,
+     "e": 38.535,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.535,
+     "e": 38.735,
+     "w": "quiere",
+     "a": [
+      "quiere"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.735,
+     "e": 39.015,
+     "w": "comer.",
+     "a": [
+      "comer"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "pinguino8",
+   "sfx": [
+    [
+     "stamp",
+     "muda."
+    ]
+   ],
+   "start": 39.195,
+   "dur": 11.425,
+   "text": "Es que una vez al año cambia todas las plumas de golpe. Durante unas semanas no puede nadar, porque sin plumas se moja y se enfría. Por eso antes come muchísimo, para aguantar sin comer. Esa es su muda.",
+   "words": [
+    {
+     "t": 39.315,
+     "e": 39.415,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.415,
+     "e": 39.495,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.495,
+     "e": 39.615,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.615,
+     "e": 39.795,
+     "w": "vez",
+     "a": [
+      "vez"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.795,
+     "e": 39.935,
+     "w": "al",
+     "a": [
+      "al"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.935,
+     "e": 40.095,
+     "w": "año",
+     "a": [
+      "año"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.095,
+     "e": 40.535,
+     "w": "cambia",
+     "a": [
+      "cambia"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.535,
+     "e": 40.865,
+     "w": "todas",
+     "a": [
+      "todas"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.865,
+     "e": 41.125,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.125,
+     "e": 41.485,
+     "w": "plumas",
+     "a": [
+      "plumas"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.485,
+     "e": 41.585,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.585,
+     "e": 41.845,
+     "w": "golpe.",
+     "a": [
+      "golpe"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.19,
+     "e": 42.525,
+     "w": "Durante",
+     "a": [
+      "durante"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.525,
+     "e": 42.685,
+     "w": "unas",
+     "a": [
+      "unas"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.685,
+     "e": 43.065,
+     "w": "semanas",
+     "a": [
+      "semanas"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.065,
+     "e": 43.405,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.405,
+     "e": 43.645,
+     "w": "puede",
+     "a": [
+      "puede"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.645,
+     "e": 44.21,
+     "w": "nadar,",
+     "a": [
+      "nadar"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.21,
+     "e": 44.385,
+     "w": "porque",
+     "a": [
+      "porque"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.385,
+     "e": 44.585,
+     "w": "sin",
+     "a": [
+      "sin"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.585,
+     "e": 45.045,
+     "w": "plumas",
+     "a": [
+      "plumas"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.045,
+     "e": 45.265,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.265,
+     "e": 45.665,
+     "w": "moja",
+     "a": [
+      "moja"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.665,
+     "e": 45.805,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.805,
+     "e": 45.885,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.885,
+     "e": 46.305,
+     "w": "enfría.",
+     "a": [
+      "enfría"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.58,
+     "e": 46.695,
+     "w": "Por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.695,
+     "e": 46.855,
+     "w": "eso",
+     "a": [
+      "eso"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.855,
+     "e": 47.095,
+     "w": "antes",
+     "a": [
+      "antes"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.095,
+     "e": 47.455,
+     "w": "come",
+     "a": [
+      "come"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.455,
+     "e": 48.095,
+     "w": "muchísimo,",
+     "a": [
+      "muchísimo"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.095,
+     "e": 48.485,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.485,
+     "e": 48.945,
+     "w": "aguantar",
+     "a": [
+      "aguantar"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.945,
+     "e": 49.085,
+     "w": "sin",
+     "a": [
+      "sin"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.085,
+     "e": 49.365,
+     "w": "comer.",
+     "a": [
+      "comer"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.68,
+     "e": 49.945,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.945,
+     "e": 50.045,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.045,
+     "e": 50.165,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.165,
+     "e": 50.74,
+     "w": "muda.",
+     "a": [
+      "muda"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "pinguino9",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 50.62,
+   "dur": 1.685,
+   "text": "Pero tampoco quiere estar solo.",
+   "words": [
+    {
+     "t": 50.74,
+     "e": 50.855,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.855,
+     "e": 51.155,
+     "w": "tampoco",
+     "a": [
+      "tampoco"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.155,
+     "e": 51.415,
+     "w": "quiere",
+     "a": [
+      "quiere"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.415,
+     "e": 51.675,
+     "w": "estar",
+     "a": [
+      "estar"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.675,
+     "e": 51.995,
+     "w": "solo.",
+     "a": [
+      "solo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "pinguino10",
+   "sfx": [],
+   "start": 52.305,
+   "dur": 4.665,
+   "text": "Es que vive en colonias de cientos, y hace su nido en cuevitas. Solo se estresa.",
+   "words": [
+    {
+     "t": 52.425,
+     "e": 52.425,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.425,
+     "e": 52.565,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.565,
+     "e": 52.725,
+     "w": "vive",
+     "a": [
+      "vive"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.725,
+     "e": 52.905,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.905,
+     "e": 53.345,
+     "w": "colonias",
+     "a": [
+      "colonias"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.345,
+     "e": 53.485,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.485,
+     "e": 53.945,
+     "w": "cientos,",
+     "a": [
+      "cientos"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.945,
+     "e": 54.425,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.425,
+     "e": 54.585,
+     "w": "hace",
+     "a": [
+      "hace"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.585,
+     "e": 54.745,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.745,
+     "e": 54.965,
+     "w": "nido",
+     "a": [
+      "nido"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.965,
+     "e": 55.085,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.085,
+     "e": 55.745,
+     "w": "cuevitas.",
+     "a": [
+      "cuevitas"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.98,
+     "e": 56.245,
+     "w": "Solo",
+     "a": [
+      "solo"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.245,
+     "e": 56.345,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.345,
+     "e": 57.09,
+     "w": "estresa.",
+     "a": [
+      "estresa"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "pinguino11",
+   "sfx": [
+    [
+     "coin",
+     "feliz."
+    ]
+   ],
+   "start": 56.97,
+   "dur": 6.03,
+   "text": "Ahora sí, tienes un pingüino feliz. Pero si lo quieres de verdad, lo mejor es verlo en su costa.",
+   "words": [
+    {
+     "t": 57.09,
+     "e": 57.275,
+     "w": "Ahora",
+     "a": [
+      "ahora"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.275,
+     "e": 57.515,
+     "w": "sí,",
+     "a": [
+      "sí"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.76,
+     "e": 57.955,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.955,
+     "e": 58.135,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.135,
+     "e": 58.535,
+     "w": "pingüino",
+     "a": [
+      "pingüino"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.535,
+     "e": 58.815,
+     "w": "feliz.",
+     "a": [
+      "feliz"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.11,
+     "e": 59.235,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.235,
+     "e": 59.355,
+     "w": "si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.355,
+     "e": 59.475,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.475,
+     "e": 59.655,
+     "w": "quieres",
+     "a": [
+      "quieres"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.655,
+     "e": 59.835,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.835,
+     "e": 60.095,
+     "w": "verdad,",
+     "a": [
+      "verdad"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.435,
+     "e": 60.495,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.495,
+     "e": 60.715,
+     "w": "mejor",
+     "a": [
+      "mejor"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.715,
+     "e": 60.855,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.855,
+     "e": 61.135,
+     "w": "verlo",
+     "a": [
+      "verlo"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.135,
+     "e": 61.235,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.235,
+     "e": 61.355,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.355,
+     "e": 61.75,
+     "w": "costa.",
+     "a": [
+      "costa"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}

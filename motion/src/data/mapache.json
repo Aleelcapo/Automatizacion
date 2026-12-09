@@ -1,0 +1,1972 @@
+{
+ "id": "mapache",
+ "duration": 63.04,
+ "beats": [
+  {
+   "scene": "mapache1",
+   "sfx": [
+    [
+     "coin",
+     "mapache."
+    ]
+   ],
+   "start": 0.0,
+   "dur": 9.2,
+   "text": "Si tu tío Claudio vuelve de Canadá y te regala un bicho gris con antifaz negro, cola con anillos y manitas como de persona… felicidades, tienes un mapache.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.275,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.275,
+     "e": 0.395,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.395,
+     "e": 0.555,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.555,
+     "e": 0.995,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.995,
+     "e": 1.355,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.355,
+     "e": 1.495,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.495,
+     "e": 1.935,
+     "w": "Canadá",
+     "a": [
+      "canadá"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.935,
+     "e": 2.095,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.095,
+     "e": 2.215,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.215,
+     "e": 2.535,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.535,
+     "e": 2.695,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.695,
+     "e": 2.955,
+     "w": "bicho",
+     "a": [
+      "bicho"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.955,
+     "e": 3.355,
+     "w": "gris",
+     "a": [
+      "gris"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.355,
+     "e": 3.515,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.515,
+     "e": 3.975,
+     "w": "antifaz",
+     "a": [
+      "antifaz"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.975,
+     "e": 4.375,
+     "w": "negro,",
+     "a": [
+      "negro"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.8,
+     "e": 4.995,
+     "w": "cola",
+     "a": [
+      "cola"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.995,
+     "e": 5.235,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.235,
+     "e": 5.635,
+     "w": "anillos",
+     "a": [
+      "anillos"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.635,
+     "e": 5.935,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.935,
+     "e": 6.255,
+     "w": "manitas",
+     "a": [
+      "manitas"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.255,
+     "e": 6.535,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.535,
+     "e": 6.675,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.675,
+     "e": 7.015,
+     "w": "persona…",
+     "a": [
+      "persona"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.375,
+     "e": 7.835,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.175,
+     "e": 8.475,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.475,
+     "e": 8.575,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.575,
+     "e": 9.015,
+     "w": "mapache.",
+     "a": [
+      "mapache"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "mapache2",
+   "sfx": [],
+   "start": 9.2,
+   "dur": 3.26,
+   "text": "Lo pones en el patio, le das sobras de comida y listo.",
+   "words": [
+    {
+     "t": 9.32,
+     "e": 9.425,
+     "w": "Lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.425,
+     "e": 9.625,
+     "w": "pones",
+     "a": [
+      "pones"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.625,
+     "e": 9.805,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.805,
+     "e": 9.925,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.925,
+     "e": 10.205,
+     "w": "patio,",
+     "a": [
+      "patio"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.585,
+     "e": 10.665,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.665,
+     "e": 10.805,
+     "w": "das",
+     "a": [
+      "das"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.805,
+     "e": 11.105,
+     "w": "sobras",
+     "a": [
+      "sobras"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.105,
+     "e": 11.265,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.265,
+     "e": 11.605,
+     "w": "comida",
+     "a": [
+      "comida"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.605,
+     "e": 11.925,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.925,
+     "e": 12.58,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "mapache3",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 12.46,
+   "dur": 4.13,
+   "text": "Pero a la mañana el refrigerador está abierto y la cocina está patas arriba.",
+   "words": [
+    {
+     "t": 12.58,
+     "e": 12.715,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.715,
+     "e": 12.815,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.815,
+     "e": 12.855,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.855,
+     "e": 13.135,
+     "w": "mañana",
+     "a": [
+      "mañana"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.135,
+     "e": 13.355,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.355,
+     "e": 13.875,
+     "w": "refrigerador",
+     "a": [
+      "refrigerador"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.875,
+     "e": 14.135,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.135,
+     "e": 14.555,
+     "w": "abierto",
+     "a": [
+      "abierto"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.555,
+     "e": 14.835,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.835,
+     "e": 14.935,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.935,
+     "e": 15.335,
+     "w": "cocina",
+     "a": [
+      "cocina"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.335,
+     "e": 15.635,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.635,
+     "e": 16.055,
+     "w": "patas",
+     "a": [
+      "patas"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.055,
+     "e": 16.375,
+     "w": "arriba.",
+     "a": [
+      "arriba"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "mapache4",
+   "sfx": [
+    [
+     "stamp",
+     "juego."
+    ]
+   ],
+   "start": 16.59,
+   "dur": 11.5,
+   "text": "Es que sus manos tienen tantos nervios como las yemas de tus dedos. Abre frascos, picaportes, cierres y hasta candados sencillos. Para él, tu casa es un rompecabezas. Ese es su juego.",
+   "words": [
+    {
+     "t": 16.71,
+     "e": 16.815,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.815,
+     "e": 16.915,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.915,
+     "e": 17.075,
+     "w": "sus",
+     "a": [
+      "sus"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.075,
+     "e": 17.315,
+     "w": "manos",
+     "a": [
+      "manos"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.315,
+     "e": 17.635,
+     "w": "tienen",
+     "a": [
+      "tienen"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.635,
+     "e": 18.195,
+     "w": "tantos",
+     "a": [
+      "tantos"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.195,
+     "e": 18.655,
+     "w": "nervios",
+     "a": [
+      "nervios"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.655,
+     "e": 18.935,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.935,
+     "e": 19.095,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.095,
+     "e": 19.435,
+     "w": "yemas",
+     "a": [
+      "yemas"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.435,
+     "e": 19.595,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.595,
+     "e": 19.755,
+     "w": "tus",
+     "a": [
+      "tus"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.755,
+     "e": 20.155,
+     "w": "dedos.",
+     "a": [
+      "dedos"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.49,
+     "e": 20.725,
+     "w": "Abre",
+     "a": [
+      "abre"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.725,
+     "e": 21.305,
+     "w": "frascos,",
+     "a": [
+      "frascos"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.545,
+     "e": 22.245,
+     "w": "picaportes,",
+     "a": [
+      "picaportes"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.645,
+     "e": 23.045,
+     "w": "cierres",
+     "a": [
+      "cierres"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.045,
+     "e": 23.325,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.325,
+     "e": 23.525,
+     "w": "hasta",
+     "a": [
+      "hasta"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.525,
+     "e": 24.025,
+     "w": "candados",
+     "a": [
+      "candados"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.025,
+     "e": 24.625,
+     "w": "sencillos.",
+     "a": [
+      "sencillos"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.97,
+     "e": 25.135,
+     "w": "Para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.135,
+     "e": 25.395,
+     "w": "él,",
+     "a": [
+      "él"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.635,
+     "e": 25.675,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.675,
+     "e": 25.835,
+     "w": "casa",
+     "a": [
+      "casa"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.835,
+     "e": 26.015,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.015,
+     "e": 26.135,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.135,
+     "e": 26.975,
+     "w": "rompecabezas.",
+     "a": [
+      "rompecabezas"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.2,
+     "e": 27.375,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.375,
+     "e": 27.655,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.655,
+     "e": 27.875,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.875,
+     "e": 27.875,
+     "w": "juego.",
+     "a": [
+      "juego"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "mapache5",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 28.09,
+   "dur": 3.21,
+   "text": "Pero luego lo ves metiendo la comida en el agua, como si la lavara.",
+   "words": [
+    {
+     "t": 28.21,
+     "e": 28.345,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.345,
+     "e": 28.545,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.545,
+     "e": 28.665,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.665,
+     "e": 28.805,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.805,
+     "e": 29.125,
+     "w": "metiendo",
+     "a": [
+      "metiendo"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.125,
+     "e": 29.305,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.305,
+     "e": 29.545,
+     "w": "comida",
+     "a": [
+      "comida"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.545,
+     "e": 29.725,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.725,
+     "e": 29.825,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.825,
+     "e": 30.085,
+     "w": "agua,",
+     "a": [
+      "agua"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.085,
+     "e": 30.465,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.465,
+     "e": 30.625,
+     "w": "si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.625,
+     "e": 30.765,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.765,
+     "e": 31.125,
+     "w": "lavara.",
+     "a": [
+      "lavara"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "mapache6",
+   "sfx": [],
+   "start": 31.3,
+   "dur": 6.235,
+   "text": "Es que no la está lavando. Con las manos mojadas siente mejor lo que toca. Así revisa la comida antes de comérsela.",
+   "words": [
+    {
+     "t": 31.42,
+     "e": 31.515,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.515,
+     "e": 31.615,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.615,
+     "e": 31.755,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.755,
+     "e": 31.855,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.855,
+     "e": 32.035,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.035,
+     "e": 32.435,
+     "w": "lavando.",
+     "a": [
+      "lavando"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.77,
+     "e": 32.865,
+     "w": "Con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.865,
+     "e": 33.005,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.005,
+     "e": 33.225,
+     "w": "manos",
+     "a": [
+      "manos"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.225,
+     "e": 33.705,
+     "w": "mojadas",
+     "a": [
+      "mojadas"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.705,
+     "e": 34.125,
+     "w": "siente",
+     "a": [
+      "siente"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.125,
+     "e": 34.505,
+     "w": "mejor",
+     "a": [
+      "mejor"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.505,
+     "e": 34.625,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.625,
+     "e": 34.745,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.745,
+     "e": 35.005,
+     "w": "toca.",
+     "a": [
+      "toca"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.32,
+     "e": 35.495,
+     "w": "Así",
+     "a": [
+      "así"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.495,
+     "e": 35.875,
+     "w": "revisa",
+     "a": [
+      "revisa"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.875,
+     "e": 36.015,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.015,
+     "e": 36.335,
+     "w": "comida",
+     "a": [
+      "comida"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.335,
+     "e": 36.635,
+     "w": "antes",
+     "a": [
+      "antes"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.635,
+     "e": 36.795,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.795,
+     "e": 37.56,
+     "w": "comérsela.",
+     "a": [
+      "comérsela"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "mapache7",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 37.535,
+   "dur": 1.58,
+   "text": "Pero de noche no te deja dormir.",
+   "words": [
+    {
+     "t": 37.655,
+     "e": 37.695,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.695,
+     "e": 37.815,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.815,
+     "e": 38.015,
+     "w": "noche",
+     "a": [
+      "noche"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.015,
+     "e": 38.215,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.215,
+     "e": 38.315,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.315,
+     "e": 38.515,
+     "w": "deja",
+     "a": [
+      "deja"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.515,
+     "e": 38.795,
+     "w": "dormir.",
+     "a": [
+      "dormir"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "mapache8",
+   "sfx": [],
+   "start": 39.115,
+   "dur": 5.565,
+   "text": "Es que el mapache sale de noche. Mientras tú duermes, él está explorando… y vaciando la basura.",
+   "words": [
+    {
+     "t": 39.235,
+     "e": 39.295,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.295,
+     "e": 39.395,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.395,
+     "e": 39.495,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.495,
+     "e": 39.875,
+     "w": "mapache",
+     "a": [
+      "mapache"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.875,
+     "e": 40.135,
+     "w": "sale",
+     "a": [
+      "sale"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.135,
+     "e": 40.295,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.295,
+     "e": 40.555,
+     "w": "noche.",
+     "a": [
+      "noche"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.93,
+     "e": 41.205,
+     "w": "Mientras",
+     "a": [
+      "mientras"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.205,
+     "e": 41.445,
+     "w": "tú",
+     "a": [
+      "tú"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.445,
+     "e": 41.925,
+     "w": "duermes,",
+     "a": [
+      "duermes"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.16,
+     "e": 42.305,
+     "w": "él",
+     "a": [
+      "él"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.305,
+     "e": 42.525,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.525,
+     "e": 43.205,
+     "w": "explorando…",
+     "a": [
+      "explorando"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.205,
+     "e": 43.555,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.555,
+     "e": 43.995,
+     "w": "vaciando",
+     "a": [
+      "vaciando"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.995,
+     "e": 44.135,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.135,
+     "e": 44.495,
+     "w": "basura.",
+     "a": [
+      "basura"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "mapache9",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 44.68,
+   "dur": 3.27,
+   "text": "Pero un día, ya grande, te muerde y te gruñe.",
+   "words": [
+    {
+     "t": 44.8,
+     "e": 44.915,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.915,
+     "e": 45.115,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.115,
+     "e": 45.315,
+     "w": "día,",
+     "a": [
+      "día"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.64,
+     "e": 45.875,
+     "w": "ya",
+     "a": [
+      "ya"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.875,
+     "e": 46.215,
+     "w": "grande,",
+     "a": [
+      "grande"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.595,
+     "e": 46.655,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.655,
+     "e": 47.175,
+     "w": "muerde",
+     "a": [
+      "muerde"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.175,
+     "e": 47.315,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.315,
+     "e": 47.435,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.435,
+     "e": 48.07,
+     "w": "gruñe.",
+     "a": [
+      "gruñe"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "mapache10",
+   "sfx": [],
+   "start": 47.95,
+   "dur": 7.61,
+   "text": "Es que cuando crece deja de ser un bebé juguetón y se vuelve un animal salvaje, territorial y fuerte. Y en muchos lugares tenerlo es ilegal.",
+   "words": [
+    {
+     "t": 48.07,
+     "e": 48.185,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.185,
+     "e": 48.265,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.265,
+     "e": 48.445,
+     "w": "cuando",
+     "a": [
+      "cuando"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.445,
+     "e": 48.925,
+     "w": "crece",
+     "a": [
+      "crece"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.925,
+     "e": 49.185,
+     "w": "deja",
+     "a": [
+      "deja"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.185,
+     "e": 49.325,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.325,
+     "e": 49.505,
+     "w": "ser",
+     "a": [
+      "ser"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.505,
+     "e": 49.625,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.625,
+     "e": 49.845,
+     "w": "bebé",
+     "a": [
+      "bebé"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.845,
+     "e": 50.405,
+     "w": "juguetón",
+     "a": [
+      "juguetón"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.405,
+     "e": 50.525,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.525,
+     "e": 50.625,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.625,
+     "e": 50.865,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.865,
+     "e": 51.005,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.005,
+     "e": 51.245,
+     "w": "animal",
+     "a": [
+      "animal"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.245,
+     "e": 51.905,
+     "w": "salvaje,",
+     "a": [
+      "salvaje"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.085,
+     "e": 52.405,
+     "w": "territorial",
+     "a": [
+      "territorial"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.405,
+     "e": 52.905,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.905,
+     "e": 53.265,
+     "w": "fuerte.",
+     "a": [
+      "fuerte"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.62,
+     "e": 53.705,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.705,
+     "e": 53.765,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.765,
+     "e": 53.925,
+     "w": "muchos",
+     "a": [
+      "muchos"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.925,
+     "e": 54.325,
+     "w": "lugares",
+     "a": [
+      "lugares"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.325,
+     "e": 54.905,
+     "w": "tenerlo",
+     "a": [
+      "tenerlo"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.905,
+     "e": 55.005,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.005,
+     "e": 55.68,
+     "w": "ilegal.",
+     "a": [
+      "ilegal"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "mapache11",
+   "sfx": [
+    [
+     "coin",
+     "refrigerador."
+    ]
+   ],
+   "start": 55.56,
+   "dur": 7.48,
+   "text": "Ahora sí, entiendes al mapache. Y lo mejor que puedes hacer es dejarlo en el bosque… lejos de tu refrigerador.",
+   "words": [
+    {
+     "t": 55.68,
+     "e": 55.935,
+     "w": "Ahora",
+     "a": [
+      "ahora"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.935,
+     "e": 56.255,
+     "w": "sí,",
+     "a": [
+      "sí"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.51,
+     "e": 57.035,
+     "w": "entiendes",
+     "a": [
+      "entiendes"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.035,
+     "e": 57.135,
+     "w": "al",
+     "a": [
+      "al"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.135,
+     "e": 57.575,
+     "w": "mapache.",
+     "a": [
+      "mapache"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.86,
+     "e": 57.935,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.935,
+     "e": 58.035,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.035,
+     "e": 58.235,
+     "w": "mejor",
+     "a": [
+      "mejor"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.235,
+     "e": 58.355,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.355,
+     "e": 58.595,
+     "w": "puedes",
+     "a": [
+      "puedes"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.595,
+     "e": 58.915,
+     "w": "hacer",
+     "a": [
+      "hacer"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.915,
+     "e": 59.095,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.095,
+     "e": 59.535,
+     "w": "dejarlo",
+     "a": [
+      "dejarlo"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.535,
+     "e": 59.635,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.635,
+     "e": 59.735,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.735,
+     "e": 60.175,
+     "w": "bosque…",
+     "a": [
+      "bosque"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.33,
+     "e": 60.765,
+     "w": "lejos",
+     "a": [
+      "lejos"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.765,
+     "e": 60.925,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.925,
+     "e": 61.045,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.045,
+     "e": 61.685,
+     "w": "refrigerador.",
+     "a": [
+      "refrigerador"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}

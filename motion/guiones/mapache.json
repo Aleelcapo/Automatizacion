@@ -1,0 +1,109 @@
+{
+ "id": "mapache",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "mapache1",
+   "text": "Si tu tío Claudio vuelve de Canadá y te regala un bicho gris con antifaz negro, cola con anillos y manitas como de persona… felicidades, tienes un mapache.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "mapache."
+    ]
+   ]
+  },
+  {
+   "scene": "mapache2",
+   "text": "Lo pones en el patio, le das sobras de comida y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "mapache3",
+   "text": "Pero a la mañana el refrigerador está abierto y la cocina está patas arriba.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "mapache4",
+   "text": "Es que sus manos tienen tantos nervios como las yemas de tus dedos. Abre frascos, picaportes, cierres y hasta candados sencillos. Para él, tu casa es un rompecabezas. Ese es su juego.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "juego."
+    ]
+   ]
+  },
+  {
+   "scene": "mapache5",
+   "text": "Pero luego lo ves metiendo la comida en el agua, como si la lavara.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "mapache6",
+   "text": "Es que no la está lavando. Con las manos mojadas siente mejor lo que toca. Así revisa la comida antes de comérsela.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "mapache7",
+   "text": "Pero de noche no te deja dormir.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "mapache8",
+   "text": "Es que el mapache sale de noche. Mientras tú duermes, él está explorando… y vaciando la basura.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "mapache9",
+   "text": "Pero un día, ya grande, te muerde y te gruñe.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "mapache10",
+   "text": "Es que cuando crece deja de ser un bebé juguetón y se vuelve un animal salvaje, territorial y fuerte. Y en muchos lugares tenerlo es ilegal.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "mapache11",
+   "text": "Ahora sí, entiendes al mapache. Y lo mejor que puedes hacer es dejarlo en el bosque… lejos de tu refrigerador.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "refrigerador."
+    ]
+   ]
+  }
+ ]
+}

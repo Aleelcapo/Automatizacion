@@ -1,0 +1,119 @@
+{
+ "id": "pinguino",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "pinguino1",
+   "text": "Si tu tío Claudio vuelve de Perú y te regala un pájaro blanco y negro, que camina balanceándose como si llevara traje… felicidades, tienes un pingüino.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "pingüino."
+    ]
+   ]
+  },
+  {
+   "scene": "pinguino2",
+   "text": "Lo pones en el congelador con hielo y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "pinguino3",
+   "text": "Pero a los minutos lo ves temblando y queriendo salir.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "pinguino4",
+   "text": "Es que no todos los pingüinos viven en el hielo. El de Humboldt vive en las costas de Perú y Chile, donde hace calor afuera y el mar es frío. No necesita nieve. Necesita agua fresca para nadar. Esa es su casa.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "casa."
+    ]
+   ]
+  },
+  {
+   "scene": "pinguino5",
+   "text": "Pero luego lo ves estornudando gotitas por la nariz.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "pinguino6",
+   "text": "Es que toma agua de mar, y encima de los ojos tiene unas glándulas que le sacan la sal. Esas gotitas son sal. Ese es su filtro.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "filtro."
+    ]
+   ]
+  },
+  {
+   "scene": "pinguino7",
+   "text": "Pero un día se le empiezan a caer todas las plumas y no quiere comer.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "pinguino8",
+   "text": "Es que una vez al año cambia todas las plumas de golpe. Durante unas semanas no puede nadar, porque sin plumas se moja y se enfría. Por eso antes come muchísimo, para aguantar sin comer. Esa es su muda.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "muda."
+    ]
+   ]
+  },
+  {
+   "scene": "pinguino9",
+   "text": "Pero tampoco quiere estar solo.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "pinguino10",
+   "text": "Es que vive en colonias de cientos, y hace su nido en cuevitas. Solo se estresa.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "pinguino11",
+   "text": "Ahora sí, tienes un pingüino feliz. Pero si lo quieres de verdad, lo mejor es verlo en su costa.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "feliz."
+    ]
+   ]
+  }
+ ]
+}

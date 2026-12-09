@@ -1,0 +1,2169 @@
+{
+ "id": "chinchilla",
+ "duration": 67.59,
+ "beats": [
+  {
+   "scene": "chinchilla1",
+   "sfx": [
+    [
+     "coin",
+     "chinchilla."
+    ]
+   ],
+   "start": 0.0,
+   "dur": 9.35,
+   "text": "Si tu tío Claudio vuelve de Chile y te regala una bolita gris de pelo suavecito, con orejas redondas y una cola de ardilla… felicidades, tienes una chinchilla.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.265,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.265,
+     "e": 0.405,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.405,
+     "e": 0.565,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.565,
+     "e": 1.025,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.025,
+     "e": 1.345,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.345,
+     "e": 1.485,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.485,
+     "e": 1.785,
+     "w": "Chile",
+     "a": [
+      "chile"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.785,
+     "e": 2.085,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.085,
+     "e": 2.205,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.205,
+     "e": 2.485,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.485,
+     "e": 2.645,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.645,
+     "e": 3.025,
+     "w": "bolita",
+     "a": [
+      "bolita"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.025,
+     "e": 3.485,
+     "w": "gris",
+     "a": [
+      "gris"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.585,
+     "e": 3.665,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.665,
+     "e": 3.865,
+     "w": "pelo",
+     "a": [
+      "pelo"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.865,
+     "e": 4.605,
+     "w": "suavecito,",
+     "a": [
+      "suavecito"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.94,
+     "e": 5.065,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.065,
+     "e": 5.345,
+     "w": "orejas",
+     "a": [
+      "orejas"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.345,
+     "e": 6.065,
+     "w": "redondas",
+     "a": [
+      "redondas"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.065,
+     "e": 6.185,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.185,
+     "e": 6.305,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.305,
+     "e": 6.525,
+     "w": "cola",
+     "a": [
+      "cola"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.525,
+     "e": 6.685,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.685,
+     "e": 7.025,
+     "w": "ardilla…",
+     "a": [
+      "ardilla"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.365,
+     "e": 7.865,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.29,
+     "e": 8.545,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.545,
+     "e": 8.685,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.685,
+     "e": 9.165,
+     "w": "chinchilla.",
+     "a": [
+      "chinchilla"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "chinchilla2",
+   "sfx": [],
+   "start": 9.35,
+   "dur": 4.18,
+   "text": "La metes en una jaula en la sala, la bañas con agua y champú y listo.",
+   "words": [
+    {
+     "t": 9.47,
+     "e": 9.615,
+     "w": "La",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.615,
+     "e": 9.875,
+     "w": "metes",
+     "a": [
+      "metes"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.875,
+     "e": 9.995,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.995,
+     "e": 10.135,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.135,
+     "e": 10.475,
+     "w": "jaula",
+     "a": [
+      "jaula"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.475,
+     "e": 10.575,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.575,
+     "e": 10.675,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.675,
+     "e": 10.975,
+     "w": "sala,",
+     "a": [
+      "sala"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.395,
+     "e": 11.475,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.475,
+     "e": 11.715,
+     "w": "bañas",
+     "a": [
+      "bañas"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.715,
+     "e": 11.995,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.995,
+     "e": 12.195,
+     "w": "agua",
+     "a": [
+      "agua"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.195,
+     "e": 12.315,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.315,
+     "e": 12.755,
+     "w": "champú",
+     "a": [
+      "champú"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.755,
+     "e": 13.055,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.055,
+     "e": 13.65,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "chinchilla3",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 13.53,
+   "dur": 3.43,
+   "text": "Pero a los días le salen manchas peladas y huele a humedad.",
+   "words": [
+    {
+     "t": 13.65,
+     "e": 13.775,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.775,
+     "e": 13.855,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.855,
+     "e": 13.995,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.995,
+     "e": 14.195,
+     "w": "días",
+     "a": [
+      "días"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.195,
+     "e": 14.395,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.395,
+     "e": 14.695,
+     "w": "salen",
+     "a": [
+      "salen"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.695,
+     "e": 15.055,
+     "w": "manchas",
+     "a": [
+      "manchas"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.055,
+     "e": 15.655,
+     "w": "peladas",
+     "a": [
+      "peladas"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.655,
+     "e": 15.935,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.935,
+     "e": 16.255,
+     "w": "huele",
+     "a": [
+      "huele"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.255,
+     "e": 16.375,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.375,
+     "e": 16.775,
+     "w": "humedad.",
+     "a": [
+      "humedad"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "chinchilla4",
+   "sfx": [
+    [
+     "stamp",
+     "baño."
+    ]
+   ],
+   "start": 16.96,
+   "dur": 15.18,
+   "text": "Es que su pelo es el más denso de todos los animales de tierra: de cada poro le salen más de cincuenta pelos. El agua se queda atrapada ahí adentro y le salen hongos. Por eso no se baña con agua: se revuelca en un polvo especial, como ceniza de volcán. Ese es su baño.",
+   "words": [
+    {
+     "t": 17.08,
+     "e": 17.195,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.195,
+     "e": 17.295,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.295,
+     "e": 17.475,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.475,
+     "e": 17.655,
+     "w": "pelo",
+     "a": [
+      "pelo"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.655,
+     "e": 17.835,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.835,
+     "e": 17.995,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.995,
+     "e": 18.255,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.255,
+     "e": 18.755,
+     "w": "denso",
+     "a": [
+      "denso"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.755,
+     "e": 18.895,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.895,
+     "e": 19.215,
+     "w": "todos",
+     "a": [
+      "todos"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.215,
+     "e": 19.435,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.435,
+     "e": 19.815,
+     "w": "animales",
+     "a": [
+      "animales"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.815,
+     "e": 20.035,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.035,
+     "e": 20.315,
+     "w": "tierra:",
+     "a": [
+      "tierra"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.64,
+     "e": 20.785,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.785,
+     "e": 20.985,
+     "w": "cada",
+     "a": [
+      "cada"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.985,
+     "e": 21.385,
+     "w": "poro",
+     "a": [
+      "poro"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.385,
+     "e": 21.485,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.485,
+     "e": 21.805,
+     "w": "salen",
+     "a": [
+      "salen"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.805,
+     "e": 22.085,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.085,
+     "e": 22.285,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.285,
+     "e": 22.565,
+     "w": "50",
+     "a": [
+      "cincuenta",
+      "50"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.565,
+     "e": 23.025,
+     "w": "pelos.",
+     "a": [
+      "pelos"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.45,
+     "e": 23.585,
+     "w": "El",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.585,
+     "e": 23.745,
+     "w": "agua",
+     "a": [
+      "agua"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.745,
+     "e": 23.905,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.905,
+     "e": 24.105,
+     "w": "queda",
+     "a": [
+      "queda"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.105,
+     "e": 24.605,
+     "w": "atrapada",
+     "a": [
+      "atrapada"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.605,
+     "e": 24.785,
+     "w": "ahí",
+     "a": [
+      "ahí"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.785,
+     "e": 25.205,
+     "w": "adentro",
+     "a": [
+      "adentro"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.205,
+     "e": 25.385,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.385,
+     "e": 25.485,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.485,
+     "e": 25.805,
+     "w": "salen",
+     "a": [
+      "salen"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.805,
+     "e": 26.165,
+     "w": "hongos.",
+     "a": [
+      "hongos"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.5,
+     "e": 26.605,
+     "w": "Por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.605,
+     "e": 26.745,
+     "w": "eso",
+     "a": [
+      "eso"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.745,
+     "e": 26.885,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.885,
+     "e": 27.005,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.005,
+     "e": 27.205,
+     "w": "baña",
+     "a": [
+      "baña"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.205,
+     "e": 27.405,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.405,
+     "e": 27.605,
+     "w": "agua:",
+     "a": [
+      "agua"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.93,
+     "e": 28.065,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.065,
+     "e": 28.545,
+     "w": "revuelca",
+     "a": [
+      "revuelca"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.545,
+     "e": 28.645,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.645,
+     "e": 28.765,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.765,
+     "e": 29.025,
+     "w": "polvo",
+     "a": [
+      "polvo"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.025,
+     "e": 29.525,
+     "w": "especial,",
+     "a": [
+      "especial"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.525,
+     "e": 29.985,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.985,
+     "e": 30.365,
+     "w": "ceniza",
+     "a": [
+      "ceniza"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.365,
+     "e": 30.505,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.505,
+     "e": 30.845,
+     "w": "volcán.",
+     "a": [
+      "volcán"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.215,
+     "e": 31.435,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.435,
+     "e": 31.575,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.575,
+     "e": 31.695,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.695,
+     "e": 31.995,
+     "w": "baño.",
+     "a": [
+      "baño"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "chinchilla5",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 32.14,
+   "dur": 2.82,
+   "text": "Pero en verano la encuentras tirada, respirando rápido.",
+   "words": [
+    {
+     "t": 32.26,
+     "e": 32.395,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.395,
+     "e": 32.515,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.515,
+     "e": 32.735,
+     "w": "verano",
+     "a": [
+      "verano"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.735,
+     "e": 32.875,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.875,
+     "e": 33.275,
+     "w": "encuentras",
+     "a": [
+      "encuentras"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.275,
+     "e": 33.695,
+     "w": "tirada,",
+     "a": [
+      "tirada"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.935,
+     "e": 34.375,
+     "w": "respirando",
+     "a": [
+      "respirando"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.375,
+     "e": 34.695,
+     "w": "rápido.",
+     "a": [
+      "rápido"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "chinchilla6",
+   "sfx": [
+    [
+     "stamp",
+     "clima."
+    ]
+   ],
+   "start": 34.96,
+   "dur": 9.39,
+   "text": "Es que viene de lo alto de los Andes, donde hace frío. Con ese abrigo, pasando los veinticinco grados se puede morir de calor. Necesita un cuarto fresco. Ese es su clima.",
+   "words": [
+    {
+     "t": 35.08,
+     "e": 35.195,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.195,
+     "e": 35.315,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.315,
+     "e": 35.495,
+     "w": "viene",
+     "a": [
+      "viene"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.495,
+     "e": 35.635,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.635,
+     "e": 35.755,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.755,
+     "e": 36.015,
+     "w": "alto",
+     "a": [
+      "alto"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.015,
+     "e": 36.175,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.175,
+     "e": 36.275,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.275,
+     "e": 36.735,
+     "w": "Andes,",
+     "a": [
+      "andes"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.975,
+     "e": 37.095,
+     "w": "donde",
+     "a": [
+      "donde"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.095,
+     "e": 37.295,
+     "w": "hace",
+     "a": [
+      "hace"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.295,
+     "e": 37.635,
+     "w": "frío.",
+     "a": [
+      "frío"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.94,
+     "e": 38.055,
+     "w": "Con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.055,
+     "e": 38.195,
+     "w": "ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.195,
+     "e": 38.635,
+     "w": "abrigo,",
+     "a": [
+      "abrigo"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.855,
+     "e": 39.075,
+     "w": "pasando",
+     "a": [
+      "pasando"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.075,
+     "e": 39.315,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.315,
+     "e": 39.755,
+     "w": "25",
+     "a": [
+      "veinticinco",
+      "25"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.755,
+     "e": 40.295,
+     "w": "grados",
+     "a": [
+      "grados"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.415,
+     "e": 40.515,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.515,
+     "e": 40.695,
+     "w": "puede",
+     "a": [
+      "puede"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.695,
+     "e": 41.055,
+     "w": "morir",
+     "a": [
+      "morir"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.055,
+     "e": 41.175,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.175,
+     "e": 41.415,
+     "w": "calor.",
+     "a": [
+      "calor"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.75,
+     "e": 42.165,
+     "w": "Necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.165,
+     "e": 42.305,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.305,
+     "e": 42.525,
+     "w": "cuarto",
+     "a": [
+      "cuarto"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.525,
+     "e": 43.005,
+     "w": "fresco.",
+     "a": [
+      "fresco"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.31,
+     "e": 43.565,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.565,
+     "e": 43.725,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.725,
+     "e": 43.865,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.865,
+     "e": 44.165,
+     "w": "clima.",
+     "a": [
+      "clima"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "chinchilla7",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 44.35,
+   "dur": 3.32,
+   "text": "Pero un día la agarras y se te queda un mechón de pelo en la mano.",
+   "words": [
+    {
+     "t": 44.47,
+     "e": 44.595,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.595,
+     "e": 44.755,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.755,
+     "e": 44.895,
+     "w": "día",
+     "a": [
+      "día"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.895,
+     "e": 45.055,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.055,
+     "e": 45.595,
+     "w": "agarras",
+     "a": [
+      "agarras"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.595,
+     "e": 45.775,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.775,
+     "e": 45.875,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.875,
+     "e": 45.975,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.975,
+     "e": 46.135,
+     "w": "queda",
+     "a": [
+      "queda"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.135,
+     "e": 46.255,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.255,
+     "e": 46.655,
+     "w": "mechón",
+     "a": [
+      "mechón"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.655,
+     "e": 46.815,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.815,
+     "e": 47.035,
+     "w": "pelo",
+     "a": [
+      "pelo"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.035,
+     "e": 47.155,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.155,
+     "e": 47.255,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.255,
+     "e": 47.475,
+     "w": "mano.",
+     "a": [
+      "mano"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "chinchilla8",
+   "sfx": [],
+   "start": 47.67,
+   "dur": 5.35,
+   "text": "Es que cuando un zorro la atrapa, suelta el pelo y se escapa. No está enferma: se asustó.",
+   "words": [
+    {
+     "t": 47.79,
+     "e": 47.905,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.905,
+     "e": 47.985,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.985,
+     "e": 48.145,
+     "w": "cuando",
+     "a": [
+      "cuando"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.145,
+     "e": 48.385,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.385,
+     "e": 48.725,
+     "w": "zorro",
+     "a": [
+      "zorro"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.725,
+     "e": 48.865,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.865,
+     "e": 49.365,
+     "w": "atrapa,",
+     "a": [
+      "atrapa"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.585,
+     "e": 49.885,
+     "w": "suelta",
+     "a": [
+      "suelta"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.885,
+     "e": 50.025,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.025,
+     "e": 50.205,
+     "w": "pelo",
+     "a": [
+      "pelo"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.205,
+     "e": 50.385,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.385,
+     "e": 50.485,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.485,
+     "e": 50.865,
+     "w": "escapa.",
+     "a": [
+      "escapa"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.17,
+     "e": 51.295,
+     "w": "No",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.295,
+     "e": 51.435,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.435,
+     "e": 51.895,
+     "w": "enferma:",
+     "a": [
+      "enferma"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.895,
+     "e": 52.335,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.335,
+     "e": 52.815,
+     "w": "asustó.",
+     "a": [
+      "asustó"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "chinchilla9",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 53.02,
+   "dur": 3.52,
+   "text": "Pero también muerde los barrotes, los cables y los muebles.",
+   "words": [
+    {
+     "t": 53.14,
+     "e": 53.255,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.255,
+     "e": 53.535,
+     "w": "también",
+     "a": [
+      "también"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.535,
+     "e": 53.935,
+     "w": "muerde",
+     "a": [
+      "muerde"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.935,
+     "e": 54.055,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.055,
+     "e": 54.755,
+     "w": "barrotes,",
+     "a": [
+      "barrotes"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.915,
+     "e": 55.035,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.035,
+     "e": 55.455,
+     "w": "cables",
+     "a": [
+      "cables"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.455,
+     "e": 55.715,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.715,
+     "e": 55.855,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.855,
+     "e": 56.275,
+     "w": "muebles.",
+     "a": [
+      "muebles"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "chinchilla10",
+   "sfx": [],
+   "start": 56.54,
+   "dur": 4.78,
+   "text": "Es que sus dientes nunca dejan de crecer. Necesita heno y ramitas para gastarlos.",
+   "words": [
+    {
+     "t": 56.66,
+     "e": 56.755,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.755,
+     "e": 56.855,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.855,
+     "e": 57.035,
+     "w": "sus",
+     "a": [
+      "sus"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.035,
+     "e": 57.355,
+     "w": "dientes",
+     "a": [
+      "dientes"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.355,
+     "e": 57.675,
+     "w": "nunca",
+     "a": [
+      "nunca"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.675,
+     "e": 58.095,
+     "w": "dejan",
+     "a": [
+      "dejan"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.095,
+     "e": 58.235,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.235,
+     "e": 58.84,
+     "w": "crecer.",
+     "a": [
+      "crecer"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.84,
+     "e": 59.355,
+     "w": "Necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.355,
+     "e": 59.775,
+     "w": "heno",
+     "a": [
+      "heno"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.775,
+     "e": 59.875,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.875,
+     "e": 60.315,
+     "w": "ramitas",
+     "a": [
+      "ramitas"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.315,
+     "e": 60.535,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.535,
+     "e": 61.075,
+     "w": "gastarlos.",
+     "a": [
+      "gastarlos"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "chinchilla11",
+   "sfx": [
+    [
+     "coin",
+     "feliz."
+    ]
+   ],
+   "start": 61.32,
+   "dur": 6.27,
+   "text": "Ahora sí, tienes una chinchilla feliz. Y prepárate: puede vivir más de quince años.",
+   "words": [
+    {
+     "t": 61.44,
+     "e": 61.615,
+     "w": "Ahora",
+     "a": [
+      "ahora"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.615,
+     "e": 61.835,
+     "w": "sí,",
+     "a": [
+      "sí"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.07,
+     "e": 62.265,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.265,
+     "e": 62.465,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.465,
+     "e": 62.945,
+     "w": "chinchilla",
+     "a": [
+      "chinchilla"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.945,
+     "e": 63.205,
+     "w": "feliz.",
+     "a": [
+      "feliz"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.535,
+     "e": 63.615,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.615,
+     "e": 64.055,
+     "w": "prepárate:",
+     "a": [
+      "prepárate"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.31,
+     "e": 64.505,
+     "w": "puede",
+     "a": [
+      "puede"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.505,
+     "e": 64.805,
+     "w": "vivir",
+     "a": [
+      "vivir"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.805,
+     "e": 65.225,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.225,
+     "e": 65.445,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.445,
+     "e": 65.765,
+     "w": "15",
+     "a": [
+      "quince",
+      "15"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.765,
+     "e": 66.125,
+     "w": "años.",
+     "a": [
+      "años"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}
