@@ -316,7 +316,32 @@ def armadura():
     return 0.6 * y / (np.abs(y).max() + 1e-9)
 
 
-SFX = dict(mapache=mapache, latas=latas, mordida=mordida, grunido=grunido, abismo=abismo, crack=crack, chillido=chillido, chirrido=chirrido, armadura=armadura, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
+def zorro():
+    """Gañidos agudos del zorro ártico: tres 'yip' cortos y ásperos."""
+    d = 1.0; y = np.zeros(int(d * SR))
+    for k, t0 in enumerate((0.0, 0.2, 0.42)):
+        dd = 0.13; tt = t_(dd)
+        f = (1100 + 250 * k) * (1 + 0.6 * np.exp(-tt * 25)) * (1 - 0.25 * tt / dd)
+        c = np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.5 * np.sin(4 * np.pi * np.cumsum(f) / SR) + 0.25 * np.sin(6 * np.pi * np.cumsum(f) / SR)
+        ruido = rng.standard_normal(len(tt)); ruido = ruido - lowpass(ruido, 1500)
+        c = (c + 0.35 * ruido) * np.minimum(1, tt / 0.01) * np.exp(-tt * 14)
+        i = int(t0 * SR)
+        y[i:i + len(c)] += c[:len(y) - i]
+    return 0.8 * y / (np.abs(y).max() + 1e-9)
+
+
+def nieve():
+    """Zambullida en la nieve: soplo blando y crujido."""
+    d = 0.7; t = t_(d)
+    x = rng.standard_normal(len(t))
+    soplo = lowpass(x, 900) * np.minimum(1, t / 0.01) * np.exp(-t * 7)
+    cruj = (x - lowpass(x, 3000)) * np.exp(-t * 18) * 0.5
+    golpe = np.sin(2 * np.pi * (80 + 60 * np.exp(-t * 30)) * t) * np.exp(-t * 14)
+    y = soplo / (np.abs(soplo).max() + 1e-9) + cruj + 0.6 * golpe
+    return 0.8 * y / (np.abs(y).max() + 1e-9)
+
+
+SFX = dict(zorro=zorro, nieve=nieve, whoosh=whoosh, mapache=mapache, latas=latas, mordida=mordida, grunido=grunido, abismo=abismo, crack=crack, chillido=chillido, chirrido=chirrido, armadura=armadura, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
            gavel=gavel, stamp=stamp)
 
 

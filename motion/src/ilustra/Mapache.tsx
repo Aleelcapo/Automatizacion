@@ -91,7 +91,7 @@ const ev = {
   refri2: T('refrigerador', 2),
 };
 
-type V3 = [number, number, number];
+export type V3 = [number, number, number];
 const mas = (a: V3, b: V3): V3 => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
 
 // ---------- mapache ----------
@@ -269,29 +269,35 @@ const texCuadros = () =>
   ));
 let _pijama: THREE.CanvasTexture | null = null;
 const texPijama = () => (_pijama ??= texTela('#8fb8e8', '#ffffff', 'rayas', [3, 3]));
-type Ropa = 'canada' | 'pijama';
+type Ropa = 'canada' | 'pijama' | 'polar';
 export const TioCanada: React.FC<{t: number; anda: number; brazos: number; saluda: number; susto?: number; ropa?: Ropa}> = ({t, anda, brazos, saluda, susto = 0, ropa = 'canada'}) => {
   const paso = Math.sin(t * 9) * 0.5 * anda;
   const PIEL = '#f0b694';
   const pij = ropa === 'pijama';
-  const SACO = pij ? '#ffffff' : '#ffffff';
-  const mapaSaco = pij ? texPijama() : texCuadros();
-  const PANT = pij ? '#8fb8e8' : '#3d5a80';
+  const polar = ropa === 'polar';
+  const SACO = polar ? '#2f7fd0' : '#ffffff';
+  const mapaSaco = polar ? undefined : pij ? texPijama() : texCuadros();
+  const PANT = pij ? '#8fb8e8' : polar ? '#3a3f4a' : '#3d5a80';
+  const gordo = polar ? 1.1 : 1;
   const resp = Math.sin(t * 2.2) * 0.008;
   return (
     <group>
       {[-1, 1].map((s) => (
         <group key={s} position={[s * 0.15, 0.95, 0]} rotation={[s * paso, 0, 0]}>
           <P geo={capsula(0.1, 0.66)} color={PANT} position={[0, -0.43, 0]} mapa={pij ? texPijama() : undefined} />
-          {!pij && <P geo={cajaR(0.22, 0.22, 0.36, 0.07)} color="#7a4a26" position={[0, -0.84, 0.07]} />}
+          {!pij && <P geo={cajaR(0.22, 0.22, 0.36, 0.07)} color={polar ? '#2a2b30' : '#7a4a26'} position={[0, -0.84, 0.07]} />}
+          {polar && <P geo={toro(0.11, 0.04)} color="#f4efe4" position={[0, -0.72, 0.03]} rotation={[Math.PI / 2, 0, 0]} />}
           {!pij && <P geo={cajaR(0.23, 0.05, 0.37, 0.02)} color="#3a2416" position={[0, -0.93, 0.07]} linea={0} />}
           {pij && <P geo={esf(0.1, 14)} color={PIEL} position={[0, -0.88, 0.05]} scale={[1, 0.6, 1.5]} />}
         </group>
       ))}
       <group position={[0, resp, 0]}>
         {/* torso: camisa leñadora a cuadros o pijama */}
-        <P geo={capsula(0.31, 0.42, 24)} color={SACO} mapa={mapaSaco} position={[0, 1.38, 0]} scale={[1, 1, 0.86]} />
-        {!pij && (
+        <P geo={capsula(0.31, 0.42, 24)} color={SACO} mapa={mapaSaco} position={[0, 1.38, 0]} scale={[gordo, 1, 0.86 * gordo]} />
+        {polar &&
+          [1.18, 1.38, 1.58].map((y, i) => <P key={i} geo={toro(0.322, 0.012)} color="#2468b0" position={[0, y, 0]} rotation={[Math.PI / 2, 0, 0]} scale={[1.1, 0.95, 1]} linea={0} silueta={0} />)}
+        {polar && <P geo={cajaR(0.03, 0.66, 0.03, 0.01)} color="#c8ccd4" position={[0, 1.38, 0.3]} linea={0} silueta={0} />}
+        {!pij && !polar && (
           <>
             <P geo={cajaR(0.03, 0.62, 0.03, 0.01)} color="#2a1c18" position={[0, 1.38, 0.27]} linea={0} silueta={0} />
             {[1.6, 1.42, 1.24].map((y, i) => (
@@ -313,9 +319,9 @@ export const TioCanada: React.FC<{t: number; anda: number; brazos: number; salud
           const oz = lerp(oz0, -0.45, susto);
           return (
             <group key={s} position={[s * 0.37, 1.64, 0]} rotation={[ox, 0, s * 0.12 + oz * s]}>
-              <P geo={capsula(0.085, 0.3)} color={SACO} mapa={mapaSaco} position={[0, -0.18, 0]} />
-              <P geo={capsula(0.07, 0.26)} color={SACO} mapa={mapaSaco} position={[0, -0.5, 0]} />
-              {pij ? <P geo={esf(0.085, 18)} color={PIEL} position={[0, -0.72, 0.01]} scale={[1, 1.1, 0.8]} /> : <P geo={esf(0.09, 18)} color="#5a3a26" position={[0, -0.72, 0.01]} scale={[1, 1.1, 0.85]} />}
+              <P geo={capsula(0.085 * gordo, 0.3)} color={SACO} mapa={mapaSaco} position={[0, -0.18, 0]} />
+              <P geo={capsula(0.07 * gordo, 0.26)} color={SACO} mapa={mapaSaco} position={[0, -0.5, 0]} />
+              {pij ? <P geo={esf(0.085, 18)} color={PIEL} position={[0, -0.72, 0.01]} scale={[1, 1.1, 0.8]} /> : <P geo={esf(0.09, 18)} color={polar ? '#e0453a' : '#5a3a26'} position={[0, -0.72, 0.01]} scale={[1, 1.1, 0.85]} />}
             </group>
           );
         })}
@@ -343,7 +349,14 @@ export const TioCanada: React.FC<{t: number; anda: number; brazos: number; salud
               <P geo={capsula(0.012, 0.06)} color="#5a3e2a" position={[s * 0.1, 0.15 + susto * 0.04, 0.27]} rotation={[0, 0, Math.PI / 2 + s * 0.15]} linea={0} silueta={0} />
             </group>
           ))}
-          {pij ? (
+          {polar ? (
+            <>
+              {/* capucha de parka con borde de piel */}
+              <P geo={G('capuchaParka', () => new THREE.SphereGeometry(0.37, 32, 20, Math.PI, Math.PI))} color={SACO} position={[0, 0.03, 0.1]} scale={[1, 1.06, 1.25]} doble />
+              <P geo={toro(0.3, 0.075)} color="#f4efe4" position={[0, 0.03, 0.13]} scale={[0.95, 1.08, 1]} />
+              <P geo={toro(0.24, 0.07)} color="#e0453a" position={[0, -0.27, 0.02]} rotation={[Math.PI / 2 - 0.15, 0, 0]} />
+            </>
+          ) : pij ? (
             <>
               {/* gorro de dormir */}
               <P geo={G('gorroDormir', () => new THREE.ConeGeometry(0.29, 0.55, 28, 1, true))} color="#8fb8e8" position={[0, 0.34, -0.08]} rotation={[-0.7, 0, 0]} doble />
@@ -365,17 +378,17 @@ export const TioCanada: React.FC<{t: number; anda: number; brazos: number; salud
 };
 
 // ---------- jaula de transporte ----------
-const JW = 0.66;
-const JH = 0.44;
-const JD = 0.44;
+export const JW = 0.66;
+export const JH = 0.44;
+export const JD = 0.44;
 const BARRA = '#c3c7cf';
 /** Jaula de alambre con bandeja azul y manija. Puerta en +X, bisagra abajo. */
-const Jaula: React.FC<{abre?: number}> = ({abre = 0}) => {
+export const Jaula: React.FC<{abre?: number; bandeja?: string}> = ({abre = 0, bandeja = '#3f7fc8'}) => {
   const barrasX = 9;
   const barrasZ = 6;
   return (
     <group>
-      <P geo={cajaR(JW + 0.04, 0.07, JD + 0.04, 0.02)} color="#3f7fc8" position={[0, 0.035, 0]} />
+      <P geo={cajaR(JW + 0.04, 0.07, JD + 0.04, 0.02)} color={bandeja} position={[0, 0.035, 0]} />
       {/* esquinas y marcos */}
       {[-1, 1].map((sx) => [-1, 1].map((sz) => <P key={`${sx}${sz}`} geo={cil(0.008, 0.008, JH, 6)} color={BARRA} position={[(sx * JW) / 2, JH / 2, (sz * JD) / 2]} linea={0} silueta={0.9} />))}
       {[-1, 1].map((sz) => <P key={`t${sz}`} geo={cil(0.008, 0.008, JW, 6)} color={BARRA} position={[0, JH, (sz * JD) / 2]} rotation={[0, 0, Math.PI / 2]} linea={0} silueta={0.9} />)}
@@ -974,18 +987,18 @@ const EN_PATIO = new Set<Tramo>(['tio', 'patio', 'agua', 'toca', 'muerde', 'salv
 const EN_COCINA = new Set<Tramo>(['cocina', 'manos', 'abre', 'rompe', 'explora']);
 const NOCHE = new Set<Tramo>(['noche', 'explora']);
 
-const orb = (o: V3, d: number, az: number, el: number, fov: number) => ({
+export const orb = (o: V3, d: number, az: number, el: number, fov: number) => ({
   pos: new THREE.Vector3(o[0] + Math.sin(az) * Math.cos(el) * d, o[1] + Math.sin(el) * d, o[2] + Math.cos(az) * Math.cos(el) * d),
   obj: new THREE.Vector3(...o),
   fov,
 });
-const orbP = (t: number, o: V3, d: number, az: number, el: number, fov: number): Pose => {
+export const orbP = (t: number, o: V3, d: number, az: number, el: number, fov: number): Pose => {
   const c = orb(o, d, az, el, fov);
   return [t, [c.pos.x, c.pos.y, c.pos.z], o, fov];
 };
 type Cam = {pos: THREE.Vector3; obj: THREE.Vector3; fov: number};
 /** Corte seco: elige el último plano cuyo tiempo ya pasó (con un leve empuje dentro del plano). */
-const cortes = (t: number, planos: [number, V3, number, number, number, number][]): Cam => {
+export const cortes = (t: number, planos: [number, V3, number, number, number, number][]): Cam => {
   let p = planos[0];
   for (const q of planos) if (t >= q[0]) p = q;
   const [t0, o, d, az, el, fov] = p;
@@ -1598,7 +1611,7 @@ Object.assign(ICONOS, {
 });
 
 /** Flecha corta que apunta al animal y nombre que salta con rebote. */
-const NombreFlecha: React.FC<{t: number; t0: number; texto: string; x: number; y: number; desde: [number, number]; punta: [number, number]; hasta: number}> = ({t, t0, texto, x, y, desde, punta, hasta}) => {
+export const NombreFlecha: React.FC<{t: number; t0: number; texto: string; x: number; y: number; desde: [number, number]; punta: [number, number]; hasta: number}> = ({t, t0, texto, x, y, desde, punta, hasta}) => {
   const dt = t - t0;
   if (dt < 0) return null;
   const traza = cl(dt / 0.3);
@@ -1690,7 +1703,7 @@ const ROJAS = new Set([
 const Subtitulo = crearSubtitulo(datos, ROJAS);
 
 /** Sello que aparece y se va. */
-const SelloBreve: React.FC<{t: number; t0: number; t1: number; texto: string; color: string; top: number}> = ({t, t0, t1, texto, color, top}) => {
+export const SelloBreve: React.FC<{t: number; t0: number; t1: number; texto: string; color: string; top: number}> = ({t, t0, t1, texto, color, top}) => {
   if (t > t1 + 0.25 || t < t0 - 0.1) return null;
   return (
     <div style={{opacity: 1 - cl((t - t1) / 0.25)}}>

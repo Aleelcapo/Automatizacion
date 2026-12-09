@@ -6,7 +6,7 @@
    "scene": "zorro1",
    "sfx": [
     [
-     "coin",
+     "zorro",
      "ártico."
     ]
    ],
@@ -1187,6 +1187,18 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "pop",
+     "zapatos,"
+    ],
+    [
+     "pop",
+     "sillón"
+    ],
+    [
+     "pop",
+     "cama."
     ]
    ],
    "start": 37.25,
@@ -1572,6 +1584,14 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "whoosh",
+     "salta"
+    ],
+    [
+     "thud",
+     "alfombra."
     ]
    ],
    "start": 49.08,
@@ -1656,6 +1676,14 @@
   {
    "scene": "zorro10",
    "sfx": [
+    [
+     "whoosh",
+     "salta"
+    ],
+    [
+     "nieve",
+     "clava"
+    ],
     [
      "stamp",
      "cazar."
@@ -1887,6 +1915,10 @@
   {
    "scene": "zorro11",
    "sfx": [
+    [
+     "nieve",
+     "lanzándose"
+    ],
     [
      "coin",
      "cabeza."

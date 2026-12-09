@@ -10,7 +10,7 @@
    "keys": [],
    "sfx": [
     [
-     "coin",
+     "zorro",
      "ártico."
     ]
    ]
@@ -68,6 +68,18 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "pop",
+     "zapatos,"
+    ],
+    [
+     "pop",
+     "sillón"
+    ],
+    [
+     "pop",
+     "cama."
     ]
    ]
   },
@@ -85,6 +97,14 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "whoosh",
+     "salta"
+    ],
+    [
+     "thud",
+     "alfombra."
     ]
    ]
   },
@@ -93,6 +113,14 @@
    "text": "Es que caza ratoncitos que caminan bajo la nieve. Los escucha, salta alto y se clava de cabeza. Esa es su forma de cazar.",
    "keys": [],
    "sfx": [
+    [
+     "whoosh",
+     "salta"
+    ],
+    [
+     "nieve",
+     "clava"
+    ],
     [
      "stamp",
      "cazar."
@@ -104,6 +132,10 @@
    "text": "Ahora sí, entiendes al zorro ártico. Y lo mejor es verlo en la nieve… lanzándose de cabeza.",
    "keys": [],
    "sfx": [
+    [
+     "nieve",
+     "lanzándose"
+    ],
     [
      "coin",
      "cabeza."
