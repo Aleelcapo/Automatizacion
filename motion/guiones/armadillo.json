@@ -1,0 +1,127 @@
+{
+ "id": "armadillo",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "armadillo1",
+   "text": "Si tu tío Claudio vuelve de Brasil y te regala un animalito con armadura, orejitas y una cola dura como de dinosaurio… felicidades, tienes un armadillo.",
+   "keys": [],
+   "sfx": [
+    [
+     "armadura",
+     "armadillo."
+    ]
+   ]
+  },
+  {
+   "scene": "armadillo2",
+   "text": "Lo pones en una caja, le das fruta y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "armadillo3",
+   "text": "Pero a los días no quiere comer nada.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "armadillo4",
+   "text": "Es que el armadillo come hormigas y termitas. Las encuentra con el olfato y las atrapa con una lengua larga y pegajosa. Esa es su comida.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "comida."
+    ]
+   ]
+  },
+  {
+   "scene": "armadillo5",
+   "text": "Pero lo tocas y se cierra como una pelota.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ],
+    [
+     "pop",
+     "cierra"
+    ]
+   ]
+  },
+  {
+   "scene": "armadillo6",
+   "text": "Es que el armadillo de tres bandas es uno de los únicos que se puede hacer bolita completo: mete la cabeza, las patas y la cola, y no queda ni un hueco. Así ningún animal lo puede morder. Ese es su escudo.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "escudo."
+    ]
+   ]
+  },
+  {
+   "scene": "armadillo7",
+   "text": "Pero luego notas que tropieza con todo.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ],
+    [
+     "thud",
+     "tropieza"
+    ]
+   ]
+  },
+  {
+   "scene": "armadillo8",
+   "text": "Es que ve muy mal. Se guía casi todo por el olfato, con la nariz pegada al suelo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "armadillo9",
+   "text": "Pero en invierno lo encuentras frío y quieto.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "armadillo10",
+   "text": "Es que su cuerpo es más frío que el de otros mamíferos y casi no tiene grasa. Con el frío se enferma. Necesita calor. Ese es su clima.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "clima."
+    ]
+   ]
+  },
+  {
+   "scene": "armadillo11",
+   "text": "Ahora sí, entiendes al armadillo. Y si lo ves hecho bolita… no es una pelota: es un armadillo con miedo.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "miedo."
+    ]
+   ]
+  }
+ ]
+}

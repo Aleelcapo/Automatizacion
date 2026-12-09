@@ -1,0 +1,2096 @@
+{
+ "id": "lemur",
+ "duration": 63.97,
+ "beats": [
+  {
+   "scene": "lemur1",
+   "sfx": [
+    [
+     "coin",
+     "lémur."
+    ]
+   ],
+   "start": 0.0,
+   "dur": 9.85,
+   "text": "Si tu tío Claudio vuelve de Madagascar y te regala un animal gris, con ojos naranjas y una cola larguísima con anillos blancos y negros… felicidades, tienes un lémur.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.265,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.265,
+     "e": 0.385,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.385,
+     "e": 0.545,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.545,
+     "e": 0.985,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.985,
+     "e": 1.345,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.345,
+     "e": 1.465,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.465,
+     "e": 2.185,
+     "w": "Madagascar",
+     "a": [
+      "madagascar"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.185,
+     "e": 2.305,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.305,
+     "e": 2.425,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.425,
+     "e": 2.725,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.725,
+     "e": 2.885,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.885,
+     "e": 3.145,
+     "w": "animal",
+     "a": [
+      "animal"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.145,
+     "e": 3.745,
+     "w": "gris,",
+     "a": [
+      "gris"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.01,
+     "e": 4.155,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.155,
+     "e": 4.355,
+     "w": "ojos",
+     "a": [
+      "ojos"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.355,
+     "e": 4.975,
+     "w": "naranjas",
+     "a": [
+      "naranjas"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.975,
+     "e": 5.155,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.155,
+     "e": 5.275,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.275,
+     "e": 5.475,
+     "w": "cola",
+     "a": [
+      "cola"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.475,
+     "e": 6.375,
+     "w": "larguísima",
+     "a": [
+      "larguísima"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.375,
+     "e": 6.555,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.555,
+     "e": 6.815,
+     "w": "anillos",
+     "a": [
+      "anillos"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.815,
+     "e": 7.395,
+     "w": "blancos",
+     "a": [
+      "blancos"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.395,
+     "e": 7.515,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.515,
+     "e": 7.955,
+     "w": "negros…",
+     "a": [
+      "negros"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.2,
+     "e": 8.655,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.03,
+     "e": 9.215,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.215,
+     "e": 9.415,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.415,
+     "e": 9.715,
+     "w": "lémur.",
+     "a": [
+      "lémur"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "lemur2",
+   "sfx": [],
+   "start": 9.85,
+   "dur": 2.48,
+   "text": "Lo pones en un cuarto con un plátano y listo.",
+   "words": [
+    {
+     "t": 9.97,
+     "e": 10.075,
+     "w": "Lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.075,
+     "e": 10.275,
+     "w": "pones",
+     "a": [
+      "pones"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.275,
+     "e": 10.415,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.415,
+     "e": 10.535,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.535,
+     "e": 10.795,
+     "w": "cuarto",
+     "a": [
+      "cuarto"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.795,
+     "e": 11.015,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.015,
+     "e": 11.155,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.155,
+     "e": 11.555,
+     "w": "plátano",
+     "a": [
+      "plátano"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.555,
+     "e": 11.855,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.855,
+     "e": 12.45,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "lemur3",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 12.33,
+   "dur": 5.55,
+   "text": "Pero a la mañana lo ves sentado con los brazos abiertos, mirando la ventana, como haciendo yoga.",
+   "words": [
+    {
+     "t": 12.45,
+     "e": 12.575,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.575,
+     "e": 12.655,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.655,
+     "e": 12.715,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.715,
+     "e": 12.995,
+     "w": "mañana",
+     "a": [
+      "mañana"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.995,
+     "e": 13.255,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.255,
+     "e": 13.375,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.375,
+     "e": 13.955,
+     "w": "sentado",
+     "a": [
+      "sentado"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.955,
+     "e": 14.135,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.135,
+     "e": 14.275,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.275,
+     "e": 14.555,
+     "w": "brazos",
+     "a": [
+      "brazos"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.555,
+     "e": 15.295,
+     "w": "abiertos,",
+     "a": [
+      "abiertos"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.54,
+     "e": 15.865,
+     "w": "mirando",
+     "a": [
+      "mirando"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.865,
+     "e": 16.005,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.005,
+     "e": 16.565,
+     "w": "ventana,",
+     "a": [
+      "ventana"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.925,
+     "e": 17.065,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.065,
+     "e": 17.365,
+     "w": "haciendo",
+     "a": [
+      "haciendo"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.365,
+     "e": 17.685,
+     "w": "yoga.",
+     "a": [
+      "yoga"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "lemur4",
+   "sfx": [
+    [
+     "stamp",
+     "sol."
+    ]
+   ],
+   "start": 17.88,
+   "dur": 7.48,
+   "text": "Es que de noche se enfría, y en la mañana se sienta al sol con la panza al aire para calentarse. Necesita luz de verdad. Ese es su sol.",
+   "words": [
+    {
+     "t": 18.0,
+     "e": 18.115,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.115,
+     "e": 18.235,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.235,
+     "e": 18.355,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.355,
+     "e": 18.515,
+     "w": "noche",
+     "a": [
+      "noche"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.515,
+     "e": 18.845,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.845,
+     "e": 19.175,
+     "w": "enfría,",
+     "a": [
+      "enfría"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.175,
+     "e": 19.405,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.405,
+     "e": 19.485,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.485,
+     "e": 19.585,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.585,
+     "e": 19.845,
+     "w": "mañana",
+     "a": [
+      "mañana"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.845,
+     "e": 20.065,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.065,
+     "e": 20.385,
+     "w": "sienta",
+     "a": [
+      "sienta"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.385,
+     "e": 20.525,
+     "w": "al",
+     "a": [
+      "al"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.525,
+     "e": 20.725,
+     "w": "sol",
+     "a": [
+      "sol"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.725,
+     "e": 20.945,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.945,
+     "e": 21.105,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.105,
+     "e": 21.485,
+     "w": "panza",
+     "a": [
+      "panza"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.485,
+     "e": 21.625,
+     "w": "al",
+     "a": [
+      "al"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.625,
+     "e": 21.845,
+     "w": "aire",
+     "a": [
+      "aire"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.845,
+     "e": 22.065,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.065,
+     "e": 22.95,
+     "w": "calentarse.",
+     "a": [
+      "calentarse"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.95,
+     "e": 23.395,
+     "w": "Necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.395,
+     "e": 23.635,
+     "w": "luz",
+     "a": [
+      "luz"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.635,
+     "e": 23.835,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.835,
+     "e": 24.055,
+     "w": "verdad.",
+     "a": [
+      "verdad"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.32,
+     "e": 24.565,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.565,
+     "e": 24.765,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.765,
+     "e": 24.925,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.925,
+     "e": 25.205,
+     "w": "sol.",
+     "a": [
+      "sol"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "lemur5",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 25.36,
+   "dur": 4.08,
+   "text": "Pero luego lo ves frotándose la cola en los brazos y agitándola contra tu perro.",
+   "words": [
+    {
+     "t": 25.48,
+     "e": 25.595,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.595,
+     "e": 25.815,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.815,
+     "e": 25.975,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.975,
+     "e": 26.115,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.115,
+     "e": 26.715,
+     "w": "frotándose",
+     "a": [
+      "frotándose"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.715,
+     "e": 26.875,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.875,
+     "e": 27.075,
+     "w": "cola",
+     "a": [
+      "cola"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.075,
+     "e": 27.235,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.235,
+     "e": 27.335,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.335,
+     "e": 27.775,
+     "w": "brazos",
+     "a": [
+      "brazos"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.775,
+     "e": 27.975,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.975,
+     "e": 28.555,
+     "w": "agitándola",
+     "a": [
+      "agitándola"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.555,
+     "e": 28.815,
+     "w": "contra",
+     "a": [
+      "contra"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.815,
+     "e": 28.995,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.995,
+     "e": 29.56,
+     "w": "perro.",
+     "a": [
+      "perro"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "lemur6",
+   "sfx": [],
+   "start": 29.44,
+   "dur": 8.99,
+   "text": "Es que tiene glándulas de olor en las muñecas. Se perfuma la cola y la agita hacia el otro. Es una pelea de olores. Así se resuelven las discusiones entre lémures.",
+   "words": [
+    {
+     "t": 29.56,
+     "e": 29.665,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.665,
+     "e": 29.745,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.745,
+     "e": 29.945,
+     "w": "tiene",
+     "a": [
+      "tiene"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.945,
+     "e": 30.445,
+     "w": "glándulas",
+     "a": [
+      "glándulas"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.445,
+     "e": 30.625,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.625,
+     "e": 30.845,
+     "w": "olor",
+     "a": [
+      "olor"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.845,
+     "e": 30.945,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.945,
+     "e": 31.065,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.065,
+     "e": 31.645,
+     "w": "muñecas.",
+     "a": [
+      "muñecas"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.98,
+     "e": 32.115,
+     "w": "Se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.115,
+     "e": 32.475,
+     "w": "perfuma",
+     "a": [
+      "perfuma"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.475,
+     "e": 32.635,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.635,
+     "e": 32.935,
+     "w": "cola",
+     "a": [
+      "cola"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.935,
+     "e": 33.195,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.195,
+     "e": 33.315,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.315,
+     "e": 33.695,
+     "w": "agita",
+     "a": [
+      "agita"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.695,
+     "e": 33.935,
+     "w": "hacia",
+     "a": [
+      "hacia"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.935,
+     "e": 34.095,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.095,
+     "e": 34.275,
+     "w": "otro.",
+     "a": [
+      "otro"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.61,
+     "e": 34.705,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.705,
+     "e": 34.845,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.845,
+     "e": 35.225,
+     "w": "pelea",
+     "a": [
+      "pelea"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.225,
+     "e": 35.325,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.325,
+     "e": 35.605,
+     "w": "olores.",
+     "a": [
+      "olores"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.07,
+     "e": 36.245,
+     "w": "Así",
+     "a": [
+      "así"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.245,
+     "e": 36.385,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.385,
+     "e": 36.785,
+     "w": "resuelven",
+     "a": [
+      "resuelven"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.785,
+     "e": 36.945,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.945,
+     "e": 37.445,
+     "w": "discusiones",
+     "a": [
+      "discusiones"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.445,
+     "e": 37.745,
+     "w": "entre",
+     "a": [
+      "entre"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.745,
+     "e": 38.085,
+     "w": "lémures.",
+     "a": [
+      "lémures"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "lemur7",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 38.43,
+   "dur": 3.92,
+   "text": "Pero un día tu mamá le grita y el lémur la ignora… pero a ti te pega.",
+   "words": [
+    {
+     "t": 38.55,
+     "e": 38.665,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.665,
+     "e": 38.825,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.825,
+     "e": 39.005,
+     "w": "día",
+     "a": [
+      "día"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.005,
+     "e": 39.165,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.165,
+     "e": 39.405,
+     "w": "mamá",
+     "a": [
+      "mamá"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.405,
+     "e": 39.485,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.485,
+     "e": 39.905,
+     "w": "grita",
+     "a": [
+      "grita"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.905,
+     "e": 40.185,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.185,
+     "e": 40.345,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.345,
+     "e": 40.665,
+     "w": "lémur",
+     "a": [
+      "lémur"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.665,
+     "e": 40.785,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.785,
+     "e": 41.125,
+     "w": "ignora…",
+     "a": [
+      "ignora"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.445,
+     "e": 41.565,
+     "w": "pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.565,
+     "e": 41.685,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.685,
+     "e": 41.745,
+     "w": "ti",
+     "a": [
+      "ti"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.745,
+     "e": 41.905,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.905,
+     "e": 42.145,
+     "w": "pega.",
+     "a": [
+      "pega"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "lemur8",
+   "sfx": [
+    [
+     "stamp",
+     "gobierno."
+    ]
+   ],
+   "start": 42.35,
+   "dur": 7.1,
+   "text": "Es que en su grupo mandan las hembras. Ellas comen primero, eligen el mejor lugar y ponen orden. Ese es su gobierno.",
+   "words": [
+    {
+     "t": 42.47,
+     "e": 42.595,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.595,
+     "e": 42.675,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.675,
+     "e": 42.775,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.775,
+     "e": 42.895,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.895,
+     "e": 43.155,
+     "w": "grupo",
+     "a": [
+      "grupo"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.155,
+     "e": 43.515,
+     "w": "mandan",
+     "a": [
+      "mandan"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.515,
+     "e": 43.715,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.715,
+     "e": 44.115,
+     "w": "hembras.",
+     "a": [
+      "hembras"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.56,
+     "e": 44.835,
+     "w": "Ellas",
+     "a": [
+      "ellas"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.835,
+     "e": 45.015,
+     "w": "comen",
+     "a": [
+      "comen"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.015,
+     "e": 45.515,
+     "w": "primero,",
+     "a": [
+      "primero"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.895,
+     "e": 46.155,
+     "w": "eligen",
+     "a": [
+      "eligen"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.155,
+     "e": 46.335,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.335,
+     "e": 46.595,
+     "w": "mejor",
+     "a": [
+      "mejor"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.595,
+     "e": 46.955,
+     "w": "lugar",
+     "a": [
+      "lugar"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.955,
+     "e": 47.215,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.215,
+     "e": 47.515,
+     "w": "ponen",
+     "a": [
+      "ponen"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.515,
+     "e": 47.735,
+     "w": "orden.",
+     "a": [
+      "orden"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.16,
+     "e": 48.485,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.485,
+     "e": 48.685,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.685,
+     "e": 48.825,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.825,
+     "e": 49.125,
+     "w": "gobierno.",
+     "a": [
+      "gobierno"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "lemur9",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 49.45,
+   "dur": 1.56,
+   "text": "Pero tampoco quiere estar solo.",
+   "words": [
+    {
+     "t": 49.57,
+     "e": 49.685,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.685,
+     "e": 49.945,
+     "w": "tampoco",
+     "a": [
+      "tampoco"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.945,
+     "e": 50.225,
+     "w": "quiere",
+     "a": [
+      "quiere"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.225,
+     "e": 50.485,
+     "w": "estar",
+     "a": [
+      "estar"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.485,
+     "e": 50.785,
+     "w": "solo.",
+     "a": [
+      "solo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "lemur10",
+   "sfx": [],
+   "start": 51.01,
+   "dur": 5.71,
+   "text": "Es que vive en grupos de quince o veinte, y solo se estresa. Y además está en peligro de extinción.",
+   "words": [
+    {
+     "t": 51.13,
+     "e": 51.205,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.205,
+     "e": 51.345,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.345,
+     "e": 51.475,
+     "w": "vive",
+     "a": [
+      "vive"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.475,
+     "e": 51.605,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.605,
+     "e": 51.825,
+     "w": "grupos",
+     "a": [
+      "grupos"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.825,
+     "e": 52.065,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.065,
+     "e": 52.505,
+     "w": "15",
+     "a": [
+      "quince",
+      "15"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.505,
+     "e": 52.745,
+     "w": "o",
+     "a": [
+      "o"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.745,
+     "e": 53.105,
+     "w": "20",
+     "a": [
+      "veinte",
+      "20"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.105,
+     "e": 53.625,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.625,
+     "e": 53.925,
+     "w": "solo",
+     "a": [
+      "solo"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.925,
+     "e": 54.125,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.125,
+     "e": 54.65,
+     "w": "estresa.",
+     "a": [
+      "estresa"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.685,
+     "e": 54.745,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.745,
+     "e": 55.025,
+     "w": "además",
+     "a": [
+      "además"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.025,
+     "e": 55.345,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.345,
+     "e": 55.465,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.465,
+     "e": 55.865,
+     "w": "peligro",
+     "a": [
+      "peligro"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.865,
+     "e": 55.945,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.945,
+     "e": 56.465,
+     "w": "extinción.",
+     "a": [
+      "extinción"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "lemur11",
+   "sfx": [
+    [
+     "coin",
+     "familia."
+    ]
+   ],
+   "start": 56.72,
+   "dur": 7.25,
+   "text": "Ahora sí, entiendes al lémur. Y lo mejor que puedes hacer es dejarlo en Madagascar… tomando sol con su familia.",
+   "words": [
+    {
+     "t": 56.84,
+     "e": 56.995,
+     "w": "Ahora",
+     "a": [
+      "ahora"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.995,
+     "e": 57.295,
+     "w": "sí,",
+     "a": [
+      "sí"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.545,
+     "e": 57.785,
+     "w": "entiendes",
+     "a": [
+      "entiendes"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.785,
+     "e": 58.025,
+     "w": "al",
+     "a": [
+      "al"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.025,
+     "e": 58.71,
+     "w": "lémur.",
+     "a": [
+      "lémur"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.71,
+     "e": 58.795,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.795,
+     "e": 58.855,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.855,
+     "e": 59.075,
+     "w": "mejor",
+     "a": [
+      "mejor"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.075,
+     "e": 59.195,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.195,
+     "e": 59.435,
+     "w": "puedes",
+     "a": [
+      "puedes"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.435,
+     "e": 59.755,
+     "w": "hacer",
+     "a": [
+      "hacer"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.755,
+     "e": 59.935,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.935,
+     "e": 60.395,
+     "w": "dejarlo",
+     "a": [
+      "dejarlo"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.395,
+     "e": 60.475,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.475,
+     "e": 61.33,
+     "w": "Madagascar…",
+     "a": [
+      "madagascar"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.335,
+     "e": 61.655,
+     "w": "tomando",
+     "a": [
+      "tomando"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.655,
+     "e": 61.935,
+     "w": "sol",
+     "a": [
+      "sol"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.935,
+     "e": 62.135,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.135,
+     "e": 62.275,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.275,
+     "e": 62.655,
+     "w": "familia.",
+     "a": [
+      "familia"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}

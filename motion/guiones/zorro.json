@@ -1,0 +1,114 @@
+{
+ "id": "zorro",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "zorro1",
+   "text": "Si tu tío Claudio vuelve de Islandia y te regala un zorrito blanquísimo, con orejas cortitas y una cola esponjosa… felicidades, tienes un zorro ártico.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "ártico."
+    ]
+   ]
+  },
+  {
+   "scene": "zorro2",
+   "text": "Le pones una camita en tu cuarto y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "zorro3",
+   "text": "Pero a los días lo ves jadeando, tirado en el piso.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "zorro4",
+   "text": "Es que tiene uno de los abrigos más calientes del mundo: aguanta setenta grados bajo cero sin temblar. En tu casa calentita se cocina. Necesita frío de verdad. Ese es su clima.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "clima."
+    ]
+   ]
+  },
+  {
+   "scene": "zorro5",
+   "text": "Pero luego se le cae el pelo blanco y se pone café.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "zorro6",
+   "text": "Es que cambia de abrigo con las estaciones. En invierno es blanco para esconderse en la nieve, y en verano es café para esconderse entre las rocas. No está enfermo: se está disfrazando.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "zorro7",
+   "text": "Pero un día encuentras comida escondida en tus zapatos, en el sillón y debajo de la cama.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "zorro8",
+   "text": "Es que en el Ártico la comida escasea, así que esconde lo que sobra para después. Para él, tu casa es una despensa.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "zorro9",
+   "text": "Pero también salta de cabeza contra la alfombra.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "zorro10",
+   "text": "Es que caza ratoncitos que caminan bajo la nieve. Los escucha, salta alto y se clava de cabeza. Esa es su forma de cazar.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "cazar."
+    ]
+   ]
+  },
+  {
+   "scene": "zorro11",
+   "text": "Ahora sí, entiendes al zorro ártico. Y lo mejor es verlo en la nieve… lanzándose de cabeza.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "cabeza."
+    ]
+   ]
+  }
+ ]
+}

@@ -276,7 +276,47 @@ def grunido():
     return 0.85 * y / (np.abs(y).max() + 1e-9)
 
 
-SFX = dict(mapache=mapache, latas=latas, mordida=mordida, grunido=grunido, abismo=abismo, crack=crack, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
+def chillido():
+    """Chillido áspero de lechuza de campanario: soplido agudo que baja."""
+    d = 1.3; t = t_(d)
+    x = rng.standard_normal(len(t))
+    banda = x - lowpass(x, 1800)
+    banda = lowpass(banda, 5200)
+    env_ = np.minimum(1, t / 0.06) * np.exp(-np.maximum(0, t - 0.35) * 3.5)
+    tono = np.sin(2 * np.pi * np.cumsum(3200 - 1100 * t / d) / SR) * 0.25
+    y = (banda / (np.abs(banda).max() + 1e-9) + tono) * env_
+    return 0.7 * y / (np.abs(y).max() + 1e-9)
+
+
+def chirrido():
+    """Chirridos agudos de nutria: tres pitidos cortos que suben."""
+    d = 0.9; t = t_(d)
+    y = np.zeros(len(t))
+    for k, (t0, f0) in enumerate(((0.0, 1500), (0.22, 1800), (0.42, 2100))):
+        tt = t_(0.16)
+        f = f0 + 900 * tt / 0.16
+        c = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * tt / 0.16) ** 0.7
+        c += 0.3 * np.sin(2 * np.pi * np.cumsum(2 * f) / SR) * np.sin(np.pi * tt / 0.16)
+        i = int(t0 * SR)
+        y[i:i + len(c)] += c[:len(y) - i]
+    return 0.5 * y / (np.abs(y).max() + 1e-9)
+
+
+def armadura():
+    """Toc-toc sobre caparazón duro y un rodar corto."""
+    d = 1.0; t = t_(d)
+    y = np.zeros(len(t))
+    for t0 in (0.0, 0.16):
+        tt = t_(0.12)
+        c = (np.sin(2 * np.pi * 420 * tt) + 0.6 * np.sin(2 * np.pi * 980 * tt) + 0.3 * np.sin(2 * np.pi * 1730 * tt)) * np.exp(-tt * 45)
+        i = int(t0 * SR)
+        y[i:i + len(c)] += c[:len(y) - i]
+    ruido = rng.standard_normal(len(t)) * (t > 0.35) * np.exp(-np.maximum(0, t - 0.35) * 4)
+    y += 0.25 * lowpass(ruido, 400) * (1 + 0.5 * np.sin(2 * np.pi * 9 * t))
+    return 0.6 * y / (np.abs(y).max() + 1e-9)
+
+
+SFX = dict(mapache=mapache, latas=latas, mordida=mordida, grunido=grunido, abismo=abismo, crack=crack, chillido=chillido, chirrido=chirrido, armadura=armadura, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
            gavel=gavel, stamp=stamp)
 
 
