@@ -1,0 +1,114 @@
+{
+ "id": "nutria",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "nutria1",
+   "text": "Si tu tío Claudio vuelve de Indonesia y te regala un animalito café, alargado, con bigotes y manitas que agarran todo… felicidades, tienes una nutria.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "nutria."
+    ]
+   ]
+  },
+  {
+   "scene": "nutria2",
+   "text": "La pones en un cuarto con una cubeta de agua y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "nutria3",
+   "text": "Pero a los días ves que no para de chillar.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "nutria4",
+   "text": "Es que la nutria enana vive en familias de hasta quince, y se habla todo el tiempo: tiene más de diez sonidos distintos. Sola grita llamando a los suyos. Esa es su familia.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "familia."
+    ]
+   ]
+  },
+  {
+   "scene": "nutria5",
+   "text": "Pero luego la casa entera huele mal.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "nutria6",
+   "text": "Es que marca su territorio con caca, siempre en los mismos rincones. Para ella eso es dejar su firma. Para ti es un olor que no se va.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "nutria7",
+   "text": "Pero por más que le des, siempre quiere comer.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "nutria8",
+   "text": "Es que pierde el calor rápido en el agua, así que su cuerpo gasta muchísimo. Come cangrejos, caracoles y peces, y los abre con las manos. Necesita comida de verdad, y mucha.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "nutria9",
+   "text": "Pero tampoco le alcanza la cubeta.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "nutria10",
+   "text": "Es que la nutria es mitad pez: nada, bucea y juega en el agua todo el día. Necesita una piscina y un río de verdad. Ese es su mundo.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "mundo."
+    ]
+   ]
+  },
+  {
+   "scene": "nutria11",
+   "text": "Ahora sí, entiendes a la nutria. Y si la ves haciendo malabares con piedritas… no es un truco: está jugando.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "jugando."
+    ]
+   ]
+  }
+ ]
+}

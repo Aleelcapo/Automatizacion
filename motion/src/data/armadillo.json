@@ -1,0 +1,1982 @@
+{
+ "id": "armadillo",
+ "duration": 60.65,
+ "beats": [
+  {
+   "scene": "armadillo1",
+   "sfx": [
+    [
+     "coin",
+     "armadillo."
+    ]
+   ],
+   "start": 0.0,
+   "dur": 9.07,
+   "text": "Si tu tío Claudio vuelve de Brasil y te regala un animalito con armadura, orejitas y una cola dura como de dinosaurio… felicidades, tienes un armadillo.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.275,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.275,
+     "e": 0.395,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.395,
+     "e": 0.535,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.535,
+     "e": 0.995,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.995,
+     "e": 1.315,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.315,
+     "e": 1.455,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.455,
+     "e": 1.735,
+     "w": "Brasil",
+     "a": [
+      "brasil"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.735,
+     "e": 2.035,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.035,
+     "e": 2.135,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.135,
+     "e": 2.455,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.455,
+     "e": 2.595,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.595,
+     "e": 3.095,
+     "w": "animalito",
+     "a": [
+      "animalito"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.095,
+     "e": 3.275,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.275,
+     "e": 3.755,
+     "w": "armadura,",
+     "a": [
+      "armadura"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.155,
+     "e": 4.835,
+     "w": "orejitas",
+     "a": [
+      "orejitas"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.835,
+     "e": 5.115,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.115,
+     "e": 5.255,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.255,
+     "e": 5.475,
+     "w": "cola",
+     "a": [
+      "cola"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.475,
+     "e": 5.835,
+     "w": "dura",
+     "a": [
+      "dura"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.835,
+     "e": 6.095,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.095,
+     "e": 6.255,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.255,
+     "e": 6.895,
+     "w": "dinosaurio…",
+     "a": [
+      "dinosaurio"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.125,
+     "e": 7.625,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.04,
+     "e": 8.305,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.305,
+     "e": 8.425,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.425,
+     "e": 8.845,
+     "w": "armadillo.",
+     "a": [
+      "armadillo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "armadillo2",
+   "sfx": [],
+   "start": 9.07,
+   "dur": 2.83,
+   "text": "Lo pones en una caja, le das fruta y listo.",
+   "words": [
+    {
+     "t": 9.19,
+     "e": 9.305,
+     "w": "Lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.305,
+     "e": 9.525,
+     "w": "pones",
+     "a": [
+      "pones"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.525,
+     "e": 9.705,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.705,
+     "e": 9.865,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.865,
+     "e": 10.245,
+     "w": "caja,",
+     "a": [
+      "caja"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.525,
+     "e": 10.585,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.585,
+     "e": 10.745,
+     "w": "das",
+     "a": [
+      "das"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.745,
+     "e": 11.105,
+     "w": "fruta",
+     "a": [
+      "fruta"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.105,
+     "e": 11.425,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.425,
+     "e": 12.02,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "armadillo3",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 11.9,
+   "dur": 2.125,
+   "text": "Pero a los días no quiere comer nada.",
+   "words": [
+    {
+     "t": 12.02,
+     "e": 12.155,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.155,
+     "e": 12.255,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.255,
+     "e": 12.375,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.375,
+     "e": 12.595,
+     "w": "días",
+     "a": [
+      "días"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.595,
+     "e": 12.975,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.975,
+     "e": 13.215,
+     "w": "quiere",
+     "a": [
+      "quiere"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.215,
+     "e": 13.455,
+     "w": "comer",
+     "a": [
+      "comer"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.455,
+     "e": 13.815,
+     "w": "nada.",
+     "a": [
+      "nada"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "armadillo4",
+   "sfx": [
+    [
+     "stamp",
+     "comida."
+    ]
+   ],
+   "start": 14.025,
+   "dur": 8.245,
+   "text": "Es que el armadillo come hormigas y termitas. Las encuentra con el olfato y las atrapa con una lengua larga y pegajosa. Esa es su comida.",
+   "words": [
+    {
+     "t": 14.145,
+     "e": 14.245,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.245,
+     "e": 14.365,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.365,
+     "e": 14.445,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.445,
+     "e": 14.885,
+     "w": "armadillo",
+     "a": [
+      "armadillo"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.885,
+     "e": 15.205,
+     "w": "come",
+     "a": [
+      "come"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.205,
+     "e": 15.865,
+     "w": "hormigas",
+     "a": [
+      "hormigas"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.865,
+     "e": 16.005,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.005,
+     "e": 16.425,
+     "w": "termitas.",
+     "a": [
+      "termitas"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.915,
+     "e": 17.055,
+     "w": "Las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.055,
+     "e": 17.335,
+     "w": "encuentra",
+     "a": [
+      "encuentra"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.335,
+     "e": 17.675,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.675,
+     "e": 17.775,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.775,
+     "e": 18.175,
+     "w": "olfato",
+     "a": [
+      "olfato"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.175,
+     "e": 18.415,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.415,
+     "e": 18.575,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.575,
+     "e": 19.015,
+     "w": "atrapa",
+     "a": [
+      "atrapa"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.015,
+     "e": 19.175,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.175,
+     "e": 19.335,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.335,
+     "e": 19.675,
+     "w": "lengua",
+     "a": [
+      "lengua"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.675,
+     "e": 20.255,
+     "w": "larga",
+     "a": [
+      "larga"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.255,
+     "e": 20.355,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.355,
+     "e": 20.855,
+     "w": "pegajosa.",
+     "a": [
+      "pegajosa"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.23,
+     "e": 21.535,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.535,
+     "e": 21.615,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.615,
+     "e": 21.755,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.755,
+     "e": 22.075,
+     "w": "comida.",
+     "a": [
+      "comida"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "armadillo5",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 22.27,
+   "dur": 2.195,
+   "text": "Pero lo tocas y se cierra como una pelota.",
+   "words": [
+    {
+     "t": 22.39,
+     "e": 22.525,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.525,
+     "e": 22.685,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.685,
+     "e": 23.065,
+     "w": "tocas",
+     "a": [
+      "tocas"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.065,
+     "e": 23.325,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.325,
+     "e": 23.445,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.445,
+     "e": 23.845,
+     "w": "cierra",
+     "a": [
+      "cierra"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.845,
+     "e": 24.085,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.085,
+     "e": 24.265,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.265,
+     "e": 24.585,
+     "w": "pelota.",
+     "a": [
+      "pelota"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "armadillo6",
+   "sfx": [
+    [
+     "stamp",
+     "escudo."
+    ]
+   ],
+   "start": 24.465,
+   "dur": 11.84,
+   "text": "Es que el armadillo de tres bandas es uno de los únicos que se puede hacer bolita completo: mete la cabeza, las patas y la cola, y no queda ni un hueco. Así ningún animal lo puede morder. Ese es su escudo.",
+   "words": [
+    {
+     "t": 24.585,
+     "e": 25.055,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.055,
+     "e": 25.175,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.175,
+     "e": 25.275,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.275,
+     "e": 25.655,
+     "w": "armadillo",
+     "a": [
+      "armadillo"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.655,
+     "e": 25.815,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.815,
+     "e": 26.015,
+     "w": "tres",
+     "a": [
+      "tres"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.015,
+     "e": 26.395,
+     "w": "bandas",
+     "a": [
+      "bandas"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.395,
+     "e": 26.595,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.595,
+     "e": 26.775,
+     "w": "uno",
+     "a": [
+      "uno"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.775,
+     "e": 26.855,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.855,
+     "e": 26.975,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.975,
+     "e": 27.355,
+     "w": "únicos",
+     "a": [
+      "únicos"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.355,
+     "e": 27.535,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.535,
+     "e": 27.655,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.655,
+     "e": 27.835,
+     "w": "puede",
+     "a": [
+      "puede"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.835,
+     "e": 28.015,
+     "w": "hacer",
+     "a": [
+      "hacer"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.015,
+     "e": 28.475,
+     "w": "bolita",
+     "a": [
+      "bolita"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.475,
+     "e": 28.815,
+     "w": "completo:",
+     "a": [
+      "completo"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.285,
+     "e": 29.405,
+     "w": "mete",
+     "a": [
+      "mete"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.405,
+     "e": 29.585,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.585,
+     "e": 29.965,
+     "w": "cabeza,",
+     "a": [
+      "cabeza"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.305,
+     "e": 30.465,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.465,
+     "e": 30.965,
+     "w": "patas",
+     "a": [
+      "patas"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.965,
+     "e": 31.145,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.145,
+     "e": 31.265,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.265,
+     "e": 31.525,
+     "w": "cola,",
+     "a": [
+      "cola"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.525,
+     "e": 31.855,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.855,
+     "e": 32.055,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.055,
+     "e": 32.315,
+     "w": "queda",
+     "a": [
+      "queda"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.315,
+     "e": 32.615,
+     "w": "ni",
+     "a": [
+      "ni"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.615,
+     "e": 32.755,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.755,
+     "e": 33.095,
+     "w": "hueco.",
+     "a": [
+      "hueco"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.39,
+     "e": 33.615,
+     "w": "Así",
+     "a": [
+      "así"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.615,
+     "e": 33.935,
+     "w": "ningún",
+     "a": [
+      "ningún"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.935,
+     "e": 34.255,
+     "w": "animal",
+     "a": [
+      "animal"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.255,
+     "e": 34.415,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.415,
+     "e": 34.595,
+     "w": "puede",
+     "a": [
+      "puede"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.595,
+     "e": 34.875,
+     "w": "morder.",
+     "a": [
+      "morder"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.24,
+     "e": 35.445,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.445,
+     "e": 35.585,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.585,
+     "e": 35.685,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.685,
+     "e": 36.025,
+     "w": "escudo.",
+     "a": [
+      "escudo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "armadillo7",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 36.305,
+   "dur": 1.975,
+   "text": "Pero luego notas que tropieza con todo.",
+   "words": [
+    {
+     "t": 36.425,
+     "e": 36.465,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.465,
+     "e": 36.685,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.685,
+     "e": 37.005,
+     "w": "notas",
+     "a": [
+      "notas"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.005,
+     "e": 37.145,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.145,
+     "e": 37.545,
+     "w": "tropieza",
+     "a": [
+      "tropieza"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.545,
+     "e": 37.825,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.825,
+     "e": 38.045,
+     "w": "todo.",
+     "a": [
+      "todo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "armadillo8",
+   "sfx": [],
+   "start": 38.28,
+   "dur": 4.66,
+   "text": "Es que ve muy mal. Se guía casi todo por el olfato, con la nariz pegada al suelo.",
+   "words": [
+    {
+     "t": 38.4,
+     "e": 38.495,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.495,
+     "e": 38.595,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.595,
+     "e": 38.715,
+     "w": "ve",
+     "a": [
+      "ve"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.715,
+     "e": 38.915,
+     "w": "muy",
+     "a": [
+      "muy"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.915,
+     "e": 39.155,
+     "w": "mal.",
+     "a": [
+      "mal"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.525,
+     "e": 39.695,
+     "w": "Se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.695,
+     "e": 39.865,
+     "w": "guía",
+     "a": [
+      "guía"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.865,
+     "e": 40.105,
+     "w": "casi",
+     "a": [
+      "casi"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.105,
+     "e": 40.405,
+     "w": "todo",
+     "a": [
+      "todo"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.405,
+     "e": 40.625,
+     "w": "por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.625,
+     "e": 40.725,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.725,
+     "e": 41.165,
+     "w": "olfato,",
+     "a": [
+      "olfato"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.165,
+     "e": 41.525,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.525,
+     "e": 41.665,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.665,
+     "e": 41.965,
+     "w": "nariz",
+     "a": [
+      "nariz"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.965,
+     "e": 42.305,
+     "w": "pegada",
+     "a": [
+      "pegada"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.305,
+     "e": 42.485,
+     "w": "al",
+     "a": [
+      "al"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.485,
+     "e": 42.785,
+     "w": "suelo.",
+     "a": [
+      "suelo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "armadillo9",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 42.94,
+   "dur": 2.74,
+   "text": "Pero en invierno lo encuentras frío y quieto.",
+   "words": [
+    {
+     "t": 43.06,
+     "e": 43.205,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.205,
+     "e": 43.325,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.325,
+     "e": 43.725,
+     "w": "invierno",
+     "a": [
+      "invierno"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.725,
+     "e": 43.985,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.985,
+     "e": 44.445,
+     "w": "encuentras",
+     "a": [
+      "encuentras"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.445,
+     "e": 44.925,
+     "w": "frío",
+     "a": [
+      "frío"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.925,
+     "e": 45.145,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.145,
+     "e": 45.8,
+     "w": "quieto.",
+     "a": [
+      "quieto"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "armadillo10",
+   "sfx": [
+    [
+     "stamp",
+     "clima."
+    ]
+   ],
+   "start": 45.68,
+   "dur": 7.44,
+   "text": "Es que su cuerpo es más frío que el de otros mamíferos y casi no tiene grasa. Con el frío se enferma. Necesita calor. Ese es su clima.",
+   "words": [
+    {
+     "t": 45.8,
+     "e": 45.905,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.905,
+     "e": 46.005,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.005,
+     "e": 46.125,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.125,
+     "e": 46.385,
+     "w": "cuerpo",
+     "a": [
+      "cuerpo"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.385,
+     "e": 46.565,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.565,
+     "e": 46.685,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.685,
+     "e": 47.005,
+     "w": "frío",
+     "a": [
+      "frío"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.005,
+     "e": 47.165,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.165,
+     "e": 47.265,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.265,
+     "e": 47.365,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.365,
+     "e": 47.525,
+     "w": "otros",
+     "a": [
+      "otros"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.525,
+     "e": 48.245,
+     "w": "mamíferos",
+     "a": [
+      "mamíferos"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.245,
+     "e": 48.425,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.425,
+     "e": 48.665,
+     "w": "casi",
+     "a": [
+      "casi"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.665,
+     "e": 48.905,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.905,
+     "e": 49.085,
+     "w": "tiene",
+     "a": [
+      "tiene"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.085,
+     "e": 49.425,
+     "w": "grasa.",
+     "a": [
+      "grasa"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.75,
+     "e": 49.885,
+     "w": "Con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.885,
+     "e": 50.005,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.005,
+     "e": 50.245,
+     "w": "frío",
+     "a": [
+      "frío"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.245,
+     "e": 50.405,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.405,
+     "e": 51.1,
+     "w": "enferma.",
+     "a": [
+      "enferma"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.1,
+     "e": 51.555,
+     "w": "Necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.555,
+     "e": 51.815,
+     "w": "calor.",
+     "a": [
+      "calor"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.215,
+     "e": 52.415,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.415,
+     "e": 52.535,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.535,
+     "e": 52.655,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.655,
+     "e": 52.975,
+     "w": "clima.",
+     "a": [
+      "clima"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "armadillo11",
+   "sfx": [
+    [
+     "coin",
+     "miedo."
+    ]
+   ],
+   "start": 53.12,
+   "dur": 7.53,
+   "text": "Ahora sí, entiendes al armadillo. Y si lo ves hecho bolita… no es una pelota: es un armadillo con miedo.",
+   "words": [
+    {
+     "t": 53.24,
+     "e": 53.415,
+     "w": "Ahora",
+     "a": [
+      "ahora"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.415,
+     "e": 53.695,
+     "w": "sí,",
+     "a": [
+      "sí"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.955,
+     "e": 54.435,
+     "w": "entiendes",
+     "a": [
+      "entiendes"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.435,
+     "e": 54.555,
+     "w": "al",
+     "a": [
+      "al"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.555,
+     "e": 55.035,
+     "w": "armadillo.",
+     "a": [
+      "armadillo"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.34,
+     "e": 55.435,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.435,
+     "e": 55.535,
+     "w": "si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.535,
+     "e": 55.675,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.675,
+     "e": 55.815,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.815,
+     "e": 56.015,
+     "w": "hecho",
+     "a": [
+      "hecho"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.015,
+     "e": 56.535,
+     "w": "bolita…",
+     "a": [
+      "bolita"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.825,
+     "e": 56.945,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.945,
+     "e": 57.085,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.085,
+     "e": 57.225,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.225,
+     "e": 57.625,
+     "w": "pelota:",
+     "a": [
+      "pelota"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.96,
+     "e": 58.115,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.115,
+     "e": 58.255,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.255,
+     "e": 58.795,
+     "w": "armadillo",
+     "a": [
+      "armadillo"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.795,
+     "e": 58.995,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.995,
+     "e": 59.275,
+     "w": "miedo.",
+     "a": [
+      "miedo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}

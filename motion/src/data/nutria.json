@@ -1,0 +1,2060 @@
+{
+ "id": "nutria",
+ "duration": 65.35,
+ "beats": [
+  {
+   "scene": "nutria1",
+   "sfx": [
+    [
+     "coin",
+     "nutria."
+    ]
+   ],
+   "start": 0.0,
+   "dur": 9.165,
+   "text": "Si tu tío Claudio vuelve de Indonesia y te regala un animalito café, alargado, con bigotes y manitas que agarran todo… felicidades, tienes una nutria.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.305,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.305,
+     "e": 0.405,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.405,
+     "e": 0.565,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.565,
+     "e": 1.005,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.005,
+     "e": 1.325,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.325,
+     "e": 1.465,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.465,
+     "e": 1.905,
+     "w": "Indonesia",
+     "a": [
+      "indonesia"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.905,
+     "e": 2.205,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.205,
+     "e": 2.305,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.305,
+     "e": 2.605,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.605,
+     "e": 2.765,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.765,
+     "e": 3.225,
+     "w": "animalito",
+     "a": [
+      "animalito"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.225,
+     "e": 3.565,
+     "w": "café,",
+     "a": [
+      "café"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.925,
+     "e": 4.565,
+     "w": "alargado,",
+     "a": [
+      "alargado"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.985,
+     "e": 5.105,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.105,
+     "e": 5.605,
+     "w": "bigotes",
+     "a": [
+      "bigotes"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.605,
+     "e": 5.865,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.865,
+     "e": 6.225,
+     "w": "manitas",
+     "a": [
+      "manitas"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.225,
+     "e": 6.425,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.425,
+     "e": 6.745,
+     "w": "agarran",
+     "a": [
+      "agarran"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.745,
+     "e": 7.045,
+     "w": "todo…",
+     "a": [
+      "todo"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.35,
+     "e": 7.845,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.17,
+     "e": 8.385,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.385,
+     "e": 8.625,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.625,
+     "e": 8.985,
+     "w": "nutria.",
+     "a": [
+      "nutria"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "nutria2",
+   "sfx": [],
+   "start": 9.165,
+   "dur": 2.93,
+   "text": "La pones en un cuarto con una cubeta de agua y listo.",
+   "words": [
+    {
+     "t": 9.285,
+     "e": 9.385,
+     "w": "La",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.385,
+     "e": 9.585,
+     "w": "pones",
+     "a": [
+      "pones"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.585,
+     "e": 9.765,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.765,
+     "e": 9.905,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.905,
+     "e": 10.185,
+     "w": "cuarto",
+     "a": [
+      "cuarto"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.185,
+     "e": 10.465,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.465,
+     "e": 10.625,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.625,
+     "e": 10.945,
+     "w": "cubeta",
+     "a": [
+      "cubeta"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.945,
+     "e": 11.085,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.085,
+     "e": 11.345,
+     "w": "agua",
+     "a": [
+      "agua"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.345,
+     "e": 11.605,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.605,
+     "e": 12.21,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "nutria3",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 12.095,
+   "dur": 2.56,
+   "text": "Pero a los días ves que no para de chillar.",
+   "words": [
+    {
+     "t": 12.215,
+     "e": 12.355,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.355,
+     "e": 12.415,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.415,
+     "e": 12.555,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.555,
+     "e": 12.815,
+     "w": "días",
+     "a": [
+      "días"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.815,
+     "e": 13.155,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.155,
+     "e": 13.355,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.355,
+     "e": 13.595,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.595,
+     "e": 13.895,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.895,
+     "e": 14.075,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.075,
+     "e": 14.495,
+     "w": "chillar.",
+     "a": [
+      "chillar"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "nutria4",
+   "sfx": [
+    [
+     "stamp",
+     "familia."
+    ]
+   ],
+   "start": 14.655,
+   "dur": 10.305,
+   "text": "Es que la nutria enana vive en familias de hasta quince, y se habla todo el tiempo: tiene más de diez sonidos distintos. Sola grita llamando a los suyos. Esa es su familia.",
+   "words": [
+    {
+     "t": 14.775,
+     "e": 14.875,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.875,
+     "e": 14.975,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.975,
+     "e": 15.095,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.095,
+     "e": 15.395,
+     "w": "nutria",
+     "a": [
+      "nutria"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.395,
+     "e": 15.755,
+     "w": "enana",
+     "a": [
+      "enana"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.755,
+     "e": 15.995,
+     "w": "vive",
+     "a": [
+      "vive"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.995,
+     "e": 16.195,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.195,
+     "e": 16.635,
+     "w": "familias",
+     "a": [
+      "familias"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.635,
+     "e": 16.775,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.775,
+     "e": 16.955,
+     "w": "hasta",
+     "a": [
+      "hasta"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.955,
+     "e": 17.435,
+     "w": "15",
+     "a": [
+      "quince",
+      "15"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.435,
+     "e": 17.765,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.765,
+     "e": 17.905,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.905,
+     "e": 18.105,
+     "w": "habla",
+     "a": [
+      "habla"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.105,
+     "e": 18.465,
+     "w": "todo",
+     "a": [
+      "todo"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.465,
+     "e": 18.665,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.665,
+     "e": 18.985,
+     "w": "tiempo:",
+     "a": [
+      "tiempo"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.35,
+     "e": 19.515,
+     "w": "tiene",
+     "a": [
+      "tiene"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.515,
+     "e": 19.775,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.775,
+     "e": 19.975,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.975,
+     "e": 20.315,
+     "w": "10",
+     "a": [
+      "diez",
+      "10"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.315,
+     "e": 20.775,
+     "w": "sonidos",
+     "a": [
+      "sonidos"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.775,
+     "e": 21.255,
+     "w": "distintos.",
+     "a": [
+      "distintos"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.81,
+     "e": 22.125,
+     "w": "Sola",
+     "a": [
+      "sola"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.125,
+     "e": 22.525,
+     "w": "grita",
+     "a": [
+      "grita"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.525,
+     "e": 22.985,
+     "w": "llamando",
+     "a": [
+      "llamando"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.985,
+     "e": 23.025,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.025,
+     "e": 23.185,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.185,
+     "e": 23.665,
+     "w": "suyos.",
+     "a": [
+      "suyos"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.92,
+     "e": 24.165,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.165,
+     "e": 24.245,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.245,
+     "e": 24.345,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.345,
+     "e": 24.705,
+     "w": "familia.",
+     "a": [
+      "familia"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "nutria5",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 24.96,
+   "dur": 2.19,
+   "text": "Pero luego la casa entera huele mal.",
+   "words": [
+    {
+     "t": 25.08,
+     "e": 25.215,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.215,
+     "e": 25.475,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.475,
+     "e": 25.655,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.655,
+     "e": 25.915,
+     "w": "casa",
+     "a": [
+      "casa"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.915,
+     "e": 26.395,
+     "w": "entera",
+     "a": [
+      "entera"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.395,
+     "e": 26.695,
+     "w": "huele",
+     "a": [
+      "huele"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.695,
+     "e": 26.935,
+     "w": "mal.",
+     "a": [
+      "mal"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "nutria6",
+   "sfx": [],
+   "start": 27.15,
+   "dur": 7.79,
+   "text": "Es que marca su territorio con caca, siempre en los mismos rincones. Para ella eso es dejar su firma. Para ti es un olor que no se va.",
+   "words": [
+    {
+     "t": 27.27,
+     "e": 27.365,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.365,
+     "e": 27.485,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.485,
+     "e": 27.685,
+     "w": "marca",
+     "a": [
+      "marca"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.685,
+     "e": 27.945,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.945,
+     "e": 28.445,
+     "w": "territorio",
+     "a": [
+      "territorio"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.445,
+     "e": 28.645,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.645,
+     "e": 29.085,
+     "w": "caca,",
+     "a": [
+      "caca"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.3,
+     "e": 29.725,
+     "w": "siempre",
+     "a": [
+      "siempre"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.725,
+     "e": 29.905,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.905,
+     "e": 30.005,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.005,
+     "e": 30.285,
+     "w": "mismos",
+     "a": [
+      "mismos"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.285,
+     "e": 30.985,
+     "w": "rincones.",
+     "a": [
+      "rincones"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.26,
+     "e": 31.405,
+     "w": "Para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.405,
+     "e": 31.645,
+     "w": "ella",
+     "a": [
+      "ella"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.645,
+     "e": 32.005,
+     "w": "eso",
+     "a": [
+      "eso"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.005,
+     "e": 32.125,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.125,
+     "e": 32.365,
+     "w": "dejar",
+     "a": [
+      "dejar"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.365,
+     "e": 32.525,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.525,
+     "e": 32.885,
+     "w": "firma.",
+     "a": [
+      "firma"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.18,
+     "e": 33.325,
+     "w": "Para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.325,
+     "e": 33.545,
+     "w": "ti",
+     "a": [
+      "ti"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.545,
+     "e": 33.825,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.825,
+     "e": 33.965,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.965,
+     "e": 34.225,
+     "w": "olor",
+     "a": [
+      "olor"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.225,
+     "e": 34.365,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.365,
+     "e": 34.505,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.505,
+     "e": 34.645,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.645,
+     "e": 34.805,
+     "w": "va.",
+     "a": [
+      "va"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "nutria7",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 34.94,
+   "dur": 2.69,
+   "text": "Pero por más que le des, siempre quiere comer.",
+   "words": [
+    {
+     "t": 35.06,
+     "e": 35.205,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.205,
+     "e": 35.365,
+     "w": "por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.365,
+     "e": 35.625,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.625,
+     "e": 35.765,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.765,
+     "e": 35.865,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.865,
+     "e": 36.105,
+     "w": "des,",
+     "a": [
+      "des"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.505,
+     "e": 36.805,
+     "w": "siempre",
+     "a": [
+      "siempre"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.805,
+     "e": 37.145,
+     "w": "quiere",
+     "a": [
+      "quiere"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.145,
+     "e": 37.425,
+     "w": "comer.",
+     "a": [
+      "comer"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "nutria8",
+   "sfx": [],
+   "start": 37.63,
+   "dur": 10.48,
+   "text": "Es que pierde el calor rápido en el agua, así que su cuerpo gasta muchísimo. Come cangrejos, caracoles y peces, y los abre con las manos. Necesita comida de verdad, y mucha.",
+   "words": [
+    {
+     "t": 37.75,
+     "e": 37.865,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.865,
+     "e": 37.965,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.965,
+     "e": 38.265,
+     "w": "pierde",
+     "a": [
+      "pierde"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.265,
+     "e": 38.365,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.365,
+     "e": 38.585,
+     "w": "calor",
+     "a": [
+      "calor"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.585,
+     "e": 38.965,
+     "w": "rápido",
+     "a": [
+      "rápido"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.965,
+     "e": 39.145,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.145,
+     "e": 39.265,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.265,
+     "e": 39.525,
+     "w": "agua,",
+     "a": [
+      "agua"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.725,
+     "e": 39.885,
+     "w": "así",
+     "a": [
+      "así"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.885,
+     "e": 40.005,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.005,
+     "e": 40.185,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.185,
+     "e": 40.445,
+     "w": "cuerpo",
+     "a": [
+      "cuerpo"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.445,
+     "e": 40.845,
+     "w": "gasta",
+     "a": [
+      "gasta"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.845,
+     "e": 41.425,
+     "w": "muchísimo.",
+     "a": [
+      "muchísimo"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.835,
+     "e": 41.995,
+     "w": "Come",
+     "a": [
+      "come"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.995,
+     "e": 42.655,
+     "w": "cangrejos,",
+     "a": [
+      "cangrejos"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.955,
+     "e": 43.535,
+     "w": "caracoles",
+     "a": [
+      "caracoles"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.535,
+     "e": 43.875,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.875,
+     "e": 44.255,
+     "w": "peces,",
+     "a": [
+      "peces"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.255,
+     "e": 44.645,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.645,
+     "e": 44.805,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.805,
+     "e": 45.025,
+     "w": "abre",
+     "a": [
+      "abre"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.025,
+     "e": 45.205,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.205,
+     "e": 45.365,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.365,
+     "e": 45.665,
+     "w": "manos.",
+     "a": [
+      "manos"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.12,
+     "e": 46.505,
+     "w": "Necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.505,
+     "e": 46.785,
+     "w": "comida",
+     "a": [
+      "comida"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.785,
+     "e": 47.005,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.005,
+     "e": 47.325,
+     "w": "verdad,",
+     "a": [
+      "verdad"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.325,
+     "e": 47.555,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.555,
+     "e": 47.855,
+     "w": "mucha.",
+     "a": [
+      "mucha"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "nutria9",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 48.11,
+   "dur": 1.67,
+   "text": "Pero tampoco le alcanza la cubeta.",
+   "words": [
+    {
+     "t": 48.23,
+     "e": 48.345,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.345,
+     "e": 48.625,
+     "w": "tampoco",
+     "a": [
+      "tampoco"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.625,
+     "e": 48.785,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.785,
+     "e": 49.125,
+     "w": "alcanza",
+     "a": [
+      "alcanza"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.125,
+     "e": 49.225,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.225,
+     "e": 49.565,
+     "w": "cubeta.",
+     "a": [
+      "cubeta"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "nutria10",
+   "sfx": [
+    [
+     "stamp",
+     "mundo."
+    ]
+   ],
+   "start": 49.78,
+   "dur": 8.105,
+   "text": "Es que la nutria es mitad pez: nada, bucea y juega en el agua todo el día. Necesita una piscina y un río de verdad. Ese es su mundo.",
+   "words": [
+    {
+     "t": 49.9,
+     "e": 50.005,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.005,
+     "e": 50.105,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.105,
+     "e": 50.205,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.205,
+     "e": 50.545,
+     "w": "nutria",
+     "a": [
+      "nutria"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.545,
+     "e": 50.705,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.705,
+     "e": 50.925,
+     "w": "mitad",
+     "a": [
+      "mitad"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.925,
+     "e": 51.64,
+     "w": "pez:",
+     "a": [
+      "pez"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.745,
+     "e": 51.945,
+     "w": "nada,",
+     "a": [
+      "nada"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.405,
+     "e": 52.985,
+     "w": "bucea",
+     "a": [
+      "bucea"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.985,
+     "e": 53.145,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.145,
+     "e": 53.405,
+     "w": "juega",
+     "a": [
+      "juega"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.405,
+     "e": 53.485,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.485,
+     "e": 53.605,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.605,
+     "e": 53.805,
+     "w": "agua",
+     "a": [
+      "agua"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.805,
+     "e": 53.985,
+     "w": "todo",
+     "a": [
+      "todo"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.985,
+     "e": 54.185,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.185,
+     "e": 54.385,
+     "w": "día.",
+     "a": [
+      "día"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.67,
+     "e": 55.045,
+     "w": "Necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.045,
+     "e": 55.165,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.165,
+     "e": 55.745,
+     "w": "piscina",
+     "a": [
+      "piscina"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.745,
+     "e": 55.885,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.885,
+     "e": 56.005,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.005,
+     "e": 56.285,
+     "w": "río",
+     "a": [
+      "río"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.285,
+     "e": 56.385,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.385,
+     "e": 56.605,
+     "w": "verdad.",
+     "a": [
+      "verdad"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.97,
+     "e": 57.245,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.245,
+     "e": 57.325,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.325,
+     "e": 57.465,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.465,
+     "e": 57.99,
+     "w": "mundo.",
+     "a": [
+      "mundo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "nutria11",
+   "sfx": [
+    [
+     "coin",
+     "jugando."
+    ]
+   ],
+   "start": 57.885,
+   "dur": 7.465,
+   "text": "Ahora sí, entiendes a la nutria. Y si la ves haciendo malabares con piedritas… no es un truco: está jugando.",
+   "words": [
+    {
+     "t": 58.005,
+     "e": 58.185,
+     "w": "Ahora",
+     "a": [
+      "ahora"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.185,
+     "e": 58.425,
+     "w": "sí,",
+     "a": [
+      "sí"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.645,
+     "e": 59.145,
+     "w": "entiendes",
+     "a": [
+      "entiendes"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.145,
+     "e": 59.225,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.225,
+     "e": 59.305,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.305,
+     "e": 59.685,
+     "w": "nutria.",
+     "a": [
+      "nutria"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.98,
+     "e": 60.065,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.065,
+     "e": 60.165,
+     "w": "si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.165,
+     "e": 60.285,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.285,
+     "e": 60.405,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.405,
+     "e": 60.725,
+     "w": "haciendo",
+     "a": [
+      "haciendo"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.725,
+     "e": 61.285,
+     "w": "malabares",
+     "a": [
+      "malabares"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.285,
+     "e": 61.445,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.445,
+     "e": 62.205,
+     "w": "piedritas…",
+     "a": [
+      "piedritas"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.45,
+     "e": 62.565,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.565,
+     "e": 62.645,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.645,
+     "e": 62.765,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.765,
+     "e": 63.105,
+     "w": "truco:",
+     "a": [
+      "truco"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.385,
+     "e": 63.545,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.545,
+     "e": 64.005,
+     "w": "jugando.",
+     "a": [
+      "jugando"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}

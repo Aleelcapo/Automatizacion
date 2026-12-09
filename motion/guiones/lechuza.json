@@ -1,0 +1,109 @@
+{
+ "id": "lechuza",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "lechuza1",
+   "text": "Si tu tío Claudio vuelve de Inglaterra y te regala un pájaro blanco, con cara en forma de corazón y ojos negros enormes… felicidades, tienes una lechuza.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "lechuza."
+    ]
+   ]
+  },
+  {
+   "scene": "lechuza2",
+   "text": "La pones en una jaula, le das carne picada y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "lechuza3",
+   "text": "Pero a la noche te despiertas y está mirándote, en silencio total.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "lechuza4",
+   "text": "Es que la lechuza caza de noche, y sus plumas tienen el borde como un peine. Así el aire no hace ruido cuando vuela. Un ratón no la oye llegar. Ese es su secreto.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "secreto."
+    ]
+   ]
+  },
+  {
+   "scene": "lechuza5",
+   "text": "Pero luego la ves girando la cabeza casi para atrás.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "lechuza6",
+   "text": "Es que sus ojos no se mueven: están fijos, como faros. Para mirar a los lados gira el cuello hasta tres cuartos de vuelta. Y esa cara de corazón funciona como antena: le lleva el sonido a los oídos.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "lechuza7",
+   "text": "Pero un día la ves escupir una bolita gris llena de huesitos.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "lechuza8",
+   "text": "Es que se traga las presas enteras. Lo que puede digerir se queda adentro, y los huesos y el pelo los devuelve en una bolita. Por eso la carne picada no le sirve: necesita ratones enteros.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "lechuza9",
+   "text": "Pero lo más importante no es la comida.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "lechuza10",
+   "text": "Es que una lechuza necesita volar todas las noches y cazar. Encerrada se enferma.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "lechuza11",
+   "text": "Ahora sí, entiendes a la lechuza. Y si de noche oyes un chillido raro en el campo… no es un fantasma: es ella.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "ella."
+    ]
+   ]
+  }
+ ]
+}

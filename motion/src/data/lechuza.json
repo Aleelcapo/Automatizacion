@@ -1,0 +1,2188 @@
+{
+ "id": "lechuza",
+ "duration": 67.76,
+ "beats": [
+  {
+   "scene": "lechuza1",
+   "sfx": [
+    [
+     "coin",
+     "lechuza."
+    ]
+   ],
+   "start": 0.0,
+   "dur": 8.84,
+   "text": "Si tu tío Claudio vuelve de Inglaterra y te regala un pájaro blanco, con cara en forma de corazón y ojos negros enormes… felicidades, tienes una lechuza.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.285,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.285,
+     "e": 0.405,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.405,
+     "e": 0.565,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.565,
+     "e": 0.965,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.965,
+     "e": 1.305,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.305,
+     "e": 1.425,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.425,
+     "e": 2.005,
+     "w": "Inglaterra",
+     "a": [
+      "inglaterra"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.005,
+     "e": 2.165,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.165,
+     "e": 2.285,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.285,
+     "e": 2.565,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.565,
+     "e": 2.705,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.705,
+     "e": 3.045,
+     "w": "pájaro",
+     "a": [
+      "pájaro"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.045,
+     "e": 3.525,
+     "w": "blanco,",
+     "a": [
+      "blanco"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.845,
+     "e": 3.965,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.965,
+     "e": 4.225,
+     "w": "cara",
+     "a": [
+      "cara"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.225,
+     "e": 4.385,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.385,
+     "e": 4.625,
+     "w": "forma",
+     "a": [
+      "forma"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.625,
+     "e": 4.805,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.805,
+     "e": 5.285,
+     "w": "corazón",
+     "a": [
+      "corazón"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.285,
+     "e": 5.525,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.525,
+     "e": 5.705,
+     "w": "ojos",
+     "a": [
+      "ojos"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.705,
+     "e": 6.265,
+     "w": "negros",
+     "a": [
+      "negros"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.265,
+     "e": 6.785,
+     "w": "enormes…",
+     "a": [
+      "enormes"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.06,
+     "e": 7.525,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.87,
+     "e": 8.045,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.045,
+     "e": 8.265,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.265,
+     "e": 8.96,
+     "w": "lechuza.",
+     "a": [
+      "lechuza"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "lechuza2",
+   "sfx": [],
+   "start": 8.84,
+   "dur": 3.29,
+   "text": "La pones en una jaula, le das carne picada y listo.",
+   "words": [
+    {
+     "t": 8.96,
+     "e": 9.075,
+     "w": "La",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.075,
+     "e": 9.295,
+     "w": "pones",
+     "a": [
+      "pones"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.295,
+     "e": 9.495,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.495,
+     "e": 9.635,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.635,
+     "e": 10.015,
+     "w": "jaula,",
+     "a": [
+      "jaula"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.315,
+     "e": 10.355,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.355,
+     "e": 10.535,
+     "w": "das",
+     "a": [
+      "das"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.535,
+     "e": 10.795,
+     "w": "carne",
+     "a": [
+      "carne"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.795,
+     "e": 11.315,
+     "w": "picada",
+     "a": [
+      "picada"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.315,
+     "e": 11.575,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.575,
+     "e": 12.25,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "lechuza3",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 12.13,
+   "dur": 4.0,
+   "text": "Pero a la noche te despiertas y está mirándote, en silencio total.",
+   "words": [
+    {
+     "t": 12.25,
+     "e": 12.385,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.385,
+     "e": 12.485,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.485,
+     "e": 12.545,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.545,
+     "e": 12.745,
+     "w": "noche",
+     "a": [
+      "noche"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.745,
+     "e": 12.925,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.925,
+     "e": 13.585,
+     "w": "despiertas",
+     "a": [
+      "despiertas"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.585,
+     "e": 13.905,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.905,
+     "e": 14.125,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.125,
+     "e": 14.725,
+     "w": "mirándote,",
+     "a": [
+      "mirándote"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.955,
+     "e": 15.075,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.075,
+     "e": 15.535,
+     "w": "silencio",
+     "a": [
+      "silencio"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.535,
+     "e": 15.875,
+     "w": "total.",
+     "a": [
+      "total"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "lechuza4",
+   "sfx": [
+    [
+     "stamp",
+     "secreto."
+    ]
+   ],
+   "start": 16.13,
+   "dur": 8.87,
+   "text": "Es que la lechuza caza de noche, y sus plumas tienen el borde como un peine. Así el aire no hace ruido cuando vuela. Un ratón no la oye llegar. Ese es su secreto.",
+   "words": [
+    {
+     "t": 16.25,
+     "e": 16.355,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.355,
+     "e": 16.455,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.455,
+     "e": 16.555,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.555,
+     "e": 17.035,
+     "w": "lechuza",
+     "a": [
+      "lechuza"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.035,
+     "e": 17.335,
+     "w": "caza",
+     "a": [
+      "caza"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.335,
+     "e": 17.495,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.495,
+     "e": 17.755,
+     "w": "noche,",
+     "a": [
+      "noche"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.755,
+     "e": 18.045,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.045,
+     "e": 18.185,
+     "w": "sus",
+     "a": [
+      "sus"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.185,
+     "e": 18.565,
+     "w": "plumas",
+     "a": [
+      "plumas"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.565,
+     "e": 18.805,
+     "w": "tienen",
+     "a": [
+      "tienen"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.805,
+     "e": 19.025,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.025,
+     "e": 19.305,
+     "w": "borde",
+     "a": [
+      "borde"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.305,
+     "e": 19.545,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.545,
+     "e": 19.705,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.705,
+     "e": 20.025,
+     "w": "peine.",
+     "a": [
+      "peine"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.35,
+     "e": 20.545,
+     "w": "Así",
+     "a": [
+      "así"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.545,
+     "e": 20.745,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.745,
+     "e": 20.885,
+     "w": "aire",
+     "a": [
+      "aire"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.885,
+     "e": 21.105,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.105,
+     "e": 21.265,
+     "w": "hace",
+     "a": [
+      "hace"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.265,
+     "e": 21.565,
+     "w": "ruido",
+     "a": [
+      "ruido"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.565,
+     "e": 21.765,
+     "w": "cuando",
+     "a": [
+      "cuando"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.765,
+     "e": 22.125,
+     "w": "vuela.",
+     "a": [
+      "vuela"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.45,
+     "e": 22.605,
+     "w": "Un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.605,
+     "e": 22.945,
+     "w": "ratón",
+     "a": [
+      "ratón"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.945,
+     "e": 23.105,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.105,
+     "e": 23.245,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.245,
+     "e": 23.425,
+     "w": "oye",
+     "a": [
+      "oye"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.425,
+     "e": 23.705,
+     "w": "llegar.",
+     "a": [
+      "llegar"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.995,
+     "e": 24.175,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.175,
+     "e": 24.315,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.315,
+     "e": 24.395,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.395,
+     "e": 25.12,
+     "w": "secreto.",
+     "a": [
+      "secreto"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "lechuza5",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 25.0,
+   "dur": 2.88,
+   "text": "Pero luego la ves girando la cabeza casi para atrás.",
+   "words": [
+    {
+     "t": 25.12,
+     "e": 25.225,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.225,
+     "e": 25.445,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.445,
+     "e": 25.605,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.605,
+     "e": 25.745,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.745,
+     "e": 26.125,
+     "w": "girando",
+     "a": [
+      "girando"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.125,
+     "e": 26.265,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.265,
+     "e": 26.605,
+     "w": "cabeza",
+     "a": [
+      "cabeza"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.605,
+     "e": 27.025,
+     "w": "casi",
+     "a": [
+      "casi"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.025,
+     "e": 27.285,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.285,
+     "e": 27.605,
+     "w": "atrás.",
+     "a": [
+      "atrás"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "lechuza6",
+   "sfx": [],
+   "start": 27.88,
+   "dur": 11.17,
+   "text": "Es que sus ojos no se mueven: están fijos, como faros. Para mirar a los lados gira el cuello hasta tres cuartos de vuelta. Y esa cara de corazón funciona como antena: le lleva el sonido a los oídos.",
+   "words": [
+    {
+     "t": 28.0,
+     "e": 28.115,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.115,
+     "e": 28.195,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.195,
+     "e": 28.335,
+     "w": "sus",
+     "a": [
+      "sus"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.335,
+     "e": 28.575,
+     "w": "ojos",
+     "a": [
+      "ojos"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.575,
+     "e": 28.815,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.815,
+     "e": 28.955,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.955,
+     "e": 29.315,
+     "w": "mueven:",
+     "a": [
+      "mueven"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.52,
+     "e": 29.715,
+     "w": "están",
+     "a": [
+      "están"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.715,
+     "e": 30.355,
+     "w": "fijos,",
+     "a": [
+      "fijos"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.355,
+     "e": 30.675,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.675,
+     "e": 31.175,
+     "w": "faros.",
+     "a": [
+      "faros"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.53,
+     "e": 31.665,
+     "w": "Para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.665,
+     "e": 31.945,
+     "w": "mirar",
+     "a": [
+      "mirar"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.945,
+     "e": 32.025,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.025,
+     "e": 32.165,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.165,
+     "e": 32.405,
+     "w": "lados",
+     "a": [
+      "lados"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.405,
+     "e": 32.765,
+     "w": "gira",
+     "a": [
+      "gira"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.765,
+     "e": 32.885,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.885,
+     "e": 33.205,
+     "w": "cuello",
+     "a": [
+      "cuello"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.205,
+     "e": 33.405,
+     "w": "hasta",
+     "a": [
+      "hasta"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.405,
+     "e": 33.705,
+     "w": "tres",
+     "a": [
+      "tres"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.705,
+     "e": 34.165,
+     "w": "cuartos",
+     "a": [
+      "cuartos"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.165,
+     "e": 34.245,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.245,
+     "e": 34.545,
+     "w": "vuelta.",
+     "a": [
+      "vuelta"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.91,
+     "e": 34.985,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.985,
+     "e": 35.165,
+     "w": "esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.165,
+     "e": 35.425,
+     "w": "cara",
+     "a": [
+      "cara"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.425,
+     "e": 35.545,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.545,
+     "e": 35.925,
+     "w": "corazón",
+     "a": [
+      "corazón"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.925,
+     "e": 36.445,
+     "w": "funciona",
+     "a": [
+      "funciona"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.445,
+     "e": 36.705,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.705,
+     "e": 37.37,
+     "w": "antena:",
+     "a": [
+      "antena"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.37,
+     "e": 37.485,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.485,
+     "e": 37.665,
+     "w": "lleva",
+     "a": [
+      "lleva"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.665,
+     "e": 37.785,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.785,
+     "e": 38.145,
+     "w": "sonido",
+     "a": [
+      "sonido"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.145,
+     "e": 38.245,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.245,
+     "e": 38.345,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.345,
+     "e": 38.865,
+     "w": "oídos.",
+     "a": [
+      "oídos"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "lechuza7",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 39.05,
+   "dur": 3.64,
+   "text": "Pero un día la ves escupir una bolita gris llena de huesitos.",
+   "words": [
+    {
+     "t": 39.17,
+     "e": 39.275,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.275,
+     "e": 39.455,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.455,
+     "e": 39.635,
+     "w": "día",
+     "a": [
+      "día"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.635,
+     "e": 39.975,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.975,
+     "e": 40.095,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.095,
+     "e": 40.515,
+     "w": "escupir",
+     "a": [
+      "escupir"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.515,
+     "e": 40.675,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.675,
+     "e": 41.035,
+     "w": "bolita",
+     "a": [
+      "bolita"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.035,
+     "e": 41.415,
+     "w": "gris",
+     "a": [
+      "gris"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.415,
+     "e": 41.755,
+     "w": "llena",
+     "a": [
+      "llena"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.755,
+     "e": 41.895,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.895,
+     "e": 42.335,
+     "w": "huesitos.",
+     "a": [
+      "huesitos"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "lechuza8",
+   "sfx": [],
+   "start": 42.69,
+   "dur": 10.695,
+   "text": "Es que se traga las presas enteras. Lo que puede digerir se queda adentro, y los huesos y el pelo los devuelve en una bolita. Por eso la carne picada no le sirve: necesita ratones enteros.",
+   "words": [
+    {
+     "t": 42.81,
+     "e": 42.915,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.915,
+     "e": 43.015,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.015,
+     "e": 43.175,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.175,
+     "e": 43.475,
+     "w": "traga",
+     "a": [
+      "traga"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.475,
+     "e": 43.635,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.635,
+     "e": 44.015,
+     "w": "presas",
+     "a": [
+      "presas"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.015,
+     "e": 44.615,
+     "w": "enteras.",
+     "a": [
+      "enteras"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.895,
+     "e": 44.975,
+     "w": "Lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.975,
+     "e": 45.075,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.075,
+     "e": 45.295,
+     "w": "puede",
+     "a": [
+      "puede"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.295,
+     "e": 45.775,
+     "w": "digerir",
+     "a": [
+      "digerir"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.775,
+     "e": 45.935,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.935,
+     "e": 46.155,
+     "w": "queda",
+     "a": [
+      "queda"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.155,
+     "e": 46.655,
+     "w": "adentro,",
+     "a": [
+      "adentro"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.655,
+     "e": 46.805,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.805,
+     "e": 46.965,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.965,
+     "e": 47.365,
+     "w": "huesos",
+     "a": [
+      "huesos"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.365,
+     "e": 47.525,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.525,
+     "e": 47.665,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.665,
+     "e": 47.885,
+     "w": "pelo",
+     "a": [
+      "pelo"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.885,
+     "e": 48.125,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.125,
+     "e": 48.355,
+     "w": "devuelve",
+     "a": [
+      "devuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.355,
+     "e": 48.585,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.585,
+     "e": 48.785,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.785,
+     "e": 49.185,
+     "w": "bolita.",
+     "a": [
+      "bolita"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.51,
+     "e": 49.615,
+     "w": "Por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.615,
+     "e": 49.775,
+     "w": "eso",
+     "a": [
+      "eso"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.775,
+     "e": 49.935,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.935,
+     "e": 50.195,
+     "w": "carne",
+     "a": [
+      "carne"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.195,
+     "e": 50.675,
+     "w": "picada",
+     "a": [
+      "picada"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.675,
+     "e": 50.855,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.855,
+     "e": 50.975,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.975,
+     "e": 51.5,
+     "w": "sirve:",
+     "a": [
+      "sirve"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.5,
+     "e": 51.955,
+     "w": "necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.955,
+     "e": 52.455,
+     "w": "ratones",
+     "a": [
+      "ratones"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.455,
+     "e": 53.115,
+     "w": "enteros.",
+     "a": [
+      "enteros"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "lechuza9",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 53.385,
+   "dur": 2.04,
+   "text": "Pero lo más importante no es la comida.",
+   "words": [
+    {
+     "t": 53.505,
+     "e": 53.525,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.525,
+     "e": 53.625,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.625,
+     "e": 53.725,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.725,
+     "e": 54.205,
+     "w": "importante",
+     "a": [
+      "importante"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.205,
+     "e": 54.565,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.565,
+     "e": 54.745,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.745,
+     "e": 54.865,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.865,
+     "e": 55.185,
+     "w": "comida.",
+     "a": [
+      "comida"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "lechuza10",
+   "sfx": [],
+   "start": 55.425,
+   "dur": 4.505,
+   "text": "Es que una lechuza necesita volar todas las noches y cazar. Encerrada se enferma.",
+   "words": [
+    {
+     "t": 55.545,
+     "e": 55.625,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.625,
+     "e": 55.725,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.725,
+     "e": 55.865,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.865,
+     "e": 56.345,
+     "w": "lechuza",
+     "a": [
+      "lechuza"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.345,
+     "e": 56.625,
+     "w": "necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.625,
+     "e": 57.105,
+     "w": "volar",
+     "a": [
+      "volar"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.105,
+     "e": 57.325,
+     "w": "todas",
+     "a": [
+      "todas"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.325,
+     "e": 57.565,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.565,
+     "e": 57.965,
+     "w": "noches",
+     "a": [
+      "noches"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.965,
+     "e": 58.065,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.065,
+     "e": 58.445,
+     "w": "cazar.",
+     "a": [
+      "cazar"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.645,
+     "e": 58.915,
+     "w": "Encerrada",
+     "a": [
+      "encerrada"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.915,
+     "e": 59.185,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.285,
+     "e": 59.765,
+     "w": "enferma.",
+     "a": [
+      "enferma"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "lechuza11",
+   "sfx": [
+    [
+     "coin",
+     "ella."
+    ]
+   ],
+   "start": 59.93,
+   "dur": 7.83,
+   "text": "Ahora sí, entiendes a la lechuza. Y si de noche oyes un chillido raro en el campo… no es un fantasma: es ella.",
+   "words": [
+    {
+     "t": 60.05,
+     "e": 60.205,
+     "w": "Ahora",
+     "a": [
+      "ahora"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.205,
+     "e": 60.425,
+     "w": "sí,",
+     "a": [
+      "sí"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.765,
+     "e": 61.145,
+     "w": "entiendes",
+     "a": [
+      "entiendes"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.145,
+     "e": 61.225,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.225,
+     "e": 61.305,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.305,
+     "e": 61.765,
+     "w": "lechuza.",
+     "a": [
+      "lechuza"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.045,
+     "e": 62.125,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.125,
+     "e": 62.225,
+     "w": "si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.225,
+     "e": 62.365,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.365,
+     "e": 62.585,
+     "w": "noche",
+     "a": [
+      "noche"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.585,
+     "e": 62.905,
+     "w": "oyes",
+     "a": [
+      "oyes"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.905,
+     "e": 63.065,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.065,
+     "e": 63.525,
+     "w": "chillido",
+     "a": [
+      "chillido"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.525,
+     "e": 63.845,
+     "w": "raro",
+     "a": [
+      "raro"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.845,
+     "e": 63.985,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.985,
+     "e": 64.105,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.105,
+     "e": 64.485,
+     "w": "campo…",
+     "a": [
+      "campo"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.895,
+     "e": 65.015,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.015,
+     "e": 65.135,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.135,
+     "e": 65.235,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.235,
+     "e": 65.815,
+     "w": "fantasma:",
+     "a": [
+      "fantasma"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.99,
+     "e": 66.185,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.185,
+     "e": 66.405,
+     "w": "ella.",
+     "a": [
+      "ella"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}
