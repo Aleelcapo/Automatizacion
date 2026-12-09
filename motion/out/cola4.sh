@@ -3,7 +3,7 @@
 cd /home/user/Automatizacion/motion
 find /tmp -maxdepth 1 -name "remotion-webpack-bundle-*" -mmin +150 -exec rm -rf {} + 2>/dev/null
 export REMOTION_BROWSER=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell
-LISTA="dragon:dragon:42_Mascotas_Dragon_Barbudo kinkaju:kinkaju:43_Mascotas_Kinkaju piton:piton:44_Mascotas_Piton_Real tarantula:tarantula:45_Mascotas_Tarantula titi:titi:46_Mascotas_Titi coati:coati:47_Mascotas_Coati cacatua:cacatua:48_Mascotas_Cacatua megalodon:megalodon:49_Mascotas_Megalodon"
+LISTA="pinguino:pinguino:52_Mascotas_Pinguino"
 TROZO=360
 for item in $LISTA; do
   IFS=: read c d n <<< "$item"

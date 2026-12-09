@@ -10,7 +10,7 @@
    "keys": [],
    "sfx": [
     [
-     "coin",
+     "rebuzno",
      "pingüino."
     ]
    ]
@@ -29,6 +29,10 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "toctoc",
+     "temblando"
     ]
    ]
   },
@@ -37,6 +41,10 @@
    "text": "Es que no todos los pingüinos viven en el hielo. El de Humboldt vive en las costas de Perú y Chile, donde hace calor afuera y el mar es frío. No necesita nieve. Necesita agua fresca para nadar. Esa es su casa.",
    "keys": [],
    "sfx": [
+    [
+     "splash",
+     "nadar."
+    ],
     [
      "stamp",
      "casa."
@@ -51,6 +59,10 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "estornudo",
+     "estornudando"
     ]
    ]
   },
@@ -73,6 +85,10 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "plumas",
+     "caer"
     ]
    ]
   },
@@ -81,6 +97,14 @@
    "text": "Es que una vez al año cambia todas las plumas de golpe. Durante unas semanas no puede nadar, porque sin plumas se moja y se enfría. Por eso antes come muchísimo, para aguantar sin comer. Esa es su muda.",
    "keys": [],
    "sfx": [
+    [
+     "plumas",
+     "golpe."
+    ],
+    [
+     "splash",
+     "moja"
+    ],
     [
      "stamp",
      "muda."

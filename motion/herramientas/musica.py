@@ -221,7 +221,79 @@ def crack():
     return 0.8 * y / (np.abs(y).max() + 1e-9)
 
 
-SFX = dict(abismo=abismo, crack=crack, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
+def _armonicos(f, n_arm=14, brillo=0.75):
+    """Tono rico en armónicos con frecuencia variable (array f)."""
+    fase = 2 * np.pi * np.cumsum(f) / SR
+    y = np.zeros(len(f))
+    for k in range(1, n_arm + 1):
+        y += (brillo ** k) * np.sin(k * fase) * (1 if k % 2 else 0.8)
+    return y
+
+
+def rebuzno():
+    """Rebuzno del pingüino de Humboldt: notas cortas y un grito largo nasal, como un burrito."""
+    trozos = [(0.11, 520, 560, 0.55), (0.06, 0, 0, 0), (0.11, 540, 580, 0.6), (0.06, 0, 0, 0), (0.12, 560, 600, 0.65),
+              (0.07, 0, 0, 0), (0.5, 470, 760, 1.0), (0.05, 0, 0, 0), (0.22, 900, 820, 0.45), (0.04, 0, 0, 0), (0.42, 700, 430, 0.9)]
+    partes = []
+    for d, f0, f1, a in trozos:
+        t = t_(d)
+        if a == 0:
+            partes.append(np.zeros(len(t)))
+            continue
+        u = t / d
+        f = f0 + (f1 - f0) * u + 18 * np.sin(2 * np.pi * 7 * t)
+        y = _armonicos(f)
+        y *= 1 + 0.35 * np.sin(2 * np.pi * 34 * t)  # aspereza
+        y = y - lowpass(y, 350)  # nasal: sin graves
+        y = lowpass(y, 3200)
+        e = np.minimum(1, t / 0.015) * np.minimum(1, (d - t) / 0.03)
+        partes.append(a * y * e)
+    y = np.concatenate(partes)
+    return 0.8 * y / (np.abs(y).max() + 1e-9)
+
+
+def estornudo():
+    """Estornudito: inspiración corta y un 'chís' agudo con gotitas."""
+    d1 = 0.28; t1 = t_(d1)
+    aire = lowpass(rng.standard_normal(len(t1)), 900 + 2500 * t1 / d1) * (t1 / d1) ** 2
+    voz = _armonicos(700 + 500 * t1 / d1, 6, 0.6) * (t1 / d1) ** 2 * 0.25
+    d2 = 0.32; t2 = t_(d2)
+    x = rng.standard_normal(len(t2))
+    chis = (x - lowpass(x, 2800)) * np.minimum(1, t2 / 0.004) * np.exp(-t2 * 11)
+    gotas = np.zeros(len(t2))
+    for k in range(6):
+        i = int((0.05 + rng.random() * 0.22) * SR)
+        tt = t_(0.03)
+        g = np.sin(2 * np.pi * (1400 + rng.random() * 1200) * tt) * np.exp(-tt * 120)
+        gotas[i:i + len(g)] += g[:len(gotas) - i] * 0.4
+    a = aire / (np.abs(aire).max() + 1e-9) * 0.35 + voz
+    b = chis / (np.abs(chis).max() + 1e-9) + gotas
+    y = np.concatenate([a, b])
+    return 0.7 * y / (np.abs(y).max() + 1e-9)
+
+
+def toctoc():
+    """Golpecitos desde adentro de una tapa: tres toques sordos."""
+    d = 0.9; t = t_(d)
+    y = np.zeros(len(t))
+    for k, t0 in enumerate((0.0, 0.22, 0.38)):
+        i = int(t0 * SR)
+        tt = t_(0.18)
+        g = (np.sin(2 * np.pi * 190 * tt) + 0.5 * np.sin(2 * np.pi * 430 * tt)) * np.exp(-tt * 32)
+        g += 0.25 * lowpass(rng.standard_normal(len(tt)), 1500) * np.exp(-tt * 70)
+        y[i:i + len(g)] += g * (1 - 0.15 * k)
+    return 0.7 * y / (np.abs(y).max() + 1e-9)
+
+
+def plumas():
+    """Soplido suave de plumas que se sueltan."""
+    d = 0.9; t = t_(d)
+    x = rng.standard_normal(len(t))
+    y = lowpass(x, 1200 + 2500 * np.sin(np.pi * t / d)) * np.sin(np.pi * t / d) ** 1.5
+    return 0.45 * y / (np.abs(y).max() + 1e-9)
+
+
+SFX = dict(rebuzno=rebuzno, estornudo=estornudo, toctoc=toctoc, plumas=plumas, abismo=abismo, crack=crack, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
            gavel=gavel, stamp=stamp)
 
 

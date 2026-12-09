@@ -6,7 +6,7 @@
    "scene": "pinguino1",
    "sfx": [
     [
-     "coin",
+     "rebuzno",
      "pingüino."
     ]
    ],
@@ -348,6 +348,10 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "toctoc",
+     "temblando"
     ]
    ],
    "start": 11.27,
@@ -450,6 +454,10 @@
   {
    "scene": "pinguino4",
    "sfx": [
+    [
+     "splash",
+     "nadar."
+    ],
     [
      "stamp",
      "casa."
@@ -846,6 +854,10 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "estornudo",
+     "estornudando"
     ]
    ],
    "start": 26.15,
@@ -1200,6 +1212,10 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "plumas",
+     "caer"
     ]
    ],
    "start": 35.98,
@@ -1347,6 +1363,14 @@
   {
    "scene": "pinguino8",
    "sfx": [
+    [
+     "plumas",
+     "golpe."
+    ],
+    [
+     "splash",
+     "moja"
+    ],
     [
      "stamp",
      "muda."
