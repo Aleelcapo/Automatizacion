@@ -1,3 +1,4 @@
 entregas/*.zip
 entregas/zip_partes/
 herramientas/out/
+__pycache__/
