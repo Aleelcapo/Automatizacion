@@ -233,7 +233,21 @@ def chillido():
     return 0.7 * y / (np.abs(y).max() + 1e-9)
 
 
-SFX = dict(abismo=abismo, crack=crack, chillido=chillido, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
+def chirrido():
+    """Chirridos agudos de nutria: tres pitidos cortos que suben."""
+    d = 0.9; t = t_(d)
+    y = np.zeros(len(t))
+    for k, (t0, f0) in enumerate(((0.0, 1500), (0.22, 1800), (0.42, 2100))):
+        tt = t_(0.16)
+        f = f0 + 900 * tt / 0.16
+        c = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * tt / 0.16) ** 0.7
+        c += 0.3 * np.sin(2 * np.pi * np.cumsum(2 * f) / SR) * np.sin(np.pi * tt / 0.16)
+        i = int(t0 * SR)
+        y[i:i + len(c)] += c[:len(y) - i]
+    return 0.5 * y / (np.abs(y).max() + 1e-9)
+
+
+SFX = dict(abismo=abismo, crack=crack, chillido=chillido, chirrido=chirrido, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
            gavel=gavel, stamp=stamp)
 
 

@@ -10,7 +10,7 @@
    "keys": [],
    "sfx": [
     [
-     "coin",
+     "chirrido",
      "nutria."
     ]
    ]
@@ -29,6 +29,10 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "chirrido",
+     "chillar."
     ]
    ]
   },
