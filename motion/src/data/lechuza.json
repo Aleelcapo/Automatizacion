@@ -6,7 +6,7 @@
    "scene": "lechuza1",
    "sfx": [
     [
-     "coin",
+     "chillido",
      "lechuza."
     ]
    ],
@@ -1962,6 +1962,10 @@
   {
    "scene": "lechuza11",
    "sfx": [
+    [
+     "chillido",
+     "chillido"
+    ],
     [
      "coin",
      "ella."

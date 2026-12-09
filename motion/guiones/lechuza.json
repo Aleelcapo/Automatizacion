@@ -10,7 +10,7 @@
    "keys": [],
    "sfx": [
     [
-     "coin",
+     "chillido",
      "lechuza."
     ]
    ]
@@ -99,6 +99,10 @@
    "text": "Ahora sí, entiendes a la lechuza. Y si de noche oyes un chillido raro en el campo… no es un fantasma: es ella.",
    "keys": [],
    "sfx": [
+    [
+     "chillido",
+     "chillido"
+    ],
     [
      "coin",
      "ella."

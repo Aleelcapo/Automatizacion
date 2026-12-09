@@ -221,7 +221,19 @@ def crack():
     return 0.8 * y / (np.abs(y).max() + 1e-9)
 
 
-SFX = dict(abismo=abismo, crack=crack, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
+def chillido():
+    """Chillido áspero de lechuza de campanario: soplido agudo que baja."""
+    d = 1.3; t = t_(d)
+    x = rng.standard_normal(len(t))
+    banda = x - lowpass(x, 1800)
+    banda = lowpass(banda, 5200)
+    env_ = np.minimum(1, t / 0.06) * np.exp(-np.maximum(0, t - 0.35) * 3.5)
+    tono = np.sin(2 * np.pi * np.cumsum(3200 - 1100 * t / d) / SR) * 0.25
+    y = (banda / (np.abs(banda).max() + 1e-9) + tono) * env_
+    return 0.7 * y / (np.abs(y).max() + 1e-9)
+
+
+SFX = dict(abismo=abismo, crack=crack, chillido=chillido, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
            gavel=gavel, stamp=stamp)
 
 
