@@ -287,7 +287,32 @@ def chirrido():
     return 0.5 * y / (np.abs(y).max() + 1e-9)
 
 
-SFX = dict(chinchilla=chinchilla, polvo=polvo, mordida=mordida, abismo=abismo, crack=crack, chillido=chillido, chirrido=chirrido, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
+def lemur():
+    """Maullido-lamento de lémur de cola anillada: dos llamados que suben y bajan, nasales."""
+    d = 1.3; t = t_(d)
+    y = np.zeros(len(t))
+    for t0, dd, f0, f1 in [(0.0, 0.5, 520, 880), (0.58, 0.62, 600, 980)]:
+        tt = t_(dd); u = tt / dd
+        f = f0 + (f1 - f0) * np.sin(np.pi * np.minimum(1, u * 1.15)) + 18 * np.sin(2 * np.pi * 6 * tt)
+        ph = 2 * np.pi * np.cumsum(f) / SR
+        c = np.sin(ph) + 0.6 * np.sin(2 * ph) + 0.35 * np.sin(3 * ph) + 0.2 * np.sin(4 * ph)
+        c *= np.sin(np.pi * u) ** 0.6
+        i = int(t0 * SR)
+        y[i:i + len(c)] += c[:len(y) - i]
+    y = y - 0.6 * lowpass(y, 350)
+    return 0.6 * y / (np.abs(y).max() + 1e-9)
+
+
+def cachetada():
+    """Palmada seca: chasquido brillante con un poco de cuerpo."""
+    d = 0.35; t = t_(d)
+    x = rng.standard_normal(len(t)) * np.exp(-t * 60)
+    x = x - lowpass(x, 900)
+    y = x + 0.5 * np.sin(2 * np.pi * 220 * t) * np.exp(-t * 40)
+    return 0.8 * y / (np.abs(y).max() + 1e-9)
+
+
+SFX = dict(lemur=lemur, cachetada=cachetada, chinchilla=chinchilla, polvo=polvo, mordida=mordida, abismo=abismo, crack=crack, chillido=chillido, chirrido=chirrido, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
            gavel=gavel, stamp=stamp)
 
 

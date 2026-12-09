@@ -6,7 +6,7 @@
    "scene": "lemur1",
    "sfx": [
     [
-     "coin",
+     "lemur",
      "lémur."
     ]
    ],
@@ -1267,6 +1267,10 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "cachetada",
+     "pega."
     ]
    ],
    "start": 38.43,
