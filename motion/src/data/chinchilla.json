@@ -6,7 +6,7 @@
    "scene": "chinchilla1",
    "sfx": [
     [
-     "coin",
+     "chinchilla",
      "chinchilla."
     ]
    ],
@@ -549,6 +549,10 @@
   {
    "scene": "chinchilla4",
    "sfx": [
+    [
+     "polvo",
+     "revuelca"
+    ],
     [
      "stamp",
      "baño."
@@ -1785,6 +1789,18 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "mordida",
+     "barrotes,"
+    ],
+    [
+     "mordida",
+     "cables"
+    ],
+    [
+     "mordida",
+     "muebles."
     ]
    ],
    "start": 53.02,

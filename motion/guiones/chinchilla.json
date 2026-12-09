@@ -10,7 +10,7 @@
    "keys": [],
    "sfx": [
     [
-     "coin",
+     "chinchilla",
      "chinchilla."
     ]
    ]
@@ -37,6 +37,10 @@
    "text": "Es que su pelo es el más denso de todos los animales de tierra: de cada poro le salen más de cincuenta pelos. El agua se queda atrapada ahí adentro y le salen hongos. Por eso no se baña con agua: se revuelca en un polvo especial, como ceniza de volcán. Ese es su baño.",
    "keys": [],
    "sfx": [
+    [
+     "polvo",
+     "revuelca"
+    ],
     [
      "stamp",
      "baño."
@@ -90,6 +94,18 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "mordida",
+     "barrotes,"
+    ],
+    [
+     "mordida",
+     "cables"
+    ],
+    [
+     "mordida",
+     "muebles."
     ]
    ]
   },

@@ -221,7 +221,47 @@ def crack():
     return 0.8 * y / (np.abs(y).max() + 1e-9)
 
 
-SFX = dict(abismo=abismo, crack=crack, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
+def chinchilla():
+    """Chillidos agudos de chinchilla: tres chirridos cortos que suben y bajan, con un trino."""
+    d = 0.9; t = t_(d)
+    y = np.zeros(len(t))
+    for k, (t0, dd, f0) in enumerate([(0.0, 0.11, 2300), (0.16, 0.09, 2700), (0.3, 0.16, 2500), (0.52, 0.22, 2100)]):
+        tt = t_(dd)
+        u = tt / dd
+        f = f0 * (1 + 0.35 * np.sin(np.pi * u)) + 140 * np.sin(2 * np.pi * 38 * tt)
+        c = np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.3 * np.sin(2 * np.pi * np.cumsum(2 * f) / SR)
+        c *= np.sin(np.pi * u) ** 0.7
+        i = int(t0 * SR)
+        y[i:i + len(c)] += c[:len(y) - i]
+    y += 0.08 * (rng.standard_normal(len(t)) - lowpass(rng.standard_normal(len(t)), 2000)) * (np.abs(y) > 0.05)
+    return 0.6 * y / (np.abs(y).max() + 1e-9)
+
+
+def polvo():
+    """Revolcón en el polvo: soplido arenoso que sube y se apaga."""
+    d = 1.3; t = t_(d)
+    x = rng.standard_normal(len(t))
+    y = lowpass(x, 600 + 3500 * np.sin(np.pi * np.minimum(1, t / d)) ** 2)
+    y *= np.sin(np.pi * np.minimum(1, t / d)) ** 1.5 * (1 + 0.5 * np.sin(2 * np.pi * 7 * t))
+    return 0.55 * y / (np.abs(y).max() + 1e-9)
+
+
+def mordida():
+    """Roer: mordisquitos rápidos y secos (dientes contra madera o metal)."""
+    d = 0.8; t = t_(d)
+    y = np.zeros(len(t))
+    for k in range(9):
+        t0 = k * 0.085 + rng.random() * 0.015
+        tt = t_(0.04)
+        c = rng.standard_normal(len(tt)) * np.exp(-tt * 140)
+        c = c - lowpass(c, 1200)
+        c += 0.5 * np.sin(2 * np.pi * (900 + rng.random() * 600) * tt) * np.exp(-tt * 120)
+        i = int(t0 * SR)
+        y[i:i + len(c)] += c[:len(y) - i] * (1 - k * 0.05)
+    return 0.7 * y / (np.abs(y).max() + 1e-9)
+
+
+SFX = dict(chinchilla=chinchilla, polvo=polvo, mordida=mordida, abismo=abismo, crack=crack, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
            gavel=gavel, stamp=stamp)
 
 
