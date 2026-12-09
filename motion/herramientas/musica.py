@@ -221,7 +221,62 @@ def crack():
     return 0.8 * y / (np.abs(y).max() + 1e-9)
 
 
-SFX = dict(abismo=abismo, crack=crack, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
+def mapache():
+    """Trino del mapache: chillidos agudos y rápidos con temblor (para presentarlo)."""
+    d = 1.1; y = np.zeros(int(d * SR))
+    for k in range(9):
+        t0 = 0.02 + k * 0.095 + rng.random() * 0.02
+        dd = 0.06 + rng.random() * 0.03
+        tt = t_(dd)
+        f0 = 1700 + 500 * np.sin(k * 1.7) + rng.random() * 200
+        f = f0 * (1 + 0.35 * np.sin(np.pi * tt / dd)) + 120 * np.sin(2 * np.pi * 45 * tt)
+        c = np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.35 * np.sin(4 * np.pi * np.cumsum(f) / SR)
+        c *= np.sin(np.pi * tt / dd) ** 1.5 * (1 - 0.5 * k / 9)
+        i = int(t0 * SR)
+        y[i:i + len(c)] += c[:len(y) - i]
+    ruido = rng.standard_normal(len(y))
+    ruido = (ruido - lowpass(ruido, 2500)) * 0.12 * np.abs(y)
+    y = y + ruido
+    return 0.8 * y / (np.abs(y).max() + 1e-9)
+
+
+def latas():
+    """Latas y cosas que caen y ruedan (basura, ollas)."""
+    d = 1.3; t = t_(d); y = np.zeros(len(t))
+    for k in range(8):
+        t0 = rng.random() * 0.7
+        tt = t_(0.35)
+        f = 900 + rng.random() * 1800
+        c = (np.sin(2 * np.pi * f * tt) + 0.6 * np.sin(2 * np.pi * f * 1.53 * tt) + 0.4 * np.sin(2 * np.pi * f * 2.31 * tt)) * np.exp(-tt * (12 + rng.random() * 10))
+        i = int(t0 * SR)
+        y[i:i + len(c)] += c[:len(y) - i] * (0.4 + rng.random() * 0.6)
+    golpe = np.sin(2 * np.pi * (90 + 100 * np.exp(-t * 30)) * t) * np.exp(-t * 12)
+    y = 0.7 * y / (np.abs(y).max() + 1e-9) + 0.6 * golpe
+    return 0.8 * y / (np.abs(y).max() + 1e-9)
+
+
+def mordida():
+    """Mordisco: chasquido seco de dientes."""
+    d = 0.35; t = t_(d)
+    clic = rng.standard_normal(len(t)) * np.exp(-t * 90)
+    clic = clic - lowpass(clic, 1200)
+    cuerpo = np.sin(2 * np.pi * (160 + 200 * np.exp(-t * 40)) * t) * np.exp(-t * 25)
+    y = clic + 0.7 * cuerpo
+    return 0.8 * y / (np.abs(y).max() + 1e-9)
+
+
+def grunido():
+    """Gruñido grave y áspero."""
+    d = 0.9; t = t_(d)
+    f = 95 + 25 * np.sin(2 * np.pi * 3 * t) + 15 * rng.standard_normal(len(t)).cumsum() / SR * 50
+    base = np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.6 + np.sin(2 * np.pi * np.cumsum(f) / SR)
+    rasp = rng.standard_normal(len(t)) * (0.5 + 0.5 * np.sin(2 * np.pi * np.cumsum(f) / SR))
+    y = lowpass(base + 0.6 * rasp, 900)
+    y *= np.minimum(1, t / 0.08) * np.minimum(1, (d - t) / 0.25) * (0.8 + 0.2 * np.sin(2 * np.pi * 9 * t))
+    return 0.85 * y / (np.abs(y).max() + 1e-9)
+
+
+SFX = dict(mapache=mapache, latas=latas, mordida=mordida, grunido=grunido, abismo=abismo, crack=crack, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
            gavel=gavel, stamp=stamp)
 
 

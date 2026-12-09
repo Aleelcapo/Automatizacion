@@ -6,7 +6,7 @@
    "scene": "mapache1",
    "sfx": [
     [
-     "coin",
+     "mapache",
      "mapache."
     ]
    ],
@@ -393,6 +393,10 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "latas",
+     "arriba."
     ]
    ],
    "start": 12.46,
@@ -531,6 +535,14 @@
   {
    "scene": "mapache4",
    "sfx": [
+    [
+     "pop",
+     "frascos,"
+    ],
+    [
+     "pop",
+     "candados"
+    ],
     [
      "stamp",
      "juego."
@@ -837,6 +849,10 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "splash",
+     "agua,"
     ]
    ],
    "start": 28.09,
@@ -1186,6 +1202,10 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "latas",
+     "dormir."
     ]
    ],
    "start": 37.535,
@@ -1260,7 +1280,12 @@
   },
   {
    "scene": "mapache8",
-   "sfx": [],
+   "sfx": [
+    [
+     "latas",
+     "basura."
+    ]
+   ],
    "start": 39.115,
    "dur": 5.565,
    "text": "Es que el mapache sale de noche. Mientras tú duermes, él está explorando… y vaciando la basura.",
@@ -1427,6 +1452,14 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "mordida",
+     "muerde"
+    ],
+    [
+     "grunido",
+     "gruñe."
     ]
    ],
    "start": 44.68,
@@ -1528,7 +1561,16 @@
   },
   {
    "scene": "mapache10",
-   "sfx": [],
+   "sfx": [
+    [
+     "crack",
+     "fuerte."
+    ],
+    [
+     "gavel",
+     "ilegal."
+    ]
+   ],
    "start": 47.95,
    "dur": 7.61,
    "text": "Es que cuando crece deja de ser un bebé juguetón y se vuelve un animal salvaje, territorial y fuerte. Y en muchos lugares tenerlo es ilegal.",

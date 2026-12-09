@@ -10,7 +10,7 @@
    "keys": [],
    "sfx": [
     [
-     "coin",
+     "mapache",
      "mapache."
     ]
    ]
@@ -29,6 +29,10 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "latas",
+     "arriba."
     ]
    ]
   },
@@ -37,6 +41,14 @@
    "text": "Es que sus manos tienen tantos nervios como las yemas de tus dedos. Abre frascos, picaportes, cierres y hasta candados sencillos. Para él, tu casa es un rompecabezas. Ese es su juego.",
    "keys": [],
    "sfx": [
+    [
+     "pop",
+     "frascos,"
+    ],
+    [
+     "pop",
+     "candados"
+    ],
     [
      "stamp",
      "juego."
@@ -51,6 +63,10 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "splash",
+     "agua,"
     ]
    ]
   },
@@ -68,6 +84,10 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "latas",
+     "dormir."
     ]
    ]
   },
@@ -75,7 +95,12 @@
    "scene": "mapache8",
    "text": "Es que el mapache sale de noche. Mientras tú duermes, él está explorando… y vaciando la basura.",
    "keys": [],
-   "sfx": []
+   "sfx": [
+    [
+     "latas",
+     "basura."
+    ]
+   ]
   },
   {
    "scene": "mapache9",
@@ -85,6 +110,14 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "mordida",
+     "muerde"
+    ],
+    [
+     "grunido",
+     "gruñe."
     ]
    ]
   },
@@ -92,7 +125,16 @@
    "scene": "mapache10",
    "text": "Es que cuando crece deja de ser un bebé juguetón y se vuelve un animal salvaje, territorial y fuerte. Y en muchos lugares tenerlo es ilegal.",
    "keys": [],
-   "sfx": []
+   "sfx": [
+    [
+     "crack",
+     "fuerte."
+    ],
+    [
+     "gavel",
+     "ilegal."
+    ]
+   ]
   },
   {
    "scene": "mapache11",
