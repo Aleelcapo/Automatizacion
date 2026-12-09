@@ -1,0 +1,2094 @@
+{
+ "id": "flamenco",
+ "duration": 63.73,
+ "beats": [
+  {
+   "scene": "flamenco1",
+   "sfx": [
+    [
+     "coin",
+     "flamenco."
+    ]
+   ],
+   "start": 0.0,
+   "dur": 9.24,
+   "text": "Si tu tío Claudio vuelve de Yucatán y te regala un pájaro rosado, de patas larguísimas y cuello como un signo de pregunta… felicidades, tienes un flamenco.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.255,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.255,
+     "e": 0.395,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.395,
+     "e": 0.575,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.575,
+     "e": 1.015,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.015,
+     "e": 1.355,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.355,
+     "e": 1.475,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.475,
+     "e": 1.995,
+     "w": "Yucatán",
+     "a": [
+      "yucatán"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.995,
+     "e": 2.115,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.115,
+     "e": 2.235,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.235,
+     "e": 2.515,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.515,
+     "e": 2.715,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.715,
+     "e": 3.055,
+     "w": "pájaro",
+     "a": [
+      "pájaro"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.055,
+     "e": 3.615,
+     "w": "rosado,",
+     "a": [
+      "rosado"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.915,
+     "e": 4.035,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.035,
+     "e": 4.375,
+     "w": "patas",
+     "a": [
+      "patas"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.375,
+     "e": 5.215,
+     "w": "larguísimas",
+     "a": [
+      "larguísimas"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.215,
+     "e": 5.495,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.495,
+     "e": 5.895,
+     "w": "cuello",
+     "a": [
+      "cuello"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.895,
+     "e": 6.095,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.095,
+     "e": 6.215,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.215,
+     "e": 6.555,
+     "w": "signo",
+     "a": [
+      "signo"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.555,
+     "e": 6.615,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.615,
+     "e": 6.915,
+     "w": "pregunta…",
+     "a": [
+      "pregunta"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.37,
+     "e": 7.855,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.26,
+     "e": 8.535,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.535,
+     "e": 8.635,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.635,
+     "e": 9.075,
+     "w": "flamenco.",
+     "a": [
+      "flamenco"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "flamenco2",
+   "sfx": [],
+   "start": 9.24,
+   "dur": 2.85,
+   "text": "Lo pones en el patio, le das alpiste y listo.",
+   "words": [
+    {
+     "t": 9.36,
+     "e": 9.465,
+     "w": "Lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.465,
+     "e": 9.665,
+     "w": "pones",
+     "a": [
+      "pones"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.665,
+     "e": 9.825,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.825,
+     "e": 9.945,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.945,
+     "e": 10.165,
+     "w": "patio,",
+     "a": [
+      "patio"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.565,
+     "e": 10.625,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.625,
+     "e": 10.745,
+     "w": "das",
+     "a": [
+      "das"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.745,
+     "e": 11.285,
+     "w": "alpiste",
+     "a": [
+      "alpiste"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.285,
+     "e": 11.585,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.585,
+     "e": 12.21,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "flamenco3",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 12.09,
+   "dur": 2.33,
+   "text": "Pero a los meses se está poniendo blanco.",
+   "words": [
+    {
+     "t": 12.21,
+     "e": 12.335,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.335,
+     "e": 12.435,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.435,
+     "e": 12.595,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.595,
+     "e": 12.935,
+     "w": "meses",
+     "a": [
+      "meses"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.935,
+     "e": 13.235,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.235,
+     "e": 13.415,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.415,
+     "e": 13.755,
+     "w": "poniendo",
+     "a": [
+      "poniendo"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.755,
+     "e": 14.215,
+     "w": "blanco.",
+     "a": [
+      "blanco"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "flamenco4",
+   "sfx": [
+    [
+     "stamp",
+     "maquillaje."
+    ]
+   ],
+   "start": 14.42,
+   "dur": 9.915,
+   "text": "Es que el flamenco no nace rosado. Se pone rosado por lo que come: algas y camarones chiquitos que tienen un color naranja. Sin esa comida, pierde el color. Ese es su maquillaje.",
+   "words": [
+    {
+     "t": 14.54,
+     "e": 14.655,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.655,
+     "e": 14.755,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.755,
+     "e": 14.835,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.835,
+     "e": 15.295,
+     "w": "flamenco",
+     "a": [
+      "flamenco"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.295,
+     "e": 15.515,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.515,
+     "e": 15.795,
+     "w": "nace",
+     "a": [
+      "nace"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.795,
+     "e": 16.295,
+     "w": "rosado.",
+     "a": [
+      "rosado"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.58,
+     "e": 16.725,
+     "w": "Se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.725,
+     "e": 16.905,
+     "w": "pone",
+     "a": [
+      "pone"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.905,
+     "e": 17.405,
+     "w": "rosado",
+     "a": [
+      "rosado"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.405,
+     "e": 17.645,
+     "w": "por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.645,
+     "e": 17.785,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.785,
+     "e": 17.925,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.925,
+     "e": 18.225,
+     "w": "come:",
+     "a": [
+      "come"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.54,
+     "e": 18.945,
+     "w": "algas",
+     "a": [
+      "algas"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.945,
+     "e": 19.125,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.125,
+     "e": 19.505,
+     "w": "camarones",
+     "a": [
+      "camarones"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.505,
+     "e": 20.065,
+     "w": "chiquitos",
+     "a": [
+      "chiquitos"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.065,
+     "e": 20.265,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.265,
+     "e": 20.465,
+     "w": "tienen",
+     "a": [
+      "tienen"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.465,
+     "e": 20.625,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.625,
+     "e": 20.865,
+     "w": "color",
+     "a": [
+      "color"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.865,
+     "e": 21.52,
+     "w": "naranja.",
+     "a": [
+      "naranja"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.525,
+     "e": 21.705,
+     "w": "Sin",
+     "a": [
+      "sin"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.705,
+     "e": 21.905,
+     "w": "esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.905,
+     "e": 22.285,
+     "w": "comida,",
+     "a": [
+      "comida"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.285,
+     "e": 22.925,
+     "w": "pierde",
+     "a": [
+      "pierde"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.925,
+     "e": 23.025,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.025,
+     "e": 23.265,
+     "w": "color.",
+     "a": [
+      "color"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.57,
+     "e": 23.775,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.775,
+     "e": 23.915,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.915,
+     "e": 23.995,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.995,
+     "e": 24.455,
+     "w": "maquillaje.",
+     "a": [
+      "maquillaje"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "flamenco5",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 24.335,
+   "dur": 2.825,
+   "text": "Pero luego lo ves comiendo con la cabeza al revés.",
+   "words": [
+    {
+     "t": 24.455,
+     "e": 24.895,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.895,
+     "e": 25.115,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.115,
+     "e": 25.275,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.275,
+     "e": 25.435,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.435,
+     "e": 25.875,
+     "w": "comiendo",
+     "a": [
+      "comiendo"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.875,
+     "e": 26.055,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.055,
+     "e": 26.195,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.195,
+     "e": 26.455,
+     "w": "cabeza",
+     "a": [
+      "cabeza"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.455,
+     "e": 26.675,
+     "w": "al",
+     "a": [
+      "al"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.675,
+     "e": 27.035,
+     "w": "revés.",
+     "a": [
+      "revés"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "flamenco6",
+   "sfx": [
+    [
+     "stamp",
+     "comedor."
+    ]
+   ],
+   "start": 27.16,
+   "dur": 8.89,
+   "text": "Es que mete el pico de cabeza en el agua y lo usa como colador: deja pasar el barro y atrapa los bichitos. Necesita una laguna poco profunda. Ese es su comedor.",
+   "words": [
+    {
+     "t": 27.28,
+     "e": 27.395,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.395,
+     "e": 27.495,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.495,
+     "e": 27.675,
+     "w": "mete",
+     "a": [
+      "mete"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.675,
+     "e": 27.875,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.875,
+     "e": 28.135,
+     "w": "pico",
+     "a": [
+      "pico"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.135,
+     "e": 28.275,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.275,
+     "e": 28.515,
+     "w": "cabeza",
+     "a": [
+      "cabeza"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.515,
+     "e": 28.755,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.755,
+     "e": 28.875,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.875,
+     "e": 29.155,
+     "w": "agua",
+     "a": [
+      "agua"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.155,
+     "e": 29.355,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.355,
+     "e": 29.475,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.475,
+     "e": 29.655,
+     "w": "usa",
+     "a": [
+      "usa"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.655,
+     "e": 29.875,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.875,
+     "e": 30.295,
+     "w": "colador:",
+     "a": [
+      "colador"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.595,
+     "e": 30.775,
+     "w": "deja",
+     "a": [
+      "deja"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.775,
+     "e": 30.975,
+     "w": "pasar",
+     "a": [
+      "pasar"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.975,
+     "e": 31.195,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.195,
+     "e": 31.595,
+     "w": "barro",
+     "a": [
+      "barro"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.595,
+     "e": 31.715,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.715,
+     "e": 32.055,
+     "w": "atrapa",
+     "a": [
+      "atrapa"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.055,
+     "e": 32.195,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.195,
+     "e": 32.615,
+     "w": "bichitos.",
+     "a": [
+      "bichitos"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.05,
+     "e": 33.425,
+     "w": "Necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.425,
+     "e": 33.585,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.585,
+     "e": 33.925,
+     "w": "laguna",
+     "a": [
+      "laguna"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.925,
+     "e": 34.205,
+     "w": "poco",
+     "a": [
+      "poco"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.205,
+     "e": 34.745,
+     "w": "profunda.",
+     "a": [
+      "profunda"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.09,
+     "e": 35.295,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.295,
+     "e": 35.415,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.415,
+     "e": 35.515,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.515,
+     "e": 35.875,
+     "w": "comedor.",
+     "a": [
+      "comedor"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "flamenco7",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 36.05,
+   "dur": 2.39,
+   "text": "Pero se pasa horas parado en una sola pata.",
+   "words": [
+    {
+     "t": 36.17,
+     "e": 36.295,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.295,
+     "e": 36.415,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.415,
+     "e": 36.615,
+     "w": "pasa",
+     "a": [
+      "pasa"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.615,
+     "e": 37.015,
+     "w": "horas",
+     "a": [
+      "horas"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.015,
+     "e": 37.495,
+     "w": "parado",
+     "a": [
+      "parado"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.495,
+     "e": 37.615,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.615,
+     "e": 37.755,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.755,
+     "e": 37.935,
+     "w": "sola",
+     "a": [
+      "sola"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.935,
+     "e": 38.295,
+     "w": "pata.",
+     "a": [
+      "pata"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "flamenco8",
+   "sfx": [],
+   "start": 38.44,
+   "dur": 6.87,
+   "text": "Es que así pierde menos calor y se cansa menos. Su cuerpo se traba solo, como un trípode, y hasta puede dormir así.",
+   "words": [
+    {
+     "t": 38.56,
+     "e": 38.675,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.675,
+     "e": 38.775,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.775,
+     "e": 38.955,
+     "w": "así",
+     "a": [
+      "así"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.955,
+     "e": 39.275,
+     "w": "pierde",
+     "a": [
+      "pierde"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.275,
+     "e": 39.495,
+     "w": "menos",
+     "a": [
+      "menos"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.495,
+     "e": 39.815,
+     "w": "calor",
+     "a": [
+      "calor"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.815,
+     "e": 40.095,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.095,
+     "e": 40.215,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.215,
+     "e": 40.555,
+     "w": "cansa",
+     "a": [
+      "cansa"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.555,
+     "e": 40.795,
+     "w": "menos.",
+     "a": [
+      "menos"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.235,
+     "e": 41.395,
+     "w": "Su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.395,
+     "e": 41.675,
+     "w": "cuerpo",
+     "a": [
+      "cuerpo"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.675,
+     "e": 41.935,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.935,
+     "e": 42.195,
+     "w": "traba",
+     "a": [
+      "traba"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.195,
+     "e": 42.575,
+     "w": "solo,",
+     "a": [
+      "solo"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.8,
+     "e": 42.965,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.965,
+     "e": 43.125,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.125,
+     "e": 43.525,
+     "w": "trípode,",
+     "a": [
+      "trípode"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.88,
+     "e": 43.975,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.975,
+     "e": 44.135,
+     "w": "hasta",
+     "a": [
+      "hasta"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.135,
+     "e": 44.415,
+     "w": "puede",
+     "a": [
+      "puede"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.415,
+     "e": 44.735,
+     "w": "dormir",
+     "a": [
+      "dormir"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.735,
+     "e": 45.055,
+     "w": "así.",
+     "a": [
+      "así"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "flamenco9",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 45.31,
+   "dur": 2.58,
+   "text": "Pero lo más raro es que no está feliz solo.",
+   "words": [
+    {
+     "t": 45.43,
+     "e": 45.555,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.555,
+     "e": 45.675,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.675,
+     "e": 45.855,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.855,
+     "e": 46.215,
+     "w": "raro",
+     "a": [
+      "raro"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.215,
+     "e": 46.475,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.475,
+     "e": 46.595,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.595,
+     "e": 46.775,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.775,
+     "e": 46.995,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.995,
+     "e": 47.275,
+     "w": "feliz",
+     "a": [
+      "feliz"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.275,
+     "e": 47.655,
+     "w": "solo.",
+     "a": [
+      "solo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "flamenco10",
+   "sfx": [],
+   "start": 47.89,
+   "dur": 7.39,
+   "text": "Es que vive en bandadas de miles, y si no hay muchos, no quiere hacer nido. Hay zoológicos que les ponen espejos para que crean que son más.",
+   "words": [
+    {
+     "t": 48.01,
+     "e": 48.115,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.115,
+     "e": 48.235,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.235,
+     "e": 48.395,
+     "w": "vive",
+     "a": [
+      "vive"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.395,
+     "e": 48.595,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.595,
+     "e": 48.955,
+     "w": "bandadas",
+     "a": [
+      "bandadas"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.955,
+     "e": 49.175,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.175,
+     "e": 49.455,
+     "w": "miles,",
+     "a": [
+      "miles"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.97,
+     "e": 50.075,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.075,
+     "e": 50.135,
+     "w": "si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.135,
+     "e": 50.295,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.295,
+     "e": 50.375,
+     "w": "hay",
+     "a": [
+      "hay"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.375,
+     "e": 50.695,
+     "w": "muchos,",
+     "a": [
+      "muchos"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.695,
+     "e": 51.115,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.115,
+     "e": 51.335,
+     "w": "quiere",
+     "a": [
+      "quiere"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.335,
+     "e": 51.515,
+     "w": "hacer",
+     "a": [
+      "hacer"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.515,
+     "e": 52.18,
+     "w": "nido.",
+     "a": [
+      "nido"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.18,
+     "e": 52.285,
+     "w": "Hay",
+     "a": [
+      "hay"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.285,
+     "e": 52.865,
+     "w": "zoológicos",
+     "a": [
+      "zoológicos"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.865,
+     "e": 53.005,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.005,
+     "e": 53.105,
+     "w": "les",
+     "a": [
+      "les"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.105,
+     "e": 53.405,
+     "w": "ponen",
+     "a": [
+      "ponen"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.405,
+     "e": 53.925,
+     "w": "espejos",
+     "a": [
+      "espejos"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.925,
+     "e": 54.125,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.125,
+     "e": 54.265,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.265,
+     "e": 54.545,
+     "w": "crean",
+     "a": [
+      "crean"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.545,
+     "e": 54.625,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.625,
+     "e": 54.805,
+     "w": "son",
+     "a": [
+      "son"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.805,
+     "e": 55.085,
+     "w": "más.",
+     "a": [
+      "más"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "flamenco11",
+   "sfx": [
+    [
+     "coin",
+     "pareja."
+    ]
+   ],
+   "start": 55.28,
+   "dur": 8.45,
+   "text": "Ahora sí, entiendes al flamenco. Y si lo ves bailando en grupo, moviendo la cabeza de un lado a otro… es que está buscando pareja.",
+   "words": [
+    {
+     "t": 55.4,
+     "e": 55.645,
+     "w": "Ahora",
+     "a": [
+      "ahora"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.645,
+     "e": 55.925,
+     "w": "sí,",
+     "a": [
+      "sí"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.925,
+     "e": 56.615,
+     "w": "entiendes",
+     "a": [
+      "entiendes"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.615,
+     "e": 56.715,
+     "w": "al",
+     "a": [
+      "al"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.715,
+     "e": 57.46,
+     "w": "flamenco.",
+     "a": [
+      "flamenco"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.46,
+     "e": 57.555,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.555,
+     "e": 57.655,
+     "w": "si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.655,
+     "e": 57.795,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.795,
+     "e": 57.935,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.935,
+     "e": 58.355,
+     "w": "bailando",
+     "a": [
+      "bailando"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.355,
+     "e": 58.455,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.455,
+     "e": 58.735,
+     "w": "grupo,",
+     "a": [
+      "grupo"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.075,
+     "e": 59.495,
+     "w": "moviendo",
+     "a": [
+      "moviendo"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.495,
+     "e": 59.635,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.635,
+     "e": 59.975,
+     "w": "cabeza",
+     "a": [
+      "cabeza"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.975,
+     "e": 60.155,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.155,
+     "e": 60.255,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.255,
+     "e": 60.455,
+     "w": "lado",
+     "a": [
+      "lado"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.455,
+     "e": 60.615,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.615,
+     "e": 60.915,
+     "w": "otro…",
+     "a": [
+      "otro"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.235,
+     "e": 61.335,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.335,
+     "e": 61.435,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.435,
+     "e": 61.595,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.595,
+     "e": 61.955,
+     "w": "buscando",
+     "a": [
+      "buscando"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.955,
+     "e": 62.435,
+     "w": "pareja.",
+     "a": [
+      "pareja"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}

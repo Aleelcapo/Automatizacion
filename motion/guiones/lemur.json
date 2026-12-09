@@ -1,0 +1,114 @@
+{
+ "id": "lemur",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "lemur1",
+   "text": "Si tu tío Claudio vuelve de Madagascar y te regala un animal gris, con ojos naranjas y una cola larguísima con anillos blancos y negros… felicidades, tienes un lémur.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "lémur."
+    ]
+   ]
+  },
+  {
+   "scene": "lemur2",
+   "text": "Lo pones en un cuarto con un plátano y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "lemur3",
+   "text": "Pero a la mañana lo ves sentado con los brazos abiertos, mirando la ventana, como haciendo yoga.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "lemur4",
+   "text": "Es que de noche se enfría, y en la mañana se sienta al sol con la panza al aire para calentarse. Necesita luz de verdad. Ese es su sol.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "sol."
+    ]
+   ]
+  },
+  {
+   "scene": "lemur5",
+   "text": "Pero luego lo ves frotándose la cola en los brazos y agitándola contra tu perro.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "lemur6",
+   "text": "Es que tiene glándulas de olor en las muñecas. Se perfuma la cola y la agita hacia el otro. Es una pelea de olores. Así se resuelven las discusiones entre lémures.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "lemur7",
+   "text": "Pero un día tu mamá le grita y el lémur la ignora… pero a ti te pega.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "lemur8",
+   "text": "Es que en su grupo mandan las hembras. Ellas comen primero, eligen el mejor lugar y ponen orden. Ese es su gobierno.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "gobierno."
+    ]
+   ]
+  },
+  {
+   "scene": "lemur9",
+   "text": "Pero tampoco quiere estar solo.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "lemur10",
+   "text": "Es que vive en grupos de quince o veinte, y solo se estresa. Y además está en peligro de extinción.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "lemur11",
+   "text": "Ahora sí, entiendes al lémur. Y lo mejor que puedes hacer es dejarlo en Madagascar… tomando sol con su familia.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "familia."
+    ]
+   ]
+  }
+ ]
+}

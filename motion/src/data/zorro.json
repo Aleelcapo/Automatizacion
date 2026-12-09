@@ -1,0 +1,2059 @@
+{
+ "id": "zorro",
+ "duration": 65.62,
+ "beats": [
+  {
+   "scene": "zorro1",
+   "sfx": [
+    [
+     "coin",
+     "ártico."
+    ]
+   ],
+   "start": 0.0,
+   "dur": 8.69,
+   "text": "Si tu tío Claudio vuelve de Islandia y te regala un zorrito blanquísimo, con orejas cortitas y una cola esponjosa… felicidades, tienes un zorro ártico.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.265,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.265,
+     "e": 0.405,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.405,
+     "e": 0.565,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.565,
+     "e": 1.005,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.005,
+     "e": 1.345,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.345,
+     "e": 1.485,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.485,
+     "e": 2.005,
+     "w": "Islandia",
+     "a": [
+      "islandia"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.005,
+     "e": 2.145,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.145,
+     "e": 2.265,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.265,
+     "e": 2.545,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.545,
+     "e": 2.705,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.705,
+     "e": 3.065,
+     "w": "zorrito",
+     "a": [
+      "zorrito"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.065,
+     "e": 3.945,
+     "w": "blanquísimo,",
+     "a": [
+      "blanquísimo"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.945,
+     "e": 4.325,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.325,
+     "e": 4.605,
+     "w": "orejas",
+     "a": [
+      "orejas"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.605,
+     "e": 5.205,
+     "w": "cortitas",
+     "a": [
+      "cortitas"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.205,
+     "e": 5.385,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.385,
+     "e": 5.505,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.505,
+     "e": 5.725,
+     "w": "cola",
+     "a": [
+      "cola"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.725,
+     "e": 6.365,
+     "w": "esponjosa…",
+     "a": [
+      "esponjosa"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.59,
+     "e": 7.075,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.4,
+     "e": 7.575,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.575,
+     "e": 7.775,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.775,
+     "e": 8.055,
+     "w": "zorro",
+     "a": [
+      "zorro"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.055,
+     "e": 8.475,
+     "w": "ártico.",
+     "a": [
+      "ártico"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "zorro2",
+   "sfx": [],
+   "start": 8.69,
+   "dur": 2.28,
+   "text": "Le pones una camita en tu cuarto y listo.",
+   "words": [
+    {
+     "t": 8.81,
+     "e": 8.915,
+     "w": "Le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.915,
+     "e": 9.115,
+     "w": "pones",
+     "a": [
+      "pones"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.115,
+     "e": 9.315,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.315,
+     "e": 9.615,
+     "w": "camita",
+     "a": [
+      "camita"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.615,
+     "e": 9.735,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.735,
+     "e": 9.835,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.835,
+     "e": 10.095,
+     "w": "cuarto",
+     "a": [
+      "cuarto"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.095,
+     "e": 10.465,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.465,
+     "e": 11.09,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "zorro3",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 10.97,
+   "dur": 3.19,
+   "text": "Pero a los días lo ves jadeando, tirado en el piso.",
+   "words": [
+    {
+     "t": 11.09,
+     "e": 11.225,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.225,
+     "e": 11.325,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.325,
+     "e": 11.485,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.485,
+     "e": 11.725,
+     "w": "días",
+     "a": [
+      "días"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.725,
+     "e": 12.045,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.045,
+     "e": 12.205,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.205,
+     "e": 12.825,
+     "w": "jadeando,",
+     "a": [
+      "jadeando"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.085,
+     "e": 13.405,
+     "w": "tirado",
+     "a": [
+      "tirado"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.405,
+     "e": 13.525,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.525,
+     "e": 13.645,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.645,
+     "e": 13.985,
+     "w": "piso.",
+     "a": [
+      "piso"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "zorro4",
+   "sfx": [
+    [
+     "stamp",
+     "clima."
+    ]
+   ],
+   "start": 14.16,
+   "dur": 10.56,
+   "text": "Es que tiene uno de los abrigos más calientes del mundo: aguanta setenta grados bajo cero sin temblar. En tu casa calentita se cocina. Necesita frío de verdad. Ese es su clima.",
+   "words": [
+    {
+     "t": 14.28,
+     "e": 14.365,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.365,
+     "e": 14.465,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.465,
+     "e": 14.625,
+     "w": "tiene",
+     "a": [
+      "tiene"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.625,
+     "e": 14.785,
+     "w": "uno",
+     "a": [
+      "uno"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.785,
+     "e": 14.885,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.885,
+     "e": 15.005,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.005,
+     "e": 15.365,
+     "w": "abrigos",
+     "a": [
+      "abrigos"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.365,
+     "e": 15.645,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.645,
+     "e": 16.065,
+     "w": "calientes",
+     "a": [
+      "calientes"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.065,
+     "e": 16.325,
+     "w": "del",
+     "a": [
+      "del"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.325,
+     "e": 16.625,
+     "w": "mundo:",
+     "a": [
+      "mundo"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.985,
+     "e": 17.365,
+     "w": "aguanta",
+     "a": [
+      "aguanta"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.365,
+     "e": 17.985,
+     "w": "70",
+     "a": [
+      "setenta",
+      "70"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.985,
+     "e": 18.465,
+     "w": "grados",
+     "a": [
+      "grados"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.465,
+     "e": 18.645,
+     "w": "bajo",
+     "a": [
+      "bajo"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.645,
+     "e": 19.045,
+     "w": "cero",
+     "a": [
+      "cero"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.045,
+     "e": 19.325,
+     "w": "sin",
+     "a": [
+      "sin"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.325,
+     "e": 19.825,
+     "w": "temblar.",
+     "a": [
+      "temblar"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.14,
+     "e": 20.255,
+     "w": "En",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.255,
+     "e": 20.375,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.375,
+     "e": 20.555,
+     "w": "casa",
+     "a": [
+      "casa"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.555,
+     "e": 21.195,
+     "w": "calentita",
+     "a": [
+      "calentita"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.195,
+     "e": 21.495,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.495,
+     "e": 21.915,
+     "w": "cocina.",
+     "a": [
+      "cocina"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.18,
+     "e": 22.625,
+     "w": "Necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.625,
+     "e": 23.045,
+     "w": "frío",
+     "a": [
+      "frío"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.045,
+     "e": 23.165,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.165,
+     "e": 23.385,
+     "w": "verdad.",
+     "a": [
+      "verdad"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.77,
+     "e": 23.985,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.985,
+     "e": 24.145,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.145,
+     "e": 24.225,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.225,
+     "e": 24.545,
+     "w": "clima.",
+     "a": [
+      "clima"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "zorro5",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 24.72,
+   "dur": 2.75,
+   "text": "Pero luego se le cae el pelo blanco y se pone café.",
+   "words": [
+    {
+     "t": 24.84,
+     "e": 24.985,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.985,
+     "e": 25.245,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.245,
+     "e": 25.465,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.465,
+     "e": 25.585,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.585,
+     "e": 25.785,
+     "w": "cae",
+     "a": [
+      "cae"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.785,
+     "e": 25.905,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.905,
+     "e": 26.065,
+     "w": "pelo",
+     "a": [
+      "pelo"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.065,
+     "e": 26.505,
+     "w": "blanco",
+     "a": [
+      "blanco"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.505,
+     "e": 26.665,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.665,
+     "e": 26.785,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.785,
+     "e": 26.965,
+     "w": "pone",
+     "a": [
+      "pone"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.965,
+     "e": 27.265,
+     "w": "café.",
+     "a": [
+      "café"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "zorro6",
+   "sfx": [],
+   "start": 27.47,
+   "dur": 9.78,
+   "text": "Es que cambia de abrigo con las estaciones. En invierno es blanco para esconderse en la nieve, y en verano es café para esconderse entre las rocas. No está enfermo: se está disfrazando.",
+   "words": [
+    {
+     "t": 27.59,
+     "e": 27.695,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.695,
+     "e": 27.795,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.795,
+     "e": 28.135,
+     "w": "cambia",
+     "a": [
+      "cambia"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.135,
+     "e": 28.255,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.255,
+     "e": 28.615,
+     "w": "abrigo",
+     "a": [
+      "abrigo"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.615,
+     "e": 28.735,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.735,
+     "e": 28.915,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.915,
+     "e": 29.375,
+     "w": "estaciones.",
+     "a": [
+      "estaciones"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.875,
+     "e": 29.995,
+     "w": "En",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.995,
+     "e": 30.355,
+     "w": "invierno",
+     "a": [
+      "invierno"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.355,
+     "e": 30.535,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.535,
+     "e": 30.875,
+     "w": "blanco",
+     "a": [
+      "blanco"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.875,
+     "e": 31.115,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.115,
+     "e": 31.635,
+     "w": "esconderse",
+     "a": [
+      "esconderse"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.635,
+     "e": 31.715,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.715,
+     "e": 31.815,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.815,
+     "e": 32.115,
+     "w": "nieve,",
+     "a": [
+      "nieve"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.115,
+     "e": 32.455,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.455,
+     "e": 32.595,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.595,
+     "e": 32.855,
+     "w": "verano",
+     "a": [
+      "verano"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.855,
+     "e": 33.055,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.055,
+     "e": 33.355,
+     "w": "café",
+     "a": [
+      "café"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.355,
+     "e": 33.595,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.595,
+     "e": 34.115,
+     "w": "esconderse",
+     "a": [
+      "esconderse"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.115,
+     "e": 34.295,
+     "w": "entre",
+     "a": [
+      "entre"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.295,
+     "e": 34.495,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.495,
+     "e": 34.795,
+     "w": "rocas.",
+     "a": [
+      "rocas"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.23,
+     "e": 35.335,
+     "w": "No",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.335,
+     "e": 35.475,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.475,
+     "e": 35.935,
+     "w": "enfermo:",
+     "a": [
+      "enfermo"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.165,
+     "e": 36.245,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.245,
+     "e": 36.445,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.445,
+     "e": 37.065,
+     "w": "disfrazando.",
+     "a": [
+      "disfrazando"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "zorro7",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 37.25,
+   "dur": 5.145,
+   "text": "Pero un día encuentras comida escondida en tus zapatos, en el sillón y debajo de la cama.",
+   "words": [
+    {
+     "t": 37.37,
+     "e": 37.495,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.495,
+     "e": 37.635,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.635,
+     "e": 37.795,
+     "w": "día",
+     "a": [
+      "día"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.795,
+     "e": 38.275,
+     "w": "encuentras",
+     "a": [
+      "encuentras"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.275,
+     "e": 38.655,
+     "w": "comida",
+     "a": [
+      "comida"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.655,
+     "e": 39.195,
+     "w": "escondida",
+     "a": [
+      "escondida"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.195,
+     "e": 39.335,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.335,
+     "e": 39.455,
+     "w": "tus",
+     "a": [
+      "tus"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.455,
+     "e": 39.995,
+     "w": "zapatos,",
+     "a": [
+      "zapatos"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.355,
+     "e": 40.455,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.455,
+     "e": 40.575,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.575,
+     "e": 41.115,
+     "w": "sillón",
+     "a": [
+      "sillón"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.115,
+     "e": 41.395,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.395,
+     "e": 41.695,
+     "w": "debajo",
+     "a": [
+      "debajo"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.695,
+     "e": 41.835,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.835,
+     "e": 41.935,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.935,
+     "e": 42.175,
+     "w": "cama.",
+     "a": [
+      "cama"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "zorro8",
+   "sfx": [],
+   "start": 42.395,
+   "dur": 6.685,
+   "text": "Es que en el Ártico la comida escasea, así que esconde lo que sobra para después. Para él, tu casa es una despensa.",
+   "words": [
+    {
+     "t": 42.515,
+     "e": 42.635,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.635,
+     "e": 42.735,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.735,
+     "e": 42.835,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.835,
+     "e": 42.935,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.935,
+     "e": 43.255,
+     "w": "Ártico",
+     "a": [
+      "ártico"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.255,
+     "e": 43.455,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.455,
+     "e": 43.715,
+     "w": "comida",
+     "a": [
+      "comida"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.715,
+     "e": 44.53,
+     "w": "escasea,",
+     "a": [
+      "escasea"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.53,
+     "e": 44.755,
+     "w": "así",
+     "a": [
+      "así"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.755,
+     "e": 44.915,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.915,
+     "e": 45.395,
+     "w": "esconde",
+     "a": [
+      "esconde"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.395,
+     "e": 45.535,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.535,
+     "e": 45.655,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.655,
+     "e": 45.975,
+     "w": "sobra",
+     "a": [
+      "sobra"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.975,
+     "e": 46.155,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.155,
+     "e": 46.435,
+     "w": "después.",
+     "a": [
+      "después"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.03,
+     "e": 47.195,
+     "w": "Para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.195,
+     "e": 47.455,
+     "w": "él,",
+     "a": [
+      "él"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.735,
+     "e": 47.795,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.795,
+     "e": 48.055,
+     "w": "casa",
+     "a": [
+      "casa"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.055,
+     "e": 48.235,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.235,
+     "e": 48.375,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.375,
+     "e": 48.875,
+     "w": "despensa.",
+     "a": [
+      "despensa"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "zorro9",
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ],
+   "start": 49.08,
+   "dur": 2.38,
+   "text": "Pero también salta de cabeza contra la alfombra.",
+   "words": [
+    {
+     "t": 49.2,
+     "e": 49.325,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.325,
+     "e": 49.625,
+     "w": "también",
+     "a": [
+      "también"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.625,
+     "e": 49.985,
+     "w": "salta",
+     "a": [
+      "salta"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.985,
+     "e": 50.085,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.085,
+     "e": 50.385,
+     "w": "cabeza",
+     "a": [
+      "cabeza"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.385,
+     "e": 50.685,
+     "w": "contra",
+     "a": [
+      "contra"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.685,
+     "e": 50.845,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.845,
+     "e": 51.305,
+     "w": "alfombra.",
+     "a": [
+      "alfombra"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "zorro10",
+   "sfx": [
+    [
+     "stamp",
+     "cazar."
+    ]
+   ],
+   "start": 51.46,
+   "dur": 7.5,
+   "text": "Es que caza ratoncitos que caminan bajo la nieve. Los escucha, salta alto y se clava de cabeza. Esa es su forma de cazar.",
+   "words": [
+    {
+     "t": 51.58,
+     "e": 51.705,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.705,
+     "e": 51.825,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.825,
+     "e": 52.125,
+     "w": "caza",
+     "a": [
+      "caza"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.125,
+     "e": 52.825,
+     "w": "ratoncitos",
+     "a": [
+      "ratoncitos"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.825,
+     "e": 53.025,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.025,
+     "e": 53.405,
+     "w": "caminan",
+     "a": [
+      "caminan"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.405,
+     "e": 53.565,
+     "w": "bajo",
+     "a": [
+      "bajo"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.565,
+     "e": 53.765,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.765,
+     "e": 54.065,
+     "w": "nieve.",
+     "a": [
+      "nieve"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.33,
+     "e": 54.475,
+     "w": "Los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.475,
+     "e": 55.135,
+     "w": "escucha,",
+     "a": [
+      "escucha"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.415,
+     "e": 55.795,
+     "w": "salta",
+     "a": [
+      "salta"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.795,
+     "e": 56.115,
+     "w": "alto",
+     "a": [
+      "alto"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.115,
+     "e": 56.335,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.335,
+     "e": 56.475,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.475,
+     "e": 56.855,
+     "w": "clava",
+     "a": [
+      "clava"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.855,
+     "e": 56.955,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.955,
+     "e": 57.3,
+     "w": "cabeza.",
+     "a": [
+      "cabeza"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.66,
+     "e": 57.905,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.905,
+     "e": 57.985,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.985,
+     "e": 58.085,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.085,
+     "e": 58.325,
+     "w": "forma",
+     "a": [
+      "forma"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.325,
+     "e": 58.505,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.505,
+     "e": 58.825,
+     "w": "cazar.",
+     "a": [
+      "cazar"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "zorro11",
+   "sfx": [
+    [
+     "coin",
+     "cabeza."
+    ]
+   ],
+   "start": 58.96,
+   "dur": 6.66,
+   "text": "Ahora sí, entiendes al zorro ártico. Y lo mejor es verlo en la nieve… lanzándose de cabeza.",
+   "words": [
+    {
+     "t": 59.08,
+     "e": 59.295,
+     "w": "Ahora",
+     "a": [
+      "ahora"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.295,
+     "e": 59.595,
+     "w": "sí,",
+     "a": [
+      "sí"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.85,
+     "e": 60.385,
+     "w": "entiendes",
+     "a": [
+      "entiendes"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.385,
+     "e": 60.505,
+     "w": "al",
+     "a": [
+      "al"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.505,
+     "e": 60.845,
+     "w": "zorro",
+     "a": [
+      "zorro"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.845,
+     "e": 61.225,
+     "w": "ártico.",
+     "a": [
+      "ártico"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.52,
+     "e": 61.615,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.615,
+     "e": 61.695,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.695,
+     "e": 61.935,
+     "w": "mejor",
+     "a": [
+      "mejor"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.935,
+     "e": 62.095,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.095,
+     "e": 62.355,
+     "w": "verlo",
+     "a": [
+      "verlo"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.355,
+     "e": 62.435,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.435,
+     "e": 62.555,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.555,
+     "e": 62.875,
+     "w": "nieve…",
+     "a": [
+      "nieve"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.875,
+     "e": 63.775,
+     "w": "lanzándose",
+     "a": [
+      "lanzándose"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.775,
+     "e": 63.875,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.875,
+     "e": 64.235,
+     "w": "cabeza.",
+     "a": [
+      "cabeza"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}

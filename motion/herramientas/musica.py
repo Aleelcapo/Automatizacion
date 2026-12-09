@@ -261,7 +261,33 @@ def mordida():
     return 0.7 * y / (np.abs(y).max() + 1e-9)
 
 
-SFX = dict(chinchilla=chinchilla, polvo=polvo, mordida=mordida, abismo=abismo, crack=crack, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
+def chillido():
+    """Chillido áspero de lechuza de campanario: soplido agudo que baja."""
+    d = 1.3; t = t_(d)
+    x = rng.standard_normal(len(t))
+    banda = x - lowpass(x, 1800)
+    banda = lowpass(banda, 5200)
+    env_ = np.minimum(1, t / 0.06) * np.exp(-np.maximum(0, t - 0.35) * 3.5)
+    tono = np.sin(2 * np.pi * np.cumsum(3200 - 1100 * t / d) / SR) * 0.25
+    y = (banda / (np.abs(banda).max() + 1e-9) + tono) * env_
+    return 0.7 * y / (np.abs(y).max() + 1e-9)
+
+
+def chirrido():
+    """Chirridos agudos de nutria: tres pitidos cortos que suben."""
+    d = 0.9; t = t_(d)
+    y = np.zeros(len(t))
+    for k, (t0, f0) in enumerate(((0.0, 1500), (0.22, 1800), (0.42, 2100))):
+        tt = t_(0.16)
+        f = f0 + 900 * tt / 0.16
+        c = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * tt / 0.16) ** 0.7
+        c += 0.3 * np.sin(2 * np.pi * np.cumsum(2 * f) / SR) * np.sin(np.pi * tt / 0.16)
+        i = int(t0 * SR)
+        y[i:i + len(c)] += c[:len(y) - i]
+    return 0.5 * y / (np.abs(y).max() + 1e-9)
+
+
+SFX = dict(chinchilla=chinchilla, polvo=polvo, mordida=mordida, abismo=abismo, crack=crack, chillido=chillido, chirrido=chirrido, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
            gavel=gavel, stamp=stamp)
 
 

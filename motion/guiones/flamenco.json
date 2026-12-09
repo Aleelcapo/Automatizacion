@@ -1,0 +1,114 @@
+{
+ "id": "flamenco",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "flamenco1",
+   "text": "Si tu tío Claudio vuelve de Yucatán y te regala un pájaro rosado, de patas larguísimas y cuello como un signo de pregunta… felicidades, tienes un flamenco.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "flamenco."
+    ]
+   ]
+  },
+  {
+   "scene": "flamenco2",
+   "text": "Lo pones en el patio, le das alpiste y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "flamenco3",
+   "text": "Pero a los meses se está poniendo blanco.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "flamenco4",
+   "text": "Es que el flamenco no nace rosado. Se pone rosado por lo que come: algas y camarones chiquitos que tienen un color naranja. Sin esa comida, pierde el color. Ese es su maquillaje.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "maquillaje."
+    ]
+   ]
+  },
+  {
+   "scene": "flamenco5",
+   "text": "Pero luego lo ves comiendo con la cabeza al revés.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "flamenco6",
+   "text": "Es que mete el pico de cabeza en el agua y lo usa como colador: deja pasar el barro y atrapa los bichitos. Necesita una laguna poco profunda. Ese es su comedor.",
+   "keys": [],
+   "sfx": [
+    [
+     "stamp",
+     "comedor."
+    ]
+   ]
+  },
+  {
+   "scene": "flamenco7",
+   "text": "Pero se pasa horas parado en una sola pata.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "flamenco8",
+   "text": "Es que así pierde menos calor y se cansa menos. Su cuerpo se traba solo, como un trípode, y hasta puede dormir así.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "flamenco9",
+   "text": "Pero lo más raro es que no está feliz solo.",
+   "keys": [],
+   "sfx": [
+    [
+     "thud",
+     "Pero"
+    ]
+   ]
+  },
+  {
+   "scene": "flamenco10",
+   "text": "Es que vive en bandadas de miles, y si no hay muchos, no quiere hacer nido. Hay zoológicos que les ponen espejos para que crean que son más.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "flamenco11",
+   "text": "Ahora sí, entiendes al flamenco. Y si lo ves bailando en grupo, moviendo la cabeza de un lado a otro… es que está buscando pareja.",
+   "keys": [],
+   "sfx": [
+    [
+     "coin",
+     "pareja."
+    ]
+   ]
+  }
+ ]
+}
