@@ -1,0 +1,11 @@
+Plantas_1_tomate_vs_frutilla  (36 s, voz es-AR-TomasNeural)
+
+[  0.3s] ¡Rápido! Elegí la primera planta para tu huerta.
+[  3.7s] ¿La uno o la dos? ¡Tenés tres segundos!
+[ 10.3s] La número uno es...
+[ 12.2s] ¡El tomate!
+[ 13.0s] Ideal para empezar: con mucho sol y riego, en unos tres meses ya cosechás. Y aunque vaya en la ensalada, para la botánica es una fruta.
+[ 21.9s] Y la número dos es...
+[ 23.8s] ¡La frutilla!
+[ 24.8s] Esos puntitos de afuera son sus semillas: ¡tiene unas doscientas! Y crece feliz hasta en una maceta del balcón.
+[ 32.0s] ¿Cuál elegiste? Comentá uno o dos.

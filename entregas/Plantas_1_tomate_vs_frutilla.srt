@@ -1,0 +1,68 @@
+1
+00:00:03,785 --> 00:00:05,117
+¿La uno o la dos?
+
+2
+00:00:05,541 --> 00:00:07,009
+¡Tenés tres segundos!
+
+3
+00:00:10,305 --> 00:00:11,716
+La número uno es...
+
+4
+00:00:12,212 --> 00:00:13,076
+¡El tomate!
+
+5
+00:00:13,076 --> 00:00:14,303
+Ideal para empezar:
+
+6
+00:00:14,303 --> 00:00:15,622
+con mucho sol y riego,
+
+7
+00:00:15,622 --> 00:00:17,465
+en unos tres meses ya cosechás.
+
+8
+00:00:17,901 --> 00:00:19,481
+Y aunque vaya en la ensalada,
+
+9
+00:00:19,481 --> 00:00:20,572
+para la botánica es una
+
+10
+00:00:20,572 --> 00:00:21,290
+fruta.
+
+11
+00:00:21,935 --> 00:00:23,392
+Y la número dos es...
+
+12
+00:00:23,890 --> 00:00:24,799
+¡La frutilla!
+
+13
+00:00:24,799 --> 00:00:25,912
+Esos puntitos de afuera
+
+14
+00:00:25,912 --> 00:00:27,015
+son sus semillas:
+
+15
+00:00:27,015 --> 00:00:28,415
+¡tiene unas doscientas!
+
+16
+00:00:28,828 --> 00:00:29,919
+Y crece feliz hasta en
+
+17
+00:00:29,919 --> 00:00:31,353
+una maceta del balcón.
+

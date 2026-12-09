@@ -1,0 +1,22 @@
+{
+ "out": "Plantas_1_tomate_vs_frutilla",
+ "voice": "es-AR-TomasNeural",
+ "rate": "+10%",
+ "hook": "¡Rápido! Elegí la primera planta para tu huerta.",
+ "title_top": "¡RÁPIDO!",
+ "title_lines": ["Elegí la primera planta", "para tu huerta"],
+ "ask": "¿La uno o la dos? ¡Tenés tres segundos!",
+ "plants": [
+  {"sprite": "tomate", "label": "TOMATE",
+   "intro": "La número uno es...",
+   "reveal": "¡El tomate!",
+   "fact": "Ideal para empezar: con mucho sol y riego, en unos tres meses ya cosechás. Y aunque vaya en la ensalada, para la botánica es una fruta."},
+  {"sprite": "frutilla", "label": "FRUTILLA",
+   "intro": "Y la número dos es...",
+   "reveal": "¡La frutilla!",
+   "fact": "Esos puntitos de afuera son sus semillas: ¡tiene unas doscientas! Y crece feliz hasta en una maceta del balcón."}
+ ],
+ "outro": "¿Cuál elegiste? Comentá uno o dos.",
+ "outro_top": "¿CUÁL ELEGISTE?",
+ "outro_lines": ["Comentá 1 o 2"]
+}
