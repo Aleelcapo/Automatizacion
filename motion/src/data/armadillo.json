@@ -6,7 +6,7 @@
    "scene": "armadillo1",
    "sfx": [
     [
-     "coin",
+     "armadura",
      "armadillo."
     ]
    ],
@@ -693,6 +693,10 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "pop",
+     "cierra"
     ]
    ],
    "start": 22.27,
@@ -1182,6 +1186,10 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "thud",
+     "tropieza"
     ]
    ],
    "start": 36.305,

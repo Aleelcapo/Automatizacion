@@ -247,7 +247,21 @@ def chirrido():
     return 0.5 * y / (np.abs(y).max() + 1e-9)
 
 
-SFX = dict(abismo=abismo, crack=crack, chillido=chillido, chirrido=chirrido, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
+def armadura():
+    """Toc-toc sobre caparazón duro y un rodar corto."""
+    d = 1.0; t = t_(d)
+    y = np.zeros(len(t))
+    for t0 in (0.0, 0.16):
+        tt = t_(0.12)
+        c = (np.sin(2 * np.pi * 420 * tt) + 0.6 * np.sin(2 * np.pi * 980 * tt) + 0.3 * np.sin(2 * np.pi * 1730 * tt)) * np.exp(-tt * 45)
+        i = int(t0 * SR)
+        y[i:i + len(c)] += c[:len(y) - i]
+    ruido = rng.standard_normal(len(t)) * (t > 0.35) * np.exp(-np.maximum(0, t - 0.35) * 4)
+    y += 0.25 * lowpass(ruido, 400) * (1 + 0.5 * np.sin(2 * np.pi * 9 * t))
+    return 0.6 * y / (np.abs(y).max() + 1e-9)
+
+
+SFX = dict(abismo=abismo, crack=crack, chillido=chillido, chirrido=chirrido, armadura=armadura, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
            gavel=gavel, stamp=stamp)
 
 

@@ -10,7 +10,7 @@
    "keys": [],
    "sfx": [
     [
-     "coin",
+     "armadura",
      "armadillo."
     ]
    ]
@@ -51,6 +51,10 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "pop",
+     "cierra"
     ]
    ]
   },
@@ -73,6 +77,10 @@
     [
      "thud",
      "Pero"
+    ],
+    [
+     "thud",
+     "tropieza"
     ]
    ]
   },
