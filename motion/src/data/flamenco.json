@@ -6,7 +6,7 @@
    "scene": "flamenco1",
    "sfx": [
     [
-     "coin",
+     "graznido",
      "flamenco."
     ]
    ],
@@ -868,6 +868,14 @@
    "scene": "flamenco6",
    "sfx": [
     [
+     "splash",
+     "agua"
+    ],
+    [
+     "burbujeo",
+     "colador:"
+    ],
+    [
      "stamp",
      "comedor."
     ]
@@ -1265,7 +1273,12 @@
   },
   {
    "scene": "flamenco8",
-   "sfx": [],
+   "sfx": [
+    [
+     "clic",
+     "traba"
+    ]
+   ],
    "start": 38.44,
    "dur": 6.87,
    "text": "Es que así pierde menos calor y se cansa menos. Su cuerpo se traba solo, como un trípode, y hasta puede dormir así.",
@@ -1850,6 +1863,10 @@
   {
    "scene": "flamenco11",
    "sfx": [
+    [
+     "graznido",
+     "bailando"
+    ],
     [
      "coin",
      "pareja."

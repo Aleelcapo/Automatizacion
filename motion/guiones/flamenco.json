@@ -10,7 +10,7 @@
    "keys": [],
    "sfx": [
     [
-     "coin",
+     "graznido",
      "flamenco."
     ]
    ]
@@ -60,6 +60,14 @@
    "keys": [],
    "sfx": [
     [
+     "splash",
+     "agua"
+    ],
+    [
+     "burbujeo",
+     "colador:"
+    ],
+    [
      "stamp",
      "comedor."
     ]
@@ -80,7 +88,12 @@
    "scene": "flamenco8",
    "text": "Es que así pierde menos calor y se cansa menos. Su cuerpo se traba solo, como un trípode, y hasta puede dormir así.",
    "keys": [],
-   "sfx": []
+   "sfx": [
+    [
+     "clic",
+     "traba"
+    ]
+   ]
   },
   {
    "scene": "flamenco9",
@@ -104,6 +117,10 @@
    "text": "Ahora sí, entiendes al flamenco. Y si lo ves bailando en grupo, moviendo la cabeza de un lado a otro… es que está buscando pareja.",
    "keys": [],
    "sfx": [
+    [
+     "graznido",
+     "bailando"
+    ],
     [
      "coin",
      "pareja."

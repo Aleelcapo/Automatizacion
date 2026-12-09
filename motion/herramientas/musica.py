@@ -319,7 +319,55 @@ def chirrido():
     return 0.5 * y / (np.abs(y).max() + 1e-9)
 
 
-SFX = dict(rebuzno=rebuzno, estornudo=estornudo, toctoc=toctoc, plumas=plumas, abismo=abismo, crack=crack, chillido=chillido, chirrido=chirrido, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
+def graznido():
+    """Graznido del flamenco: bocinazos nasales como de ganso, de a dos."""
+    trozos = [(0.16, 620, 700, 0.9), (0.05, 0, 0, 0), (0.22, 560, 640, 1.0), (0.12, 0, 0, 0), (0.15, 660, 720, 0.8), (0.05, 0, 0, 0), (0.3, 600, 520, 0.95)]
+    partes = []
+    for d, f0, f1, a in trozos:
+        t = t_(d)
+        if a == 0:
+            partes.append(np.zeros(len(t)))
+            continue
+        f = f0 + (f1 - f0) * t / d + 10 * np.sin(2 * np.pi * 9 * t)
+        y = _armonicos(f, 16, 0.82)
+        y = y - lowpass(y, 500)
+        y = lowpass(y, 2600)
+        y *= 1 + 0.25 * np.sin(2 * np.pi * 45 * t)
+        e = np.minimum(1, t / 0.012) * np.minimum(1, (d - t) / 0.04)
+        partes.append(a * y * e)
+    y = np.concatenate(partes)
+    return 0.8 * y / (np.abs(y).max() + 1e-9)
+
+
+def burbujeo():
+    """Pico que filtra en el agua: chapoteo con burbujitas rápidas."""
+    d = 1.3; t = t_(d)
+    y = lowpass(rng.standard_normal(len(t)), 700) * 0.4
+    for k in range(26):
+        t0 = rng.random() * (d - 0.1)
+        dd = 0.03 + rng.random() * 0.04
+        tt = t_(dd)
+        f0 = 250 + rng.random() * 500
+        b = np.sin(2 * np.pi * np.cumsum(f0 * (1 + 3 * tt / dd)) / SR) * np.sin(np.pi * tt / dd)
+        i = int(t0 * SR)
+        y[i:i + len(b)] += b[:len(y) - i] * 0.7
+    y *= np.minimum(1, t / 0.05) * np.minimum(1, (d - t) / 0.25)
+    return 0.6 * y / (np.abs(y).max() + 1e-9)
+
+
+def clic():
+    """Traba: clic mecánico doble."""
+    d = 0.3; t = t_(d)
+    y = np.zeros(len(t))
+    for t0, f in ((0.0, 3200), (0.07, 2400)):
+        i = int(t0 * SR)
+        tt = t_(0.05)
+        c = (np.sin(2 * np.pi * f * tt) + 0.6 * rng.standard_normal(len(tt))) * np.exp(-tt * 150)
+        y[i:i + len(c)] += c
+    return 0.6 * y / (np.abs(y).max() + 1e-9)
+
+
+SFX = dict(graznido=graznido, burbujeo=burbujeo, clic=clic, rebuzno=rebuzno, estornudo=estornudo, toctoc=toctoc, plumas=plumas, abismo=abismo, crack=crack, chillido=chillido, chirrido=chirrido, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
            gavel=gavel, stamp=stamp)
 
 
