@@ -4,30 +4,24 @@ Cada toma es un clip de video. Generalo con tu herramienta de IA (Veo, Kling, Ru
 
 ## Cómo escribir cada instrucción
 
-Pegá siempre: **estilo elegido + referencia + toma**, en ese orden. Las instrucciones van en inglés porque estas herramientas lo entienden mejor.
+Estilo elegido: **Cálido pintado (como el librero)**. Cada instrucción ya trae el estilo y la referencia: copiá el bloque entero.
 
-**Para que la planta se vea igual en todas las tomas:** generá primero una imagen de referencia de la planta (estilo + referencia) y usá la opción *imagen a video* partiendo de esa imagen o de una variante.
+**Para que todo se vea igual:** generá primero las dos imágenes de referencia (paso 0). En cada toma se indica desde cuál partir con *imagen a video*. Las tomas sin referencia (corte de la tierra, macro) van de texto a video.
 
 **No pidas texto en el video:** las etiquetas ("Raíz", "Tallo"…) y los subtítulos los agrego yo.
 
-## Estilos (elegí uno y usalo en todas las tomas)
+## Paso 0: imágenes de referencia
 
-**Cálido pintado (como el librero)** (`pintado`)
-
-```
-Stylized 3D animation with a hand-painted illustration finish, soft painterly textures, thin dark ink outlines on the edges of objects, warm natural sunlight with long soft shadows, muted pastel palette (cream, sage green, terracotta, warm brown soil), shallow depth of field with creamy bokeh, subtle film grain, clean calm composition, educational explainer look. Vertical 9:16. No text, no letters, no logos, no people.
-```
-
-**Cartoon con contorno (como el teclado)** (`cartoon`)
+**Referencia A: la hoja sola**
 
 ```
-Bright cel-shaded 3D cartoon, bold black outlines on every object, saturated flat colors, vivid green grass with stylized blades, deep blue sky with flat white outlined cartoon clouds, crisp hard sunlight, clean video-game look. Vertical 9:16. No text, no letters, no logos, no people.
+Stylized 3D animation with a hand-painted illustration finish, soft painterly textures, thin dark ink outlines on the edges of objects, warm natural sunlight with long soft shadows, muted pastel palette (cream, sage green, terracotta, warm brown soil), shallow depth of field with creamy bokeh, subtle film grain, clean calm composition, educational explainer look. Vertical 9:16. No text, no letters, no logos, no people. Setting: a small square patch of dark garden soil surrounded by short grass, in a quiet backyard vegetable garden with a cream stucco wall and a teal-painted wooden fence in the background. Warm late-morning sunlight from the side. Keep the same garden and the same light in every shot. Close shot of a single green tomato leaf lying flat on the soil patch, no plant, no stem. The leaf is the only object in focus.
 ```
 
-**Referencia (va en todas):**
+**Referencia B: la planta**
 
 ```
-A young tomato plant growing in a small square patch of garden soil, surrounded by short grass, in a sunny backyard vegetable garden. Same plant, same garden and same light in every shot.
+Stylized 3D animation with a hand-painted illustration finish, soft painterly textures, thin dark ink outlines on the edges of objects, warm natural sunlight with long soft shadows, muted pastel palette (cream, sage green, terracotta, warm brown soil), shallow depth of field with creamy bokeh, subtle film grain, clean calm composition, educational explainer look. Vertical 9:16. No text, no letters, no logos, no people. Setting: a small square patch of dark garden soil surrounded by short grass, in a quiet backyard vegetable garden with a cream stucco wall and a teal-painted wooden fence in the background. Warm late-morning sunlight from the side. Keep the same garden and the same light in every shot. Medium shot of a young tomato plant growing in the soil patch, centered, full plant visible from the soil to the top leaf, a few small yellow flowers, no tomatoes yet.
 ```
 
 ## Tomas
@@ -38,8 +32,10 @@ A young tomato plant growing in a small square patch of garden soil, surrounded 
 
 **Voz:** _Si ponés una hoja verde al sol, ya casi tenés una planta. Con luz, agua y aire, fabrica su propia comida._
 
+**Partir de:** Referencia A: la hoja sola (imagen a video)
+
 ```
-A single green tomato leaf lying flat on dark garden soil in bright sunlight. Slow camera push-in from a low three-quarter angle.
+Stylized 3D animation with a hand-painted illustration finish, soft painterly textures, thin dark ink outlines on the edges of objects, warm natural sunlight with long soft shadows, muted pastel palette (cream, sage green, terracotta, warm brown soil), shallow depth of field with creamy bokeh, subtle film grain, clean calm composition, educational explainer look. Vertical 9:16. No text, no letters, no logos, no people. Setting: a small square patch of dark garden soil surrounded by short grass, in a quiet backyard vegetable garden with a cream stucco wall and a teal-painted wooden fence in the background. Warm late-morning sunlight from the side. Keep the same garden and the same light in every shot. A single green tomato leaf lying flat on dark garden soil in bright sunlight. Slow camera push-in from a low three-quarter angle.
 ```
 
 ### 2. `seca.mp4`: 2.9 s
@@ -48,8 +44,10 @@ A single green tomato leaf lying flat on dark garden soil in bright sunlight. Sl
 
 **Voz:** _Pero en una hora se seca, porque el sol le saca el agua._
 
+**Partir de:** Referencia A: la hoja sola (imagen a video)
+
 ```
-Time-lapse: the same leaf lying on the soil wilts, curls up at the edges and turns yellow-brown under the harsh sun. Static close shot.
+Stylized 3D animation with a hand-painted illustration finish, soft painterly textures, thin dark ink outlines on the edges of objects, warm natural sunlight with long soft shadows, muted pastel palette (cream, sage green, terracotta, warm brown soil), shallow depth of field with creamy bokeh, subtle film grain, clean calm composition, educational explainer look. Vertical 9:16. No text, no letters, no logos, no people. Setting: a small square patch of dark garden soil surrounded by short grass, in a quiet backyard vegetable garden with a cream stucco wall and a teal-painted wooden fence in the background. Warm late-morning sunlight from the side. Keep the same garden and the same light in every shot. Time-lapse: the same leaf lying on the soil wilts, curls up at the edges and turns yellow-brown under the harsh sun. Static close shot.
 ```
 
 ### 3. `raiz.mp4`: 5.8 s
@@ -58,8 +56,10 @@ Time-lapse: the same leaf lying on the soil wilts, curls up at the edges and tur
 
 **Voz:** _Así que abajo le ponés unos tubitos finitos que se meten en la tierra y chupan agua. Esa es la raíz._
 
+**Partir de:** solo texto (texto a video)
+
 ```
-Cross-section view of the soil like an ant farm behind glass: thin white roots grow down from the base of the leaf, branching out into the brown earth with small pebbles. Slow sideways camera slide.
+Stylized 3D animation with a hand-painted illustration finish, soft painterly textures, thin dark ink outlines on the edges of objects, warm natural sunlight with long soft shadows, muted pastel palette (cream, sage green, terracotta, warm brown soil), shallow depth of field with creamy bokeh, subtle film grain, clean calm composition, educational explainer look. Vertical 9:16. No text, no letters, no logos, no people. Setting: a small square patch of dark garden soil surrounded by short grass, in a quiet backyard vegetable garden with a cream stucco wall and a teal-painted wooden fence in the background. Warm late-morning sunlight from the side. Keep the same garden and the same light in every shot. Cross-section view of the soil like an ant farm behind glass: thin white roots grow down from the base of the leaf, branching out into the brown earth with small pebbles. Slow sideways camera slide.
 ```
 
 ### 4. `sombra.mp4`: 3.7 s
@@ -68,8 +68,10 @@ Cross-section view of the soil like an ant farm behind glass: thin white roots g
 
 **Voz:** _Pero la hoja quedó tirada en el piso, a la sombra de todo el pasto._
 
+**Partir de:** Referencia A: la hoja sola (imagen a video)
+
 ```
-Ground-level shot: tall grass blades quickly grow up all around the small leaf on the soil, casting it into deep shadow. Camera slowly tilts up.
+Stylized 3D animation with a hand-painted illustration finish, soft painterly textures, thin dark ink outlines on the edges of objects, warm natural sunlight with long soft shadows, muted pastel palette (cream, sage green, terracotta, warm brown soil), shallow depth of field with creamy bokeh, subtle film grain, clean calm composition, educational explainer look. Vertical 9:16. No text, no letters, no logos, no people. Setting: a small square patch of dark garden soil surrounded by short grass, in a quiet backyard vegetable garden with a cream stucco wall and a teal-painted wooden fence in the background. Warm late-morning sunlight from the side. Keep the same garden and the same light in every shot. Ground-level shot: tall grass blades quickly grow up all around the small leaf on the soil, casting it into deep shadow. Camera slowly tilts up.
 ```
 
 ### 5. `tallo.mp4`: 6.6 s
@@ -78,8 +80,10 @@ Ground-level shot: tall grass blades quickly grow up all around the small leaf o
 
 **Voz:** _Entonces la subís en un palo con caños por dentro, que llevan el agua desde abajo hasta arriba. Ese es el tallo._
 
+**Partir de:** Referencia B: la planta (imagen a video)
+
 ```
-A green stem grows upward from the soil, lifting the leaf high above the grass. The stem is semi-transparent and glowing blue water droplets travel up inside it. Camera rises with the leaf.
+Stylized 3D animation with a hand-painted illustration finish, soft painterly textures, thin dark ink outlines on the edges of objects, warm natural sunlight with long soft shadows, muted pastel palette (cream, sage green, terracotta, warm brown soil), shallow depth of field with creamy bokeh, subtle film grain, clean calm composition, educational explainer look. Vertical 9:16. No text, no letters, no logos, no people. Setting: a small square patch of dark garden soil surrounded by short grass, in a quiet backyard vegetable garden with a cream stucco wall and a teal-painted wooden fence in the background. Warm late-morning sunlight from the side. Keep the same garden and the same light in every shot. A green stem grows upward from the soil, lifting the leaf high above the grass. The stem is semi-transparent and glowing blue water droplets travel up inside it. Camera rises with the leaf.
 ```
 
 ### 6. `pierde.mp4`: 4.6 s
@@ -88,8 +92,10 @@ A green stem grows upward from the soil, lifting the leaf high above the grass. 
 
 **Voz:** _Pero allá arriba, la hoja pierde agua por todos lados, como una esponja al sol._
 
+**Partir de:** Referencia B: la planta (imagen a video)
+
 ```
-Close-up of the leaf at the top of the stem under strong sun: tiny water droplets evaporate from its surface and rise as wisps of vapor. Slow orbit.
+Stylized 3D animation with a hand-painted illustration finish, soft painterly textures, thin dark ink outlines on the edges of objects, warm natural sunlight with long soft shadows, muted pastel palette (cream, sage green, terracotta, warm brown soil), shallow depth of field with creamy bokeh, subtle film grain, clean calm composition, educational explainer look. Vertical 9:16. No text, no letters, no logos, no people. Setting: a small square patch of dark garden soil surrounded by short grass, in a quiet backyard vegetable garden with a cream stucco wall and a teal-painted wooden fence in the background. Warm late-morning sunlight from the side. Keep the same garden and the same light in every shot. Close-up of the leaf at the top of the stem under strong sun: tiny water droplets evaporate from its surface and rise as wisps of vapor. Slow orbit.
 ```
 
 ### 7. `cera.mp4`: 7.9 s
@@ -98,8 +104,10 @@ Close-up of the leaf at the top of the stem under strong sun: tiny water droplet
 
 **Voz:** _Así que la cubrís con una capa de cera, y le dejás puertitas que se abren para respirar y se cierran cuando hace calor. Esos son los estomas._
 
+**Partir de:** solo texto (texto a video)
+
 ```
-Extreme macro of the leaf surface: a glossy transparent wax layer spreads across it, then tiny mouth-shaped pores (stomata) made of two bean-shaped guard cells open and close. Slow push-in.
+Stylized 3D animation with a hand-painted illustration finish, soft painterly textures, thin dark ink outlines on the edges of objects, warm natural sunlight with long soft shadows, muted pastel palette (cream, sage green, terracotta, warm brown soil), shallow depth of field with creamy bokeh, subtle film grain, clean calm composition, educational explainer look. Vertical 9:16. No text, no letters, no logos, no people. Setting: a small square patch of dark garden soil surrounded by short grass, in a quiet backyard vegetable garden with a cream stucco wall and a teal-painted wooden fence in the background. Warm late-morning sunlight from the side. Keep the same garden and the same light in every shot. Extreme macro of the leaf surface: a glossy transparent wax layer spreads across it, then tiny mouth-shaped pores (stomata) made of two bean-shaped guard cells open and close. Slow push-in.
 ```
 
 ### 8. `muchas.mp4`: 6.1 s
@@ -108,8 +116,10 @@ Extreme macro of the leaf surface: a glossy transparent wax layer spreads across
 
 **Voz:** _Pero una sola hoja fabrica poca comida. Y si le ponés muchas, las de arriba tapan a las de abajo._
 
+**Partir de:** Referencia B: la planta (imagen a video)
+
 ```
-Many leaves pop out one after another, all on the same side of the stem, stacked directly on top of each other; the upper leaves cast dark shadows on the lower ones. Side view, slow dolly.
+Stylized 3D animation with a hand-painted illustration finish, soft painterly textures, thin dark ink outlines on the edges of objects, warm natural sunlight with long soft shadows, muted pastel palette (cream, sage green, terracotta, warm brown soil), shallow depth of field with creamy bokeh, subtle film grain, clean calm composition, educational explainer look. Vertical 9:16. No text, no letters, no logos, no people. Setting: a small square patch of dark garden soil surrounded by short grass, in a quiet backyard vegetable garden with a cream stucco wall and a teal-painted wooden fence in the background. Warm late-morning sunlight from the side. Keep the same garden and the same light in every shot. Many leaves pop out one after another, all on the same side of the stem, stacked directly on top of each other; the upper leaves cast dark shadows on the lower ones. Side view, slow dolly.
 ```
 
 ### 9. `espiral.mp4`: 6.9 s
@@ -118,8 +128,10 @@ Many leaves pop out one after another, all on the same side of the stem, stacked
 
 **Voz:** _Por eso las acomodás en espiral, cada una un poquito girada, para que todas reciban sol. Esa es la filotaxis._
 
+**Partir de:** Referencia B: la planta (imagen a video)
+
 ```
-Top-down view looking straight down the stem: the leaves rotate around it into a spiral arrangement, each one slightly turned from the one below, so every leaf catches sunlight. Slow rotating camera.
+Stylized 3D animation with a hand-painted illustration finish, soft painterly textures, thin dark ink outlines on the edges of objects, warm natural sunlight with long soft shadows, muted pastel palette (cream, sage green, terracotta, warm brown soil), shallow depth of field with creamy bokeh, subtle film grain, clean calm composition, educational explainer look. Vertical 9:16. No text, no letters, no logos, no people. Setting: a small square patch of dark garden soil surrounded by short grass, in a quiet backyard vegetable garden with a cream stucco wall and a teal-painted wooden fence in the background. Warm late-morning sunlight from the side. Keep the same garden and the same light in every shot. Top-down view looking straight down the stem: the leaves rotate around it into a spiral arrangement, each one slightly turned from the one below, so every leaf catches sunlight. Slow rotating camera.
 ```
 
 ### 10. `pareja.mp4`: 2.7 s
@@ -128,8 +140,10 @@ Top-down view looking straight down the stem: the leaves rotate around it into a
 
 **Voz:** _Pero la planta no se puede mover para buscar pareja._
 
+**Partir de:** Referencia B: la planta (imagen a video)
+
 ```
-Wide shot: the lone young tomato plant in the garden leans forward as if trying to walk away, but its roots keep it stuck in the soil; it wobbles back. Gentle comedic timing.
+Stylized 3D animation with a hand-painted illustration finish, soft painterly textures, thin dark ink outlines on the edges of objects, warm natural sunlight with long soft shadows, muted pastel palette (cream, sage green, terracotta, warm brown soil), shallow depth of field with creamy bokeh, subtle film grain, clean calm composition, educational explainer look. Vertical 9:16. No text, no letters, no logos, no people. Setting: a small square patch of dark garden soil surrounded by short grass, in a quiet backyard vegetable garden with a cream stucco wall and a teal-painted wooden fence in the background. Warm late-morning sunlight from the side. Keep the same garden and the same light in every shot. Wide shot: the lone young tomato plant in the garden leans forward as if trying to walk away, but its roots keep it stuck in the soil; it wobbles back. Gentle comedic timing.
 ```
 
 ### 11. `flores.mp4`: 9.3 s
@@ -138,8 +152,10 @@ Wide shot: the lone young tomato plant in the garden leans forward as if trying 
 
 **Voz:** _Así que le hacés flores amarillas. Llega un abejorro, las sacude con su zumbido, y el polen cae justo donde tiene que caer. Esa es la flor._
 
+**Partir de:** Referencia B: la planta (imagen a video)
+
 ```
-Small yellow star-shaped tomato flowers open on the plant. A fuzzy bumblebee flies in, grabs one flower and vibrates it fast, releasing a little puff of yellow pollen. Close-up, shallow depth of field.
+Stylized 3D animation with a hand-painted illustration finish, soft painterly textures, thin dark ink outlines on the edges of objects, warm natural sunlight with long soft shadows, muted pastel palette (cream, sage green, terracotta, warm brown soil), shallow depth of field with creamy bokeh, subtle film grain, clean calm composition, educational explainer look. Vertical 9:16. No text, no letters, no logos, no people. Setting: a small square patch of dark garden soil surrounded by short grass, in a quiet backyard vegetable garden with a cream stucco wall and a teal-painted wooden fence in the background. Warm late-morning sunlight from the side. Keep the same garden and the same light in every shot. Small yellow star-shaped tomato flowers open on the plant. A fuzzy bumblebee flies in, grabs one flower and vibrates it fast, releasing a little puff of yellow pollen. Close-up, shallow depth of field.
 ```
 
 ### 12. `madre.mp4`: 3.9 s
@@ -148,8 +164,10 @@ Small yellow star-shaped tomato flowers open on the plant. A fuzzy bumblebee fli
 
 **Voz:** _Pero si las semillas caen al pie de la planta, crecen a la sombra de su mamá._
 
+**Partir de:** Referencia B: la planta (imagen a video)
+
 ```
-Seeds drop to the soil at the foot of the big plant and tiny seedlings sprout, pale and weak, in the shadow of the large plant above them. Low angle.
+Stylized 3D animation with a hand-painted illustration finish, soft painterly textures, thin dark ink outlines on the edges of objects, warm natural sunlight with long soft shadows, muted pastel palette (cream, sage green, terracotta, warm brown soil), shallow depth of field with creamy bokeh, subtle film grain, clean calm composition, educational explainer look. Vertical 9:16. No text, no letters, no logos, no people. Setting: a small square patch of dark garden soil surrounded by short grass, in a quiet backyard vegetable garden with a cream stucco wall and a teal-painted wooden fence in the background. Warm late-morning sunlight from the side. Keep the same garden and the same light in every shot. Seeds drop to the soil at the foot of the big plant and tiny seedlings sprout, pale and weak, in the shadow of the large plant above them. Low angle.
 ```
 
 ### 13. `fruto.mp4`: 9.0 s
@@ -158,8 +176,10 @@ Seeds drop to the soil at the foot of the big plant and tiny seedlings sprout, p
 
 **Voz:** _Entonces las envolvés en una bolsa roja y dulce. Un animal se la come, se va lejos, y las semillas viajan con él. Ese es el fruto._
 
+**Partir de:** Referencia B: la planta (imagen a video)
+
 ```
-Where the flowers were, green tomatoes swell and ripen to shiny red. A small round bird swoops in, grabs one tomato in its beak and flies off with it. Medium shot.
+Stylized 3D animation with a hand-painted illustration finish, soft painterly textures, thin dark ink outlines on the edges of objects, warm natural sunlight with long soft shadows, muted pastel palette (cream, sage green, terracotta, warm brown soil), shallow depth of field with creamy bokeh, subtle film grain, clean calm composition, educational explainer look. Vertical 9:16. No text, no letters, no logos, no people. Setting: a small square patch of dark garden soil surrounded by short grass, in a quiet backyard vegetable garden with a cream stucco wall and a teal-painted wooden fence in the background. Warm late-morning sunlight from the side. Keep the same garden and the same light in every shot. Where the flowers were, green tomatoes swell and ripen to shiny red. A small round bird swoops in, grabs one tomato in its beak and flies off with it. Medium shot.
 ```
 
 ### 14. `tip.mp4`: 5.8 s
@@ -168,8 +188,10 @@ Where the flowers were, green tomatoes swell and ripen to shiny red. A small rou
 
 **Voz:** _Por eso, si tu tomate da flores pero no frutos, sacudí las flores con suavidad: estás haciendo de abejorro._
 
+**Partir de:** Referencia B: la planta (imagen a video)
+
 ```
-A finger gently taps and shakes a cluster of yellow tomato flowers; a little yellow pollen falls. Macro shot, shallow depth of field.
+Stylized 3D animation with a hand-painted illustration finish, soft painterly textures, thin dark ink outlines on the edges of objects, warm natural sunlight with long soft shadows, muted pastel palette (cream, sage green, terracotta, warm brown soil), shallow depth of field with creamy bokeh, subtle film grain, clean calm composition, educational explainer look. Vertical 9:16. No text, no letters, no logos, no people. Setting: a small square patch of dark garden soil surrounded by short grass, in a quiet backyard vegetable garden with a cream stucco wall and a teal-painted wooden fence in the background. Warm late-morning sunlight from the side. Keep the same garden and the same light in every shot. A finger gently taps and shakes a cluster of yellow tomato flowers; a little yellow pollen falls. Macro shot, shallow depth of field.
 ```
 
 ### 15. `final.mp4`: 4.8 s
@@ -178,6 +200,8 @@ A finger gently taps and shakes a cluster of yellow tomato flowers; a little yel
 
 **Voz:** _Y con esto, ya podés armar una planta de tomate para tu huerta._
 
+**Partir de:** Referencia B: la planta (imagen a video)
+
 ```
-Hero shot: the full tomato plant loaded with red tomatoes in golden-hour light. Smooth slow orbit around the plant.
+Stylized 3D animation with a hand-painted illustration finish, soft painterly textures, thin dark ink outlines on the edges of objects, warm natural sunlight with long soft shadows, muted pastel palette (cream, sage green, terracotta, warm brown soil), shallow depth of field with creamy bokeh, subtle film grain, clean calm composition, educational explainer look. Vertical 9:16. No text, no letters, no logos, no people. Setting: a small square patch of dark garden soil surrounded by short grass, in a quiet backyard vegetable garden with a cream stucco wall and a teal-painted wooden fence in the background. Warm late-morning sunlight from the side. Keep the same garden and the same light in every shot. Hero shot: the full tomato plant loaded with red tomatoes in golden-hour light. Smooth slow orbit around the plant.
 ```
