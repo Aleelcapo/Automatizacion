@@ -2,3 +2,4 @@ entregas/*.zip
 entregas/zip_partes/
 herramientas/out/
 __pycache__/
+node_modules/

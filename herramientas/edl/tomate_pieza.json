@@ -1,0 +1,28 @@
+{
+ "out": "Tomate_pieza_por_pieza_borrador",
+ "voice": "es-AR-TomasNeural",
+ "rate": "+8%",
+ "beats": [
+  {"id": "hoja", "text": "Si ponés una hoja verde al sol, ya casi tenés una planta. Con luz, agua y aire, fabrica su propia comida."},
+  {"id": "seca", "text": "Pero en una hora se seca, porque el sol le saca el agua."},
+  {"id": "raiz", "text": "Así que abajo le ponés unos tubitos finitos que se meten en la tierra y chupan agua."},
+  {"id": "raiz_l", "text": "Esa es la raíz.", "label": "Raíz"},
+  {"id": "sombra", "text": "Pero la hoja quedó tirada en el piso, a la sombra de todo el pasto."},
+  {"id": "tallo", "text": "Entonces la subís en un palo con caños por dentro, que llevan el agua desde abajo hasta arriba."},
+  {"id": "tallo_l", "text": "Ese es el tallo.", "label": "Tallo"},
+  {"id": "pierde", "text": "Pero allá arriba, la hoja pierde agua por todos lados, como una esponja al sol."},
+  {"id": "cera", "text": "Así que la cubrís con una capa de cera, y le dejás puertitas que se abren para respirar y se cierran cuando hace calor."},
+  {"id": "estomas_l", "text": "Esos son los estomas.", "label": "Estomas"},
+  {"id": "muchas", "text": "Pero una sola hoja fabrica poca comida. Y si le ponés muchas, las de arriba tapan a las de abajo."},
+  {"id": "espiral", "text": "Por eso las acomodás en espiral, cada una un poquito girada, para que todas reciban sol."},
+  {"id": "filo_l", "text": "Esa es la filotaxis.", "label": "Filotaxis"},
+  {"id": "pareja", "text": "Pero la planta no se puede mover para buscar pareja."},
+  {"id": "flores", "text": "Así que le hacés flores amarillas. Llega un abejorro, las sacude con su zumbido, y el polen cae justo donde tiene que caer."},
+  {"id": "flor_l", "text": "Esa es la flor.", "label": "Flor"},
+  {"id": "madre", "text": "Pero si las semillas caen al pie de la planta, crecen a la sombra de su mamá."},
+  {"id": "fruto", "text": "Entonces las envolvés en una bolsa roja y dulce. Un animal se la come, se va lejos, y las semillas viajan con él."},
+  {"id": "fruto_l", "text": "Ese es el fruto.", "label": "Fruto"},
+  {"id": "tip", "text": "Por eso, si tu tomate da flores pero no frutos, sacudí las flores con suavidad: estás haciendo de abejorro."},
+  {"id": "final", "text": "Y con esto, ya podés armar una planta de tomate para tu huerta."}
+ ]
+}
