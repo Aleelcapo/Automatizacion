@@ -1,0 +1,61 @@
+{
+ "guion": "herramientas/edl/tomate_pieza.json",
+ "estilos": {
+  "pintado": {
+   "nombre": "Cálido pintado (como el librero)",
+   "prompt": "Stylized 3D animation with a hand-painted illustration finish, soft painterly textures, thin dark ink outlines on the edges of objects, warm natural sunlight with long soft shadows, muted pastel palette (cream, sage green, terracotta, warm brown soil), shallow depth of field with creamy bokeh, subtle film grain, clean calm composition, educational explainer look. Vertical 9:16. No text, no letters, no logos, no people."
+  },
+  "cartoon": {
+   "nombre": "Cartoon con contorno (como el teclado)",
+   "prompt": "Bright cel-shaded 3D cartoon, bold black outlines on every object, saturated flat colors, vivid green grass with stylized blades, deep blue sky with flat white outlined cartoon clouds, crisp hard sunlight, clean video-game look. Vertical 9:16. No text, no letters, no logos, no people."
+  }
+ },
+ "referencia": "A young tomato plant growing in a small square patch of garden soil, surrounded by short grass, in a sunny backyard vegetable garden. Same plant, same garden and same light in every shot.",
+ "tomas": [
+  {"id": "hoja", "beats": ["hoja"],
+   "es": "Una sola hoja verde de tomate, tirada sobre la tierra al sol. La cámara se acerca despacio.",
+   "en": "A single green tomato leaf lying flat on dark garden soil in bright sunlight. Slow camera push-in from a low three-quarter angle."},
+  {"id": "seca", "beats": ["seca"],
+   "es": "La misma hoja se marchita: se enrolla y se pone amarilla, como en cámara rápida.",
+   "en": "Time-lapse: the same leaf lying on the soil wilts, curls up at the edges and turns yellow-brown under the harsh sun. Static close shot."},
+  {"id": "raiz", "beats": ["raiz", "raiz_l"],
+   "es": "Corte de la tierra, como un hormiguero de vidrio: raíces blancas bajan desde la hoja y se ramifican.",
+   "en": "Cross-section view of the soil like an ant farm behind glass: thin white roots grow down from the base of the leaf, branching out into the brown earth with small pebbles. Slow sideways camera slide."},
+  {"id": "sombra", "beats": ["sombra"],
+   "es": "Cámara al ras del piso: alrededor de la hoja crece pasto alto que la deja en sombra.",
+   "en": "Ground-level shot: tall grass blades quickly grow up all around the small leaf on the soil, casting it into deep shadow. Camera slowly tilts up."},
+  {"id": "tallo", "beats": ["tallo", "tallo_l"],
+   "es": "Un tallo verde crece hacia arriba y levanta la hoja por encima del pasto. El tallo es medio transparente y se ven gotitas de agua subiendo por adentro.",
+   "en": "A green stem grows upward from the soil, lifting the leaf high above the grass. The stem is semi-transparent and glowing blue water droplets travel up inside it. Camera rises with the leaf."},
+  {"id": "pierde", "beats": ["pierde"],
+   "es": "Primer plano de la hoja arriba del tallo, al sol fuerte: gotitas de agua se evaporan de la hoja como vapor.",
+   "en": "Close-up of the leaf at the top of the stem under strong sun: tiny water droplets evaporate from its surface and rise as wisps of vapor. Slow orbit."},
+  {"id": "cera", "beats": ["cera", "estomas_l"],
+   "es": "Macro extremo de la superficie de la hoja: una capa de cera brillante se extiende, y aparecen poros con forma de boquita (estomas) que se abren y se cierran.",
+   "en": "Extreme macro of the leaf surface: a glossy transparent wax layer spreads across it, then tiny mouth-shaped pores (stomata) made of two bean-shaped guard cells open and close. Slow push-in."},
+  {"id": "muchas", "beats": ["muchas"],
+   "es": "Aparecen muchas hojas, todas del mismo lado del tallo y apiladas: las de arriba tapan a las de abajo con su sombra.",
+   "en": "Many leaves pop out one after another, all on the same side of the stem, stacked directly on top of each other; the upper leaves cast dark shadows on the lower ones. Side view, slow dolly."},
+  {"id": "espiral", "beats": ["espiral", "filo_l"],
+   "es": "Vista desde arriba: las hojas giran alrededor del tallo hasta quedar en espiral, y todas reciben sol.",
+   "en": "Top-down view looking straight down the stem: the leaves rotate around it into a spiral arrangement, each one slightly turned from the one below, so every leaf catches sunlight. Slow rotating camera."},
+  {"id": "pareja", "beats": ["pareja"],
+   "es": "Plano abierto: la planta sola en la huerta intenta caminar, pero las raíces la dejan clavada. (Chiste visual.)",
+   "en": "Wide shot: the lone young tomato plant in the garden leans forward as if trying to walk away, but its roots keep it stuck in the soil; it wobbles back. Gentle comedic timing."},
+  {"id": "flores", "beats": ["flores", "flor_l"],
+   "es": "Se abren flores amarillas de tomate. Llega un abejorro peludo, se prende a una flor y la hace vibrar; sale una nubecita de polen.",
+   "en": "Small yellow star-shaped tomato flowers open on the plant. A fuzzy bumblebee flies in, grabs one flower and vibrates it fast, releasing a little puff of yellow pollen. Close-up, shallow depth of field."},
+  {"id": "madre", "beats": ["madre"],
+   "es": "Caen semillas al pie de la planta y brotan plantitas chiquitas que quedan débiles a la sombra de la grande.",
+   "en": "Seeds drop to the soil at the foot of the big plant and tiny seedlings sprout, pale and weak, in the shadow of the large plant above them. Low angle."},
+  {"id": "fruto", "beats": ["fruto", "fruto_l"],
+   "es": "Donde estaban las flores crecen tomates verdes que se ponen rojos. Llega un pajarito, agarra un tomate con el pico y se va volando.",
+   "en": "Where the flowers were, green tomatoes swell and ripen to shiny red. A small round bird swoops in, grabs one tomato in its beak and flies off with it. Medium shot."},
+  {"id": "tip", "beats": ["tip"],
+   "es": "Un dedo sacude suavemente un ramito de flores amarillas y cae el polen.",
+   "en": "A finger gently taps and shakes a cluster of yellow tomato flowers; a little yellow pollen falls. Macro shot, shallow depth of field."},
+  {"id": "final", "beats": ["final"],
+   "es": "La planta de tomate completa, llena de tomates rojos, al atardecer. La cámara la rodea.",
+   "en": "Hero shot: the full tomato plant loaded with red tomatoes in golden-hour light. Smooth slow orbit around the plant."}
+ ]
+}
