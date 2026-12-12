@@ -719,17 +719,11 @@ const ROJAS = new Set([
 ]);
 const Subtitulo = crearSubtitulo(datos, ROJAS);
 
-// en los videos con adivinanza, los íconos de antes del nombre no delatan al animal
-const sinDelatar = (l: Ic[]): Ic[] => l.map((x) => (x[0] < ev.armadillo1 - 0.1 && x[1] === 'armadillo' ? ([x[0], 'pregunta', ...x.slice(2)] as Ic) : x));
-const IZQ_A = sinDelatar(IZQ);
-const DER_A = sinDelatar(DER);
-
 const ArmadilloBase: React.FC<{cierre: Cierre}> = ({cierre}) => {
   const frame = useCurrentFrame();
   const {fps, width, height} = useVideoConfig();
   const t = frame / fps;
   const tr = tramo(t, cierre);
-  const fin = cierre && t >= DURACION_ARMADILLO;
   const fondo = tr === 'proximo' ? 'linear-gradient(#1c2350, #3a4a80 70%)' : tr === 'final' ? 'linear-gradient(#f2a86a, #f8d8a0 70%)' : enCerrado(tr) ? 'linear-gradient(#7ec4ef, #f4e2c0 75%)' : 'linear-gradient(#a9dcf4, #e8f4f8 75%)';
   return (
     <AbsoluteFill style={{background: fondo}}>
@@ -738,8 +732,9 @@ const ArmadilloBase: React.FC<{cierre: Cierre}> = ({cierre}) => {
       </ThreeCanvas>
       <Confeti t={t} t0={ev.felicidades} />
       <Subtitulo t={t} />
-      {!fin && <Ranura t={t} lista={cierre ? IZQ_A : IZQ} x={250} />}
-      {!fin && <Ranura t={t} lista={cierre ? DER_A : DER} x={830} />}
+      {/* formato nuevo: sin los círculos de abajo */}
+      {!cierre && <Ranura t={t} lista={IZQ} x={250} />}
+      {!cierre && <Ranura t={t} lista={DER} x={830} />}
       {cierre && <Adivina t={t} t0={0.6} revela={ev.armadillo1 - 0.05} />}
       <NombreFlecha t={t} t0={ev.armadillo1 - 0.05} texto="ARMADILLO" x={540} y={1150} desde={[700, 1080]} punta={[600, 930]} hasta={ev.pones - 0.5} />
       {tr !== 'proximo' && (
