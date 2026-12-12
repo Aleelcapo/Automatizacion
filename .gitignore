@@ -1,2 +1,6 @@
 entregas/*.zip
 entregas/zip_partes/
+herramientas/prueba3d/node_modules/
+herramientas/prueba3d/voces/
+herramientas/prueba3d/video_mudo.mp4
+herramientas/prueba3d/*.wav
