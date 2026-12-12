@@ -9,6 +9,10 @@ import {ConAcabado, LucesSuaves, PostAO, Plano, cajaR, capsula, texArena, toro} 
 import {Sala, tele} from './Fenec';
 import {Coati} from './Coati';
 import {FUENTE} from '../serie/tema';
+import {SiluetaCtx} from './kit';
+import {Adivina, COLA_EXTRA, COLOR_SILUETA, Ficha, Manta, ProximoTexto} from './serieExtras';
+
+export type Cierre = 'proximo' | 'ficha' | null;
 
 export const DURACION_ARMADILLO = (datos as any).duration as number;
 const T = tiemposPalabras(datos);
@@ -342,8 +346,9 @@ const mas = (a: V3, b: V3): V3 => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
 const ESC = 1.6;
 const haciaCam = (az: number) => -Math.PI / 2 + az;
 
-type Tramo = 'tio' | 'caja' | 'nocome' | 'comida' | 'toca' | 'escudo' | 'tropieza' | 'olfato' | 'invierno' | 'calor' | 'final';
-const tramo = (t: number): Tramo => {
+type Tramo = 'proximo' | 'tio' | 'caja' | 'nocome' | 'comida' | 'toca' | 'escudo' | 'tropieza' | 'olfato' | 'invierno' | 'calor' | 'final';
+const tramo = (t: number, cierre: Cierre = null): Tramo => {
+  if (cierre === 'proximo' && t >= DURACION_ARMADILLO) return 'proximo';
   if (t < ev.pones - 0.3) return 'tio';
   if (t < ev.pero1 - 0.15) return 'caja';
   if (t < ev.es1) return 'nocome';
@@ -358,14 +363,36 @@ const tramo = (t: number): Tramo => {
 };
 const enCerrado = (tr: Tramo) => tr === 'comida' || tr === 'escudo' || tr === 'final';
 
-const Escena: React.FC<{t: number}> = ({t}) => {
-  const tr = tramo(t);
+const Escena: React.FC<{t: number; cierre?: Cierre}> = ({t, cierre = null}) => {
+  const tr = tramo(t, cierre);
   let cam: {pos: THREE.Vector3; obj: THREE.Vector3; fov: number};
   let cosas: React.ReactNode = null;
   let luz: React.ReactNode = <LucesSuaves area={4} centro={[-0.4, 0.8, -0.6]} dir={[0.5, 1, 0.6]} sol={1.25} cielo={2.3} tono="#fff4e2" />;
   let ventanaSala: 'dia' | 'nieve' = 'dia';
 
-  if (tr === 'tio') {
+  if (tr === 'proximo') {
+    // de noche: el tío vuelve con otro recipiente tapado que se mueve
+    const u = t - DURACION_ARMADILLO;
+    const camina = r(u, 0.25, 1.6);
+    const x = lerp(-2.6, -0.7, camina);
+    const giro = lerp(Math.PI / 2, 0.25, r(u, 1.8, 0.5));
+    const tiembla = ventana(u, 1.9, 9, 0.1) * (Math.sin(u * 5) > 0 ? 1 : 0.2);
+    luz = <LucesSuaves area={4} centro={[-0.6, 0.8, 0]} dir={[0.4, 1, 0.8]} sol={0.75} cielo={1.0} tono="#9fb4ff" />;
+    cosas = (
+      <>
+        <group position={[x, 0, 0]} rotation={[0, giro, 0]}>
+          <SiluetaCtx.Provider value={COLOR_SILUETA}>
+            <TioBrasil t={u} anda={camina < 1 ? 1 : 0} brazos={1} saluda={0} />
+          </SiluetaCtx.Provider>
+          <group position={[0, 1.0 + (camina < 1 ? Math.abs(Math.sin(u * 9)) * 0.015 : 0), 0.62]}>
+            <Transportadora />
+            <Manta t={u} w={0.58} h={0.39} d={0.42} tiembla={tiembla} ojos={r(u, 2.2, 0.3)} />
+          </group>
+        </group>
+      </>
+    );
+    cam = poseCamara(u, [[0, [-0.7, 1.5, 5.2], [-1.1, 1.15, 0], 42], [2.0, [-0.55, 1.5, 4.3], [-0.7, 1.25, 0.3], 38]], 0.9);
+  } else if (tr === 'tio') {
     const camina = r(t, 0, 2.3);
     const x = lerp(-2.7, -0.55, camina);
     const giro = lerp(Math.PI / 2, 0, r(t, 2.0, 0.7));
@@ -375,7 +402,9 @@ const Escena: React.FC<{t: number}> = ({t}) => {
         <TioBrasil t={t} anda={t < 2.3 ? 1 : 0} brazos={1} saluda={saluda} />
         <group position={[0, 1.0 + (t < 2.3 ? Math.abs(Math.sin(t * 9)) * 0.015 : 0), 0.62]}>
           <group position={[0, 0.04, 0]} rotation={[0, haciaCam(0.35), 0]} scale={ESC * 0.85}>
-            <Armadillo t={t} olfatea={0.3} />
+            <SiluetaCtx.Provider value={cierre && t < ev.armadillo1 - 0.05 ? COLOR_SILUETA : null}>
+              <Armadillo t={t} olfatea={0.3} />
+            </SiluetaCtx.Provider>
           </group>
           <Transportadora />
         </group>
@@ -547,7 +576,7 @@ const Escena: React.FC<{t: number}> = ({t}) => {
       <Camara {...tele(cam, 1.9)} />
       {luz}
       <PostAO radio={0.4} fuerza={0.35} />
-      {enCerrado(tr) ? <Cerrado t={t} hormigas={tr === 'comida' ? 1 : 0} /> : <Sala t={t} noche={0} e={{ventana: ventanaSala}} sinCama sinComida />}
+      {enCerrado(tr) ? <Cerrado t={t} hormigas={tr === 'comida' ? 1 : 0} /> : <Sala t={t} noche={tr === 'proximo' ? 1 : 0} e={{ventana: tr === 'proximo' ? 'noche' : ventanaSala}} sinCama sinComida />}
       {cosas}
     </ConAcabado>
   );
@@ -690,25 +719,44 @@ const ROJAS = new Set([
 ]);
 const Subtitulo = crearSubtitulo(datos, ROJAS);
 
-export const ArmadilloVideo: React.FC = () => {
+// en los videos con adivinanza, los íconos de antes del nombre no delatan al animal
+const sinDelatar = (l: Ic[]): Ic[] => l.map((x) => (x[0] < ev.armadillo1 - 0.1 && x[1] === 'armadillo' ? ([x[0], 'pregunta', ...x.slice(2)] as Ic) : x));
+const IZQ_A = sinDelatar(IZQ);
+const DER_A = sinDelatar(DER);
+
+const ArmadilloBase: React.FC<{cierre: Cierre}> = ({cierre}) => {
   const frame = useCurrentFrame();
   const {fps, width, height} = useVideoConfig();
   const t = frame / fps;
-  const tr = tramo(t);
-  const fondo = tr === 'final' ? 'linear-gradient(#f2a86a, #f8d8a0 70%)' : enCerrado(tr) ? 'linear-gradient(#7ec4ef, #f4e2c0 75%)' : 'linear-gradient(#a9dcf4, #e8f4f8 75%)';
+  const tr = tramo(t, cierre);
+  const fin = cierre && t >= DURACION_ARMADILLO;
+  const fondo = tr === 'proximo' ? 'linear-gradient(#1c2350, #3a4a80 70%)' : tr === 'final' ? 'linear-gradient(#f2a86a, #f8d8a0 70%)' : enCerrado(tr) ? 'linear-gradient(#7ec4ef, #f4e2c0 75%)' : 'linear-gradient(#a9dcf4, #e8f4f8 75%)';
   return (
     <AbsoluteFill style={{background: fondo}}>
       <ThreeCanvas width={width} height={height} shadows={{type: THREE.PCFSoftShadowMap}} flat camera={{fov: 40, near: 0.03, far: 120, position: [0, 1.6, 4]}} gl={{antialias: true, alpha: true}}>
-        <Escena t={t} />
+        <Escena t={t} cierre={cierre} />
       </ThreeCanvas>
       <Confeti t={t} t0={ev.felicidades} />
       <Subtitulo t={t} />
-      <Ranura t={t} lista={IZQ} x={250} />
-      <Ranura t={t} lista={DER} x={830} />
+      {!fin && <Ranura t={t} lista={cierre ? IZQ_A : IZQ} x={250} />}
+      {!fin && <Ranura t={t} lista={cierre ? DER_A : DER} x={830} />}
+      {cierre && <Adivina t={t} t0={0.6} revela={ev.armadillo1 - 0.05} />}
       <NombreFlecha t={t} t0={ev.armadillo1 - 0.05} texto="ARMADILLO" x={540} y={1150} desde={[700, 1080]} punta={[600, 930]} hasta={ev.pones - 0.5} />
-      <Sello t={t} t0={ev.miedo + 0.3} texto="NO ES UNA PELOTA" sub="es un armadillo con miedo" color="#2a9a4a" top={380} />
+      {tr !== 'proximo' && (
+        <div style={{position: 'absolute', inset: 0, opacity: cierre === 'ficha' ? 1 - cl((t - DURACION_ARMADILLO - 0.1) / 0.3) : 1}}>
+          <Sello t={t} t0={ev.miedo + 0.3} texto="NO ES UNA PELOTA" sub="es un armadillo con miedo" color="#2a9a4a" top={380} />
+        </div>
+      )}
+      {tr === 'proximo' && <div style={{position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 45% 55%, rgba(10,14,40,0) 30%, rgba(10,14,40,0.55) 100%)'}} />}
+      {cierre === 'proximo' && <ProximoTexto t={t} t0={DURACION_ARMADILLO + 1.5} />}
+      {cierre === 'ficha' && <Ficha t={t} t0={DURACION_ARMADILLO + 0.1} nombre="Armadillo" dificultad={5} costo={4} legal={false} nota="Es fauna silvestre: no se vende como mascota." />}
       <Audio src={staticFile('armadillo/voz.wav')} />
       <Audio src={staticFile('armadillo/musica.wav')} />
+      {cierre && <Audio src={staticFile(`armadillo/extra_${cierre}.wav`)} />}
     </AbsoluteFill>
   );
 };
+export const ArmadilloVideo: React.FC = () => <ArmadilloBase cierre={null} />;
+export const ArmadilloProximo: React.FC = () => <ArmadilloBase cierre="proximo" />;
+export const ArmadilloFicha: React.FC = () => <ArmadilloBase cierre="ficha" />;
+export const DURACION_ARMADILLO_EXTRA = DURACION_ARMADILLO + COLA_EXTRA;

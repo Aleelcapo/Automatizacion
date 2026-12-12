@@ -120,6 +120,8 @@ export const useRes = () => {
 export type Acabado = {suave: boolean; linea: number; silueta: number; umbral: number; tinta: string; ondula?: number};
 export const ACABADO_PLANO: Acabado = {suave: false, linea: 1, silueta: 1, umbral: 0, tinta: TINTA};
 export const AcabadoCtx = createContext<Acabado>(ACABADO_PLANO);
+/** Si tiene un color, todo lo que esté adentro se pinta de ese color (silueta para la adivinanza). */
+export const SiluetaCtx = createContext<string | null>(null);
 const cacheSuave = new Map<string, THREE.Material>();
 export const matSuave = (color: string, opts: {mapa?: THREE.Texture; vertexColors?: boolean; opacity?: number; doble?: boolean} = {}) => {
   const k = `${color}|${opts.mapa?.uuid ?? ''}|${opts.vertexColors ? 1 : 0}|${opts.opacity ?? 1}|${opts.doble ? 1 : 0}`;
@@ -191,6 +193,12 @@ export const P: React.FC<
   const sw = silueta * ac.silueta;
   const um = Math.max(umbral, ac.umbral);
   const cl0 = colorLinea ?? ac.tinta;
+  const fijo = useContext(SiluetaCtx);
+  if (fijo) {
+    color = fijo;
+    mapa = undefined;
+    vc = false;
+  }
   const lineas = useMemo(() => {
     if (!lw) return null;
     const l = new LineSegments2(aristas(geo, um), matLinea(lw, w, h, cl0));

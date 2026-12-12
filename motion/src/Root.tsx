@@ -45,7 +45,7 @@ import {DURACION_CACATUA, CacatuaVideo} from './ilustra/Cacatua';
 import {DURACION_MEGALODON, MegalodonVideo} from './ilustra/Megalodon';
 import {DURACION_LECHUZA, LechuzaVideo} from './ilustra/Lechuza';
 import {DURACION_NUTRIA, NutriaVideo} from './ilustra/Nutria';
-import {DURACION_ARMADILLO, ArmadilloVideo} from './ilustra/Armadillo';
+import {DURACION_ARMADILLO, DURACION_ARMADILLO_EXTRA, ArmadilloVideo, ArmadilloProximo, ArmadilloFicha} from './ilustra/Armadillo';
 import {DURACION_CAPIBARA, CapibaraVideo} from './ilustra/Capibara';
 
 for (const [archivo, peso] of [
@@ -112,6 +112,8 @@ export const Root: React.FC = () => (
     <Composition id="lechuza" component={LechuzaVideo} durationInFrames={Math.ceil(DURACION_LECHUZA * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="nutria" component={NutriaVideo} durationInFrames={Math.ceil(DURACION_NUTRIA * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="armadillo" component={ArmadilloVideo} durationInFrames={Math.ceil(DURACION_ARMADILLO * FPS)} fps={FPS} width={W} height={H} />
+    <Composition id="armadilloProximo" component={ArmadilloProximo} durationInFrames={Math.ceil(DURACION_ARMADILLO_EXTRA * FPS)} fps={FPS} width={W} height={H} />
+    <Composition id="armadilloFicha" component={ArmadilloFicha} durationInFrames={Math.ceil(DURACION_ARMADILLO_EXTRA * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="capibara" component={CapibaraVideo} durationInFrames={Math.ceil(DURACION_CAPIBARA * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="extintor" component={ExtintorVideo} durationInFrames={Math.ceil(DURACION_EXTINTOR * FPS)} fps={FPS} width={W} height={H} />
   </>
