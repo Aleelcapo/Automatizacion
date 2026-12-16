@@ -810,7 +810,7 @@ const ArmadilloBase: React.FC<{cierre: Cierre; ilustrado?: boolean}> = ({cierre,
         <LineasVel t={t} t0={ev.pero3 - 0.1} t1={ev.tropieza} y={1050} alto={300} dir={1} />
         <Impacto t={t} t0={ev.cierra - 0.05} x={540} y={980} r={150} />
         <Impacto t={t} t0={ev.morder - 0.05} x={430} y={1010} r={120} color="#fff4a0" />
-        <Impacto t={t} t0={ev.tropieza + 0.08} x={560} y={930} r={130} />
+        <Impacto t={t} t0={ev.tropieza + 0.08} x={900} y={880} r={130} />
                 <Cota t={t} t0={ev.lengua - 0.6} t1={ev.comida} x1={LARGO[0]} y1={LARGO[1]} x2={LARGO[2]} y2={LARGO[3]} texto="25 cm" />
         <SubChico t={t} />
         <Rotulo t={t} t0={ev.armadillo1 - 0.05} t1={ev.pones - 0.4} chico="un" grande="armadillo" />
