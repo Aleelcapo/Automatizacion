@@ -1,0 +1,19 @@
+[
+ ["paso", "@0.35", 1, 0, 0.8], ["paso", "@0.8", 1, 0, 0.8], ["paso", "@1.25", 1, 0, 0.8], ["paso", "@1.7", 1, 0, 0.8], ["paso", "@2.15", 1, 0, 0.8],
+ ["carton", "caja", 1, -0.1, 1.0],
+ ["pop", "fruta", 1, 0, 0.6],
+ ["bufido", "nada", 1, -0.05, 1.0],
+ ["olfateo", "olfato", 1, -0.1, 1.0],
+ ["lamida", "lengua", 1, 0, 1.0], ["lamida", "pegajosa", 1, 0, 0.8],
+ ["crujido", "comida", 1, -0.2, 1.0],
+ ["clank", "cierra", 1, 0.05, 0.8],
+ ["whoosh", "ningún", 1, -0.3, 1.0],
+ ["clank", "morder", 1, 0, 1.0], ["chispas", "morder", 1, 0.1, 1.0],
+ ["chispas", "tropieza", 1, 0.15, 1.0],
+ ["olfateo", "olfato", 2, -0.1, 0.9],
+ ["viento", "invierno", 1, -0.4, 0.9], ["castaneo", "quieto", 1, -0.2, 1.0], ["temblor", "frío", 2, 0, 1.0],
+ ["clic", "calor", 1, -0.45, 1.0], ["calido", "calor", 1, -0.2, 1.0],
+ ["pasos", "Ahora", 1, -0.1, 0.9], ["whoosh", "Ahora", 1, -0.2, 0.8],
+ ["frenada", "pelota", 2, -0.25, 1.0],
+ ["temblor", "miedo", 1, -0.4, 1.0]
+]

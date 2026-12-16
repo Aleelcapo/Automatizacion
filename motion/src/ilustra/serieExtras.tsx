@@ -177,7 +177,7 @@ Object.assign(ICONOS, {
 
 // ---------- estilo "ilustrado" (pantalla limpia, colores naturales) ----------
 /** Filtro de color para el lienzo 3D: baja saturación y tono cálido apagado. */
-export const FILTRO_ILUSTRADO = 'saturate(0.62) sepia(0.14) contrast(0.96) brightness(1.03)';
+export const FILTRO_ILUSTRADO = 'saturate(0.82) sepia(0.08) contrast(0.97) brightness(1.02)';
 
 /** Grano de papel encima de todo. */
 export const Papel: React.FC = () => (

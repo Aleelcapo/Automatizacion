@@ -10,7 +10,7 @@ const browserExecutable = process.env.REMOTION_BROWSER;
 const composition = await selectComposition({serveUrl, id: comp, browserExecutable, chromiumOptions: {gl: 'swangle'}});
 for (const s of segs) {
   const frame = Math.round(parseFloat(s) * composition.fps);
-  await renderStill({composition, serveUrl, frame, output: `${dir}/f_${String(s).padStart(5, '0')}.png`, scale: parseFloat(escala), browserExecutable, chromiumOptions: {gl: 'swangle'}});
+  await renderStill({composition, serveUrl, frame, output: `${dir}/f_${String(s).padStart(5, '0')}.png`, scale: parseFloat(escala), browserExecutable, chromiumOptions: {gl: 'swangle'}, timeoutInMilliseconds: 300000});
   console.log('ok', s);
 }
 fs.rmSync(serveUrl, {recursive: true, force: true});

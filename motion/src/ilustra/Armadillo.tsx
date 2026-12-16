@@ -10,6 +10,7 @@ import {Sala, tele} from './Fenec';
 import {Coati} from './Coati';
 import {FUENTE} from '../serie/tema';
 import {SiluetaCtx} from './kit';
+import {Aliento, Calor, Cota, Impacto, LineasVel, Polvo, Tinte} from './efectos';
 import {Adivina, COLA_EXTRA, COLOR_SILUETA, FILTRO_ILUSTRADO, Ficha, Manta, Papel, ProximoTexto, Rotulo, crearSubtituloChico} from './serieExtras';
 
 export type Cierre = 'proximo' | 'ficha' | null;
@@ -321,6 +322,15 @@ const Cerrado: React.FC<{t: number; hormigas?: number}> = ({t, hormigas = 0}) =>
   </group>
 );
 /** Pelota de fútbol (para el final). */
+const Hormigas: React.FC<{t: number; on: boolean}> = ({t, on}) =>
+  on ? (
+    <>
+      {Array.from({length: 26}, (_, i) => {
+        const u = (t * 0.12 + i / 26) % 1;
+        return <P key={i} geo={esf(0.008, 6)} color="#1a1410" position={[TERMITERO[0] - 0.3 - u * 0.9, 0.006, TERMITERO[2] + 0.2 + u * 0.55 + Math.sin(u * 12) * 0.03]} scale={[1.6, 1, 1]} linea={0} silueta={0} />;
+      })}
+    </>
+  ) : null;
 const Pelota: React.FC = () => (
   <group>
     <P geo={esf(0.11, 20)} color="#ffffff" />
@@ -576,10 +586,67 @@ const Escena: React.FC<{t: number; cierre?: Cierre; ilustrado?: boolean}> = ({t,
       <Camara {...tele(cam, 1.9)} />
       {luz}
       <PostAO radio={0.4} fuerza={0.35} />
-      {enCerrado(tr) ? <Cerrado t={t} hormigas={tr === 'comida' ? 1 : 0} /> : <Sala t={t} noche={tr === 'proximo' ? 1 : 0} e={{ventana: tr === 'proximo' ? 'noche' : ventanaSala}} sinCama sinComida />}
+      {enCerrado(tr) ? (
+        <Cerrado t={t} hormigas={tr === 'comida' ? 1 : 0} />
+      ) : (
+        <Sala t={t} noche={tr === 'proximo' ? 1 : 0} e={{ventana: tr === 'proximo' ? 'noche' : ventanaSala}} sinCama sinComida />
+      )}
       {cosas}
+      {ilustrado && <Efectos3D t={t} tr={tr} />}
     </ConAcabado>
   );
+};
+
+// ---------- efectos 3D por frase ----------
+const LARGO = [150, 640, 860, 640];
+const hocico = (base: V3, az: number, d = 0.24, y = 0.09): V3 => [base[0] + Math.sin(az) * d, base[1] + y, base[2] + Math.cos(az) * d];
+const Efectos3D: React.FC<{t: number; tr: Tramo}> = ({t, tr}) => {
+  const dirCam = (az: number): V3 => [Math.sin(az), 0.15, Math.cos(az)];
+  if (tr === 'tio')
+    return (
+      <>
+        {[0.35, 0.8, 1.25, 1.7, 2.15].map((s, i) => (
+          <Polvo key={i} t={t} t0={s} pos={[lerp(-2.7, -0.55, r(s, 0, 2.3)) + (i % 2 ? 0.12 : -0.12), 0, 0.05]} n={4} radio={0.12} color="#f0e6d8" />
+        ))}
+      </>
+    );
+  if (tr === 'nocome') return <Aliento t={t} desde={ev.nada - 0.1} hasta={ev.nada} pos={hocico(EN_CAJA, 0.3 - 1.6, 0.22)} dir={dirCam(0.3 - 1.6)} escala={1.3} />;
+  if (tr === 'comida') {
+    const AP: V3 = [TERMITERO[0] - 0.95, 0, TERMITERO[2] + 0.75];
+    return (
+      <>
+        <Polvo t={t} t0={ev.olfato1 - 0.2} pos={[AP[0] + 0.35, 0, AP[2] - 0.2]} n={6} radio={0.18} color="#e8a878" />
+        <Polvo t={t} t0={ev.comida - 0.3} pos={[AP[0] + 0.45, 0, AP[2] - 0.3]} n={7} radio={0.2} color="#e8a878" />
+      </>
+    );
+  }
+  if (tr === 'tropieza') return <Polvo t={t} t0={ev.tropieza + 0.08} pos={[0.2, 0, -1.75]} n={10} radio={0.3} color="#efe2cc" />;
+  if (tr === 'escudo') {
+    const AP: V3 = [CX, 0, 0.3];
+    return (
+      <>
+        <Polvo t={t} t0={ev.ningun - 0.1} pos={[AP[0] - 0.5, 0, AP[2]]} n={6} radio={0.2} color="#e8a878" />
+        <Polvo t={t} t0={ev.morder} pos={[AP[0] - 0.15, 0, AP[2]]} n={8} radio={0.25} color="#e8a878" />
+      </>
+    );
+  }
+  if (tr === 'invierno' || tr === 'calor') {
+    const calienta = r(t, ev.calor - 0.2, 0.8);
+    return (
+      <>
+        <Calor t={t} o={calienta} pos={[EN_CAJA[0], 0.22, EN_CAJA[2]]} />
+      </>
+    );
+  }
+  if (tr === 'final') {
+    const AP: V3 = [CX + 0.3, 0, 0.4];
+    return (
+      <>
+        <Polvo t={t} t0={ev.pelota2 - 0.2} pos={[AP[0] - 0.5, 0, AP[2] - 0.15]} n={10} radio={0.35} color="#f0c49a" />
+      </>
+    );
+  }
+  return null;
 };
 
 /** Flecha corta que apunta al animal y nombre que salta con rebote. */
@@ -736,13 +803,22 @@ const ArmadilloBase: React.FC<{cierre: Cierre; ilustrado?: boolean}> = ({cierre,
             <Escena t={t} ilustrado />
           </ThreeCanvas>
         </AbsoluteFill>
+        <Tinte o={0.55 * ventana(t, ev.invierno - 0.3, ev.calor - 0.2, 0.4)} color="rgba(60,110,200,0.9)" />
+        <Tinte o={0.45 * ventana(t, ev.calor - 0.1, ev.ahora - 0.3, 0.4)} color="rgba(240,130,40,0.9)" />
         <Papel />
+        <LineasVel t={t} t0={ev.ahora - 0.2} t1={ev.ahora + 1.2} y={1000} alto={500} dir={-1} />
+        <LineasVel t={t} t0={ev.pero3 - 0.1} t1={ev.tropieza} y={1050} alto={300} dir={1} />
+        <Impacto t={t} t0={ev.cierra - 0.05} x={540} y={980} r={150} />
+        <Impacto t={t} t0={ev.morder - 0.05} x={430} y={1010} r={120} color="#fff4a0" />
+        <Impacto t={t} t0={ev.tropieza + 0.08} x={560} y={930} r={130} />
+                <Cota t={t} t0={ev.lengua - 0.6} t1={ev.comida} x1={LARGO[0]} y1={LARGO[1]} x2={LARGO[2]} y2={LARGO[3]} texto="25 cm" />
         <SubChico t={t} />
         <Rotulo t={t} t0={ev.armadillo1 - 0.05} t1={ev.pones - 0.4} chico="un" grande="armadillo" />
         <Rotulo t={t} t0={ev.escudo - 0.3} t1={ev.pero3 - 0.3} chico="su" grande="escudo" />
         <Rotulo t={t} t0={ev.miedo - 0.1} t1={DURACION_ARMADILLO} chico="no es una" grande="pelota" color="#d8402e" />
         <Audio src={staticFile('armadillo/voz.wav')} />
         <Audio src={staticFile('armadillo/musica.wav')} />
+        <Audio src={staticFile('armadillo/efectos.wav')} volume={0.55} />
       </AbsoluteFill>
     );
   }
