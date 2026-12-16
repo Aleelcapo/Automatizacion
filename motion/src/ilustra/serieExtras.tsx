@@ -174,3 +174,64 @@ Object.assign(ICONOS, {
     </g>
   ),
 });
+
+// ---------- estilo "ilustrado" (pantalla limpia, colores naturales) ----------
+/** Filtro de color para el lienzo 3D: baja saturación y tono cálido apagado. */
+export const FILTRO_ILUSTRADO = 'saturate(0.62) sepia(0.14) contrast(0.96) brightness(1.03)';
+
+/** Grano de papel encima de todo. */
+export const Papel: React.FC = () => (
+  <svg style={{position: 'absolute', inset: 0, width: '100%', height: '100%', mixBlendMode: 'multiply', opacity: 0.22, pointerEvents: 'none'}}>
+    <filter id="papel">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={3} seed={4} />
+      <feColorMatrix values="0 0 0 0 0.55  0 0 0 0 0.5  0 0 0 0 0.45  0 0 0 0.9 0" />
+    </filter>
+    <rect width="100%" height="100%" filter="url(#papel)" />
+  </svg>
+);
+
+type Pal = {t: number; e: number; w: string};
+/** Subtítulo chico: de a 2 palabras, blanco con sombra, al centro abajo. */
+export const crearSubtituloChico = (datos: any) => {
+  const P: Pal[] = datos.beats.flatMap((b: any) => b.words);
+  const T: Pal[][] = [];
+  let c: Pal[] = [];
+  for (const p of P) {
+    c.push(p);
+    if (/[,.…:;?!]$/.test(p.w) || c.length >= 2) {
+      T.push(c);
+      c = [];
+    }
+  }
+  if (c.length) T.push(c);
+  const Sub: React.FC<{t: number}> = ({t}) => {
+    let i = -1;
+    for (let k = 0; k < T.length; k++) if (T[k][0].t - 0.03 <= t) i = k;
+    if (i < 0) return null;
+    const tr = T[i];
+    if (t > tr[tr.length - 1].e + 0.4) return null;
+    return (
+      <div style={{position: 'absolute', top: 1290, left: 0, right: 0, textAlign: 'center', fontFamily: FUENTE, fontWeight: 700, fontSize: 50, color: '#ffffff', textShadow: '0 0 6px rgba(0,0,0,0.85), 0 2px 3px rgba(0,0,0,0.9)'}}>
+        {tr.map((p) => p.w.replace(/[…]/g, '')).join(' ')}
+      </div>
+    );
+  };
+  return Sub;
+};
+
+/** Rótulo de la idea clave: palabra chica arriba y palabra grande en azul con borde blanco. */
+export const Rotulo: React.FC<{t: number; t0: number; t1: number; chico?: string; grande: string; top?: number; color?: string}> = ({t, t0, t1, chico, grande, top = 1110, color = '#1f6fd6'}) => {
+  if (t < t0 || t > t1 + 0.3) return null;
+  const n = grande.length;
+  const vis = Math.min(n, Math.floor(((t - t0) / 0.35) * n) + 1);
+  const o = 1 - cl((t - t1) / 0.3);
+  return (
+    <div style={{position: 'absolute', top, left: 0, right: 0, textAlign: 'center', fontFamily: FUENTE, opacity: o}}>
+      {chico && <div style={{fontSize: 40, fontWeight: 800, color: '#fff', WebkitTextStroke: '8px #16171c', paintOrder: 'stroke'}}>{chico}</div>}
+      <div style={{fontSize: 104, fontWeight: 900, lineHeight: 0.95, color, WebkitTextStroke: '12px #ffffff', paintOrder: 'stroke', letterSpacing: -1}}>
+        {grande.slice(0, vis)}
+        <span style={{opacity: 0}}>{grande.slice(vis)}</span>
+      </div>
+    </div>
+  );
+};

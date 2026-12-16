@@ -10,7 +10,7 @@ import {Sala, tele} from './Fenec';
 import {Coati} from './Coati';
 import {FUENTE} from '../serie/tema';
 import {SiluetaCtx} from './kit';
-import {Adivina, COLA_EXTRA, COLOR_SILUETA, Ficha, Manta, ProximoTexto} from './serieExtras';
+import {Adivina, COLA_EXTRA, COLOR_SILUETA, FILTRO_ILUSTRADO, Ficha, Manta, Papel, ProximoTexto, Rotulo, crearSubtituloChico} from './serieExtras';
 
 export type Cierre = 'proximo' | 'ficha' | null;
 
@@ -363,7 +363,7 @@ const tramo = (t: number, cierre: Cierre = null): Tramo => {
 };
 const enCerrado = (tr: Tramo) => tr === 'comida' || tr === 'escudo' || tr === 'final';
 
-const Escena: React.FC<{t: number; cierre?: Cierre}> = ({t, cierre = null}) => {
+const Escena: React.FC<{t: number; cierre?: Cierre; ilustrado?: boolean}> = ({t, cierre = null, ilustrado}) => {
   const tr = tramo(t, cierre);
   let cam: {pos: THREE.Vector3; obj: THREE.Vector3; fov: number};
   let cosas: React.ReactNode = null;
@@ -572,7 +572,7 @@ const Escena: React.FC<{t: number; cierre?: Cierre}> = ({t, cierre = null}) => {
   }
 
   return (
-    <ConAcabado>
+    <ConAcabado ilustrado={ilustrado}>
       <Camara {...tele(cam, 1.9)} />
       {luz}
       <PostAO radio={0.4} fuerza={0.35} />
@@ -719,12 +719,33 @@ const ROJAS = new Set([
 ]);
 const Subtitulo = crearSubtitulo(datos, ROJAS);
 
-const ArmadilloBase: React.FC<{cierre: Cierre}> = ({cierre}) => {
+const SubChico = crearSubtituloChico(datos);
+
+const ArmadilloBase: React.FC<{cierre: Cierre; ilustrado?: boolean}> = ({cierre, ilustrado}) => {
   const frame = useCurrentFrame();
   const {fps, width, height} = useVideoConfig();
   const t = frame / fps;
   const tr = tramo(t, cierre);
   const fondo = tr === 'proximo' ? 'linear-gradient(#1c2350, #3a4a80 70%)' : tr === 'final' ? 'linear-gradient(#f2a86a, #f8d8a0 70%)' : enCerrado(tr) ? 'linear-gradient(#7ec4ef, #f4e2c0 75%)' : 'linear-gradient(#a9dcf4, #e8f4f8 75%)';
+  if (ilustrado) {
+    const fondoI = enCerrado(tr) ? 'linear-gradient(#c9d6d8, #e8e0cc 75%)' : 'linear-gradient(#d4dcdc, #ece6d8 75%)';
+    return (
+      <AbsoluteFill style={{background: fondoI}}>
+        <AbsoluteFill style={{filter: FILTRO_ILUSTRADO}}>
+          <ThreeCanvas width={width} height={height} shadows={{type: THREE.PCFSoftShadowMap}} flat camera={{fov: 40, near: 0.03, far: 120, position: [0, 1.6, 4]}} gl={{antialias: true, alpha: true}}>
+            <Escena t={t} ilustrado />
+          </ThreeCanvas>
+        </AbsoluteFill>
+        <Papel />
+        <SubChico t={t} />
+        <Rotulo t={t} t0={ev.armadillo1 - 0.05} t1={ev.pones - 0.4} chico="un" grande="armadillo" />
+        <Rotulo t={t} t0={ev.escudo - 0.3} t1={ev.pero3 - 0.3} chico="su" grande="escudo" />
+        <Rotulo t={t} t0={ev.miedo - 0.1} t1={DURACION_ARMADILLO} chico="no es una" grande="pelota" color="#d8402e" />
+        <Audio src={staticFile('armadillo/voz.wav')} />
+        <Audio src={staticFile('armadillo/musica.wav')} />
+      </AbsoluteFill>
+    );
+  }
   return (
     <AbsoluteFill style={{background: fondo}}>
       <ThreeCanvas width={width} height={height} shadows={{type: THREE.PCFSoftShadowMap}} flat camera={{fov: 40, near: 0.03, far: 120, position: [0, 1.6, 4]}} gl={{antialias: true, alpha: true}}>
@@ -755,3 +776,4 @@ export const ArmadilloVideo: React.FC = () => <ArmadilloBase cierre={null} />;
 export const ArmadilloProximo: React.FC = () => <ArmadilloBase cierre="proximo" />;
 export const ArmadilloFicha: React.FC = () => <ArmadilloBase cierre="ficha" />;
 export const DURACION_ARMADILLO_EXTRA = DURACION_ARMADILLO + COLA_EXTRA;
+export const ArmadilloIlustrado: React.FC = () => <ArmadilloBase cierre={null} ilustrado />;

@@ -20,7 +20,11 @@ import {Acabado, AcabadoCtx, G, P, canvasTex, cil, esf, gradienteSuave, rnd} fro
 export const TINTA_SUAVE = '#2a2220';
 export const ACABADO_SUAVE: Acabado = {suave: true, linea: 0.9, silueta: 1.35, umbral: 38, tinta: TINTA_SUAVE, ondula: 0.45};
 
-export const ConAcabado: React.FC<{children: React.ReactNode}> = ({children}) => <AcabadoCtx.Provider value={ACABADO_SUAVE}>{children}</AcabadoCtx.Provider>;
+/** Acabado "ilustrado": tinta fina gris-marrón, más aristas interiores (como dibujo a mano). */
+export const ACABADO_ILUSTRADO: Acabado = {suave: true, linea: 1.05, silueta: 1.1, umbral: 26, tinta: '#3a332c', ondula: 0.7};
+export const ConAcabado: React.FC<{children: React.ReactNode; ilustrado?: boolean}> = ({children, ilustrado}) => (
+  <AcabadoCtx.Provider value={ilustrado ? ACABADO_ILUSTRADO : ACABADO_SUAVE}>{children}</AcabadoCtx.Provider>
+);
 
 /** Luz de ventana suave: sol cálido con sombra difusa + cielo/suelo. */
 export const LucesSuaves: React.FC<{dir?: [number, number, number]; area?: number; centro?: [number, number, number]; sol?: number; cielo?: number; tono?: string}> = ({
