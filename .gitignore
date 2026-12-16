@@ -5,3 +5,8 @@ work/
 __pycache__/
 entregas/clips_illojuan_todos/
 entregas/clips_auron/
+shorts/*/frames.mp4
+shorts/*/prev_*.jpg
+shorts/*/*.log
+shorts/*/fondo.wav
+shorts/*/voz.mp3
