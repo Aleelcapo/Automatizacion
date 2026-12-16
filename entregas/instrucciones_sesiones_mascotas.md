@@ -64,3 +64,26 @@ Renderiza en trozos de 360 cuadros (`--scale=2 --crf=14`) y al final arma `entre
 4. Si te tocan dos animales, el audio del segundo puede llegar después a la rama base: `git fetch origin claude/festive-ptolemy-z514cv && git merge --no-edit FETCH_HEAD`, y sigue igual.
 
 Termina con un resumen corto: qué video(s) quedaron, dónde están y cualquier cosa que no se pudo hacer.
+
+## Formato nuevo (desde el armadillo, diciembre 2026): pantalla limpia + efectos en cada frase
+
+Referencia: `motion/src/ilustra/Armadillo.tsx`, composición `armadilloIlustrado` (rama `ArmadilloBase` con `ilustrado`).
+
+**Pantalla**
+- Sin los círculos de íconos de abajo (`Ranura`), sin confeti y sin sello grande.
+- Lienzo 3D con `filter: FILTRO_ILUSTRADO` y `<Papel />` encima (de `serieExtras.tsx`).
+- Subtítulo chico de a 2 palabras: `crearSubtituloChico(datos)`.
+- Rótulo de la idea clave con `<Rotulo chico="su" grande="escudo" />` (azul con borde blanco; rojo para el remate final).
+- `<ConAcabado ilustrado>` en la escena.
+
+**Efectos visuales** (`motion/src/ilustra/efectos.tsx`): toda frase tiene que mostrar algo.
+- 3D (dentro de la escena): `Polvo` (pasos, golpes, frenadas), `Aliento` (resoplidos), `Calor` (ondas sobre lámparas o sol).
+- 2D (encima): `Impacto` (golpes, cierres, mordidas), `LineasVel` (correr, pasar rápido), `Cota` (medidas reales del animal), `Tinte` (azul frío / naranja calor).
+- Revisar con `hoja.sh` que cada efecto caiga sobre el animal y no choque con el subtítulo (y ≈ 1290).
+
+**Efectos de sonido**
+- Lista en `motion/guiones/<id>_efectos.json`: `[efecto, palabra, n, desfase, ganancia]` o `[efecto, "@segundos", ...]`.
+- `python3 herramientas/efectos.py <id>` → `public/<id>/efectos.wav`; en el video: `<Audio src={staticFile('<id>/efectos.wav')} volume={0.55} />`.
+- Efectos disponibles: paso, pasos, carton, olfateo, bufido, lamida, crujido, clank, chispas, viento, castaneo, clic, calido, frenada, temblor, pop, thud, whoosh. Apuntar a unos 25 por video.
+
+**Prueba en baja calidad**: `setsid nohup out/baja.sh <composicion> <nombre> &` → `entregas/borradores/<nombre>.mp4` (por partes, sobrevive reinicios).
