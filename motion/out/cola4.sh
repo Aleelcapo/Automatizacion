@@ -24,7 +24,7 @@ for item in $LISTA; do
   for ((p=1; p<=np; p++)); do echo "file '$PWD/out/${c}_hq$p.mp4'" >> $L; done
   EF=public/$d/efectos.wav; [ -f $EF ] || EF=public/$d/musica.wav; GE=0.55; [ -f public/$d/efectos.wav ] || GE=0
   ffmpeg -y -loglevel error -f concat -safe 0 -i $L -i public/$d/voz.wav -i public/$d/musica.wav -i $EF \
-    -filter_complex "[0:v]scale=1080:1920:flags=lanczos[v];[3:a]volume=$GE[e];[1:a][2:a][e]amix=inputs=3:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]" \
+    -filter_complex "[0:v]scale=1080:1920:flags=lanczos[v];[3:a]volume=$GE[e];[1:a]apad=whole_dur=$(python3 -c "print($dur/30)")[vz];[vz][2:a][e]amix=inputs=3:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]" \
     -map "[v]" -map "[a]" -c:v libx264 -crf 16 -preset slow -pix_fmt yuv420p -ar 48000 -c:a aac -b:a 192k -movflags +faststart -shortest \
     ../entregas/videos/$n.mp4 && echo "ARMADO $n"
   exit 0
