@@ -1,5 +1,7 @@
 # Instrucciones para las sesiones que arman videos de mascotas (serie "Felicidades, tienes un…")
 
+> **Tanda 31–38 (diciembre 2026): usa el FORMATO NUEVO** (sección "Formato nuevo" al final de este archivo): pantalla limpia sin `Ranura`, sin `Confeti`, sin `Sello` ni `NombreFlecha`; subtítulo chico, `Rotulo` en las ideas clave ("Ese es su…"), efectos visuales en cada frase y `<id>_efectos.json` con unos 25 sonidos. Referencia: `Armadillo.tsx`, composición `armadilloIlustrado`. Guiones en `entregas/guiones_mascotas_4.md` (las notas entre corchetes dicen qué mostrar). Todo lo demás de este archivo (calidad, recipientes, tío vestido, render HQ, verificación) sigue igual. Registra la composición final con `id="<id>"`, ya en formato nuevo.
+
 Repositorio: este mismo. Rama base: `claude/festive-ptolemy-z514cv`. Trabaja y sube **solo a tu rama propia** (te la indico en el mensaje inicial). No abras pull requests. Escribe en español neutro con "tú".
 
 ## Qué hay que hacer
