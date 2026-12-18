@@ -126,9 +126,9 @@ Así que si tu tío te regala una rana dardo… no tengas miedo de su color. El 
 
 Si tu tío Claudio vuelve de Costa Rica y te regala un monito de cara blanca, con gorrito negro y cara de señor serio… felicidades, tienes un mono capuchino.
 
-Lo pones en tu cuarto, le das una banana y listo.
+Lo pones en la cocina, le das una banana y listo.
 
-Pero a la mañana tu cuarto parece que lo asaltaron.
+Pero a la mañana la cocina parece que la asaltaron.
 
 Es que el capuchino es de los monos más inteligentes. Hay capuchinos que usan piedras como martillo para romper nueces, y palitos para sacar bichos. Abre cajones, cierres y frascos. Ese es su cerebro. [piedra golpea nuez: crack, impacto]
 
@@ -136,15 +136,15 @@ Pero luego lo encuentras frotándose una naranja por todo el cuerpo.
 
 Es que se pasa por el pelo frutas, hojas y hasta hormigas aplastadas. Sueltan un olor que espanta bichos y le cura la piel. Ese es su perfume. [líneas de olor, mosquitos que se van]
 
-Pero cuando sales de la casa, grita y rompe todo.
+Pero un día lo ves mirándote fijo mientras abres el refrigerador. Y al otro día, el refrigerador está abierto.
 
-Es que vive en grupos de diez a treinta monos que se acicalan, juegan y se cuidan entre todos. Solo, se estresa. Ese es su grupo. [grupo que aparece alrededor, corazones]
+Es que aprende mirando. Los capuchinos jóvenes miran a los grandes durante años hasta copiar cada truco. Tú le acabas de enseñar uno. Esa es su escuela. [ojos que siguen la mano, puerta del refri que se abre sola]
 
 Pero lo más importante es cuánto vive.
 
 Es que un capuchino puede vivir más de cuarenta años. Sería un compañero, pero también un problema, para toda tu vida.
 
-Así que si tu tío te regala un mono capuchino… no es un bebé que nunca crece. Es un genio que necesita la selva y a su familia.
+Así que si tu tío te regala un mono capuchino… no es un bebé que nunca crece. Es un genio que necesita la selva y a su grupo para aprender.
 
 ## 37. El tapir
 
