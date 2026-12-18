@@ -9,7 +9,7 @@ import sys, os, json
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from musica import SR, ROOT, t_, env, lowpass, pop, thud, whoosh, write_wav, strip  # noqa: E402
+from musica import SR, ROOT, t_, env, lowpass, pop, thud, whoosh, splash, chirrido, write_wav, strip  # noqa: E402
 
 rng = np.random.default_rng(23)
 
@@ -194,7 +194,7 @@ def tictac(d=1.6):
     return y
 
 
-FX = dict(ronquido=ronquido, bramido=bramido, vidrio=vidrio, fuego=fuego, arbol_cae=arbol_cae, tictac=tictac, paso=paso, pasos=pasos_rapidos, carton=carton, olfateo=olfateo, bufido=bufido, lamida=lamida, crujido=crujido, clank=clank, chispas=chispas,
+FX = dict(splash=splash, chirrido=chirrido, ronquido=ronquido, bramido=bramido, vidrio=vidrio, fuego=fuego, arbol_cae=arbol_cae, tictac=tictac, paso=paso, pasos=pasos_rapidos, carton=carton, olfateo=olfateo, bufido=bufido, lamida=lamida, crujido=crujido, clank=clank, chispas=chispas,
           viento=viento, castaneo=castaneo, clic=clic, calido=zumbido_calido, frenada=frenada, temblor=temblor, pop=pop, thud=thud, whoosh=whoosh)
 
 
