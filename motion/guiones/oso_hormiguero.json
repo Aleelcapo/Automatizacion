@@ -1,0 +1,74 @@
+{
+ "id": "oso_hormiguero",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "oso_hormiguero1",
+   "text": "Si tu tío Claudio vuelve del norte de Argentina y te regala un animal con hocico de manguera, cola de escoba y garras de tijera… felicidades, tienes un oso hormiguero.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "oso_hormiguero2",
+   "text": "Lo pones en el patio, le das alimento para perro y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "oso_hormiguero3",
+   "text": "Pero no lo puede comer. Lo empuja y lo deja.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "oso_hormiguero4",
+   "text": "Es que el oso hormiguero no tiene ni un diente. Atrapa hormigas y termitas con una lengua de unos sesenta centímetros, pegajosa, que mete y saca hasta ciento cincuenta veces por minuto. En un día puede comer unas treinta mil. Esa es su lengua.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "oso_hormiguero5",
+   "text": "Pero luego ves que camina raro, apoyando los nudillos.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "oso_hormiguero6",
+   "text": "Es que sus garras son tan largas que, para no gastarlas, las dobla hacia adentro al caminar. Con ellas rompe termiteros duros como piedra, y se defiende hasta de un jaguar. Esas son sus herramientas.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "oso_hormiguero7",
+   "text": "Pero tu patio se queda sin hormigas en dos días.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "oso_hormiguero8",
+   "text": "Es que en la naturaleza nunca destruye un hormiguero entero. Come un minuto, antes de que lo piquen demasiado, y se va al siguiente. Así el hormiguero se recupera y vuelve a tener comida.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "oso_hormiguero9",
+   "text": "Pero en las noches frías lo encuentras hecho un ovillo, tapado con la cola.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "oso_hormiguero10",
+   "text": "Es que su cuerpo es de los más fríos entre los mamíferos, y la cola peluda le sirve de frazada. Esa es su cama.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "oso_hormiguero11",
+   "text": "Así que si tu tío te regala un oso hormiguero… no le compres comida. Tendrías que comprarle un campo entero lleno de hormigueros.",
+   "keys": [],
+   "sfx": []
+  }
+ ]
+}

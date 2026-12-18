@@ -1,0 +1,2190 @@
+{
+ "id": "tapir",
+ "duration": 67.9,
+ "beats": [
+  {
+   "scene": "tapir1",
+   "sfx": [],
+   "start": 0.0,
+   "dur": 8.455,
+   "text": "Si tu tío Claudio vuelve de Belice y te regala un animal que parece un cerdito con trompa, y con rayas como una sandía… felicidades, tienes un tapir.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.295,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.295,
+     "e": 0.415,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.415,
+     "e": 0.575,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.575,
+     "e": 1.015,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.015,
+     "e": 1.335,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.335,
+     "e": 1.475,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.475,
+     "e": 1.855,
+     "w": "Belice",
+     "a": [
+      "belice"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.855,
+     "e": 2.075,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.075,
+     "e": 2.175,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.175,
+     "e": 2.455,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.455,
+     "e": 2.615,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.615,
+     "e": 2.935,
+     "w": "animal",
+     "a": [
+      "animal"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.935,
+     "e": 3.175,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.175,
+     "e": 3.475,
+     "w": "parece",
+     "a": [
+      "parece"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.475,
+     "e": 3.655,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.655,
+     "e": 4.075,
+     "w": "cerdito",
+     "a": [
+      "cerdito"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.075,
+     "e": 4.295,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.295,
+     "e": 4.775,
+     "w": "trompa,",
+     "a": [
+      "trompa"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.775,
+     "e": 5.115,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.115,
+     "e": 5.315,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.315,
+     "e": 5.715,
+     "w": "rayas",
+     "a": [
+      "rayas"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.715,
+     "e": 5.915,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.915,
+     "e": 6.095,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.095,
+     "e": 6.535,
+     "w": "sandía…",
+     "a": [
+      "sandía"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.81,
+     "e": 7.325,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.625,
+     "e": 7.805,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.805,
+     "e": 8.005,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.005,
+     "e": 8.56,
+     "w": "tapir.",
+     "a": [
+      "tapir"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "tapir2",
+   "sfx": [],
+   "start": 8.455,
+   "dur": 3.435,
+   "text": "Lo pones en el patio, le das una cubeta de agua y listo.",
+   "words": [
+    {
+     "t": 8.575,
+     "e": 8.675,
+     "w": "Lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.675,
+     "e": 8.875,
+     "w": "pones",
+     "a": [
+      "pones"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.875,
+     "e": 9.055,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.055,
+     "e": 9.195,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.195,
+     "e": 9.475,
+     "w": "patio,",
+     "a": [
+      "patio"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.875,
+     "e": 9.935,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.935,
+     "e": 10.075,
+     "w": "das",
+     "a": [
+      "das"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.075,
+     "e": 10.235,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.235,
+     "e": 10.595,
+     "w": "cubeta",
+     "a": [
+      "cubeta"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.595,
+     "e": 10.755,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.755,
+     "e": 11.055,
+     "w": "agua",
+     "a": [
+      "agua"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.055,
+     "e": 11.355,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.355,
+     "e": 12.01,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "tapir3",
+   "sfx": [],
+   "start": 11.89,
+   "dur": 3.42,
+   "text": "Pero a los meses ya no tiene rayas, y ya no entra por la puerta.",
+   "words": [
+    {
+     "t": 12.01,
+     "e": 12.135,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.135,
+     "e": 12.235,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.235,
+     "e": 12.355,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.355,
+     "e": 12.595,
+     "w": "meses",
+     "a": [
+      "meses"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.595,
+     "e": 12.875,
+     "w": "ya",
+     "a": [
+      "ya"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.875,
+     "e": 12.995,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.995,
+     "e": 13.175,
+     "w": "tiene",
+     "a": [
+      "tiene"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.175,
+     "e": 13.755,
+     "w": "rayas,",
+     "a": [
+      "rayas"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.755,
+     "e": 13.995,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.995,
+     "e": 14.135,
+     "w": "ya",
+     "a": [
+      "ya"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.135,
+     "e": 14.255,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.255,
+     "e": 14.495,
+     "w": "entra",
+     "a": [
+      "entra"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.495,
+     "e": 14.675,
+     "w": "por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.675,
+     "e": 14.795,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.795,
+     "e": 15.055,
+     "w": "puerta.",
+     "a": [
+      "puerta"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "tapir4",
+   "sfx": [],
+   "start": 15.31,
+   "dur": 9.59,
+   "text": "Es que las rayas son solo de bebé, para esconderse entre las sombras de la selva. De grande pierde las rayas y llega a pesar hasta trescientos kilos. Ese es su tamaño.",
+   "words": [
+    {
+     "t": 15.43,
+     "e": 15.545,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.545,
+     "e": 15.645,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.645,
+     "e": 15.805,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.805,
+     "e": 16.165,
+     "w": "rayas",
+     "a": [
+      "rayas"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.165,
+     "e": 16.385,
+     "w": "son",
+     "a": [
+      "son"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.385,
+     "e": 16.745,
+     "w": "solo",
+     "a": [
+      "solo"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.745,
+     "e": 16.905,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.905,
+     "e": 17.185,
+     "w": "bebé,",
+     "a": [
+      "bebé"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.185,
+     "e": 17.435,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.435,
+     "e": 18.035,
+     "w": "esconderse",
+     "a": [
+      "esconderse"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.035,
+     "e": 18.235,
+     "w": "entre",
+     "a": [
+      "entre"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.235,
+     "e": 18.415,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.415,
+     "e": 18.755,
+     "w": "sombras",
+     "a": [
+      "sombras"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.755,
+     "e": 18.935,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.935,
+     "e": 19.055,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.055,
+     "e": 19.375,
+     "w": "selva.",
+     "a": [
+      "selva"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.705,
+     "e": 19.785,
+     "w": "De",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.785,
+     "e": 20.005,
+     "w": "grande",
+     "a": [
+      "grande"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.005,
+     "e": 20.545,
+     "w": "pierde",
+     "a": [
+      "pierde"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.545,
+     "e": 20.685,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.685,
+     "e": 21.205,
+     "w": "rayas",
+     "a": [
+      "rayas"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.205,
+     "e": 21.405,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.405,
+     "e": 21.605,
+     "w": "llega",
+     "a": [
+      "llega"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.605,
+     "e": 21.765,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.765,
+     "e": 22.005,
+     "w": "pesar",
+     "a": [
+      "pesar"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.005,
+     "e": 22.365,
+     "w": "hasta",
+     "a": [
+      "hasta"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.365,
+     "e": 22.785,
+     "w": "300",
+     "a": [
+      "trescientos",
+      "300"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.785,
+     "e": 23.345,
+     "w": "kilos.",
+     "a": [
+      "kilos"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.91,
+     "e": 24.105,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.105,
+     "e": 24.245,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.245,
+     "e": 24.345,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.345,
+     "e": 25.02,
+     "w": "tamaño.",
+     "a": [
+      "tamaño"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "tapir5",
+   "sfx": [],
+   "start": 24.9,
+   "dur": 2.87,
+   "text": "Pero luego notas que no sale de la piscina inflable.",
+   "words": [
+    {
+     "t": 25.02,
+     "e": 25.135,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.135,
+     "e": 25.335,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.335,
+     "e": 25.735,
+     "w": "notas",
+     "a": [
+      "notas"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.735,
+     "e": 25.915,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.915,
+     "e": 26.135,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.135,
+     "e": 26.455,
+     "w": "sale",
+     "a": [
+      "sale"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.455,
+     "e": 26.575,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.575,
+     "e": 26.695,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.695,
+     "e": 27.075,
+     "w": "piscina",
+     "a": [
+      "piscina"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.075,
+     "e": 27.555,
+     "w": "inflable.",
+     "a": [
+      "inflable"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "tapir6",
+   "sfx": [],
+   "start": 27.77,
+   "dur": 9.45,
+   "text": "Es que el tapir es un gran nadador. Se mete al agua para refrescarse y escaparse de los jaguares. Y puede bucear con la trompa afuera, como un esnórquel. Esa es su trompa.",
+   "words": [
+    {
+     "t": 27.89,
+     "e": 27.995,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.995,
+     "e": 28.095,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.095,
+     "e": 28.195,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.195,
+     "e": 28.475,
+     "w": "tapir",
+     "a": [
+      "tapir"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.475,
+     "e": 28.615,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.615,
+     "e": 28.795,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.795,
+     "e": 29.055,
+     "w": "gran",
+     "a": [
+      "gran"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.055,
+     "e": 29.555,
+     "w": "nadador.",
+     "a": [
+      "nadador"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.87,
+     "e": 30.005,
+     "w": "Se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.005,
+     "e": 30.185,
+     "w": "mete",
+     "a": [
+      "mete"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.185,
+     "e": 30.365,
+     "w": "al",
+     "a": [
+      "al"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.365,
+     "e": 30.585,
+     "w": "agua",
+     "a": [
+      "agua"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.585,
+     "e": 30.785,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.785,
+     "e": 31.625,
+     "w": "refrescarse",
+     "a": [
+      "refrescarse"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.625,
+     "e": 31.725,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.725,
+     "e": 32.265,
+     "w": "escaparse",
+     "a": [
+      "escaparse"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.265,
+     "e": 32.345,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.345,
+     "e": 32.465,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.465,
+     "e": 33.005,
+     "w": "jaguares.",
+     "a": [
+      "jaguares"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.35,
+     "e": 33.435,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.435,
+     "e": 33.635,
+     "w": "puede",
+     "a": [
+      "puede"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.635,
+     "e": 34.075,
+     "w": "bucear",
+     "a": [
+      "bucear"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.075,
+     "e": 34.195,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.195,
+     "e": 34.335,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.335,
+     "e": 34.635,
+     "w": "trompa",
+     "a": [
+      "trompa"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.635,
+     "e": 35.035,
+     "w": "afuera,",
+     "a": [
+      "afuera"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.2,
+     "e": 35.355,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.355,
+     "e": 35.495,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.495,
+     "e": 35.935,
+     "w": "esnórquel.",
+     "a": [
+      "esnórquel"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.255,
+     "e": 36.495,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.495,
+     "e": 36.575,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.575,
+     "e": 36.715,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.715,
+     "e": 37.075,
+     "w": "trompa.",
+     "a": [
+      "trompa"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "tapir7",
+   "sfx": [],
+   "start": 37.22,
+   "dur": 2.46,
+   "text": "Pero luego la piscina queda llena de caca.",
+   "words": [
+    {
+     "t": 37.34,
+     "e": 37.485,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.485,
+     "e": 37.685,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.685,
+     "e": 37.825,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.825,
+     "e": 38.245,
+     "w": "piscina",
+     "a": [
+      "piscina"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.245,
+     "e": 38.505,
+     "w": "queda",
+     "a": [
+      "queda"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.505,
+     "e": 38.985,
+     "w": "llena",
+     "a": [
+      "llena"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.985,
+     "e": 39.125,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.125,
+     "e": 39.405,
+     "w": "caca.",
+     "a": [
+      "caca"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "tapir8",
+   "sfx": [],
+   "start": 39.68,
+   "dur": 10.61,
+   "text": "Es que el tapir hace caca en el agua. Y en la selva eso es bueno: come frutas, camina kilómetros y suelta las semillas lejos. Por eso le dicen el jardinero de la selva.",
+   "words": [
+    {
+     "t": 39.8,
+     "e": 39.895,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.895,
+     "e": 39.995,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.995,
+     "e": 40.095,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.095,
+     "e": 40.355,
+     "w": "tapir",
+     "a": [
+      "tapir"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.355,
+     "e": 40.575,
+     "w": "hace",
+     "a": [
+      "hace"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.575,
+     "e": 40.995,
+     "w": "caca",
+     "a": [
+      "caca"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.995,
+     "e": 41.175,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.175,
+     "e": 41.295,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.295,
+     "e": 41.515,
+     "w": "agua.",
+     "a": [
+      "agua"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.81,
+     "e": 41.915,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.915,
+     "e": 42.015,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.015,
+     "e": 42.115,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.115,
+     "e": 42.475,
+     "w": "selva",
+     "a": [
+      "selva"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.475,
+     "e": 42.815,
+     "w": "eso",
+     "a": [
+      "eso"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.815,
+     "e": 42.975,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.975,
+     "e": 43.215,
+     "w": "bueno:",
+     "a": [
+      "bueno"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.555,
+     "e": 43.735,
+     "w": "come",
+     "a": [
+      "come"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.735,
+     "e": 44.295,
+     "w": "frutas,",
+     "a": [
+      "frutas"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.685,
+     "e": 44.945,
+     "w": "camina",
+     "a": [
+      "camina"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.945,
+     "e": 45.625,
+     "w": "kilómetros",
+     "a": [
+      "kilómetros"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.625,
+     "e": 45.985,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.985,
+     "e": 46.425,
+     "w": "suelta",
+     "a": [
+      "suelta"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.425,
+     "e": 46.605,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.605,
+     "e": 46.965,
+     "w": "semillas",
+     "a": [
+      "semillas"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.965,
+     "e": 47.405,
+     "w": "lejos.",
+     "a": [
+      "lejos"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.83,
+     "e": 47.945,
+     "w": "Por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.945,
+     "e": 48.105,
+     "w": "eso",
+     "a": [
+      "eso"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.105,
+     "e": 48.245,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.245,
+     "e": 48.525,
+     "w": "dicen",
+     "a": [
+      "dicen"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.525,
+     "e": 48.905,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.905,
+     "e": 49.565,
+     "w": "jardinero",
+     "a": [
+      "jardinero"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.565,
+     "e": 49.665,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.665,
+     "e": 49.785,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.785,
+     "e": 50.41,
+     "w": "selva.",
+     "a": [
+      "selva"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "tapir9",
+   "sfx": [],
+   "start": 50.29,
+   "dur": 3.04,
+   "text": "Pero lo más importante es que es un animal muy antiguo.",
+   "words": [
+    {
+     "t": 50.41,
+     "e": 50.515,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.515,
+     "e": 50.655,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.655,
+     "e": 50.795,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.795,
+     "e": 51.295,
+     "w": "importante",
+     "a": [
+      "importante"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.295,
+     "e": 51.715,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.715,
+     "e": 51.835,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.835,
+     "e": 51.935,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.935,
+     "e": 52.055,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.055,
+     "e": 52.375,
+     "w": "animal",
+     "a": [
+      "animal"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.375,
+     "e": 52.775,
+     "w": "muy",
+     "a": [
+      "muy"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.775,
+     "e": 53.45,
+     "w": "antiguo.",
+     "a": [
+      "antiguo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "tapir10",
+   "sfx": [],
+   "start": 53.33,
+   "dur": 6.54,
+   "text": "Es que los tapires existen casi iguales desde hace millones de años. Hoy quedan muy pocos, y están en peligro.",
+   "words": [
+    {
+     "t": 53.45,
+     "e": 53.565,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.565,
+     "e": 53.665,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.665,
+     "e": 53.785,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.785,
+     "e": 54.185,
+     "w": "tapires",
+     "a": [
+      "tapires"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.185,
+     "e": 54.725,
+     "w": "existen",
+     "a": [
+      "existen"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.725,
+     "e": 55.045,
+     "w": "casi",
+     "a": [
+      "casi"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.045,
+     "e": 55.665,
+     "w": "iguales",
+     "a": [
+      "iguales"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.665,
+     "e": 55.825,
+     "w": "desde",
+     "a": [
+      "desde"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.825,
+     "e": 56.105,
+     "w": "hace",
+     "a": [
+      "hace"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.105,
+     "e": 56.605,
+     "w": "millones",
+     "a": [
+      "millones"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.605,
+     "e": 56.905,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.905,
+     "e": 57.205,
+     "w": "años.",
+     "a": [
+      "años"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.6,
+     "e": 57.725,
+     "w": "Hoy",
+     "a": [
+      "hoy"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.725,
+     "e": 58.005,
+     "w": "quedan",
+     "a": [
+      "quedan"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.005,
+     "e": 58.125,
+     "w": "muy",
+     "a": [
+      "muy"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.125,
+     "e": 58.665,
+     "w": "pocos,",
+     "a": [
+      "pocos"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.665,
+     "e": 58.915,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.915,
+     "e": 59.095,
+     "w": "están",
+     "a": [
+      "están"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.095,
+     "e": 59.275,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.275,
+     "e": 59.99,
+     "w": "peligro.",
+     "a": [
+      "peligro"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "tapir11",
+   "sfx": [],
+   "start": 59.87,
+   "dur": 8.03,
+   "text": "Así que si tu tío te regala un tapir… no es un cerdito con trompa. Es el jardinero de la selva, y la selva lo necesita.",
+   "words": [
+    {
+     "t": 59.99,
+     "e": 60.125,
+     "w": "Así",
+     "a": [
+      "así"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.125,
+     "e": 60.285,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.285,
+     "e": 60.405,
+     "w": "si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.405,
+     "e": 60.545,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.545,
+     "e": 60.785,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.785,
+     "e": 60.925,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.925,
+     "e": 61.225,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.225,
+     "e": 61.325,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.325,
+     "e": 61.745,
+     "w": "tapir…",
+     "a": [
+      "tapir"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.025,
+     "e": 62.125,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.125,
+     "e": 62.225,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.225,
+     "e": 62.345,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.345,
+     "e": 62.725,
+     "w": "cerdito",
+     "a": [
+      "cerdito"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.725,
+     "e": 62.905,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.905,
+     "e": 63.265,
+     "w": "trompa.",
+     "a": [
+      "trompa"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.56,
+     "e": 63.715,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.715,
+     "e": 63.835,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.835,
+     "e": 64.455,
+     "w": "jardinero",
+     "a": [
+      "jardinero"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.455,
+     "e": 64.555,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.555,
+     "e": 64.675,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.675,
+     "e": 65.34,
+     "w": "selva,",
+     "a": [
+      "selva"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.34,
+     "e": 65.435,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.435,
+     "e": 65.555,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.555,
+     "e": 65.955,
+     "w": "selva",
+     "a": [
+      "selva"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.955,
+     "e": 66.055,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.055,
+     "e": 66.355,
+     "w": "necesita.",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}

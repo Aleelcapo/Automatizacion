@@ -1,0 +1,74 @@
+{
+ "id": "capuchino",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "capuchino1",
+   "text": "Si tu tío Claudio vuelve de Costa Rica y te regala un monito de cara blanca, con gorrito negro y cara de señor serio… felicidades, tienes un mono capuchino.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "capuchino2",
+   "text": "Lo pones en la cocina, le das una banana y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "capuchino3",
+   "text": "Pero a la mañana la cocina parece que la asaltaron.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "capuchino4",
+   "text": "Es que el capuchino es de los monos más inteligentes. Hay capuchinos que usan piedras como martillo para romper nueces, y palitos para sacar bichos. Abre cajones, cierres y frascos. Ese es su cerebro.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "capuchino5",
+   "text": "Pero luego lo encuentras frotándose una naranja por todo el cuerpo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "capuchino6",
+   "text": "Es que se pasa por el pelo frutas, hojas y hasta hormigas aplastadas. Sueltan un olor que espanta bichos y le cura la piel. Ese es su perfume.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "capuchino7",
+   "text": "Pero un día lo ves mirándote fijo mientras abres el refrigerador. Y al otro día, el refrigerador está abierto.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "capuchino8",
+   "text": "Es que aprende mirando. Los capuchinos jóvenes miran a los grandes durante años hasta copiar cada truco. Tú le acabas de enseñar uno. Esa es su escuela.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "capuchino9",
+   "text": "Pero lo más importante es cuánto vive.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "capuchino10",
+   "text": "Es que un capuchino puede vivir más de cuarenta años. Sería un compañero, pero también un problema, para toda tu vida.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "capuchino11",
+   "text": "Así que si tu tío te regala un mono capuchino… no es un bebé que nunca crece. Es un genio que necesita la selva y a su grupo para aprender.",
+   "keys": [],
+   "sfx": []
+  }
+ ]
+}

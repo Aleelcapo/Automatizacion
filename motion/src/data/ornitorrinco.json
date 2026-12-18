@@ -1,0 +1,2252 @@
+{
+ "id": "ornitorrinco",
+ "duration": 71.36,
+ "beats": [
+  {
+   "scene": "ornitorrinco1",
+   "sfx": [],
+   "start": 0.0,
+   "dur": 9.08,
+   "text": "Si tu tío Claudio vuelve de Tasmania y te regala un animalito con pico de pato, cola de castor y patas de nutria… felicidades, tienes un ornitorrinco.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.275,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.275,
+     "e": 0.395,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.395,
+     "e": 0.555,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.555,
+     "e": 0.995,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.995,
+     "e": 1.315,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.315,
+     "e": 1.435,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.435,
+     "e": 1.955,
+     "w": "Tasmania",
+     "a": [
+      "tasmania"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.955,
+     "e": 2.195,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.195,
+     "e": 2.315,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.315,
+     "e": 2.615,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.615,
+     "e": 2.755,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.755,
+     "e": 3.355,
+     "w": "animalito",
+     "a": [
+      "animalito"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.355,
+     "e": 3.595,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.595,
+     "e": 3.895,
+     "w": "pico",
+     "a": [
+      "pico"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.895,
+     "e": 4.015,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.015,
+     "e": 4.475,
+     "w": "pato,",
+     "a": [
+      "pato"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.475,
+     "e": 4.635,
+     "w": "o",
+     "a": [
+      "o"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.635,
+     "e": 4.925,
+     "w": "cola",
+     "a": [
+      "cola"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.925,
+     "e": 5.105,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.105,
+     "e": 5.605,
+     "w": "castor",
+     "a": [
+      "castor"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.605,
+     "e": 5.745,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.745,
+     "e": 6.085,
+     "w": "patas",
+     "a": [
+      "patas"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.085,
+     "e": 6.185,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.185,
+     "e": 6.525,
+     "w": "nutria…",
+     "a": [
+      "nutria"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.74,
+     "e": 7.335,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.81,
+     "e": 8.115,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.115,
+     "e": 8.255,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.255,
+     "e": 9.2,
+     "w": "ornitorrinco.",
+     "a": [
+      "ornitorrinco"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "ornitorrinco2",
+   "sfx": [],
+   "start": 9.08,
+   "dur": 3.09,
+   "text": "Lo pones en una pecera, le echas comida y listo.",
+   "words": [
+    {
+     "t": 9.2,
+     "e": 9.325,
+     "w": "Lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.325,
+     "e": 9.565,
+     "w": "pones",
+     "a": [
+      "pones"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.565,
+     "e": 9.745,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.745,
+     "e": 9.885,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.885,
+     "e": 10.265,
+     "w": "pecera,",
+     "a": [
+      "pecera"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.625,
+     "e": 10.705,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.705,
+     "e": 10.945,
+     "w": "echas",
+     "a": [
+      "echas"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.945,
+     "e": 11.325,
+     "w": "comida",
+     "a": [
+      "comida"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.325,
+     "e": 11.685,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.685,
+     "e": 12.29,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "ornitorrinco3",
+   "sfx": [],
+   "start": 12.17,
+   "dur": 3.29,
+   "text": "Pero no come. Se queda en el fondo con los ojos cerrados.",
+   "words": [
+    {
+     "t": 12.29,
+     "e": 12.435,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.435,
+     "e": 12.595,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.595,
+     "e": 12.875,
+     "w": "come.",
+     "a": [
+      "come"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.16,
+     "e": 13.315,
+     "w": "Se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.315,
+     "e": 13.495,
+     "w": "queda",
+     "a": [
+      "queda"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.495,
+     "e": 13.635,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.635,
+     "e": 13.775,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.775,
+     "e": 14.095,
+     "w": "fondo",
+     "a": [
+      "fondo"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.095,
+     "e": 14.315,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.315,
+     "e": 14.495,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.495,
+     "e": 14.715,
+     "w": "ojos",
+     "a": [
+      "ojos"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.715,
+     "e": 15.195,
+     "w": "cerrados.",
+     "a": [
+      "cerrados"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "ornitorrinco4",
+   "sfx": [],
+   "start": 15.46,
+   "dur": 11.54,
+   "text": "Es que el ornitorrinco caza bajo el agua con los ojos, los oídos y la nariz cerrados. Su pico siente las chispitas eléctricas de los músculos de los bichos que se mueven en el barro. Ese es su radar.",
+   "words": [
+    {
+     "t": 15.58,
+     "e": 15.715,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.715,
+     "e": 15.815,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.815,
+     "e": 15.915,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.915,
+     "e": 16.675,
+     "w": "ornitorrinco",
+     "a": [
+      "ornitorrinco"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.675,
+     "e": 17.075,
+     "w": "caza",
+     "a": [
+      "caza"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.075,
+     "e": 17.335,
+     "w": "bajo",
+     "a": [
+      "bajo"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.335,
+     "e": 17.555,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.555,
+     "e": 17.775,
+     "w": "agua",
+     "a": [
+      "agua"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.775,
+     "e": 17.975,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.975,
+     "e": 18.135,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.135,
+     "e": 18.495,
+     "w": "ojos,",
+     "a": [
+      "ojos"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.935,
+     "e": 18.995,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.995,
+     "e": 19.595,
+     "w": "oídos",
+     "a": [
+      "oídos"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.595,
+     "e": 19.815,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.815,
+     "e": 19.955,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.955,
+     "e": 20.235,
+     "w": "nariz",
+     "a": [
+      "nariz"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.235,
+     "e": 20.735,
+     "w": "cerrados.",
+     "a": [
+      "cerrados"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.18,
+     "e": 21.335,
+     "w": "Su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.335,
+     "e": 21.595,
+     "w": "pico",
+     "a": [
+      "pico"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.595,
+     "e": 21.935,
+     "w": "siente",
+     "a": [
+      "siente"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.935,
+     "e": 22.135,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.135,
+     "e": 22.615,
+     "w": "chispitas",
+     "a": [
+      "chispitas"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.615,
+     "e": 23.215,
+     "w": "eléctricas",
+     "a": [
+      "eléctricas"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.215,
+     "e": 23.335,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.335,
+     "e": 23.455,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.455,
+     "e": 23.875,
+     "w": "músculos",
+     "a": [
+      "músculos"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.875,
+     "e": 24.055,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.055,
+     "e": 24.175,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.175,
+     "e": 24.555,
+     "w": "bichos",
+     "a": [
+      "bichos"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.555,
+     "e": 24.695,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.695,
+     "e": 24.815,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.815,
+     "e": 25.075,
+     "w": "mueven",
+     "a": [
+      "mueven"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.075,
+     "e": 25.215,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.215,
+     "e": 25.355,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.355,
+     "e": 25.92,
+     "w": "barro.",
+     "a": [
+      "barro"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.92,
+     "e": 26.205,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.205,
+     "e": 26.365,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.365,
+     "e": 26.505,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.505,
+     "e": 26.765,
+     "w": "radar.",
+     "a": [
+      "radar"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "ornitorrinco5",
+   "sfx": [],
+   "start": 27.0,
+   "dur": 3.49,
+   "text": "Pero luego le das la comida que pide y se acaba la bolsa en una semana.",
+   "words": [
+    {
+     "t": 27.12,
+     "e": 27.245,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.245,
+     "e": 27.485,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.485,
+     "e": 27.625,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.625,
+     "e": 27.765,
+     "w": "das",
+     "a": [
+      "das"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.765,
+     "e": 27.885,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.885,
+     "e": 28.145,
+     "w": "comida",
+     "a": [
+      "comida"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.145,
+     "e": 28.345,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.345,
+     "e": 28.665,
+     "w": "pide",
+     "a": [
+      "pide"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.665,
+     "e": 28.905,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.905,
+     "e": 29.025,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.025,
+     "e": 29.245,
+     "w": "acaba",
+     "a": [
+      "acaba"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.245,
+     "e": 29.405,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.405,
+     "e": 29.705,
+     "w": "bolsa",
+     "a": [
+      "bolsa"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.705,
+     "e": 29.805,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.805,
+     "e": 29.945,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.945,
+     "e": 30.285,
+     "w": "semana.",
+     "a": [
+      "semana"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "ornitorrinco6",
+   "sfx": [],
+   "start": 30.49,
+   "dur": 10.18,
+   "text": "Es que come casi un quinto de su peso cada día. Y ni siquiera tiene estómago: la comida pasa directo al intestino. Lo que le sobra lo guarda como grasa en la cola. Esa es su despensa.",
+   "words": [
+    {
+     "t": 30.61,
+     "e": 30.725,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.725,
+     "e": 30.825,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.825,
+     "e": 31.045,
+     "w": "come",
+     "a": [
+      "come"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.045,
+     "e": 31.265,
+     "w": "casi",
+     "a": [
+      "casi"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.265,
+     "e": 31.565,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.565,
+     "e": 31.945,
+     "w": "quinto",
+     "a": [
+      "quinto"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.945,
+     "e": 32.105,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.105,
+     "e": 32.225,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.225,
+     "e": 32.445,
+     "w": "peso",
+     "a": [
+      "peso"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.445,
+     "e": 32.685,
+     "w": "cada",
+     "a": [
+      "cada"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.685,
+     "e": 33.005,
+     "w": "día.",
+     "a": [
+      "día"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.3,
+     "e": 33.425,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.425,
+     "e": 33.505,
+     "w": "ni",
+     "a": [
+      "ni"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.505,
+     "e": 33.785,
+     "w": "siquiera",
+     "a": [
+      "siquiera"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.785,
+     "e": 33.965,
+     "w": "tiene",
+     "a": [
+      "tiene"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.965,
+     "e": 34.465,
+     "w": "estómago:",
+     "a": [
+      "estómago"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.745,
+     "e": 34.865,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.865,
+     "e": 35.085,
+     "w": "comida",
+     "a": [
+      "comida"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.085,
+     "e": 35.405,
+     "w": "pasa",
+     "a": [
+      "pasa"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.405,
+     "e": 35.905,
+     "w": "directo",
+     "a": [
+      "directo"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.905,
+     "e": 36.005,
+     "w": "al",
+     "a": [
+      "al"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.005,
+     "e": 36.505,
+     "w": "intestino.",
+     "a": [
+      "intestino"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.875,
+     "e": 36.975,
+     "w": "Lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.975,
+     "e": 37.075,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.075,
+     "e": 37.175,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.175,
+     "e": 37.535,
+     "w": "sobra",
+     "a": [
+      "sobra"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.535,
+     "e": 37.775,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.775,
+     "e": 38.135,
+     "w": "guarda",
+     "a": [
+      "guarda"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.135,
+     "e": 38.335,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.335,
+     "e": 38.695,
+     "w": "grasa",
+     "a": [
+      "grasa"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.695,
+     "e": 38.815,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.815,
+     "e": 38.915,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.915,
+     "e": 39.135,
+     "w": "cola.",
+     "a": [
+      "cola"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.47,
+     "e": 39.765,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.765,
+     "e": 39.865,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.865,
+     "e": 39.965,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.965,
+     "e": 40.425,
+     "w": "despensa.",
+     "a": [
+      "despensa"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "ornitorrinco7",
+   "sfx": [],
+   "start": 40.67,
+   "dur": 3.78,
+   "text": "Pero un día lo agarras y te pincha la mano. Duele muchísimo.",
+   "words": [
+    {
+     "t": 40.79,
+     "e": 40.935,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.935,
+     "e": 41.075,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.075,
+     "e": 41.235,
+     "w": "día",
+     "a": [
+      "día"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.235,
+     "e": 41.415,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.415,
+     "e": 41.875,
+     "w": "agarras",
+     "a": [
+      "agarras"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.875,
+     "e": 42.055,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.055,
+     "e": 42.215,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.215,
+     "e": 42.595,
+     "w": "pincha",
+     "a": [
+      "pincha"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.595,
+     "e": 42.735,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.735,
+     "e": 43.18,
+     "w": "mano.",
+     "a": [
+      "mano"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.18,
+     "e": 43.505,
+     "w": "Duele",
+     "a": [
+      "duele"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.505,
+     "e": 44.085,
+     "w": "muchísimo.",
+     "a": [
+      "muchísimo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "ornitorrinco8",
+   "sfx": [],
+   "start": 44.45,
+   "dur": 8.685,
+   "text": "Es que el macho tiene un espolón en las patas de atrás, con veneno. No te mata, pero duele durante semanas. Es de los muy pocos mamíferos venenosos.",
+   "words": [
+    {
+     "t": 44.57,
+     "e": 44.685,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.685,
+     "e": 44.785,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.785,
+     "e": 44.905,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.905,
+     "e": 45.165,
+     "w": "macho",
+     "a": [
+      "macho"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.165,
+     "e": 45.325,
+     "w": "tiene",
+     "a": [
+      "tiene"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.325,
+     "e": 45.465,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.465,
+     "e": 45.925,
+     "w": "espolón",
+     "a": [
+      "espolón"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.925,
+     "e": 46.065,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.065,
+     "e": 46.205,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.205,
+     "e": 46.525,
+     "w": "patas",
+     "a": [
+      "patas"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.525,
+     "e": 46.645,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.645,
+     "e": 46.985,
+     "w": "atrás,",
+     "a": [
+      "atrás"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.25,
+     "e": 47.405,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.405,
+     "e": 47.785,
+     "w": "veneno.",
+     "a": [
+      "veneno"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.11,
+     "e": 48.255,
+     "w": "No",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.255,
+     "e": 48.395,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.395,
+     "e": 48.595,
+     "w": "mata,",
+     "a": [
+      "mata"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.015,
+     "e": 49.055,
+     "w": "pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.055,
+     "e": 49.375,
+     "w": "duele",
+     "a": [
+      "duele"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.375,
+     "e": 49.635,
+     "w": "durante",
+     "a": [
+      "durante"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.635,
+     "e": 50.115,
+     "w": "semanas.",
+     "a": [
+      "semanas"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.63,
+     "e": 50.755,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.755,
+     "e": 50.835,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.835,
+     "e": 50.975,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.975,
+     "e": 51.275,
+     "w": "muy",
+     "a": [
+      "muy"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.275,
+     "e": 51.695,
+     "w": "pocos",
+     "a": [
+      "pocos"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.695,
+     "e": 52.235,
+     "w": "mamíferos",
+     "a": [
+      "mamíferos"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.235,
+     "e": 52.815,
+     "w": "venenosos.",
+     "a": [
+      "venenosos"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "ornitorrinco9",
+   "sfx": [],
+   "start": 53.135,
+   "dur": 4.01,
+   "text": "Pero lo más raro llega en primavera: en la pecera aparecen dos huevitos.",
+   "words": [
+    {
+     "t": 53.255,
+     "e": 53.255,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.255,
+     "e": 53.395,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.395,
+     "e": 53.555,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.555,
+     "e": 53.835,
+     "w": "raro",
+     "a": [
+      "raro"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.835,
+     "e": 54.015,
+     "w": "llega",
+     "a": [
+      "llega"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.015,
+     "e": 54.175,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.175,
+     "e": 54.695,
+     "w": "primavera:",
+     "a": [
+      "primavera"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.97,
+     "e": 55.085,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.085,
+     "e": 55.205,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.205,
+     "e": 55.565,
+     "w": "pecera",
+     "a": [
+      "pecera"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.565,
+     "e": 56.065,
+     "w": "aparecen",
+     "a": [
+      "aparecen"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.065,
+     "e": 56.285,
+     "w": "dos",
+     "a": [
+      "dos"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.285,
+     "e": 56.925,
+     "w": "huevitos.",
+     "a": [
+      "huevitos"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "ornitorrinco10",
+   "sfx": [],
+   "start": 57.145,
+   "dur": 7.505,
+   "text": "Es que el ornitorrinco es un mamífero que pone huevos. Y cuando apagas la luz y le apuntas con luz ultravioleta… brilla verde azulado.",
+   "words": [
+    {
+     "t": 57.265,
+     "e": 57.345,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.345,
+     "e": 57.445,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.445,
+     "e": 57.545,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.545,
+     "e": 58.285,
+     "w": "ornitorrinco",
+     "a": [
+      "ornitorrinco"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.285,
+     "e": 58.445,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.445,
+     "e": 58.585,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.585,
+     "e": 59.125,
+     "w": "mamífero",
+     "a": [
+      "mamífero"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.125,
+     "e": 59.225,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.225,
+     "e": 59.445,
+     "w": "pone",
+     "a": [
+      "pone"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.445,
+     "e": 59.905,
+     "w": "huevos.",
+     "a": [
+      "huevos"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.235,
+     "e": 60.335,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.335,
+     "e": 60.515,
+     "w": "cuando",
+     "a": [
+      "cuando"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.515,
+     "e": 60.935,
+     "w": "apagas",
+     "a": [
+      "apagas"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.935,
+     "e": 61.055,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.055,
+     "e": 61.255,
+     "w": "luz",
+     "a": [
+      "luz"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.255,
+     "e": 61.515,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.515,
+     "e": 61.995,
+     "w": "apuntas",
+     "a": [
+      "apuntas"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.995,
+     "e": 62.135,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.135,
+     "e": 62.375,
+     "w": "luz",
+     "a": [
+      "luz"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.375,
+     "e": 63.035,
+     "w": "ultravioleta…",
+     "a": [
+      "ultravioleta"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.385,
+     "e": 63.685,
+     "w": "brilla",
+     "a": [
+      "brilla"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.685,
+     "e": 63.945,
+     "w": "verde",
+     "a": [
+      "verde"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.945,
+     "e": 64.485,
+     "w": "azulado.",
+     "a": [
+      "azulado"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "ornitorrinco11",
+   "sfx": [],
+   "start": 64.65,
+   "dur": 6.71,
+   "text": "Así que si tu tío te regala un ornitorrinco… no lo devuelvas porque está fallado. Así viene de fábrica.",
+   "words": [
+    {
+     "t": 64.77,
+     "e": 64.925,
+     "w": "Así",
+     "a": [
+      "así"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.925,
+     "e": 65.085,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.085,
+     "e": 65.205,
+     "w": "si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.205,
+     "e": 65.345,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.345,
+     "e": 65.585,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.585,
+     "e": 65.705,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.705,
+     "e": 66.045,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.045,
+     "e": 66.185,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.185,
+     "e": 66.945,
+     "w": "ornitorrinco…",
+     "a": [
+      "ornitorrinco"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.265,
+     "e": 67.385,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.385,
+     "e": 67.505,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.505,
+     "e": 67.925,
+     "w": "devuelvas",
+     "a": [
+      "devuelvas"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.925,
+     "e": 68.145,
+     "w": "porque",
+     "a": [
+      "porque"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.145,
+     "e": 68.365,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.365,
+     "e": 68.785,
+     "w": "fallado.",
+     "a": [
+      "fallado"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.065,
+     "e": 69.245,
+     "w": "Así",
+     "a": [
+      "así"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.245,
+     "e": 69.525,
+     "w": "viene",
+     "a": [
+      "viene"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.525,
+     "e": 69.665,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.665,
+     "e": 70.025,
+     "w": "fábrica.",
+     "a": [
+      "fábrica"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}

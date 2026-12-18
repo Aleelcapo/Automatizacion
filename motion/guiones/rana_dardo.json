@@ -1,0 +1,74 @@
+{
+ "id": "rana_dardo",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "rana_dardo1",
+   "text": "Si tu tío Claudio vuelve de Colombia y te regala una ranita amarilla, brillante como un caramelo, del tamaño de tu dedo pulgar… felicidades, tienes una rana dardo venenosa.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "rana_dardo2",
+   "text": "La pones en una pecera, le das grillos y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "rana_dardo3",
+   "text": "Pero no te animas ni a tocarla.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "rana_dardo4",
+   "text": "Es que en la selva es uno de los animales más venenosos del mundo. Los indígenas Emberá frotaban la punta de sus dardos en su espalda para cazar. Ese es su veneno.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "rana_dardo5",
+   "text": "Pero a los meses te animas, la tocas con un guante… y no pasa nada.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "rana_dardo6",
+   "text": "Es que la rana no fabrica el veneno: lo saca de las hormigas y los ácaros que come en la selva. Con grillos de tienda, de a poco deja de ser venenosa. Su veneno es su comida.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "rana_dardo7",
+   "text": "Pero luego ves que su piel se pone opaca y se arruga.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "rana_dardo8",
+   "text": "Es que respira y toma agua por la piel. Necesita una humedad casi como la de una nube. Si el aire se seca, se seca ella. Esa es su piel.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "rana_dardo9",
+   "text": "Pero un día ves al papá cargando renacuajos en la espalda.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "rana_dardo10",
+   "text": "Es que en muchas de estas ranas es el papá el que lleva a los renacuajos, uno por uno, hasta un charquito de agua en una planta.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "rana_dardo11",
+   "text": "Así que si tu tío te regala una rana dardo… no tengas miedo de su color. El color avisa. El veneno viene de la selva.",
+   "keys": [],
+   "sfx": []
+  }
+ ]
+}

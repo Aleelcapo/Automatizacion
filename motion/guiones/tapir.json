@@ -1,0 +1,74 @@
+{
+ "id": "tapir",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "tapir1",
+   "text": "Si tu tío Claudio vuelve de Belice y te regala un animal que parece un cerdito con trompa, y con rayas como una sandía… felicidades, tienes un tapir.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "tapir2",
+   "text": "Lo pones en el patio, le das una cubeta de agua y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "tapir3",
+   "text": "Pero a los meses ya no tiene rayas, y ya no entra por la puerta.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "tapir4",
+   "text": "Es que las rayas son solo de bebé, para esconderse entre las sombras de la selva. De grande pierde las rayas y llega a pesar hasta trescientos kilos. Ese es su tamaño.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "tapir5",
+   "text": "Pero luego notas que no sale de la piscina inflable.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "tapir6",
+   "text": "Es que el tapir es un gran nadador. Se mete al agua para refrescarse y escaparse de los jaguares. Y puede bucear con la trompa afuera, como un esnórquel. Esa es su trompa.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "tapir7",
+   "text": "Pero luego la piscina queda llena de caca.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "tapir8",
+   "text": "Es que el tapir hace caca en el agua. Y en la selva eso es bueno: come frutas, camina kilómetros y suelta las semillas lejos. Por eso le dicen el jardinero de la selva.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "tapir9",
+   "text": "Pero lo más importante es que es un animal muy antiguo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "tapir10",
+   "text": "Es que los tapires existen casi iguales desde hace millones de años. Hoy quedan muy pocos, y están en peligro.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "tapir11",
+   "text": "Así que si tu tío te regala un tapir… no es un cerdito con trompa. Es el jardinero de la selva, y la selva lo necesita.",
+   "keys": [],
+   "sfx": []
+  }
+ ]
+}

@@ -1,0 +1,2319 @@
+{
+ "id": "oso_hormiguero",
+ "duration": 75.19,
+ "beats": [
+  {
+   "scene": "oso_hormiguero1",
+   "sfx": [],
+   "start": 0.0,
+   "dur": 9.8,
+   "text": "Si tu tío Claudio vuelve del norte de Argentina y te regala un animal con hocico de manguera, cola de escoba y garras de tijera… felicidades, tienes un oso hormiguero.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.265,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.265,
+     "e": 0.405,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.405,
+     "e": 0.585,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.585,
+     "e": 1.045,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.045,
+     "e": 1.385,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.385,
+     "e": 1.545,
+     "w": "del",
+     "a": [
+      "del"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.545,
+     "e": 1.805,
+     "w": "norte",
+     "a": [
+      "norte"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.805,
+     "e": 1.945,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.945,
+     "e": 2.485,
+     "w": "Argentina",
+     "a": [
+      "argentina"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.485,
+     "e": 2.765,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.765,
+     "e": 2.865,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.865,
+     "e": 3.185,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.185,
+     "e": 3.345,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.345,
+     "e": 3.665,
+     "w": "animal",
+     "a": [
+      "animal"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.665,
+     "e": 3.985,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.985,
+     "e": 4.345,
+     "w": "hocico",
+     "a": [
+      "hocico"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.345,
+     "e": 4.485,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.485,
+     "e": 5.025,
+     "w": "manguera,",
+     "a": [
+      "manguera"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.35,
+     "e": 5.545,
+     "w": "cola",
+     "a": [
+      "cola"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.545,
+     "e": 5.705,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.705,
+     "e": 6.205,
+     "w": "escoba",
+     "a": [
+      "escoba"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.205,
+     "e": 6.425,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.425,
+     "e": 6.785,
+     "w": "garras",
+     "a": [
+      "garras"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.785,
+     "e": 6.885,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.885,
+     "e": 7.285,
+     "w": "tijera…",
+     "a": [
+      "tijera"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.53,
+     "e": 8.065,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.47,
+     "e": 8.785,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.785,
+     "e": 8.945,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.945,
+     "e": 9.105,
+     "w": "oso",
+     "a": [
+      "oso"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.105,
+     "e": 9.605,
+     "w": "hormiguero.",
+     "a": [
+      "hormiguero"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "oso_hormiguero2",
+   "sfx": [],
+   "start": 9.8,
+   "dur": 3.49,
+   "text": "Lo pones en el patio, le das alimento para perro y listo.",
+   "words": [
+    {
+     "t": 9.92,
+     "e": 10.035,
+     "w": "Lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.035,
+     "e": 10.235,
+     "w": "pones",
+     "a": [
+      "pones"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.235,
+     "e": 10.435,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.435,
+     "e": 10.555,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.555,
+     "e": 10.835,
+     "w": "patio,",
+     "a": [
+      "patio"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.245,
+     "e": 11.325,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.325,
+     "e": 11.465,
+     "w": "das",
+     "a": [
+      "das"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.465,
+     "e": 11.825,
+     "w": "alimento",
+     "a": [
+      "alimento"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.825,
+     "e": 12.105,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.105,
+     "e": 12.545,
+     "w": "perro",
+     "a": [
+      "perro"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.545,
+     "e": 12.785,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.785,
+     "e": 13.41,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "oso_hormiguero3",
+   "sfx": [],
+   "start": 13.29,
+   "dur": 2.975,
+   "text": "Pero no lo puede comer. Lo empuja y lo deja.",
+   "words": [
+    {
+     "t": 13.41,
+     "e": 13.535,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.535,
+     "e": 13.715,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.715,
+     "e": 13.835,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.835,
+     "e": 14.035,
+     "w": "puede",
+     "a": [
+      "puede"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.035,
+     "e": 14.375,
+     "w": "comer.",
+     "a": [
+      "comer"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.695,
+     "e": 14.835,
+     "w": "Lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.835,
+     "e": 15.355,
+     "w": "empuja",
+     "a": [
+      "empuja"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.355,
+     "e": 15.655,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.655,
+     "e": 15.775,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.775,
+     "e": 16.015,
+     "w": "deja.",
+     "a": [
+      "deja"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "oso_hormiguero4",
+   "sfx": [],
+   "start": 16.265,
+   "dur": 13.77,
+   "text": "Es que el oso hormiguero no tiene ni un diente. Atrapa hormigas y termitas con una lengua de unos sesenta centímetros, pegajosa, que mete y saca hasta ciento cincuenta veces por minuto. En un día puede comer unas treinta mil. Esa es su lengua.",
+   "words": [
+    {
+     "t": 16.385,
+     "e": 16.505,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.505,
+     "e": 16.645,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.645,
+     "e": 16.745,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.745,
+     "e": 16.865,
+     "w": "oso",
+     "a": [
+      "oso"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.865,
+     "e": 17.365,
+     "w": "hormiguero",
+     "a": [
+      "hormiguero"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.365,
+     "e": 17.525,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.525,
+     "e": 17.765,
+     "w": "tiene",
+     "a": [
+      "tiene"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.765,
+     "e": 18.005,
+     "w": "ni",
+     "a": [
+      "ni"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.005,
+     "e": 18.145,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.145,
+     "e": 18.505,
+     "w": "diente.",
+     "a": [
+      "diente"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.855,
+     "e": 19.235,
+     "w": "Atrapa",
+     "a": [
+      "atrapa"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.235,
+     "e": 19.715,
+     "w": "hormigas",
+     "a": [
+      "hormigas"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.715,
+     "e": 19.855,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.855,
+     "e": 20.275,
+     "w": "termitas",
+     "a": [
+      "termitas"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.275,
+     "e": 20.535,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.535,
+     "e": 20.735,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.735,
+     "e": 21.055,
+     "w": "lengua",
+     "a": [
+      "lengua"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.055,
+     "e": 21.175,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.175,
+     "e": 21.335,
+     "w": "unos",
+     "a": [
+      "unos"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.335,
+     "e": 21.835,
+     "w": "60",
+     "a": [
+      "sesenta",
+      "60"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.835,
+     "e": 22.515,
+     "w": "centímetros,",
+     "a": [
+      "centímetros"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.82,
+     "e": 23.395,
+     "w": "pegajosa,",
+     "a": [
+      "pegajosa"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.655,
+     "e": 23.735,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.735,
+     "e": 23.995,
+     "w": "mete",
+     "a": [
+      "mete"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.995,
+     "e": 24.175,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.175,
+     "e": 24.495,
+     "w": "saca",
+     "a": [
+      "saca"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.495,
+     "e": 24.735,
+     "w": "hasta",
+     "a": [
+      "hasta"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.735,
+     "e": 25.315,
+     "w": "150",
+     "a": [
+      "ciento",
+      "cincuenta",
+      "150"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.315,
+     "e": 26.015,
+     "w": "veces",
+     "a": [
+      "veces"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.015,
+     "e": 26.315,
+     "w": "por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.315,
+     "e": 26.715,
+     "w": "minuto.",
+     "a": [
+      "minuto"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.715,
+     "e": 27.085,
+     "w": "En",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.085,
+     "e": 27.205,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.205,
+     "e": 27.405,
+     "w": "día",
+     "a": [
+      "día"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.405,
+     "e": 27.625,
+     "w": "puede",
+     "a": [
+      "puede"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.625,
+     "e": 27.905,
+     "w": "comer",
+     "a": [
+      "comer"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.905,
+     "e": 28.145,
+     "w": "unas",
+     "a": [
+      "unas"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.145,
+     "e": 28.385,
+     "w": "30",
+     "a": [
+      "treinta",
+      "30"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.385,
+     "e": 28.765,
+     "w": "mil.",
+     "a": [
+      "mil"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.06,
+     "e": 29.305,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.305,
+     "e": 29.325,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.325,
+     "e": 29.445,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.445,
+     "e": 29.785,
+     "w": "lengua.",
+     "a": [
+      "lengua"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "oso_hormiguero5",
+   "sfx": [],
+   "start": 30.035,
+   "dur": 3.075,
+   "text": "Pero luego ves que camina raro, apoyando los nudillos.",
+   "words": [
+    {
+     "t": 30.155,
+     "e": 30.175,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.175,
+     "e": 30.435,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.435,
+     "e": 30.635,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.635,
+     "e": 30.775,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.775,
+     "e": 31.095,
+     "w": "camina",
+     "a": [
+      "camina"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.095,
+     "e": 31.515,
+     "w": "raro,",
+     "a": [
+      "raro"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.71,
+     "e": 32.145,
+     "w": "apoyando",
+     "a": [
+      "apoyando"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.145,
+     "e": 32.365,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.365,
+     "e": 32.765,
+     "w": "nudillos.",
+     "a": [
+      "nudillos"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "oso_hormiguero6",
+   "sfx": [],
+   "start": 33.11,
+   "dur": 11.14,
+   "text": "Es que sus garras son tan largas que, para no gastarlas, las dobla hacia adentro al caminar. Con ellas rompe termiteros duros como piedra, y se defiende hasta de un jaguar. Esas son sus herramientas.",
+   "words": [
+    {
+     "t": 33.23,
+     "e": 33.355,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.355,
+     "e": 33.455,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.455,
+     "e": 33.635,
+     "w": "sus",
+     "a": [
+      "sus"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.635,
+     "e": 33.995,
+     "w": "garras",
+     "a": [
+      "garras"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.995,
+     "e": 34.215,
+     "w": "son",
+     "a": [
+      "son"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.215,
+     "e": 34.435,
+     "w": "tan",
+     "a": [
+      "tan"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.435,
+     "e": 34.935,
+     "w": "largas",
+     "a": [
+      "largas"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.935,
+     "e": 35.195,
+     "w": "que,",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.51,
+     "e": 35.635,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.635,
+     "e": 35.775,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.775,
+     "e": 36.335,
+     "w": "gastarlas,",
+     "a": [
+      "gastarlas"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.655,
+     "e": 36.795,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.795,
+     "e": 37.195,
+     "w": "dobla",
+     "a": [
+      "dobla"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.195,
+     "e": 37.435,
+     "w": "hacia",
+     "a": [
+      "hacia"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.435,
+     "e": 37.835,
+     "w": "adentro",
+     "a": [
+      "adentro"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.835,
+     "e": 37.915,
+     "w": "al",
+     "a": [
+      "al"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.915,
+     "e": 38.315,
+     "w": "caminar.",
+     "a": [
+      "caminar"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.6,
+     "e": 38.745,
+     "w": "Con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.745,
+     "e": 38.965,
+     "w": "ellas",
+     "a": [
+      "ellas"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.965,
+     "e": 39.405,
+     "w": "rompe",
+     "a": [
+      "rompe"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.405,
+     "e": 39.985,
+     "w": "termiteros",
+     "a": [
+      "termiteros"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.985,
+     "e": 40.405,
+     "w": "duros",
+     "a": [
+      "duros"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.405,
+     "e": 40.585,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.585,
+     "e": 41.005,
+     "w": "piedra,",
+     "a": [
+      "piedra"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.005,
+     "e": 41.245,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.245,
+     "e": 41.345,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.345,
+     "e": 41.745,
+     "w": "defiende",
+     "a": [
+      "defiende"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.745,
+     "e": 41.965,
+     "w": "hasta",
+     "a": [
+      "hasta"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.965,
+     "e": 42.105,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.105,
+     "e": 42.205,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.205,
+     "e": 42.585,
+     "w": "jaguar.",
+     "a": [
+      "jaguar"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.855,
+     "e": 43.095,
+     "w": "Esas",
+     "a": [
+      "esas"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.095,
+     "e": 43.275,
+     "w": "son",
+     "a": [
+      "son"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.275,
+     "e": 43.395,
+     "w": "sus",
+     "a": [
+      "sus"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.395,
+     "e": 43.995,
+     "w": "herramientas.",
+     "a": [
+      "herramientas"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "oso_hormiguero7",
+   "sfx": [],
+   "start": 44.25,
+   "dur": 2.47,
+   "text": "Pero tu patio se queda sin hormigas en dos días.",
+   "words": [
+    {
+     "t": 44.37,
+     "e": 44.495,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.495,
+     "e": 44.615,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.615,
+     "e": 44.835,
+     "w": "patio",
+     "a": [
+      "patio"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.835,
+     "e": 45.035,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.035,
+     "e": 45.215,
+     "w": "queda",
+     "a": [
+      "queda"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.215,
+     "e": 45.415,
+     "w": "sin",
+     "a": [
+      "sin"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.415,
+     "e": 45.815,
+     "w": "hormigas",
+     "a": [
+      "hormigas"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.815,
+     "e": 45.975,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.975,
+     "e": 46.135,
+     "w": "dos",
+     "a": [
+      "dos"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.135,
+     "e": 46.355,
+     "w": "días.",
+     "a": [
+      "días"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "oso_hormiguero8",
+   "sfx": [],
+   "start": 46.72,
+   "dur": 9.935,
+   "text": "Es que en la naturaleza nunca destruye un hormiguero entero. Come un minuto, antes de que lo piquen demasiado, y se va al siguiente. Así el hormiguero se recupera y vuelve a tener comida.",
+   "words": [
+    {
+     "t": 46.84,
+     "e": 46.955,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.955,
+     "e": 47.035,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.035,
+     "e": 47.115,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.115,
+     "e": 47.195,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.195,
+     "e": 47.755,
+     "w": "naturaleza",
+     "a": [
+      "naturaleza"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.755,
+     "e": 48.055,
+     "w": "nunca",
+     "a": [
+      "nunca"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.055,
+     "e": 48.635,
+     "w": "destruye",
+     "a": [
+      "destruye"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.635,
+     "e": 48.735,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.735,
+     "e": 49.155,
+     "w": "hormiguero",
+     "a": [
+      "hormiguero"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.155,
+     "e": 49.495,
+     "w": "entero.",
+     "a": [
+      "entero"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.835,
+     "e": 49.975,
+     "w": "Come",
+     "a": [
+      "come"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.975,
+     "e": 50.155,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.155,
+     "e": 50.615,
+     "w": "minuto,",
+     "a": [
+      "minuto"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.615,
+     "e": 50.935,
+     "w": "antes",
+     "a": [
+      "antes"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.935,
+     "e": 51.115,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.115,
+     "e": 51.195,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.195,
+     "e": 51.295,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.295,
+     "e": 51.595,
+     "w": "piquen",
+     "a": [
+      "piquen"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.595,
+     "e": 51.915,
+     "w": "demasiado,",
+     "a": [
+      "demasiado"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.915,
+     "e": 52.445,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.445,
+     "e": 52.585,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.585,
+     "e": 52.765,
+     "w": "va",
+     "a": [
+      "va"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.765,
+     "e": 52.885,
+     "w": "al",
+     "a": [
+      "al"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.885,
+     "e": 53.125,
+     "w": "siguiente.",
+     "a": [
+      "siguiente"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.62,
+     "e": 53.875,
+     "w": "Así",
+     "a": [
+      "así"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.875,
+     "e": 54.035,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.035,
+     "e": 54.455,
+     "w": "hormiguero",
+     "a": [
+      "hormiguero"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.455,
+     "e": 54.615,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.615,
+     "e": 55.255,
+     "w": "recupera",
+     "a": [
+      "recupera"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.255,
+     "e": 55.455,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.455,
+     "e": 55.835,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.835,
+     "e": 55.895,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.895,
+     "e": 56.095,
+     "w": "tener",
+     "a": [
+      "tener"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.095,
+     "e": 56.395,
+     "w": "comida.",
+     "a": [
+      "comida"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "oso_hormiguero9",
+   "sfx": [],
+   "start": 56.655,
+   "dur": 4.15,
+   "text": "Pero en las noches frías lo encuentras hecho un ovillo, tapado con la cola.",
+   "words": [
+    {
+     "t": 56.775,
+     "e": 56.895,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.895,
+     "e": 56.995,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.995,
+     "e": 57.095,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.095,
+     "e": 57.415,
+     "w": "noches",
+     "a": [
+      "noches"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.415,
+     "e": 57.855,
+     "w": "frías",
+     "a": [
+      "frías"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.855,
+     "e": 58.075,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.075,
+     "e": 58.495,
+     "w": "encuentras",
+     "a": [
+      "encuentras"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.495,
+     "e": 58.755,
+     "w": "hecho",
+     "a": [
+      "hecho"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.755,
+     "e": 58.935,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.935,
+     "e": 59.355,
+     "w": "ovillo,",
+     "a": [
+      "ovillo"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.355,
+     "e": 59.975,
+     "w": "tapado",
+     "a": [
+      "tapado"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.975,
+     "e": 60.135,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.135,
+     "e": 60.275,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.275,
+     "e": 60.515,
+     "w": "cola.",
+     "a": [
+      "cola"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "oso_hormiguero10",
+   "sfx": [],
+   "start": 60.805,
+   "dur": 6.085,
+   "text": "Es que su cuerpo es de los más fríos entre los mamíferos, y la cola peluda le sirve de frazada. Esa es su cama.",
+   "words": [
+    {
+     "t": 60.925,
+     "e": 61.005,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.005,
+     "e": 61.105,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.105,
+     "e": 61.245,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.245,
+     "e": 61.465,
+     "w": "cuerpo",
+     "a": [
+      "cuerpo"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.465,
+     "e": 61.645,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.645,
+     "e": 61.745,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.745,
+     "e": 61.885,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.885,
+     "e": 62.105,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.105,
+     "e": 62.585,
+     "w": "fríos",
+     "a": [
+      "fríos"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.585,
+     "e": 62.805,
+     "w": "entre",
+     "a": [
+      "entre"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.805,
+     "e": 62.965,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.965,
+     "e": 63.605,
+     "w": "mamíferos,",
+     "a": [
+      "mamíferos"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.605,
+     "e": 63.835,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.835,
+     "e": 63.955,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.955,
+     "e": 64.175,
+     "w": "cola",
+     "a": [
+      "cola"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.175,
+     "e": 64.635,
+     "w": "peluda",
+     "a": [
+      "peluda"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.635,
+     "e": 64.835,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.835,
+     "e": 65.135,
+     "w": "sirve",
+     "a": [
+      "sirve"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.135,
+     "e": 65.235,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.235,
+     "e": 65.695,
+     "w": "frazada.",
+     "a": [
+      "frazada"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.97,
+     "e": 66.205,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.205,
+     "e": 66.305,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.305,
+     "e": 66.425,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.425,
+     "e": 66.705,
+     "w": "cama.",
+     "a": [
+      "cama"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "oso_hormiguero11",
+   "sfx": [],
+   "start": 66.89,
+   "dur": 8.3,
+   "text": "Así que si tu tío te regala un oso hormiguero… no le compres comida. Tendrías que comprarle un campo entero lleno de hormigueros.",
+   "words": [
+    {
+     "t": 67.01,
+     "e": 67.165,
+     "w": "Así",
+     "a": [
+      "así"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.165,
+     "e": 67.345,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.345,
+     "e": 67.485,
+     "w": "si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.485,
+     "e": 67.605,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.605,
+     "e": 67.845,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.845,
+     "e": 67.985,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.985,
+     "e": 68.325,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.325,
+     "e": 68.505,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.505,
+     "e": 68.665,
+     "w": "oso",
+     "a": [
+      "oso"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.665,
+     "e": 69.265,
+     "w": "hormiguero…",
+     "a": [
+      "hormiguero"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.535,
+     "e": 69.635,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.635,
+     "e": 69.735,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.735,
+     "e": 70.055,
+     "w": "compres",
+     "a": [
+      "compres"
+     ],
+     "k": false
+    },
+    {
+     "t": 70.055,
+     "e": 70.415,
+     "w": "comida.",
+     "a": [
+      "comida"
+     ],
+     "k": false
+    },
+    {
+     "t": 70.75,
+     "e": 71.045,
+     "w": "Tendrías",
+     "a": [
+      "tendrías"
+     ],
+     "k": false
+    },
+    {
+     "t": 71.045,
+     "e": 71.165,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 71.165,
+     "e": 71.665,
+     "w": "comprarle",
+     "a": [
+      "comprarle"
+     ],
+     "k": false
+    },
+    {
+     "t": 71.665,
+     "e": 71.785,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 71.785,
+     "e": 72.205,
+     "w": "campo",
+     "a": [
+      "campo"
+     ],
+     "k": false
+    },
+    {
+     "t": 72.205,
+     "e": 72.765,
+     "w": "entero",
+     "a": [
+      "entero"
+     ],
+     "k": false
+    },
+    {
+     "t": 72.765,
+     "e": 73.205,
+     "w": "lleno",
+     "a": [
+      "lleno"
+     ],
+     "k": false
+    },
+    {
+     "t": 73.205,
+     "e": 73.285,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 73.285,
+     "e": 73.785,
+     "w": "hormigueros.",
+     "a": [
+      "hormigueros"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}

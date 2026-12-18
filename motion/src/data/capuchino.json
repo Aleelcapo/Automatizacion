@@ -1,0 +1,2102 @@
+{
+ "id": "capuchino",
+ "duration": 68.16,
+ "beats": [
+  {
+   "scene": "capuchino1",
+   "sfx": [],
+   "start": 0.0,
+   "dur": 8.955,
+   "text": "Si tu tío Claudio vuelve de Costa Rica y te regala un monito de cara blanca, con gorrito negro y cara de señor serio… felicidades, tienes un mono capuchino.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.305,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.305,
+     "e": 0.445,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.445,
+     "e": 0.625,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.625,
+     "e": 1.105,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.105,
+     "e": 1.485,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.485,
+     "e": 1.625,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.625,
+     "e": 1.805,
+     "w": "Costa",
+     "a": [
+      "costa"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.805,
+     "e": 2.165,
+     "w": "Rica",
+     "a": [
+      "rica"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.165,
+     "e": 2.305,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.305,
+     "e": 2.405,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.405,
+     "e": 2.685,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.685,
+     "e": 2.845,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.845,
+     "e": 3.185,
+     "w": "monito",
+     "a": [
+      "monito"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.185,
+     "e": 3.345,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.345,
+     "e": 3.525,
+     "w": "cara",
+     "a": [
+      "cara"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.525,
+     "e": 4.065,
+     "w": "blanca,",
+     "a": [
+      "blanca"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.405,
+     "e": 4.525,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.525,
+     "e": 4.845,
+     "w": "gorrito",
+     "a": [
+      "gorrito"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.845,
+     "e": 5.245,
+     "w": "negro",
+     "a": [
+      "negro"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.245,
+     "e": 5.545,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.545,
+     "e": 5.765,
+     "w": "cara",
+     "a": [
+      "cara"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.765,
+     "e": 5.905,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.905,
+     "e": 6.165,
+     "w": "señor",
+     "a": [
+      "señor"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.165,
+     "e": 6.505,
+     "w": "serio…",
+     "a": [
+      "serio"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.85,
+     "e": 7.325,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.645,
+     "e": 7.885,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.885,
+     "e": 8.025,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.025,
+     "e": 8.185,
+     "w": "mono",
+     "a": [
+      "mono"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.185,
+     "e": 8.745,
+     "w": "capuchino.",
+     "a": [
+      "capuchino"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "capuchino2",
+   "sfx": [],
+   "start": 8.955,
+   "dur": 2.945,
+   "text": "Lo pones en la cocina, le das una banana y listo.",
+   "words": [
+    {
+     "t": 9.075,
+     "e": 9.175,
+     "w": "Lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.175,
+     "e": 9.375,
+     "w": "pones",
+     "a": [
+      "pones"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.375,
+     "e": 9.555,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.555,
+     "e": 9.745,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.745,
+     "e": 9.935,
+     "w": "cocina,",
+     "a": [
+      "cocina"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.355,
+     "e": 10.435,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.435,
+     "e": 10.575,
+     "w": "das",
+     "a": [
+      "das"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.575,
+     "e": 10.755,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.755,
+     "e": 11.075,
+     "w": "banana",
+     "a": [
+      "banana"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.075,
+     "e": 11.375,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.375,
+     "e": 12.02,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "capuchino3",
+   "sfx": [],
+   "start": 11.9,
+   "dur": 2.7,
+   "text": "Pero a la mañana la cocina parece que la asaltaron.",
+   "words": [
+    {
+     "t": 12.02,
+     "e": 12.155,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.155,
+     "e": 12.235,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.235,
+     "e": 12.295,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.295,
+     "e": 12.575,
+     "w": "mañana",
+     "a": [
+      "mañana"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.575,
+     "e": 12.865,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.865,
+     "e": 13.155,
+     "w": "cocina",
+     "a": [
+      "cocina"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.155,
+     "e": 13.475,
+     "w": "parece",
+     "a": [
+      "parece"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.475,
+     "e": 13.675,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.675,
+     "e": 13.795,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.795,
+     "e": 14.355,
+     "w": "asaltaron.",
+     "a": [
+      "asaltaron"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "capuchino4",
+   "sfx": [],
+   "start": 14.6,
+   "dur": 12.295,
+   "text": "Es que el capuchino es de los monos más inteligentes. Hay capuchinos que usan piedras como martillo para romper nueces, y palitos para sacar bichos. Abre cajones, cierres y frascos. Ese es su cerebro.",
+   "words": [
+    {
+     "t": 14.72,
+     "e": 14.855,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.855,
+     "e": 14.955,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.955,
+     "e": 15.035,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.035,
+     "e": 15.515,
+     "w": "capuchino",
+     "a": [
+      "capuchino"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.515,
+     "e": 15.615,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.615,
+     "e": 15.715,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.715,
+     "e": 15.855,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.855,
+     "e": 16.215,
+     "w": "monos",
+     "a": [
+      "monos"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.215,
+     "e": 16.535,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.535,
+     "e": 17.315,
+     "w": "inteligentes.",
+     "a": [
+      "inteligentes"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.69,
+     "e": 17.795,
+     "w": "Hay",
+     "a": [
+      "hay"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.795,
+     "e": 18.295,
+     "w": "capuchinos",
+     "a": [
+      "capuchinos"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.295,
+     "e": 18.495,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.495,
+     "e": 18.755,
+     "w": "usan",
+     "a": [
+      "usan"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.755,
+     "e": 19.175,
+     "w": "piedras",
+     "a": [
+      "piedras"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.175,
+     "e": 19.435,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.435,
+     "e": 19.955,
+     "w": "martillo",
+     "a": [
+      "martillo"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.955,
+     "e": 20.215,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.215,
+     "e": 20.555,
+     "w": "romper",
+     "a": [
+      "romper"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.555,
+     "e": 21.015,
+     "w": "nueces,",
+     "a": [
+      "nueces"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.015,
+     "e": 21.455,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.455,
+     "e": 21.835,
+     "w": "palitos",
+     "a": [
+      "palitos"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.835,
+     "e": 22.075,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.075,
+     "e": 22.315,
+     "w": "sacar",
+     "a": [
+      "sacar"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.315,
+     "e": 22.755,
+     "w": "bichos.",
+     "a": [
+      "bichos"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.12,
+     "e": 23.355,
+     "w": "Abre",
+     "a": [
+      "abre"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.355,
+     "e": 23.855,
+     "w": "cajones,",
+     "a": [
+      "cajones"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.295,
+     "e": 24.735,
+     "w": "cierres",
+     "a": [
+      "cierres"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.735,
+     "e": 24.955,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.955,
+     "e": 25.435,
+     "w": "frascos.",
+     "a": [
+      "frascos"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.435,
+     "e": 25.975,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.975,
+     "e": 26.115,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.115,
+     "e": 26.235,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.235,
+     "e": 26.91,
+     "w": "cerebro.",
+     "a": [
+      "cerebro"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "capuchino5",
+   "sfx": [],
+   "start": 26.895,
+   "dur": 3.425,
+   "text": "Pero luego lo encuentras frotándose una naranja por todo el cuerpo.",
+   "words": [
+    {
+     "t": 27.015,
+     "e": 27.035,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.035,
+     "e": 27.255,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.255,
+     "e": 27.395,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.395,
+     "e": 27.815,
+     "w": "encuentras",
+     "a": [
+      "encuentras"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.815,
+     "e": 28.535,
+     "w": "frotándose",
+     "a": [
+      "frotándose"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.535,
+     "e": 28.695,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.695,
+     "e": 29.135,
+     "w": "naranja",
+     "a": [
+      "naranja"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.135,
+     "e": 29.375,
+     "w": "por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.375,
+     "e": 29.635,
+     "w": "todo",
+     "a": [
+      "todo"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.635,
+     "e": 29.835,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.835,
+     "e": 30.135,
+     "w": "cuerpo.",
+     "a": [
+      "cuerpo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "capuchino6",
+   "sfx": [],
+   "start": 30.32,
+   "dur": 9.08,
+   "text": "Es que se pasa por el pelo frutas, hojas y hasta hormigas aplastadas. Sueltan un olor que espanta bichos y le cura la piel. Ese es su perfume.",
+   "words": [
+    {
+     "t": 30.44,
+     "e": 30.545,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.545,
+     "e": 30.645,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.645,
+     "e": 30.745,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.745,
+     "e": 30.945,
+     "w": "pasa",
+     "a": [
+      "pasa"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.945,
+     "e": 31.165,
+     "w": "por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.165,
+     "e": 31.305,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.305,
+     "e": 31.585,
+     "w": "pelo",
+     "a": [
+      "pelo"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.905,
+     "e": 32.485,
+     "w": "frutas,",
+     "a": [
+      "frutas"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.825,
+     "e": 33.205,
+     "w": "hojas",
+     "a": [
+      "hojas"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.205,
+     "e": 33.465,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.465,
+     "e": 33.645,
+     "w": "hasta",
+     "a": [
+      "hasta"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.645,
+     "e": 34.165,
+     "w": "hormigas",
+     "a": [
+      "hormigas"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.165,
+     "e": 34.785,
+     "w": "aplastadas.",
+     "a": [
+      "aplastadas"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.22,
+     "e": 35.605,
+     "w": "Sueltan",
+     "a": [
+      "sueltan"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.605,
+     "e": 35.725,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.725,
+     "e": 35.985,
+     "w": "olor",
+     "a": [
+      "olor"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.985,
+     "e": 36.125,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.125,
+     "e": 36.525,
+     "w": "espanta",
+     "a": [
+      "espanta"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.525,
+     "e": 37.065,
+     "w": "bichos",
+     "a": [
+      "bichos"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.065,
+     "e": 37.225,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.225,
+     "e": 37.345,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.345,
+     "e": 37.605,
+     "w": "cura",
+     "a": [
+      "cura"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.605,
+     "e": 37.705,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.705,
+     "e": 37.945,
+     "w": "piel.",
+     "a": [
+      "piel"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.29,
+     "e": 38.595,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.595,
+     "e": 38.755,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.755,
+     "e": 38.915,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.915,
+     "e": 39.235,
+     "w": "perfume.",
+     "a": [
+      "perfume"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "capuchino7",
+   "sfx": [],
+   "start": 39.4,
+   "dur": 3.14,
+   "text": "Pero un día lo ves mirándote fijo mientras abres el refrigerador. Y al otro día, el refrigerador está abierto.",
+   "words": [
+    {
+     "t": 39.52,
+     "e": 39.655,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.655,
+     "e": 39.835,
+     "w": "cuando",
+     "a": [
+      "un",
+      "cuando"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.835,
+     "e": 40.095,
+     "w": "sales",
+     "a": [
+      "día",
+      "lo",
+      "sales"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.095,
+     "e": 40.255,
+     "w": "de",
+     "a": [
+      "ves",
+      "mirándote",
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.255,
+     "e": 40.355,
+     "w": "la",
+     "a": [
+      "fijo",
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.355,
+     "e": 40.635,
+     "w": "casa,",
+     "a": [
+      "mientras",
+      "abres",
+      "casa"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.035,
+     "e": 41.355,
+     "w": "grita",
+     "a": [
+      "el",
+      "refrigerador",
+      "grita"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.355,
+     "e": 41.615,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.615,
+     "e": 42.075,
+     "w": "rompe",
+     "a": [
+      "al",
+      "otro",
+      "día",
+      "rompe"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.075,
+     "e": 42.315,
+     "w": "todo.",
+     "a": [
+      "el",
+      "refrigerador",
+      "está",
+      "abierto",
+      "todo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "capuchino8",
+   "sfx": [],
+   "start": 42.54,
+   "dur": 8.21,
+   "text": "Es que aprende mirando. Los capuchinos jóvenes miran a los grandes durante años hasta copiar cada truco. Tú le acabas de enseñar uno. Esa es su escuela.",
+   "words": [
+    {
+     "t": 42.66,
+     "e": 42.775,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.775,
+     "e": 42.875,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.875,
+     "e": 43.135,
+     "w": "viven",
+     "a": [
+      "aprende",
+      "viven"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.135,
+     "e": 43.435,
+     "w": "grupos",
+     "a": [
+      "mirando",
+      "los",
+      "grupos"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.435,
+     "e": 43.735,
+     "w": "de",
+     "a": [
+      "capuchinos",
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.735,
+     "e": 44.095,
+     "w": "10",
+     "a": [
+      "jóvenes",
+      "miran",
+      "10"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.095,
+     "e": 44.295,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.295,
+     "e": 44.575,
+     "w": "30",
+     "a": [
+      "los",
+      "30"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.575,
+     "e": 45.115,
+     "w": "monos",
+     "a": [
+      "grandes",
+      "monos"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.115,
+     "e": 45.255,
+     "w": "que",
+     "a": [
+      "durante",
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.255,
+     "e": 45.395,
+     "w": "se",
+     "a": [
+      "años",
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.395,
+     "e": 46.095,
+     "w": "acicalan,",
+     "a": [
+      "hasta",
+      "acicalan"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.295,
+     "e": 46.695,
+     "w": "juegan",
+     "a": [
+      "copiar",
+      "juegan"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.695,
+     "e": 46.875,
+     "w": "y",
+     "a": [
+      "cada",
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.875,
+     "e": 47.015,
+     "w": "se",
+     "a": [
+      "truco",
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.015,
+     "e": 47.355,
+     "w": "cuidan",
+     "a": [
+      "tú",
+      "cuidan"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.355,
+     "e": 47.595,
+     "w": "entre",
+     "a": [
+      "le",
+      "entre"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.595,
+     "e": 47.935,
+     "w": "todos.",
+     "a": [
+      "acabas",
+      "todos"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.33,
+     "e": 48.765,
+     "w": "Sólo",
+     "a": [
+      "de",
+      "sólo"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.765,
+     "e": 49.075,
+     "w": "se",
+     "a": [
+      "enseñar",
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.075,
+     "e": 49.82,
+     "w": "estresa.",
+     "a": [
+      "uno",
+      "estresa"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.82,
+     "e": 50.035,
+     "w": "Ese",
+     "a": [
+      "esa",
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.035,
+     "e": 50.195,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.195,
+     "e": 50.295,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.295,
+     "e": 50.575,
+     "w": "escuela.",
+     "a": [
+      "escuela"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "capuchino9",
+   "sfx": [],
+   "start": 50.75,
+   "dur": 1.975,
+   "text": "Pero lo más importante es cuánto vive.",
+   "words": [
+    {
+     "t": 50.87,
+     "e": 50.985,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.985,
+     "e": 51.105,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.105,
+     "e": 51.245,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.245,
+     "e": 51.685,
+     "w": "importante",
+     "a": [
+      "importante"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.685,
+     "e": 52.025,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.025,
+     "e": 52.625,
+     "w": "cuánto",
+     "a": [
+      "cuánto"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.625,
+     "e": 52.845,
+     "w": "vive.",
+     "a": [
+      "vive"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "capuchino10",
+   "sfx": [],
+   "start": 52.725,
+   "dur": 6.895,
+   "text": "Es que un capuchino puede vivir más de cuarenta años. Sería un compañero, pero también un problema, para toda tu vida.",
+   "words": [
+    {
+     "t": 52.845,
+     "e": 53.325,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.325,
+     "e": 53.425,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.425,
+     "e": 53.525,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.525,
+     "e": 54.025,
+     "w": "capuchino",
+     "a": [
+      "capuchino"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.025,
+     "e": 54.265,
+     "w": "puede",
+     "a": [
+      "puede"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.265,
+     "e": 54.545,
+     "w": "vivir",
+     "a": [
+      "vivir"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.545,
+     "e": 54.945,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.945,
+     "e": 55.145,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.145,
+     "e": 55.445,
+     "w": "40",
+     "a": [
+      "cuarenta",
+      "40"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.445,
+     "e": 55.945,
+     "w": "años.",
+     "a": [
+      "años"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.415,
+     "e": 56.695,
+     "w": "Sería",
+     "a": [
+      "sería"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.695,
+     "e": 56.775,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.775,
+     "e": 57.355,
+     "w": "compañero,",
+     "a": [
+      "compañero"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.605,
+     "e": 57.645,
+     "w": "pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.645,
+     "e": 57.925,
+     "w": "también",
+     "a": [
+      "también"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.925,
+     "e": 58.045,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.045,
+     "e": 58.445,
+     "w": "problema,",
+     "a": [
+      "problema"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.66,
+     "e": 58.815,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.815,
+     "e": 59.035,
+     "w": "toda",
+     "a": [
+      "toda"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.035,
+     "e": 59.255,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.255,
+     "e": 59.475,
+     "w": "vida.",
+     "a": [
+      "vida"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "capuchino11",
+   "sfx": [],
+   "start": 59.62,
+   "dur": 8.54,
+   "text": "Así que si tu tío te regala un mono capuchino… no es un bebé que nunca crece. Es un genio que necesita la selva y a su grupo para aprender.",
+   "words": [
+    {
+     "t": 59.74,
+     "e": 59.905,
+     "w": "Así",
+     "a": [
+      "así"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.905,
+     "e": 60.045,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.045,
+     "e": 60.145,
+     "w": "si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.145,
+     "e": 60.285,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.285,
+     "e": 60.525,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.525,
+     "e": 60.665,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.665,
+     "e": 61.005,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.005,
+     "e": 61.145,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.145,
+     "e": 61.325,
+     "w": "mono",
+     "a": [
+      "mono"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.325,
+     "e": 61.985,
+     "w": "capuchino…",
+     "a": [
+      "capuchino"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.265,
+     "e": 62.405,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.405,
+     "e": 62.505,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.505,
+     "e": 62.625,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.625,
+     "e": 62.885,
+     "w": "bebé",
+     "a": [
+      "bebé"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.885,
+     "e": 62.965,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.965,
+     "e": 63.125,
+     "w": "nunca",
+     "a": [
+      "nunca"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.125,
+     "e": 63.605,
+     "w": "crece.",
+     "a": [
+      "crece"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.905,
+     "e": 64.025,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.025,
+     "e": 64.205,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.205,
+     "e": 64.725,
+     "w": "genio",
+     "a": [
+      "genio"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.725,
+     "e": 64.825,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.825,
+     "e": 65.305,
+     "w": "necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.305,
+     "e": 65.485,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.485,
+     "e": 66.025,
+     "w": "selva",
+     "a": [
+      "selva"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.025,
+     "e": 66.205,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.205,
+     "e": 66.265,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.265,
+     "e": 66.385,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.385,
+     "e": 66.505,
+     "w": "grupo",
+     "a": [
+      "grupo"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.505,
+     "e": 66.625,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.625,
+     "e": 66.745,
+     "w": "aprender.",
+     "a": [
+      "aprender"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}

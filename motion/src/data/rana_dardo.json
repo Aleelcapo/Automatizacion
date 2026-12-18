@@ -1,0 +1,2234 @@
+{
+ "id": "rana_dardo",
+ "duration": 67.64,
+ "beats": [
+  {
+   "scene": "rana_dardo1",
+   "sfx": [],
+   "start": 0.0,
+   "dur": 10.545,
+   "text": "Si tu tío Claudio vuelve de Colombia y te regala una ranita amarilla, brillante como un caramelo, del tamaño de tu dedo pulgar… felicidades, tienes una rana dardo venenosa.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.285,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.285,
+     "e": 0.405,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.405,
+     "e": 0.585,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.585,
+     "e": 1.005,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.005,
+     "e": 1.325,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.325,
+     "e": 1.465,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.465,
+     "e": 1.865,
+     "w": "Colombia",
+     "a": [
+      "colombia"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.865,
+     "e": 2.125,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.125,
+     "e": 2.245,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.245,
+     "e": 2.545,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.545,
+     "e": 2.705,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.705,
+     "e": 3.125,
+     "w": "ranita",
+     "a": [
+      "ranita"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.125,
+     "e": 3.685,
+     "w": "amarilla,",
+     "a": [
+      "amarilla"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.685,
+     "e": 4.685,
+     "w": "brillante",
+     "a": [
+      "brillante"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.685,
+     "e": 4.925,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.925,
+     "e": 5.085,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.085,
+     "e": 5.605,
+     "w": "caramelo,",
+     "a": [
+      "caramelo"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.605,
+     "e": 6.105,
+     "w": "del",
+     "a": [
+      "del"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.105,
+     "e": 6.525,
+     "w": "tamaño",
+     "a": [
+      "tamaño"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.525,
+     "e": 6.645,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.645,
+     "e": 6.785,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.785,
+     "e": 7.005,
+     "w": "dedo",
+     "a": [
+      "dedo"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.005,
+     "e": 7.405,
+     "w": "pulgar…",
+     "a": [
+      "pulgar"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.67,
+     "e": 8.195,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.61,
+     "e": 8.875,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.875,
+     "e": 9.035,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.035,
+     "e": 9.335,
+     "w": "rana",
+     "a": [
+      "rana"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.335,
+     "e": 9.735,
+     "w": "dardo",
+     "a": [
+      "dardo"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.735,
+     "e": 10.275,
+     "w": "venenosa.",
+     "a": [
+      "venenosa"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "rana_dardo2",
+   "sfx": [],
+   "start": 10.545,
+   "dur": 3.0,
+   "text": "La pones en una pecera, le das grillos y listo.",
+   "words": [
+    {
+     "t": 10.665,
+     "e": 10.745,
+     "w": "La",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.745,
+     "e": 10.965,
+     "w": "pones",
+     "a": [
+      "pones"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.965,
+     "e": 11.125,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.125,
+     "e": 11.265,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.265,
+     "e": 11.645,
+     "w": "pecera,",
+     "a": [
+      "pecera"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.005,
+     "e": 12.065,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.065,
+     "e": 12.245,
+     "w": "das",
+     "a": [
+      "das"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.245,
+     "e": 12.625,
+     "w": "grillos",
+     "a": [
+      "grillos"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.625,
+     "e": 13.055,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.055,
+     "e": 13.66,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "rana_dardo3",
+   "sfx": [],
+   "start": 13.545,
+   "dur": 1.595,
+   "text": "Pero no te animas ni a tocarla.",
+   "words": [
+    {
+     "t": 13.665,
+     "e": 13.785,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.785,
+     "e": 13.905,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.905,
+     "e": 14.025,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.025,
+     "e": 14.325,
+     "w": "animas",
+     "a": [
+      "animas"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.325,
+     "e": 14.445,
+     "w": "ni",
+     "a": [
+      "ni"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.445,
+     "e": 14.525,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.525,
+     "e": 15.26,
+     "w": "tocarla.",
+     "a": [
+      "tocarla"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "rana_dardo4",
+   "sfx": [],
+   "start": 15.14,
+   "dur": 9.41,
+   "text": "Es que en la selva es uno de los animales más venenosos del mundo. Los indígenas Emberá frotaban la punta de sus dardos en su espalda para cazar. Ese es su veneno.",
+   "words": [
+    {
+     "t": 15.26,
+     "e": 15.395,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.395,
+     "e": 15.475,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.475,
+     "e": 15.575,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.575,
+     "e": 15.695,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.695,
+     "e": 16.055,
+     "w": "selva",
+     "a": [
+      "selva"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.055,
+     "e": 16.235,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.235,
+     "e": 16.375,
+     "w": "uno",
+     "a": [
+      "uno"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.375,
+     "e": 16.495,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.495,
+     "e": 16.575,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.575,
+     "e": 16.955,
+     "w": "animales",
+     "a": [
+      "animales"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.955,
+     "e": 17.435,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.435,
+     "e": 18.075,
+     "w": "venenosos",
+     "a": [
+      "venenosos"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.075,
+     "e": 18.255,
+     "w": "del",
+     "a": [
+      "del"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.255,
+     "e": 18.495,
+     "w": "mundo.",
+     "a": [
+      "mundo"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.88,
+     "e": 19.045,
+     "w": "Los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.045,
+     "e": 19.605,
+     "w": "indígenas",
+     "a": [
+      "indígenas"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.605,
+     "e": 20.085,
+     "w": "Emberá",
+     "a": [
+      "emberá"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.085,
+     "e": 20.585,
+     "w": "frotaban",
+     "a": [
+      "frotaban"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.585,
+     "e": 20.765,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.765,
+     "e": 21.165,
+     "w": "punta",
+     "a": [
+      "punta"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.165,
+     "e": 21.305,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.305,
+     "e": 21.465,
+     "w": "sus",
+     "a": [
+      "sus"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.465,
+     "e": 21.845,
+     "w": "dardos",
+     "a": [
+      "dardos"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.845,
+     "e": 22.005,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.005,
+     "e": 22.125,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.125,
+     "e": 22.545,
+     "w": "espalda",
+     "a": [
+      "espalda"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.545,
+     "e": 22.745,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.745,
+     "e": 23.085,
+     "w": "cazar.",
+     "a": [
+      "cazar"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.41,
+     "e": 23.685,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.685,
+     "e": 23.845,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.845,
+     "e": 23.985,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.985,
+     "e": 24.365,
+     "w": "veneno.",
+     "a": [
+      "veneno"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "rana_dardo5",
+   "sfx": [],
+   "start": 24.55,
+   "dur": 3.87,
+   "text": "Pero a los meses te animas, la tocas con un guante… y no pasa nada.",
+   "words": [
+    {
+     "t": 24.67,
+     "e": 24.795,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.795,
+     "e": 24.875,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.875,
+     "e": 25.015,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.015,
+     "e": 25.215,
+     "w": "meses",
+     "a": [
+      "meses"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.215,
+     "e": 25.355,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.355,
+     "e": 25.975,
+     "w": "animas,",
+     "a": [
+      "animas"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.215,
+     "e": 26.315,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.315,
+     "e": 26.595,
+     "w": "tocas",
+     "a": [
+      "tocas"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.595,
+     "e": 26.775,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.775,
+     "e": 26.915,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.915,
+     "e": 27.235,
+     "w": "guante…",
+     "a": [
+      "guante"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.235,
+     "e": 27.675,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.675,
+     "e": 27.755,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.755,
+     "e": 27.955,
+     "w": "pasa",
+     "a": [
+      "pasa"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.955,
+     "e": 28.215,
+     "w": "nada.",
+     "a": [
+      "nada"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "rana_dardo6",
+   "sfx": [],
+   "start": 28.42,
+   "dur": 9.85,
+   "text": "Es que la rana no fabrica el veneno: lo saca de las hormigas y los ácaros que come en la selva. Con grillos de tienda, de a poco deja de ser venenosa. Su veneno es su comida.",
+   "words": [
+    {
+     "t": 28.54,
+     "e": 28.655,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.655,
+     "e": 28.755,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.755,
+     "e": 28.875,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.875,
+     "e": 29.135,
+     "w": "rana",
+     "a": [
+      "rana"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.135,
+     "e": 29.395,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.395,
+     "e": 29.875,
+     "w": "fabrica",
+     "a": [
+      "fabrica"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.875,
+     "e": 29.975,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.975,
+     "e": 30.295,
+     "w": "veneno:",
+     "a": [
+      "veneno"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.545,
+     "e": 30.645,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.645,
+     "e": 30.905,
+     "w": "saca",
+     "a": [
+      "saca"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.905,
+     "e": 31.005,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.005,
+     "e": 31.125,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.125,
+     "e": 31.665,
+     "w": "hormigas",
+     "a": [
+      "hormigas"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.665,
+     "e": 31.765,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.765,
+     "e": 31.925,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.925,
+     "e": 32.305,
+     "w": "ácaros",
+     "a": [
+      "ácaros"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.305,
+     "e": 32.445,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.445,
+     "e": 32.565,
+     "w": "come",
+     "a": [
+      "come"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.565,
+     "e": 32.685,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.685,
+     "e": 32.905,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.905,
+     "e": 33.285,
+     "w": "selva.",
+     "a": [
+      "selva"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.57,
+     "e": 33.725,
+     "w": "Con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.725,
+     "e": 33.965,
+     "w": "grillos",
+     "a": [
+      "grillos"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.965,
+     "e": 34.145,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.145,
+     "e": 34.485,
+     "w": "tienda,",
+     "a": [
+      "tienda"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.805,
+     "e": 34.885,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.885,
+     "e": 34.965,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.965,
+     "e": 35.125,
+     "w": "poco",
+     "a": [
+      "poco"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.125,
+     "e": 35.485,
+     "w": "deja",
+     "a": [
+      "deja"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.485,
+     "e": 35.625,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.625,
+     "e": 35.785,
+     "w": "ser",
+     "a": [
+      "ser"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.785,
+     "e": 36.265,
+     "w": "venenosa.",
+     "a": [
+      "venenosa"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.635,
+     "e": 36.775,
+     "w": "Su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.775,
+     "e": 37.215,
+     "w": "veneno",
+     "a": [
+      "veneno"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.215,
+     "e": 37.535,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.535,
+     "e": 37.695,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.695,
+     "e": 38.055,
+     "w": "comida.",
+     "a": [
+      "comida"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "rana_dardo7",
+   "sfx": [],
+   "start": 38.27,
+   "dur": 3.14,
+   "text": "Pero luego ves que su piel se pone opaca y se arruga.",
+   "words": [
+    {
+     "t": 38.39,
+     "e": 38.535,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.535,
+     "e": 38.755,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.755,
+     "e": 38.955,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.955,
+     "e": 39.115,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.115,
+     "e": 39.275,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.275,
+     "e": 39.475,
+     "w": "piel",
+     "a": [
+      "piel"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.475,
+     "e": 39.695,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.695,
+     "e": 39.895,
+     "w": "pone",
+     "a": [
+      "pone"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.895,
+     "e": 40.395,
+     "w": "opaca",
+     "a": [
+      "opaca"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.395,
+     "e": 40.675,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.675,
+     "e": 40.795,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.795,
+     "e": 41.175,
+     "w": "arruga.",
+     "a": [
+      "arruga"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "rana_dardo8",
+   "sfx": [],
+   "start": 41.41,
+   "dur": 8.23,
+   "text": "Es que respira y toma agua por la piel. Necesita una humedad casi como la de una nube. Si el aire se seca, se seca ella. Esa es su piel.",
+   "words": [
+    {
+     "t": 41.53,
+     "e": 41.645,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.645,
+     "e": 41.765,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.765,
+     "e": 42.365,
+     "w": "respira",
+     "a": [
+      "respira"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.365,
+     "e": 42.525,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.525,
+     "e": 42.765,
+     "w": "toma",
+     "a": [
+      "toma"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.765,
+     "e": 43.065,
+     "w": "agua",
+     "a": [
+      "agua"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.065,
+     "e": 43.265,
+     "w": "por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.265,
+     "e": 43.385,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.385,
+     "e": 43.605,
+     "w": "piel.",
+     "a": [
+      "piel"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.965,
+     "e": 44.405,
+     "w": "Necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.405,
+     "e": 44.545,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.545,
+     "e": 44.985,
+     "w": "humedad",
+     "a": [
+      "humedad"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.985,
+     "e": 45.245,
+     "w": "casi",
+     "a": [
+      "casi"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.245,
+     "e": 45.525,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.525,
+     "e": 45.665,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.665,
+     "e": 45.785,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.785,
+     "e": 45.905,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.905,
+     "e": 46.185,
+     "w": "nube.",
+     "a": [
+      "nube"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.5,
+     "e": 46.675,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.675,
+     "e": 46.795,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.795,
+     "e": 46.915,
+     "w": "aire",
+     "a": [
+      "aire"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.915,
+     "e": 47.135,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.135,
+     "e": 47.455,
+     "w": "seca,",
+     "a": [
+      "seca"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.71,
+     "e": 47.855,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.855,
+     "e": 48.135,
+     "w": "seca",
+     "a": [
+      "seca"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.135,
+     "e": 48.395,
+     "w": "ella.",
+     "a": [
+      "ella"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.73,
+     "e": 49.005,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.005,
+     "e": 49.085,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.085,
+     "e": 49.205,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.205,
+     "e": 49.465,
+     "w": "piel.",
+     "a": [
+      "piel"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "rana_dardo9",
+   "sfx": [],
+   "start": 49.64,
+   "dur": 3.025,
+   "text": "Pero un día ves al papá cargando renacuajos en la espalda.",
+   "words": [
+    {
+     "t": 49.76,
+     "e": 49.885,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.885,
+     "e": 50.025,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.025,
+     "e": 50.185,
+     "w": "día",
+     "a": [
+      "día"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.185,
+     "e": 50.345,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.345,
+     "e": 50.505,
+     "w": "al",
+     "a": [
+      "al"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.505,
+     "e": 50.865,
+     "w": "papá",
+     "a": [
+      "papá"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.865,
+     "e": 51.245,
+     "w": "cargando",
+     "a": [
+      "cargando"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.245,
+     "e": 51.845,
+     "w": "renacuajos",
+     "a": [
+      "renacuajos"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.845,
+     "e": 51.965,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.965,
+     "e": 52.045,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.045,
+     "e": 52.74,
+     "w": "espalda.",
+     "a": [
+      "espalda"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "rana_dardo10",
+   "sfx": [],
+   "start": 52.665,
+   "dur": 6.635,
+   "text": "Es que en muchas de estas ranas es el papá el que lleva a los renacuajos, uno por uno, hasta un charquito de agua en una planta.",
+   "words": [
+    {
+     "t": 52.785,
+     "e": 52.865,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.865,
+     "e": 53.005,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.005,
+     "e": 53.105,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.105,
+     "e": 53.345,
+     "w": "muchas",
+     "a": [
+      "muchas"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.345,
+     "e": 53.565,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.565,
+     "e": 53.745,
+     "w": "estas",
+     "a": [
+      "estas"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.745,
+     "e": 54.325,
+     "w": "ranas",
+     "a": [
+      "ranas"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.325,
+     "e": 54.525,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.525,
+     "e": 54.645,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.645,
+     "e": 55.045,
+     "w": "papá",
+     "a": [
+      "papá"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.045,
+     "e": 55.145,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.145,
+     "e": 55.265,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.265,
+     "e": 55.485,
+     "w": "lleva",
+     "a": [
+      "lleva"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.485,
+     "e": 55.605,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.605,
+     "e": 55.685,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.685,
+     "e": 56.425,
+     "w": "renacuajos,",
+     "a": [
+      "renacuajos"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.55,
+     "e": 56.785,
+     "w": "uno",
+     "a": [
+      "uno"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.785,
+     "e": 57.045,
+     "w": "por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.045,
+     "e": 57.305,
+     "w": "uno,",
+     "a": [
+      "uno"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.305,
+     "e": 57.685,
+     "w": "hasta",
+     "a": [
+      "hasta"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.685,
+     "e": 57.865,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.865,
+     "e": 58.225,
+     "w": "charquito",
+     "a": [
+      "charquito"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.225,
+     "e": 58.465,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.465,
+     "e": 58.665,
+     "w": "agua",
+     "a": [
+      "agua"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.665,
+     "e": 58.805,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.805,
+     "e": 58.945,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.945,
+     "e": 59.42,
+     "w": "planta.",
+     "a": [
+      "planta"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "rana_dardo11",
+   "sfx": [],
+   "start": 59.3,
+   "dur": 8.34,
+   "text": "Así que si tu tío te regala una rana dardo… no tengas miedo de su color. El color avisa. El veneno viene de la selva.",
+   "words": [
+    {
+     "t": 59.42,
+     "e": 59.605,
+     "w": "Así",
+     "a": [
+      "así"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.605,
+     "e": 59.805,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.805,
+     "e": 60.025,
+     "w": "si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.025,
+     "e": 60.165,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.165,
+     "e": 60.425,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.425,
+     "e": 60.565,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.565,
+     "e": 60.905,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.905,
+     "e": 61.065,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.065,
+     "e": 61.385,
+     "w": "rana",
+     "a": [
+      "rana"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.385,
+     "e": 61.765,
+     "w": "dardo…",
+     "a": [
+      "dardo"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.105,
+     "e": 62.205,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.205,
+     "e": 62.505,
+     "w": "tengas",
+     "a": [
+      "tengas"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.505,
+     "e": 62.725,
+     "w": "miedo",
+     "a": [
+      "miedo"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.725,
+     "e": 62.905,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.905,
+     "e": 63.025,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.025,
+     "e": 63.265,
+     "w": "color.",
+     "a": [
+      "color"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.62,
+     "e": 63.745,
+     "w": "El",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.745,
+     "e": 63.985,
+     "w": "color",
+     "a": [
+      "color"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.985,
+     "e": 64.365,
+     "w": "avisa.",
+     "a": [
+      "avisa"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.72,
+     "e": 64.865,
+     "w": "El",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.865,
+     "e": 65.305,
+     "w": "veneno",
+     "a": [
+      "veneno"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.305,
+     "e": 65.705,
+     "w": "viene",
+     "a": [
+      "viene"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.705,
+     "e": 65.885,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.885,
+     "e": 66.005,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.005,
+     "e": 66.385,
+     "w": "selva.",
+     "a": [
+      "selva"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}

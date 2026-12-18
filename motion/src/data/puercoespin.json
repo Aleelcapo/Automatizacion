@@ -1,0 +1,2126 @@
+{
+ "id": "puercoespin",
+ "duration": 68.82,
+ "beats": [
+  {
+   "scene": "puercoespin1",
+   "sfx": [],
+   "start": 0.0,
+   "dur": 9.31,
+   "text": "Si tu tío Claudio vuelve de Tanzania y te regala un animal con una cresta de pelos duros, que suena como un sonajero cuando camina… felicidades, tienes un puercoespín.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.265,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.265,
+     "e": 0.405,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.405,
+     "e": 0.545,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.545,
+     "e": 0.985,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.985,
+     "e": 1.305,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.305,
+     "e": 1.445,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.445,
+     "e": 2.005,
+     "w": "Tanzania",
+     "a": [
+      "tanzania"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.005,
+     "e": 2.225,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.225,
+     "e": 2.345,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.345,
+     "e": 2.625,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.625,
+     "e": 2.785,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.785,
+     "e": 3.105,
+     "w": "animal",
+     "a": [
+      "animal"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.105,
+     "e": 3.365,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.365,
+     "e": 3.565,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.565,
+     "e": 3.945,
+     "w": "cresta",
+     "a": [
+      "cresta"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.945,
+     "e": 4.125,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.125,
+     "e": 4.305,
+     "w": "pelos",
+     "a": [
+      "pelos"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.305,
+     "e": 4.865,
+     "w": "duros,",
+     "a": [
+      "duros"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.105,
+     "e": 5.185,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.185,
+     "e": 5.445,
+     "w": "suena",
+     "a": [
+      "suena"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.445,
+     "e": 5.665,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.665,
+     "e": 5.785,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.785,
+     "e": 6.265,
+     "w": "sonajero",
+     "a": [
+      "sonajero"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.265,
+     "e": 6.485,
+     "w": "cuando",
+     "a": [
+      "cuando"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.485,
+     "e": 6.965,
+     "w": "camina…",
+     "a": [
+      "camina"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.255,
+     "e": 7.775,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.14,
+     "e": 8.415,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.415,
+     "e": 8.555,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.555,
+     "e": 8.995,
+     "w": "puercoespín.",
+     "a": [
+      "puercoespín"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "puercoespin2",
+   "sfx": [],
+   "start": 9.31,
+   "dur": 3.14,
+   "text": "Lo pones en el jardín, le das verduras y listo.",
+   "words": [
+    {
+     "t": 9.43,
+     "e": 9.545,
+     "w": "Lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.545,
+     "e": 9.765,
+     "w": "pones",
+     "a": [
+      "pones"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.765,
+     "e": 9.945,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.945,
+     "e": 10.045,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.045,
+     "e": 10.465,
+     "w": "jardín,",
+     "a": [
+      "jardín"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.785,
+     "e": 10.865,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.865,
+     "e": 11.045,
+     "w": "das",
+     "a": [
+      "das"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.045,
+     "e": 11.525,
+     "w": "verduras",
+     "a": [
+      "verduras"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.525,
+     "e": 11.945,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.945,
+     "e": 12.57,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "puercoespin3",
+   "sfx": [],
+   "start": 12.45,
+   "dur": 4.47,
+   "text": "Pero cuando el perro se le acerca, el puercoespín se da vuelta y corre hacia atrás.",
+   "words": [
+    {
+     "t": 12.57,
+     "e": 12.695,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.695,
+     "e": 12.895,
+     "w": "cuando",
+     "a": [
+      "cuando"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.895,
+     "e": 13.075,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.075,
+     "e": 13.315,
+     "w": "perro",
+     "a": [
+      "perro"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.315,
+     "e": 13.435,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.435,
+     "e": 13.535,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.535,
+     "e": 13.895,
+     "w": "acerca,",
+     "a": [
+      "acerca"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.275,
+     "e": 14.375,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.375,
+     "e": 14.915,
+     "w": "puercoespín",
+     "a": [
+      "puercoespín"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.915,
+     "e": 15.115,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.115,
+     "e": 15.215,
+     "w": "da",
+     "a": [
+      "da"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.215,
+     "e": 15.455,
+     "w": "vuelta",
+     "a": [
+      "vuelta"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.455,
+     "e": 15.735,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.735,
+     "e": 16.075,
+     "w": "corre",
+     "a": [
+      "corre"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.075,
+     "e": 16.275,
+     "w": "hacia",
+     "a": [
+      "hacia"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.275,
+     "e": 16.635,
+     "w": "atrás.",
+     "a": [
+      "atrás"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "puercoespin4",
+   "sfx": [],
+   "start": 16.92,
+   "dur": 9.455,
+   "text": "Es que el puercoespín no lanza las púas. Ataca de espaldas: se le clavan al otro y se sueltan de su piel. Quedan clavadas en el perro, no en él. Ese es su ataque.",
+   "words": [
+    {
+     "t": 17.04,
+     "e": 17.155,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.155,
+     "e": 17.255,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.255,
+     "e": 17.355,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.355,
+     "e": 17.875,
+     "w": "puercoespín",
+     "a": [
+      "puercoespín"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.875,
+     "e": 18.135,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.135,
+     "e": 18.475,
+     "w": "lanza",
+     "a": [
+      "lanza"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.475,
+     "e": 18.635,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.635,
+     "e": 19.015,
+     "w": "púas.",
+     "a": [
+      "púas"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.43,
+     "e": 19.775,
+     "w": "Ataca",
+     "a": [
+      "ataca"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.775,
+     "e": 19.915,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.915,
+     "e": 20.575,
+     "w": "espaldas:",
+     "a": [
+      "espaldas"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.9,
+     "e": 21.045,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.045,
+     "e": 21.165,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.165,
+     "e": 21.425,
+     "w": "clavan",
+     "a": [
+      "clavan"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.425,
+     "e": 21.625,
+     "w": "al",
+     "a": [
+      "al"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.625,
+     "e": 21.865,
+     "w": "otro",
+     "a": [
+      "otro"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.865,
+     "e": 22.105,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.105,
+     "e": 22.205,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.205,
+     "e": 22.645,
+     "w": "sueltan",
+     "a": [
+      "sueltan"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.645,
+     "e": 22.765,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.765,
+     "e": 22.885,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.885,
+     "e": 23.105,
+     "w": "piel.",
+     "a": [
+      "piel"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.45,
+     "e": 23.665,
+     "w": "Quedan",
+     "a": [
+      "quedan"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.665,
+     "e": 24.085,
+     "w": "clavadas",
+     "a": [
+      "clavadas"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.085,
+     "e": 24.265,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.265,
+     "e": 24.405,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.405,
+     "e": 24.9,
+     "w": "perro,",
+     "a": [
+      "perro"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.965,
+     "e": 25.105,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.105,
+     "e": 25.245,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.245,
+     "e": 25.405,
+     "w": "él.",
+     "a": [
+      "él"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.73,
+     "e": 25.955,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.955,
+     "e": 26.115,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.115,
+     "e": 26.215,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.215,
+     "e": 26.495,
+     "w": "ataque.",
+     "a": [
+      "ataque"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "puercoespin5",
+   "sfx": [],
+   "start": 26.375,
+   "dur": 2.965,
+   "text": "Pero luego escuchas un ruido de maracas en la noche.",
+   "words": [
+    {
+     "t": 26.495,
+     "e": 26.975,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.975,
+     "e": 27.195,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.195,
+     "e": 27.615,
+     "w": "escuchas",
+     "a": [
+      "escuchas"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.615,
+     "e": 27.755,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.755,
+     "e": 28.015,
+     "w": "ruido",
+     "a": [
+      "ruido"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.015,
+     "e": 28.155,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.155,
+     "e": 28.535,
+     "w": "maracas",
+     "a": [
+      "maracas"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.535,
+     "e": 28.735,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.735,
+     "e": 28.855,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.855,
+     "e": 29.095,
+     "w": "noche.",
+     "a": [
+      "noche"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "puercoespin6",
+   "sfx": [],
+   "start": 29.34,
+   "dur": 9.04,
+   "text": "Es que en la cola tiene púas huecas. Cuando se enoja, las sacude y suenan como un cascabel. Es su forma de decir: no te acerques. Esa es su alarma.",
+   "words": [
+    {
+     "t": 29.46,
+     "e": 29.585,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.585,
+     "e": 29.685,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.685,
+     "e": 29.785,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.785,
+     "e": 29.865,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.865,
+     "e": 30.065,
+     "w": "cola",
+     "a": [
+      "cola"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.065,
+     "e": 30.325,
+     "w": "tiene",
+     "a": [
+      "tiene"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.325,
+     "e": 30.705,
+     "w": "púas",
+     "a": [
+      "púas"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.705,
+     "e": 31.065,
+     "w": "huecas.",
+     "a": [
+      "huecas"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.56,
+     "e": 31.685,
+     "w": "Cuando",
+     "a": [
+      "cuando"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.685,
+     "e": 31.905,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.905,
+     "e": 32.245,
+     "w": "enoja,",
+     "a": [
+      "enoja"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.485,
+     "e": 32.545,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.545,
+     "e": 33.045,
+     "w": "sacude",
+     "a": [
+      "sacude"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.045,
+     "e": 33.305,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.305,
+     "e": 33.645,
+     "w": "suenan",
+     "a": [
+      "suenan"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.645,
+     "e": 33.885,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.885,
+     "e": 34.045,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.045,
+     "e": 34.505,
+     "w": "cascabel.",
+     "a": [
+      "cascabel"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.83,
+     "e": 34.975,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.975,
+     "e": 35.095,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.095,
+     "e": 35.315,
+     "w": "forma",
+     "a": [
+      "forma"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.315,
+     "e": 35.495,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.495,
+     "e": 35.795,
+     "w": "decir:",
+     "a": [
+      "decir"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.795,
+     "e": 36.305,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.305,
+     "e": 36.465,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.465,
+     "e": 36.885,
+     "w": "acerques.",
+     "a": [
+      "acerques"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.37,
+     "e": 37.655,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.655,
+     "e": 37.735,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.735,
+     "e": 37.835,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.835,
+     "e": 38.195,
+     "w": "alarma.",
+     "a": [
+      "alarma"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "puercoespin7",
+   "sfx": [],
+   "start": 38.38,
+   "dur": 2.945,
+   "text": "Pero un día lo encuentras royendo un hueso del perro.",
+   "words": [
+    {
+     "t": 38.5,
+     "e": 38.615,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.615,
+     "e": 38.795,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.795,
+     "e": 38.955,
+     "w": "día",
+     "a": [
+      "día"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.955,
+     "e": 39.155,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.155,
+     "e": 39.635,
+     "w": "encuentras",
+     "a": [
+      "encuentras"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.635,
+     "e": 40.135,
+     "w": "royendo",
+     "a": [
+      "royendo"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.135,
+     "e": 40.315,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.315,
+     "e": 40.655,
+     "w": "hueso",
+     "a": [
+      "hueso"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.655,
+     "e": 40.795,
+     "w": "del",
+     "a": [
+      "del"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.795,
+     "e": 41.44,
+     "w": "perro.",
+     "a": [
+      "perro"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "puercoespin8",
+   "sfx": [],
+   "start": 41.325,
+   "dur": 10.525,
+   "text": "Es que el puercoespín come raíces, frutas y cortezas, pero también roe huesos viejos. Así consigue calcio para sus púas y afila sus dientes, que nunca dejan de crecer.",
+   "words": [
+    {
+     "t": 41.445,
+     "e": 41.565,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.565,
+     "e": 41.665,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.665,
+     "e": 41.785,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.785,
+     "e": 42.365,
+     "w": "puercoespín",
+     "a": [
+      "puercoespín"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.365,
+     "e": 42.805,
+     "w": "come",
+     "a": [
+      "come"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.805,
+     "e": 43.405,
+     "w": "raíces,",
+     "a": [
+      "raíces"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.765,
+     "e": 44.265,
+     "w": "frutas",
+     "a": [
+      "frutas"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.265,
+     "e": 44.425,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.425,
+     "e": 45.085,
+     "w": "cortezas,",
+     "a": [
+      "cortezas"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.39,
+     "e": 45.525,
+     "w": "pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.525,
+     "e": 45.785,
+     "w": "también",
+     "a": [
+      "también"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.785,
+     "e": 46.145,
+     "w": "roe",
+     "a": [
+      "roe"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.145,
+     "e": 46.485,
+     "w": "huesos",
+     "a": [
+      "huesos"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.485,
+     "e": 46.865,
+     "w": "viejos.",
+     "a": [
+      "viejos"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.23,
+     "e": 47.425,
+     "w": "Así",
+     "a": [
+      "así"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.425,
+     "e": 47.825,
+     "w": "consigue",
+     "a": [
+      "consigue"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.825,
+     "e": 48.285,
+     "w": "calcio",
+     "a": [
+      "calcio"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.285,
+     "e": 48.465,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.465,
+     "e": 48.645,
+     "w": "sus",
+     "a": [
+      "sus"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.645,
+     "e": 49.045,
+     "w": "púas",
+     "a": [
+      "púas"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.045,
+     "e": 49.205,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.205,
+     "e": 49.465,
+     "w": "afila",
+     "a": [
+      "afila"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.465,
+     "e": 49.705,
+     "w": "sus",
+     "a": [
+      "sus"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.705,
+     "e": 50.045,
+     "w": "dientes,",
+     "a": [
+      "dientes"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.41,
+     "e": 50.485,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.485,
+     "e": 50.805,
+     "w": "nunca",
+     "a": [
+      "nunca"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.805,
+     "e": 51.205,
+     "w": "dejan",
+     "a": [
+      "dejan"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.205,
+     "e": 51.345,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.345,
+     "e": 51.685,
+     "w": "crecer.",
+     "a": [
+      "crecer"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "puercoespin9",
+   "sfx": [],
+   "start": 51.85,
+   "dur": 4.015,
+   "text": "Pero lo más importante es que las púas que pierde vuelven a crecer.",
+   "words": [
+    {
+     "t": 51.97,
+     "e": 52.095,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.095,
+     "e": 52.215,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.215,
+     "e": 52.335,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.335,
+     "e": 52.795,
+     "w": "importante",
+     "a": [
+      "importante"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.795,
+     "e": 53.255,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.255,
+     "e": 53.375,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.375,
+     "e": 53.515,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.515,
+     "e": 53.975,
+     "w": "púas",
+     "a": [
+      "púas"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.975,
+     "e": 54.115,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.115,
+     "e": 54.555,
+     "w": "pierde",
+     "a": [
+      "pierde"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.555,
+     "e": 55.235,
+     "w": "vuelven",
+     "a": [
+      "vuelven"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.235,
+     "e": 55.315,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.315,
+     "e": 55.95,
+     "w": "crecer.",
+     "a": [
+      "crecer"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "puercoespin10",
+   "sfx": [],
+   "start": 55.865,
+   "dur": 5.425,
+   "text": "Es que una púa caída no es una herida: es un repuesto. En pocas semanas tiene otra nueva.",
+   "words": [
+    {
+     "t": 55.985,
+     "e": 56.065,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.065,
+     "e": 56.165,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.165,
+     "e": 56.305,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.305,
+     "e": 56.585,
+     "w": "púa",
+     "a": [
+      "púa"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.585,
+     "e": 56.985,
+     "w": "caída",
+     "a": [
+      "caída"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.985,
+     "e": 57.305,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.305,
+     "e": 57.525,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.525,
+     "e": 57.685,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.685,
+     "e": 58.045,
+     "w": "herida:",
+     "a": [
+      "herida"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.405,
+     "e": 58.485,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.485,
+     "e": 58.605,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.605,
+     "e": 59.085,
+     "w": "repuesto.",
+     "a": [
+      "repuesto"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.46,
+     "e": 59.575,
+     "w": "En",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.575,
+     "e": 59.875,
+     "w": "pocas",
+     "a": [
+      "pocas"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.875,
+     "e": 60.135,
+     "w": "semanas",
+     "a": [
+      "semanas"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.135,
+     "e": 60.575,
+     "w": "tiene",
+     "a": [
+      "tiene"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.575,
+     "e": 60.795,
+     "w": "otra",
+     "a": [
+      "otra"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.795,
+     "e": 61.075,
+     "w": "nueva.",
+     "a": [
+      "nueva"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "puercoespin11",
+   "sfx": [],
+   "start": 61.29,
+   "dur": 7.53,
+   "text": "Así que si tu tío te regala un puercoespín… no le tengas miedo a que te dispare. Tenle miedo a que camine hacia atrás.",
+   "words": [
+    {
+     "t": 61.41,
+     "e": 61.565,
+     "w": "Así",
+     "a": [
+      "así"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.565,
+     "e": 61.725,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.725,
+     "e": 61.845,
+     "w": "si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.845,
+     "e": 61.985,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.985,
+     "e": 62.225,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.225,
+     "e": 62.365,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.365,
+     "e": 62.705,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.705,
+     "e": 62.825,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.825,
+     "e": 63.345,
+     "w": "puercoespín…",
+     "a": [
+      "puercoespín"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.81,
+     "e": 63.895,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.895,
+     "e": 63.995,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.995,
+     "e": 64.295,
+     "w": "tengas",
+     "a": [
+      "tengas"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.295,
+     "e": 64.515,
+     "w": "miedo",
+     "a": [
+      "miedo"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.515,
+     "e": 64.675,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.675,
+     "e": 64.715,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.715,
+     "e": 64.835,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.835,
+     "e": 65.275,
+     "w": "dispare.",
+     "a": [
+      "dispare"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.57,
+     "e": 65.835,
+     "w": "Tenle",
+     "a": [
+      "tenle"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.835,
+     "e": 66.115,
+     "w": "miedo",
+     "a": [
+      "miedo"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.115,
+     "e": 66.295,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.295,
+     "e": 66.395,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.395,
+     "e": 66.855,
+     "w": "camine",
+     "a": [
+      "camine"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.855,
+     "e": 67.055,
+     "w": "hacia",
+     "a": [
+      "hacia"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.055,
+     "e": 67.335,
+     "w": "atrás.",
+     "a": [
+      "atrás"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}

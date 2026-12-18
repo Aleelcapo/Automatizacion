@@ -1,0 +1,74 @@
+{
+ "id": "puercoespin",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "puercoespin1",
+   "text": "Si tu tío Claudio vuelve de Tanzania y te regala un animal con una cresta de pelos duros, que suena como un sonajero cuando camina… felicidades, tienes un puercoespín.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "puercoespin2",
+   "text": "Lo pones en el jardín, le das verduras y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "puercoespin3",
+   "text": "Pero cuando el perro se le acerca, el puercoespín se da vuelta y corre hacia atrás.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "puercoespin4",
+   "text": "Es que el puercoespín no lanza las púas. Ataca de espaldas: se le clavan al otro y se sueltan de su piel. Quedan clavadas en el perro, no en él. Ese es su ataque.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "puercoespin5",
+   "text": "Pero luego escuchas un ruido de maracas en la noche.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "puercoespin6",
+   "text": "Es que en la cola tiene púas huecas. Cuando se enoja, las sacude y suenan como un cascabel. Es su forma de decir: no te acerques. Esa es su alarma.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "puercoespin7",
+   "text": "Pero un día lo encuentras royendo un hueso del perro.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "puercoespin8",
+   "text": "Es que el puercoespín come raíces, frutas y cortezas, pero también roe huesos viejos. Así consigue calcio para sus púas y afila sus dientes, que nunca dejan de crecer.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "puercoespin9",
+   "text": "Pero lo más importante es que las púas que pierde vuelven a crecer.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "puercoespin10",
+   "text": "Es que una púa caída no es una herida: es un repuesto. En pocas semanas tiene otra nueva.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "puercoespin11",
+   "text": "Así que si tu tío te regala un puercoespín… no le tengas miedo a que te dispare. Tenle miedo a que camine hacia atrás.",
+   "keys": [],
+   "sfx": []
+  }
+ ]
+}

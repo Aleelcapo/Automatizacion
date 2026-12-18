@@ -1,0 +1,74 @@
+{
+ "id": "koala",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "koala1",
+   "text": "Si tu tío Claudio vuelve de Australia y te regala un osito gris de orejas peludas y nariz de goma, que se abraza a tu brazo como a un árbol… felicidades, tienes un koala.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "koala2",
+   "text": "Lo pones en el sillón, le das fruta y verduras y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "koala3",
+   "text": "Pero no prueba nada. Ni una hoja de lechuga.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "koala4",
+   "text": "Es que el koala come casi solo hojas de eucalipto. Y de cientos de tipos, elige unos pocos. Esas hojas son tóxicas para casi todos los animales, pero él tiene una tripa de unos dos metros llena de bacterias que las vuelven comida. Esa es su comida.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "koala5",
+   "text": "Pero luego notas que duerme todo el día. Lo tocas, abre un ojo y lo vuelve a cerrar.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "koala6",
+   "text": "Es que el eucalipto casi no tiene energía. Para no gastar, el koala duerme hasta veinte horas al día. No es flojera: es ahorro. Ese es su ritmo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "koala7",
+   "text": "Pero un día ves la marca de su mano en el vidrio de la ventana y parece la tuya.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "koala8",
+   "text": "Es que el koala tiene huellas dactilares casi iguales a las humanas. Tan parecidas que bajo el microscopio cuesta distinguirlas.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "koala9",
+   "text": "Pero lo más importante no es la huella.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "koala10",
+   "text": "Es que el koala está protegido en Australia, y no se vende como mascota en ningún lado. Necesita bosques de eucalipto, y esos bosques se están quemando y talando.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "koala11",
+   "text": "Así que si tu tío te regala un koala… no es un peluche que duerme. Es un animal que solo puede vivir entre sus árboles.",
+   "keys": [],
+   "sfx": []
+  }
+ ]
+}

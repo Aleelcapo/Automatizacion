@@ -1,0 +1,74 @@
+{
+ "id": "ornitorrinco",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "ornitorrinco1",
+   "text": "Si tu tío Claudio vuelve de Tasmania y te regala un animalito con pico de pato, cola de castor y patas de nutria… felicidades, tienes un ornitorrinco.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "ornitorrinco2",
+   "text": "Lo pones en una pecera, le echas comida y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "ornitorrinco3",
+   "text": "Pero no come. Se queda en el fondo con los ojos cerrados.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "ornitorrinco4",
+   "text": "Es que el ornitorrinco caza bajo el agua con los ojos, los oídos y la nariz cerrados. Su pico siente las chispitas eléctricas de los músculos de los bichos que se mueven en el barro. Ese es su radar.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "ornitorrinco5",
+   "text": "Pero luego le das la comida que pide y se acaba la bolsa en una semana.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "ornitorrinco6",
+   "text": "Es que come casi un quinto de su peso cada día. Y ni siquiera tiene estómago: la comida pasa directo al intestino. Lo que le sobra lo guarda como grasa en la cola. Esa es su despensa.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "ornitorrinco7",
+   "text": "Pero un día lo agarras y te pincha la mano. Duele muchísimo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "ornitorrinco8",
+   "text": "Es que el macho tiene un espolón en las patas de atrás, con veneno. No te mata, pero duele durante semanas. Es de los muy pocos mamíferos venenosos.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "ornitorrinco9",
+   "text": "Pero lo más raro llega en primavera: en la pecera aparecen dos huevitos.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "ornitorrinco10",
+   "text": "Es que el ornitorrinco es un mamífero que pone huevos. Y cuando apagas la luz y le apuntas con luz ultravioleta… brilla verde azulado.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "ornitorrinco11",
+   "text": "Así que si tu tío te regala un ornitorrinco… no lo devuelvas porque está fallado. Así viene de fábrica.",
+   "keys": [],
+   "sfx": []
+  }
+ ]
+}

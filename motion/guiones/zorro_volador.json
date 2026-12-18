@@ -1,0 +1,74 @@
+{
+ "id": "zorro_volador",
+ "estilo": {
+  "subtitulos": false
+ },
+ "beats": [
+  {
+   "scene": "zorro_volador1",
+   "text": "Si tu tío Claudio vuelve de Filipinas y te regala un animal envuelto en sus alas como un paraguas cerrado, con cara de perrito… felicidades, tienes un zorro volador.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "zorro_volador2",
+   "text": "Lo cuelgas de la cortina, le das fruta y listo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "zorro_volador3",
+   "text": "Pero cuando abre las alas, tumba todo lo que hay en la mesa.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "zorro_volador4",
+   "text": "Es que el zorro volador no es un zorro: es un murciélago, de los más grandes del mundo. Con las alas abiertas puede medir cerca de un metro y medio. Ese es su tamaño.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "zorro_volador5",
+   "text": "Pero de noche desaparece por la ventana.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "zorro_volador6",
+   "text": "Es que no come sangre ni bichos: come fruta y néctar. Vuela decenas de kilómetros cada noche buscando árboles con fruta, y ve bien de noche y huele de lejos. Ese es su vuelo.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "zorro_volador7",
+   "text": "Pero luego lo ves darse vuelta en la cortina, con la cabeza hacia arriba.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "zorro_volador8",
+   "text": "Es que duerme colgado de cabeza, pero para hacer pis se da vuelta. Si no, se mojaría él mismo. Ese es su baño.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "zorro_volador9",
+   "text": "Pero lo más importante es lo que deja atrás.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "zorro_volador10",
+   "text": "Es que al comer fruta suelta semillas y polen por donde vuela. Muchos árboles de la selva dependen de él para existir.",
+   "keys": [],
+   "sfx": []
+  },
+  {
+   "scene": "zorro_volador11",
+   "text": "Así que si tu tío te regala un zorro volador… no es un vampiro. Es un jardinero que trabaja de noche.",
+   "keys": [],
+   "sfx": []
+  }
+ ]
+}

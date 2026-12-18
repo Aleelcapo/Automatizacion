@@ -1,0 +1,2361 @@
+{
+ "id": "koala",
+ "duration": 73.82,
+ "beats": [
+  {
+   "scene": "koala1",
+   "sfx": [],
+   "start": 0.0,
+   "dur": 9.62,
+   "text": "Si tu tío Claudio vuelve de Australia y te regala un osito gris de orejas peludas y nariz de goma, que se abraza a tu brazo como a un árbol… felicidades, tienes un koala.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.275,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.275,
+     "e": 0.395,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.395,
+     "e": 0.575,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.575,
+     "e": 1.015,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.015,
+     "e": 1.335,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.335,
+     "e": 1.455,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.455,
+     "e": 1.895,
+     "w": "Australia",
+     "a": [
+      "australia"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.895,
+     "e": 2.175,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.175,
+     "e": 2.275,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.275,
+     "e": 2.555,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.555,
+     "e": 2.735,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.735,
+     "e": 3.035,
+     "w": "osito",
+     "a": [
+      "osito"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.035,
+     "e": 3.455,
+     "w": "gris",
+     "a": [
+      "gris"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.455,
+     "e": 3.635,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.635,
+     "e": 3.915,
+     "w": "orejas",
+     "a": [
+      "orejas"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.915,
+     "e": 4.555,
+     "w": "peludas",
+     "a": [
+      "peludas"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.555,
+     "e": 4.715,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.715,
+     "e": 4.995,
+     "w": "nariz",
+     "a": [
+      "nariz"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.995,
+     "e": 5.115,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.115,
+     "e": 5.435,
+     "w": "goma,",
+     "a": [
+      "goma"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.435,
+     "e": 5.725,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.725,
+     "e": 5.865,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.865,
+     "e": 6.205,
+     "w": "abraza",
+     "a": [
+      "abraza"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.205,
+     "e": 6.325,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.325,
+     "e": 6.365,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.365,
+     "e": 6.745,
+     "w": "brazo",
+     "a": [
+      "brazo"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.745,
+     "e": 6.965,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.965,
+     "e": 7.085,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.085,
+     "e": 7.185,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.185,
+     "e": 7.545,
+     "w": "árbol…",
+     "a": [
+      "árbol"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.82,
+     "e": 8.345,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.74,
+     "e": 8.925,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.925,
+     "e": 9.125,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.125,
+     "e": 9.425,
+     "w": "koala.",
+     "a": [
+      "koala"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "koala2",
+   "sfx": [],
+   "start": 9.62,
+   "dur": 3.31,
+   "text": "Lo pones en el sillón, le das fruta y verduras y listo.",
+   "words": [
+    {
+     "t": 9.74,
+     "e": 9.865,
+     "w": "Lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.865,
+     "e": 10.045,
+     "w": "pones",
+     "a": [
+      "pones"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.045,
+     "e": 10.225,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.225,
+     "e": 10.325,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.325,
+     "e": 10.745,
+     "w": "sillón,",
+     "a": [
+      "sillón"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.025,
+     "e": 11.105,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.105,
+     "e": 11.265,
+     "w": "das",
+     "a": [
+      "das"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.265,
+     "e": 11.605,
+     "w": "fruta",
+     "a": [
+      "fruta"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.605,
+     "e": 11.685,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.685,
+     "e": 12.105,
+     "w": "verduras",
+     "a": [
+      "verduras"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.105,
+     "e": 12.505,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.505,
+     "e": 13.05,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "koala3",
+   "sfx": [],
+   "start": 12.93,
+   "dur": 2.37,
+   "text": "Pero no prueba nada. Ni una hoja de lechuga.",
+   "words": [
+    {
+     "t": 13.05,
+     "e": 13.165,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.165,
+     "e": 13.285,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.285,
+     "e": 13.505,
+     "w": "prueba",
+     "a": [
+      "prueba"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.505,
+     "e": 13.805,
+     "w": "nada.",
+     "a": [
+      "nada"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.02,
+     "e": 14.185,
+     "w": "Ni",
+     "a": [
+      "ni"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.185,
+     "e": 14.365,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.365,
+     "e": 14.585,
+     "w": "hoja",
+     "a": [
+      "hoja"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.585,
+     "e": 14.705,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.705,
+     "e": 15.085,
+     "w": "lechuga.",
+     "a": [
+      "lechuga"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "koala4",
+   "sfx": [],
+   "start": 15.3,
+   "dur": 13.72,
+   "text": "Es que el koala come casi solo hojas de eucalipto. Y de cientos de tipos, elige unos pocos. Esas hojas son tóxicas para casi todos los animales, pero él tiene una tripa de unos dos metros llena de bacterias que las vuelven comida. Esa es su comida.",
+   "words": [
+    {
+     "t": 15.42,
+     "e": 15.535,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.535,
+     "e": 15.615,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.615,
+     "e": 15.715,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.715,
+     "e": 16.015,
+     "w": "koala",
+     "a": [
+      "koala"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.015,
+     "e": 16.335,
+     "w": "come",
+     "a": [
+      "come"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.335,
+     "e": 16.595,
+     "w": "casi",
+     "a": [
+      "casi"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.595,
+     "e": 17.035,
+     "w": "solo",
+     "a": [
+      "solo"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.035,
+     "e": 17.355,
+     "w": "hojas",
+     "a": [
+      "hojas"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.355,
+     "e": 17.515,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.515,
+     "e": 18.035,
+     "w": "eucalipto.",
+     "a": [
+      "eucalipto"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.035,
+     "e": 18.235,
+     "w": "Y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.235,
+     "e": 18.335,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.335,
+     "e": 18.675,
+     "w": "cientos",
+     "a": [
+      "cientos"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.675,
+     "e": 18.915,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.915,
+     "e": 19.275,
+     "w": "tipos,",
+     "a": [
+      "tipos"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.275,
+     "e": 19.835,
+     "w": "elige",
+     "a": [
+      "elige"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.835,
+     "e": 19.995,
+     "w": "unos",
+     "a": [
+      "unos"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.995,
+     "e": 20.415,
+     "w": "pocos.",
+     "a": [
+      "pocos"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.79,
+     "e": 21.035,
+     "w": "Esas",
+     "a": [
+      "esas"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.035,
+     "e": 21.255,
+     "w": "hojas",
+     "a": [
+      "hojas"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.255,
+     "e": 21.455,
+     "w": "son",
+     "a": [
+      "son"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.455,
+     "e": 21.975,
+     "w": "tóxicas",
+     "a": [
+      "tóxicas"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.975,
+     "e": 22.255,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.255,
+     "e": 22.515,
+     "w": "casi",
+     "a": [
+      "casi"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.515,
+     "e": 22.755,
+     "w": "todos",
+     "a": [
+      "todos"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.755,
+     "e": 22.975,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.975,
+     "e": 23.415,
+     "w": "animales,",
+     "a": [
+      "animales"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.77,
+     "e": 23.915,
+     "w": "pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.915,
+     "e": 24.035,
+     "w": "él",
+     "a": [
+      "él"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.035,
+     "e": 24.215,
+     "w": "tiene",
+     "a": [
+      "tiene"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.215,
+     "e": 24.395,
+     "w": "una",
+     "a": [
+      "una"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.395,
+     "e": 24.755,
+     "w": "tripa",
+     "a": [
+      "tripa"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.755,
+     "e": 24.875,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.875,
+     "e": 25.015,
+     "w": "unos",
+     "a": [
+      "unos"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.015,
+     "e": 25.275,
+     "w": "dos",
+     "a": [
+      "dos"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.275,
+     "e": 25.675,
+     "w": "metros",
+     "a": [
+      "metros"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.675,
+     "e": 26.055,
+     "w": "llena",
+     "a": [
+      "llena"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.055,
+     "e": 26.155,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.155,
+     "e": 26.695,
+     "w": "bacterias",
+     "a": [
+      "bacterias"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.695,
+     "e": 26.875,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.875,
+     "e": 27.015,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.015,
+     "e": 27.435,
+     "w": "vuelven",
+     "a": [
+      "vuelven"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.435,
+     "e": 27.715,
+     "w": "comida.",
+     "a": [
+      "comida"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.715,
+     "e": 28.285,
+     "w": "Esa",
+     "a": [
+      "esa"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.285,
+     "e": 28.385,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.385,
+     "e": 28.525,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.525,
+     "e": 28.825,
+     "w": "comida.",
+     "a": [
+      "comida"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "koala5",
+   "sfx": [],
+   "start": 29.02,
+   "dur": 4.84,
+   "text": "Pero luego notas que duerme todo el día. Lo tocas, abre un ojo y lo vuelve a cerrar.",
+   "words": [
+    {
+     "t": 29.14,
+     "e": 29.275,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.275,
+     "e": 29.515,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.515,
+     "e": 29.835,
+     "w": "notas",
+     "a": [
+      "notas"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.835,
+     "e": 29.995,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.995,
+     "e": 30.275,
+     "w": "duerme",
+     "a": [
+      "duerme"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.275,
+     "e": 30.535,
+     "w": "todo",
+     "a": [
+      "todo"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.535,
+     "e": 30.735,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.735,
+     "e": 30.915,
+     "w": "día.",
+     "a": [
+      "día"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.235,
+     "e": 31.355,
+     "w": "Lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.355,
+     "e": 31.715,
+     "w": "tocas,",
+     "a": [
+      "tocas"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.055,
+     "e": 32.275,
+     "w": "abre",
+     "a": [
+      "abre"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.275,
+     "e": 32.435,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.435,
+     "e": 32.715,
+     "w": "ojo",
+     "a": [
+      "ojo"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.715,
+     "e": 32.935,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.935,
+     "e": 33.035,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.035,
+     "e": 33.295,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.295,
+     "e": 33.415,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.415,
+     "e": 33.695,
+     "w": "cerrar.",
+     "a": [
+      "cerrar"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "koala6",
+   "sfx": [],
+   "start": 33.86,
+   "dur": 8.44,
+   "text": "Es que el eucalipto casi no tiene energía. Para no gastar, el koala duerme hasta veinte horas al día. No es flojera: es ahorro. Ese es su ritmo.",
+   "words": [
+    {
+     "t": 33.98,
+     "e": 34.105,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.105,
+     "e": 34.185,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.185,
+     "e": 34.305,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.305,
+     "e": 34.765,
+     "w": "eucalipto",
+     "a": [
+      "eucalipto"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.765,
+     "e": 35.005,
+     "w": "casi",
+     "a": [
+      "casi"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.005,
+     "e": 35.245,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.245,
+     "e": 35.445,
+     "w": "tiene",
+     "a": [
+      "tiene"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.445,
+     "e": 35.845,
+     "w": "energía.",
+     "a": [
+      "energía"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.26,
+     "e": 36.385,
+     "w": "Para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.385,
+     "e": 36.505,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.505,
+     "e": 36.985,
+     "w": "gastar,",
+     "a": [
+      "gastar"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.225,
+     "e": 37.265,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.265,
+     "e": 37.565,
+     "w": "koala",
+     "a": [
+      "koala"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.565,
+     "e": 37.905,
+     "w": "duerme",
+     "a": [
+      "duerme"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.905,
+     "e": 38.145,
+     "w": "hasta",
+     "a": [
+      "hasta"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.145,
+     "e": 38.585,
+     "w": "20",
+     "a": [
+      "veinte",
+      "20"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.585,
+     "e": 38.925,
+     "w": "horas",
+     "a": [
+      "horas"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.925,
+     "e": 39.165,
+     "w": "al",
+     "a": [
+      "al"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.165,
+     "e": 39.365,
+     "w": "día.",
+     "a": [
+      "día"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.64,
+     "e": 39.755,
+     "w": "No",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.755,
+     "e": 39.855,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.855,
+     "e": 40.235,
+     "w": "flojera:",
+     "a": [
+      "flojera"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.47,
+     "e": 40.655,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.655,
+     "e": 41.115,
+     "w": "ahorro.",
+     "a": [
+      "ahorro"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.325,
+     "e": 41.525,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.525,
+     "e": 41.685,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.685,
+     "e": 41.805,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.805,
+     "e": 42.165,
+     "w": "ritmo.",
+     "a": [
+      "ritmo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "koala7",
+   "sfx": [],
+   "start": 42.3,
+   "dur": 4.58,
+   "text": "Pero un día ves la marca de su mano en el vidrio de la ventana y parece la tuya.",
+   "words": [
+    {
+     "t": 42.42,
+     "e": 42.545,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.545,
+     "e": 42.725,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.725,
+     "e": 42.925,
+     "w": "día",
+     "a": [
+      "día"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.925,
+     "e": 43.305,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.305,
+     "e": 43.485,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.485,
+     "e": 43.765,
+     "w": "marca",
+     "a": [
+      "marca"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.765,
+     "e": 43.925,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.925,
+     "e": 44.085,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.085,
+     "e": 44.345,
+     "w": "mano",
+     "a": [
+      "mano"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.345,
+     "e": 44.505,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.505,
+     "e": 44.625,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.625,
+     "e": 44.925,
+     "w": "vidrio",
+     "a": [
+      "vidrio"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.925,
+     "e": 45.065,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.065,
+     "e": 45.145,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.145,
+     "e": 45.585,
+     "w": "ventana",
+     "a": [
+      "ventana"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.585,
+     "e": 45.845,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.845,
+     "e": 46.185,
+     "w": "parece",
+     "a": [
+      "parece"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.185,
+     "e": 46.385,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.385,
+     "e": 46.745,
+     "w": "tuya.",
+     "a": [
+      "tuya"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "koala8",
+   "sfx": [],
+   "start": 46.88,
+   "dur": 7.125,
+   "text": "Es que el koala tiene huellas dactilares casi iguales a las humanas. Tan parecidas que bajo el microscopio cuesta distinguirlas.",
+   "words": [
+    {
+     "t": 47.0,
+     "e": 47.115,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.115,
+     "e": 47.235,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.235,
+     "e": 47.335,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.335,
+     "e": 47.675,
+     "w": "koala",
+     "a": [
+      "koala"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.675,
+     "e": 47.975,
+     "w": "tiene",
+     "a": [
+      "tiene"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.975,
+     "e": 48.395,
+     "w": "huellas",
+     "a": [
+      "huellas"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.395,
+     "e": 49.055,
+     "w": "dactilares",
+     "a": [
+      "dactilares"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.055,
+     "e": 49.435,
+     "w": "casi",
+     "a": [
+      "casi"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.435,
+     "e": 49.995,
+     "w": "iguales",
+     "a": [
+      "iguales"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.995,
+     "e": 50.095,
+     "w": "a",
+     "a": [
+      "a"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.095,
+     "e": 50.195,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.195,
+     "e": 50.715,
+     "w": "humanas.",
+     "a": [
+      "humanas"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.91,
+     "e": 51.065,
+     "w": "Tan",
+     "a": [
+      "tan"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.065,
+     "e": 51.625,
+     "w": "parecidas",
+     "a": [
+      "parecidas"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.625,
+     "e": 51.925,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.925,
+     "e": 52.105,
+     "w": "bajo",
+     "a": [
+      "bajo"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.105,
+     "e": 52.245,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.245,
+     "e": 52.865,
+     "w": "microscopio",
+     "a": [
+      "microscopio"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.865,
+     "e": 53.325,
+     "w": "cuesta",
+     "a": [
+      "cuesta"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.325,
+     "e": 54.125,
+     "w": "distinguirlas.",
+     "a": [
+      "distinguirlas"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "koala9",
+   "sfx": [],
+   "start": 54.005,
+   "dur": 2.495,
+   "text": "Pero lo más importante no es la huella.",
+   "words": [
+    {
+     "t": 54.125,
+     "e": 54.505,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.505,
+     "e": 54.625,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.625,
+     "e": 54.785,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.785,
+     "e": 55.325,
+     "w": "importante",
+     "a": [
+      "importante"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.325,
+     "e": 55.685,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.685,
+     "e": 55.845,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.845,
+     "e": 55.985,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.985,
+     "e": 56.62,
+     "w": "huella.",
+     "a": [
+      "huella"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "koala10",
+   "sfx": [],
+   "start": 56.5,
+   "dur": 9.45,
+   "text": "Es que el koala está protegido en Australia, y no se vende como mascota en ningún lado. Necesita bosques de eucalipto, y esos bosques se están quemando y talando.",
+   "words": [
+    {
+     "t": 56.62,
+     "e": 56.745,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.745,
+     "e": 56.865,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.865,
+     "e": 56.985,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.985,
+     "e": 57.385,
+     "w": "koala",
+     "a": [
+      "koala"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.385,
+     "e": 57.665,
+     "w": "está",
+     "a": [
+      "está"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.665,
+     "e": 58.305,
+     "w": "protegido",
+     "a": [
+      "protegido"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.305,
+     "e": 58.385,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.385,
+     "e": 58.785,
+     "w": "Australia,",
+     "a": [
+      "australia"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.785,
+     "e": 59.125,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.125,
+     "e": 59.245,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.245,
+     "e": 59.405,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.405,
+     "e": 59.625,
+     "w": "vende",
+     "a": [
+      "vende"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.625,
+     "e": 59.825,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.825,
+     "e": 60.365,
+     "w": "mascota",
+     "a": [
+      "mascota"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.365,
+     "e": 60.465,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.465,
+     "e": 60.805,
+     "w": "ningún",
+     "a": [
+      "ningún"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.805,
+     "e": 61.145,
+     "w": "lado.",
+     "a": [
+      "lado"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.47,
+     "e": 61.935,
+     "w": "Necesita",
+     "a": [
+      "necesita"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.935,
+     "e": 62.355,
+     "w": "bosques",
+     "a": [
+      "bosques"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.355,
+     "e": 62.515,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.515,
+     "e": 63.115,
+     "w": "eucalipto,",
+     "a": [
+      "eucalipto"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.115,
+     "e": 63.335,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.335,
+     "e": 63.495,
+     "w": "esos",
+     "a": [
+      "esos"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.495,
+     "e": 63.995,
+     "w": "bosques",
+     "a": [
+      "bosques"
+     ],
+     "k": false
+    },
+    {
+     "t": 63.995,
+     "e": 64.215,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.215,
+     "e": 64.475,
+     "w": "están",
+     "a": [
+      "están"
+     ],
+     "k": false
+    },
+    {
+     "t": 64.475,
+     "e": 65.135,
+     "w": "quemando",
+     "a": [
+      "quemando"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.135,
+     "e": 65.275,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 65.275,
+     "e": 65.795,
+     "w": "talando.",
+     "a": [
+      "talando"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "koala11",
+   "sfx": [],
+   "start": 65.95,
+   "dur": 7.87,
+   "text": "Así que si tu tío te regala un koala… no es un peluche que duerme. Es un animal que solo puede vivir entre sus árboles.",
+   "words": [
+    {
+     "t": 66.07,
+     "e": 66.225,
+     "w": "Así",
+     "a": [
+      "así"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.225,
+     "e": 66.385,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.385,
+     "e": 66.505,
+     "w": "si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.505,
+     "e": 66.645,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.645,
+     "e": 66.905,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 66.905,
+     "e": 67.025,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.025,
+     "e": 67.345,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.345,
+     "e": 67.465,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 67.465,
+     "e": 67.865,
+     "w": "koala…",
+     "a": [
+      "koala"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.135,
+     "e": 68.235,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.235,
+     "e": 68.335,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.335,
+     "e": 68.435,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.435,
+     "e": 68.775,
+     "w": "peluche",
+     "a": [
+      "peluche"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.775,
+     "e": 68.935,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 68.935,
+     "e": 69.275,
+     "w": "duerme.",
+     "a": [
+      "duerme"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.56,
+     "e": 69.675,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.675,
+     "e": 69.815,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 69.815,
+     "e": 70.135,
+     "w": "animal",
+     "a": [
+      "animal"
+     ],
+     "k": false
+    },
+    {
+     "t": 70.135,
+     "e": 70.435,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 70.435,
+     "e": 70.795,
+     "w": "solo",
+     "a": [
+      "solo"
+     ],
+     "k": false
+    },
+    {
+     "t": 70.795,
+     "e": 71.155,
+     "w": "puede",
+     "a": [
+      "puede"
+     ],
+     "k": false
+    },
+    {
+     "t": 71.155,
+     "e": 71.475,
+     "w": "vivir",
+     "a": [
+      "vivir"
+     ],
+     "k": false
+    },
+    {
+     "t": 71.475,
+     "e": 71.755,
+     "w": "entre",
+     "a": [
+      "entre"
+     ],
+     "k": false
+    },
+    {
+     "t": 71.755,
+     "e": 71.955,
+     "w": "sus",
+     "a": [
+      "sus"
+     ],
+     "k": false
+    },
+    {
+     "t": 71.955,
+     "e": 72.395,
+     "w": "árboles.",
+     "a": [
+      "árboles"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}

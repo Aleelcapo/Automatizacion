@@ -1,0 +1,2063 @@
+{
+ "id": "zorro_volador",
+ "duration": 63.74,
+ "beats": [
+  {
+   "scene": "zorro_volador1",
+   "sfx": [],
+   "start": 0.0,
+   "dur": 9.535,
+   "text": "Si tu tío Claudio vuelve de Filipinas y te regala un animal envuelto en sus alas como un paraguas cerrado, con cara de perrito… felicidades, tienes un zorro volador.",
+   "words": [
+    {
+     "t": 0.12,
+     "e": 0.285,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.285,
+     "e": 0.425,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.425,
+     "e": 0.605,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 0.605,
+     "e": 1.045,
+     "w": "Claudio",
+     "a": [
+      "claudio"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.045,
+     "e": 1.365,
+     "w": "vuelve",
+     "a": [
+      "vuelve"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.365,
+     "e": 1.505,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.505,
+     "e": 1.895,
+     "w": "Filipinas",
+     "a": [
+      "filipinas"
+     ],
+     "k": false
+    },
+    {
+     "t": 1.895,
+     "e": 2.285,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.285,
+     "e": 2.425,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.425,
+     "e": 2.725,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.725,
+     "e": 2.865,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 2.865,
+     "e": 3.165,
+     "w": "animal",
+     "a": [
+      "animal"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.165,
+     "e": 3.705,
+     "w": "envuelto",
+     "a": [
+      "envuelto"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.705,
+     "e": 3.825,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.825,
+     "e": 3.965,
+     "w": "sus",
+     "a": [
+      "sus"
+     ],
+     "k": false
+    },
+    {
+     "t": 3.965,
+     "e": 4.365,
+     "w": "alas",
+     "a": [
+      "alas"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.365,
+     "e": 4.625,
+     "w": "como",
+     "a": [
+      "como"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.625,
+     "e": 4.785,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 4.785,
+     "e": 5.245,
+     "w": "paraguas",
+     "a": [
+      "paraguas"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.245,
+     "e": 5.785,
+     "w": "cerrado,",
+     "a": [
+      "cerrado"
+     ],
+     "k": false
+    },
+    {
+     "t": 5.785,
+     "e": 6.265,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.265,
+     "e": 6.485,
+     "w": "cara",
+     "a": [
+      "cara"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.485,
+     "e": 6.645,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 6.645,
+     "e": 7.105,
+     "w": "perrito…",
+     "a": [
+      "perrito"
+     ],
+     "k": false
+    },
+    {
+     "t": 7.43,
+     "e": 7.935,
+     "w": "felicidades,",
+     "a": [
+      "felicidades"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.35,
+     "e": 8.545,
+     "w": "tienes",
+     "a": [
+      "tienes"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.545,
+     "e": 8.765,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 8.765,
+     "e": 9.045,
+     "w": "zorro",
+     "a": [
+      "zorro"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.045,
+     "e": 9.425,
+     "w": "volador.",
+     "a": [
+      "volador"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "zorro_volador2",
+   "sfx": [],
+   "start": 9.535,
+   "dur": 3.015,
+   "text": "Lo cuelgas de la cortina, le das fruta y listo.",
+   "words": [
+    {
+     "t": 9.655,
+     "e": 9.775,
+     "w": "Lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 9.775,
+     "e": 10.055,
+     "w": "cuelgas",
+     "a": [
+      "cuelgas"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.055,
+     "e": 10.215,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.215,
+     "e": 10.295,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 10.295,
+     "e": 10.795,
+     "w": "cortina,",
+     "a": [
+      "cortina"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.115,
+     "e": 11.175,
+     "w": "le",
+     "a": [
+      "le"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.175,
+     "e": 11.335,
+     "w": "das",
+     "a": [
+      "das"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.335,
+     "e": 11.715,
+     "w": "fruta",
+     "a": [
+      "fruta"
+     ],
+     "k": false
+    },
+    {
+     "t": 11.715,
+     "e": 12.035,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.035,
+     "e": 12.67,
+     "w": "listo.",
+     "a": [
+      "listo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "zorro_volador3",
+   "sfx": [],
+   "start": 12.55,
+   "dur": 3.42,
+   "text": "Pero cuando abre las alas, tumba todo lo que hay en la mesa.",
+   "words": [
+    {
+     "t": 12.67,
+     "e": 12.795,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.795,
+     "e": 12.995,
+     "w": "cuando",
+     "a": [
+      "cuando"
+     ],
+     "k": false
+    },
+    {
+     "t": 12.995,
+     "e": 13.275,
+     "w": "abre",
+     "a": [
+      "abre"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.275,
+     "e": 13.495,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 13.495,
+     "e": 13.935,
+     "w": "alas,",
+     "a": [
+      "alas"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.16,
+     "e": 14.485,
+     "w": "tumba",
+     "a": [
+      "tumba"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.485,
+     "e": 14.775,
+     "w": "todo",
+     "a": [
+      "todo"
+     ],
+     "k": false
+    },
+    {
+     "t": 14.775,
+     "e": 15.035,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.035,
+     "e": 15.155,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.155,
+     "e": 15.315,
+     "w": "hay",
+     "a": [
+      "hay"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.315,
+     "e": 15.415,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.415,
+     "e": 15.515,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 15.515,
+     "e": 15.755,
+     "w": "mesa.",
+     "a": [
+      "mesa"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "zorro_volador4",
+   "sfx": [],
+   "start": 15.97,
+   "dur": 8.93,
+   "text": "Es que el zorro volador no es un zorro: es un murciélago, de los más grandes del mundo. Con las alas abiertas puede medir cerca de un metro y medio. Ese es su tamaño.",
+   "words": [
+    {
+     "t": 16.09,
+     "e": 16.215,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.215,
+     "e": 16.315,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.315,
+     "e": 16.415,
+     "w": "el",
+     "a": [
+      "el"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.415,
+     "e": 16.655,
+     "w": "zorro",
+     "a": [
+      "zorro"
+     ],
+     "k": false
+    },
+    {
+     "t": 16.655,
+     "e": 17.015,
+     "w": "volador",
+     "a": [
+      "volador"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.015,
+     "e": 17.295,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.295,
+     "e": 17.435,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.435,
+     "e": 17.575,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 17.575,
+     "e": 17.955,
+     "w": "zorro:",
+     "a": [
+      "zorro"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.16,
+     "e": 18.295,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.295,
+     "e": 18.475,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 18.475,
+     "e": 19.135,
+     "w": "murciélago,",
+     "a": [
+      "murciélago"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.135,
+     "e": 19.335,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.335,
+     "e": 19.495,
+     "w": "los",
+     "a": [
+      "los"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.495,
+     "e": 19.775,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 19.775,
+     "e": 20.195,
+     "w": "grandes",
+     "a": [
+      "grandes"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.195,
+     "e": 20.435,
+     "w": "del",
+     "a": [
+      "del"
+     ],
+     "k": false
+    },
+    {
+     "t": 20.435,
+     "e": 20.715,
+     "w": "mundo.",
+     "a": [
+      "mundo"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.07,
+     "e": 21.185,
+     "w": "Con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.185,
+     "e": 21.325,
+     "w": "las",
+     "a": [
+      "las"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.325,
+     "e": 21.525,
+     "w": "alas",
+     "a": [
+      "alas"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.525,
+     "e": 21.985,
+     "w": "abiertas",
+     "a": [
+      "abiertas"
+     ],
+     "k": false
+    },
+    {
+     "t": 21.985,
+     "e": 22.245,
+     "w": "puede",
+     "a": [
+      "puede"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.245,
+     "e": 22.565,
+     "w": "medir",
+     "a": [
+      "medir"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.565,
+     "e": 22.845,
+     "w": "cerca",
+     "a": [
+      "cerca"
+     ],
+     "k": false
+    },
+    {
+     "t": 22.845,
+     "e": 23.045,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.045,
+     "e": 23.165,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.165,
+     "e": 23.325,
+     "w": "metro",
+     "a": [
+      "metro"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.325,
+     "e": 23.465,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.465,
+     "e": 23.725,
+     "w": "medio.",
+     "a": [
+      "medio"
+     ],
+     "k": false
+    },
+    {
+     "t": 23.92,
+     "e": 24.115,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.115,
+     "e": 24.255,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.255,
+     "e": 24.355,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 24.355,
+     "e": 25.02,
+     "w": "tamaño.",
+     "a": [
+      "tamaño"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "zorro_volador5",
+   "sfx": [],
+   "start": 24.9,
+   "dur": 2.11,
+   "text": "Pero de noche desaparece por la ventana.",
+   "words": [
+    {
+     "t": 25.02,
+     "e": 25.125,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.125,
+     "e": 25.265,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.265,
+     "e": 25.505,
+     "w": "noche",
+     "a": [
+      "noche"
+     ],
+     "k": false
+    },
+    {
+     "t": 25.505,
+     "e": 26.145,
+     "w": "desaparece",
+     "a": [
+      "desaparece"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.145,
+     "e": 26.305,
+     "w": "por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.305,
+     "e": 26.425,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 26.425,
+     "e": 26.845,
+     "w": "ventana.",
+     "a": [
+      "ventana"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "zorro_volador6",
+   "sfx": [],
+   "start": 27.01,
+   "dur": 10.58,
+   "text": "Es que no come sangre ni bichos: come fruta y néctar. Vuela decenas de kilómetros cada noche buscando árboles con fruta, y ve bien de noche y huele de lejos. Ese es su vuelo.",
+   "words": [
+    {
+     "t": 27.13,
+     "e": 27.225,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.225,
+     "e": 27.325,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.325,
+     "e": 27.445,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.445,
+     "e": 27.665,
+     "w": "come",
+     "a": [
+      "come"
+     ],
+     "k": false
+    },
+    {
+     "t": 27.665,
+     "e": 28.065,
+     "w": "sangre",
+     "a": [
+      "sangre"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.065,
+     "e": 28.285,
+     "w": "ni",
+     "a": [
+      "ni"
+     ],
+     "k": false
+    },
+    {
+     "t": 28.285,
+     "e": 28.725,
+     "w": "bichos:",
+     "a": [
+      "bichos"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.01,
+     "e": 29.205,
+     "w": "come",
+     "a": [
+      "come"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.205,
+     "e": 29.645,
+     "w": "fruta",
+     "a": [
+      "fruta"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.645,
+     "e": 29.785,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 29.785,
+     "e": 30.145,
+     "w": "néctar.",
+     "a": [
+      "néctar"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.405,
+     "e": 30.645,
+     "w": "Vuela",
+     "a": [
+      "vuela"
+     ],
+     "k": false
+    },
+    {
+     "t": 30.645,
+     "e": 31.165,
+     "w": "decenas",
+     "a": [
+      "decenas"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.165,
+     "e": 31.345,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.345,
+     "e": 31.845,
+     "w": "kilómetros",
+     "a": [
+      "kilómetros"
+     ],
+     "k": false
+    },
+    {
+     "t": 31.845,
+     "e": 32.145,
+     "w": "cada",
+     "a": [
+      "cada"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.145,
+     "e": 32.525,
+     "w": "noche",
+     "a": [
+      "noche"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.525,
+     "e": 32.845,
+     "w": "buscando",
+     "a": [
+      "buscando"
+     ],
+     "k": false
+    },
+    {
+     "t": 32.845,
+     "e": 33.425,
+     "w": "árboles",
+     "a": [
+      "árboles"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.425,
+     "e": 33.665,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 33.665,
+     "e": 34.025,
+     "w": "fruta,",
+     "a": [
+      "fruta"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.025,
+     "e": 34.365,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.365,
+     "e": 34.485,
+     "w": "ve",
+     "a": [
+      "ve"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.485,
+     "e": 34.765,
+     "w": "bien",
+     "a": [
+      "bien"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.765,
+     "e": 34.885,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 34.885,
+     "e": 35.205,
+     "w": "noche",
+     "a": [
+      "noche"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.205,
+     "e": 35.505,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.505,
+     "e": 35.785,
+     "w": "huele",
+     "a": [
+      "huele"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.785,
+     "e": 35.885,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 35.885,
+     "e": 36.205,
+     "w": "lejos.",
+     "a": [
+      "lejos"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.65,
+     "e": 36.885,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 36.885,
+     "e": 37.025,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.025,
+     "e": 37.165,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.165,
+     "e": 37.71,
+     "w": "vuelo.",
+     "a": [
+      "vuelo"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "zorro_volador7",
+   "sfx": [],
+   "start": 37.59,
+   "dur": 3.705,
+   "text": "Pero luego lo ves darse vuelta en la cortina, con la cabeza hacia arriba.",
+   "words": [
+    {
+     "t": 37.71,
+     "e": 37.835,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 37.835,
+     "e": 38.055,
+     "w": "luego",
+     "a": [
+      "luego"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.055,
+     "e": 38.195,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.195,
+     "e": 38.335,
+     "w": "ves",
+     "a": [
+      "ves"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.335,
+     "e": 38.715,
+     "w": "darse",
+     "a": [
+      "darse"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.715,
+     "e": 38.955,
+     "w": "vuelta",
+     "a": [
+      "vuelta"
+     ],
+     "k": false
+    },
+    {
+     "t": 38.955,
+     "e": 39.115,
+     "w": "en",
+     "a": [
+      "en"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.115,
+     "e": 39.215,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.215,
+     "e": 39.695,
+     "w": "cortina,",
+     "a": [
+      "cortina"
+     ],
+     "k": false
+    },
+    {
+     "t": 39.695,
+     "e": 40.055,
+     "w": "con",
+     "a": [
+      "con"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.055,
+     "e": 40.195,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.195,
+     "e": 40.535,
+     "w": "cabeza",
+     "a": [
+      "cabeza"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.535,
+     "e": 40.775,
+     "w": "hacia",
+     "a": [
+      "hacia"
+     ],
+     "k": false
+    },
+    {
+     "t": 40.775,
+     "e": 41.095,
+     "w": "arriba.",
+     "a": [
+      "arriba"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "zorro_volador8",
+   "sfx": [],
+   "start": 41.295,
+   "dur": 6.315,
+   "text": "Es que duerme colgado de cabeza, pero para hacer pis se da vuelta. Si no, se mojaría él mismo. Ese es su baño.",
+   "words": [
+    {
+     "t": 41.415,
+     "e": 41.535,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.535,
+     "e": 41.655,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.655,
+     "e": 41.875,
+     "w": "duerme",
+     "a": [
+      "duerme"
+     ],
+     "k": false
+    },
+    {
+     "t": 41.875,
+     "e": 42.315,
+     "w": "colgado",
+     "a": [
+      "colgado"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.315,
+     "e": 42.495,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 42.495,
+     "e": 42.875,
+     "w": "cabeza,",
+     "a": [
+      "cabeza"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.085,
+     "e": 43.245,
+     "w": "pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.245,
+     "e": 43.485,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.485,
+     "e": 43.685,
+     "w": "hacer",
+     "a": [
+      "hacer"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.685,
+     "e": 43.905,
+     "w": "pis",
+     "a": [
+      "pis"
+     ],
+     "k": false
+    },
+    {
+     "t": 43.905,
+     "e": 44.285,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.285,
+     "e": 44.385,
+     "w": "da",
+     "a": [
+      "da"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.385,
+     "e": 44.665,
+     "w": "vuelta.",
+     "a": [
+      "vuelta"
+     ],
+     "k": false
+    },
+    {
+     "t": 44.99,
+     "e": 45.145,
+     "w": "Si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.145,
+     "e": 45.305,
+     "w": "no,",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.585,
+     "e": 45.665,
+     "w": "se",
+     "a": [
+      "se"
+     ],
+     "k": false
+    },
+    {
+     "t": 45.665,
+     "e": 46.045,
+     "w": "mojaría",
+     "a": [
+      "mojaría"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.045,
+     "e": 46.165,
+     "w": "él",
+     "a": [
+      "él"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.165,
+     "e": 46.385,
+     "w": "mismo.",
+     "a": [
+      "mismo"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.76,
+     "e": 46.955,
+     "w": "Ese",
+     "a": [
+      "ese"
+     ],
+     "k": false
+    },
+    {
+     "t": 46.955,
+     "e": 47.075,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.075,
+     "e": 47.175,
+     "w": "su",
+     "a": [
+      "su"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.175,
+     "e": 47.455,
+     "w": "baño.",
+     "a": [
+      "baño"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "zorro_volador9",
+   "sfx": [],
+   "start": 47.61,
+   "dur": 2.025,
+   "text": "Pero lo más importante es lo que deja atrás.",
+   "words": [
+    {
+     "t": 47.73,
+     "e": 47.855,
+     "w": "Pero",
+     "a": [
+      "pero"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.855,
+     "e": 47.955,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 47.955,
+     "e": 48.135,
+     "w": "más",
+     "a": [
+      "más"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.135,
+     "e": 48.655,
+     "w": "importante",
+     "a": [
+      "importante"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.655,
+     "e": 48.975,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 48.975,
+     "e": 49.115,
+     "w": "lo",
+     "a": [
+      "lo"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.115,
+     "e": 49.235,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.235,
+     "e": 49.475,
+     "w": "deja",
+     "a": [
+      "deja"
+     ],
+     "k": false
+    },
+    {
+     "t": 49.475,
+     "e": 49.755,
+     "w": "atrás.",
+     "a": [
+      "atrás"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "zorro_volador10",
+   "sfx": [],
+   "start": 49.635,
+   "dur": 6.935,
+   "text": "Es que al comer fruta suelta semillas y polen por donde vuela. Muchos árboles de la selva dependen de él para existir.",
+   "words": [
+    {
+     "t": 49.755,
+     "e": 50.335,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.335,
+     "e": 50.455,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.455,
+     "e": 50.535,
+     "w": "al",
+     "a": [
+      "al"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.535,
+     "e": 50.755,
+     "w": "comer",
+     "a": [
+      "comer"
+     ],
+     "k": false
+    },
+    {
+     "t": 50.755,
+     "e": 51.215,
+     "w": "fruta",
+     "a": [
+      "fruta"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.375,
+     "e": 51.675,
+     "w": "suelta",
+     "a": [
+      "suelta"
+     ],
+     "k": false
+    },
+    {
+     "t": 51.675,
+     "e": 52.215,
+     "w": "semillas",
+     "a": [
+      "semillas"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.215,
+     "e": 52.395,
+     "w": "y",
+     "a": [
+      "y"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.395,
+     "e": 52.815,
+     "w": "polen",
+     "a": [
+      "polen"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.815,
+     "e": 52.955,
+     "w": "por",
+     "a": [
+      "por"
+     ],
+     "k": false
+    },
+    {
+     "t": 52.955,
+     "e": 53.135,
+     "w": "donde",
+     "a": [
+      "donde"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.135,
+     "e": 53.515,
+     "w": "vuela.",
+     "a": [
+      "vuela"
+     ],
+     "k": false
+    },
+    {
+     "t": 53.73,
+     "e": 54.075,
+     "w": "Muchos",
+     "a": [
+      "muchos"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.075,
+     "e": 54.435,
+     "w": "árboles",
+     "a": [
+      "árboles"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.435,
+     "e": 54.595,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.595,
+     "e": 54.695,
+     "w": "la",
+     "a": [
+      "la"
+     ],
+     "k": false
+    },
+    {
+     "t": 54.695,
+     "e": 55.075,
+     "w": "selva",
+     "a": [
+      "selva"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.075,
+     "e": 55.615,
+     "w": "dependen",
+     "a": [
+      "dependen"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.615,
+     "e": 55.715,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.715,
+     "e": 55.875,
+     "w": "él",
+     "a": [
+      "él"
+     ],
+     "k": false
+    },
+    {
+     "t": 55.875,
+     "e": 56.055,
+     "w": "para",
+     "a": [
+      "para"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.055,
+     "e": 56.69,
+     "w": "existir.",
+     "a": [
+      "existir"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  },
+  {
+   "scene": "zorro_volador11",
+   "sfx": [],
+   "start": 56.57,
+   "dur": 7.17,
+   "text": "Así que si tu tío te regala un zorro volador… no es un vampiro. Es un jardinero que trabaja de noche.",
+   "words": [
+    {
+     "t": 56.69,
+     "e": 56.855,
+     "w": "Así",
+     "a": [
+      "así"
+     ],
+     "k": false
+    },
+    {
+     "t": 56.855,
+     "e": 57.035,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.035,
+     "e": 57.315,
+     "w": "si",
+     "a": [
+      "si"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.315,
+     "e": 57.455,
+     "w": "tu",
+     "a": [
+      "tu"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.455,
+     "e": 57.715,
+     "w": "tío",
+     "a": [
+      "tío"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.715,
+     "e": 57.835,
+     "w": "te",
+     "a": [
+      "te"
+     ],
+     "k": false
+    },
+    {
+     "t": 57.835,
+     "e": 58.215,
+     "w": "regala",
+     "a": [
+      "regala"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.215,
+     "e": 58.375,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.375,
+     "e": 58.735,
+     "w": "zorro",
+     "a": [
+      "zorro"
+     ],
+     "k": false
+    },
+    {
+     "t": 58.735,
+     "e": 59.215,
+     "w": "volador…",
+     "a": [
+      "volador"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.535,
+     "e": 59.715,
+     "w": "no",
+     "a": [
+      "no"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.715,
+     "e": 59.855,
+     "w": "es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.855,
+     "e": 59.975,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 59.975,
+     "e": 60.415,
+     "w": "vampiro.",
+     "a": [
+      "vampiro"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.73,
+     "e": 60.845,
+     "w": "Es",
+     "a": [
+      "es"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.845,
+     "e": 60.945,
+     "w": "un",
+     "a": [
+      "un"
+     ],
+     "k": false
+    },
+    {
+     "t": 60.945,
+     "e": 61.505,
+     "w": "jardinero",
+     "a": [
+      "jardinero"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.505,
+     "e": 61.625,
+     "w": "que",
+     "a": [
+      "que"
+     ],
+     "k": false
+    },
+    {
+     "t": 61.625,
+     "e": 62.125,
+     "w": "trabaja",
+     "a": [
+      "trabaja"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.125,
+     "e": 62.185,
+     "w": "de",
+     "a": [
+      "de"
+     ],
+     "k": false
+    },
+    {
+     "t": 62.185,
+     "e": 62.385,
+     "w": "noche.",
+     "a": [
+      "noche"
+     ],
+     "k": false
+    }
+   ],
+   "escena": null
+  }
+ ],
+ "estilo": {
+  "subtitulos": false
+ }
+}
