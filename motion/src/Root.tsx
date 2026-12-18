@@ -47,6 +47,7 @@ import {DURACION_LECHUZA, LechuzaVideo} from './ilustra/Lechuza';
 import {DURACION_NUTRIA, NutriaVideo} from './ilustra/Nutria';
 import {DURACION_ARMADILLO, DURACION_ARMADILLO_EXTRA, ArmadilloVideo, ArmadilloProximo, ArmadilloFicha, ArmadilloIlustrado} from './ilustra/Armadillo';
 import {DURACION_OSO_HORMIGUERO, OsoHormigueroIlustrado} from './ilustra/OsoHormiguero';
+import {DURACION_PUERCOESPIN, PuercoespinIlustrado} from './ilustra/Puercoespin';
 import {DURACION_CAPIBARA, CapibaraVideo} from './ilustra/Capibara';
 
 for (const [archivo, peso] of [
@@ -112,6 +113,7 @@ export const Root: React.FC = () => (
     <Composition id="megalodon" component={MegalodonVideo} durationInFrames={Math.ceil(DURACION_MEGALODON * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="lechuza" component={LechuzaVideo} durationInFrames={Math.ceil(DURACION_LECHUZA * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="nutria" component={NutriaVideo} durationInFrames={Math.ceil(DURACION_NUTRIA * FPS)} fps={FPS} width={W} height={H} />
+    <Composition id="puercoespin" component={PuercoespinIlustrado} durationInFrames={Math.ceil(DURACION_PUERCOESPIN * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="osoHormiguero" component={OsoHormigueroIlustrado} durationInFrames={Math.ceil(DURACION_OSO_HORMIGUERO * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="armadillo" component={ArmadilloVideo} durationInFrames={Math.ceil(DURACION_ARMADILLO * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="armadilloProximo" component={ArmadilloProximo} durationInFrames={Math.ceil(DURACION_ARMADILLO_EXTRA * FPS)} fps={FPS} width={W} height={H} />

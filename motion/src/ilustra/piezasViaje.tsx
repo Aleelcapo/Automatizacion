@@ -182,8 +182,8 @@ export const Perro: React.FC<{t: number; anda?: number; olfatea?: number; susto?
           </group>
         ))}
         {pinchado > 0.01 &&
-          [0, 1, 2].map((i) => (
-            <group key={i} position={[0.2 + i * 0.015, -0.03 + (i - 1) * 0.03, (i - 1) * 0.04]} rotation={[(i - 1) * 0.5, (i - 1) * 0.3, 0.2 + i * 0.25]} scale={pinchado}>
+          [0, 1, 2, 3, 4].map((i) => (
+            <group key={i} position={[0.17 + (i % 3) * 0.02, -0.05 + (i % 3) * 0.035, (i - 2) * 0.03]} rotation={[(i - 2) * 0.35, (i - 2) * 0.25, 0.1 + (i % 3) * 0.3]} scale={pinchado * 1.5}>
               <P geo={cil(0.006, 0.006, 0.16, 6)} color="#1e1a18" position={[0.08, 0, 0]} rotation={[0, 0, Math.PI / 2]} linea={0} silueta={0.6} />
               <P geo={cil(0.006, 0.006, 0.05, 6)} color="#f4f0e6" position={[0.13, 0, 0]} rotation={[0, 0, Math.PI / 2]} linea={0} silueta={0.6} />
             </group>

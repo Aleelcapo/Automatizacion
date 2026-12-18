@@ -902,24 +902,24 @@ const LupaGarra: React.FC<{t: number}> = ({t}) => {
   const cota = ventana(t, ev.largas - 0.2, ev.gastarlas + 0.2, 0.2);
   return (
     <Lupa t={t} t0={t0} t1={t1} x={540} y={400} r={250} punta={enPantalla(t, t0, t1, [0.33, 0.02, 0.16])}>
-      <rect x={-10} y={70} width={70} height={60} fill="#ebe4d4" />
-      <rect x={20} y={64} width={22} height={72} fill="#23201e" />
-      <ellipse cx={82} cy={104} rx={46} ry={34} fill="#ebe4d4" stroke="#3a332c" strokeWidth={4} />
+      <rect x={-10} y={72} width={50} height={56} fill="#ebe4d4" />
+      <rect x={8} y={66} width={20} height={68} fill="#23201e" />
+      <ellipse cx={60} cy={102} rx={42} ry={32} fill="#ebe4d4" stroke="#3a332c" strokeWidth={4} />
       {[0, 1, 2].map((k) => {
-        const by = 86 + k * 17;
-        const L = k === 1 ? 88 : 72;
+        const by = 86 + k * 16;
+        const L = k === 1 ? 86 : 72;
         return (
-          <g key={k} transform={`rotate(${ang + (k - 1) * 4} 118 ${by})`}>
-            <path d={`M118 ${by - 7} C ${118 + L * 0.5} ${by - 14}, ${118 + L * 0.9} ${by - 2}, ${118 + L} ${by + 14} C ${118 + L * 0.8} ${by + 4}, ${118 + L * 0.45} ${by + 4}, 118 ${by + 7} Z`} fill="#3a3028" stroke="#16171c" strokeWidth={3} strokeLinejoin="round" />
+          <g key={k} transform={`rotate(${ang + (k - 1) * 4} 94 ${by})`}>
+            <path d={`M94 ${by - 7} C ${94 + L * 0.5} ${by - 14}, ${94 + L * 0.9} ${by - 2}, ${94 + L} ${by + 14} C ${94 + L * 0.8} ${by + 4}, ${94 + L * 0.45} ${by + 4}, 94 ${by + 7} Z`} fill="#3a3028" stroke="#16171c" strokeWidth={3} strokeLinejoin="round" />
           </g>
         );
       })}
       {cota > 0.01 && (
         <g opacity={cota}>
-          <line x1={118} y1={150} x2={206} y2={150} stroke="#d8402e" strokeWidth={5} />
-          <line x1={118} y1={140} x2={118} y2={160} stroke="#d8402e" strokeWidth={5} />
-          <line x1={196} y1={140} x2={196} y2={160} stroke="#d8402e" strokeWidth={5} />
-          <text x={150} y={182} textAnchor="middle" fontSize={26} fontWeight={900} fontFamily="sans-serif" fill="#d8402e">10 cm</text>
+          <line x1={94} y1={140} x2={180} y2={140} stroke="#d8402e" strokeWidth={5} />
+          <line x1={94} y1={130} x2={94} y2={150} stroke="#d8402e" strokeWidth={5} />
+          <line x1={180} y1={130} x2={180} y2={150} stroke="#d8402e" strokeWidth={5} />
+          <text x={137} y={172} textAnchor="middle" fontSize={28} fontWeight={900} fontFamily="sans-serif" fill="#d8402e">10 cm</text>
         </g>
       )}
     </Lupa>
