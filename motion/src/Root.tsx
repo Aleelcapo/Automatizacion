@@ -118,7 +118,7 @@ export const Root: React.FC = () => (
     <Composition id="armadilloIlustrado" component={ArmadilloIlustrado} durationInFrames={Math.ceil(DURACION_ARMADILLO * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="armadilloFicha" component={ArmadilloFicha} durationInFrames={Math.ceil(DURACION_ARMADILLO_EXTRA * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="tapir" component={TapirVideo} durationInFrames={Math.ceil(DURACION_TAPIR * FPS)} fps={FPS} width={W} height={H} />
-    <Composition id="zorro_volador" component={ZorroVoladorVideo} durationInFrames={Math.ceil(DURACION_ZORRO_VOLADOR * FPS)} fps={FPS} width={W} height={H} />
+    <Composition id="zorro-volador" component={ZorroVoladorVideo} durationInFrames={Math.ceil(DURACION_ZORRO_VOLADOR * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="capibara" component={CapibaraVideo} durationInFrames={Math.ceil(DURACION_CAPIBARA * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="extintor" component={ExtintorVideo} durationInFrames={Math.ceil(DURACION_EXTINTOR * FPS)} fps={FPS} width={W} height={H} />
   </>

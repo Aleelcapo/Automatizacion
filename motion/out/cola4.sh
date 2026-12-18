@@ -3,7 +3,7 @@
 cd /home/user/Automatizacion/motion
 find /tmp -maxdepth 1 -name "remotion-webpack-bundle-*" -mmin +150 -exec rm -rf {} + 2>/dev/null
 export REMOTION_BROWSER=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell
-LISTA="tapir:tapir:65_Mascotas_Tapir zorro_volador:zorro_volador:66_Mascotas_Zorro_Volador"
+LISTA="tapir:tapir:65_Mascotas_Tapir zorro-volador:zorro_volador:66_Mascotas_Zorro_Volador"
 TROZO=360
 for item in $LISTA; do
   IFS=: read c d n <<< "$item"

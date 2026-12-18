@@ -736,6 +736,16 @@ const Escena: React.FC<{t: number}> = ({t}) => {
       ],
       0.7,
     );
+    return (
+      <ConAcabado ilustrado>
+        <Camara {...tele(cam, 1.9)} />
+        {luz}
+        <PostAO radio={0.4} fuerza={0.35} />
+        <Patio t={t} roto={0} sucia={0} cubeta={0} piscina={0} />
+        {cosas}
+        <Efectos3D t={t} tr={tr} />
+      </ConAcabado>
+    );
   } else if (!enSelva(tr)) {
     // patio
     if (tr === 'patio') {
