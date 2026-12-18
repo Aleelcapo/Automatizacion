@@ -133,7 +133,68 @@ def temblor(d=1.5):
     return 0.06 * np.sin(2 * np.pi * 330 * t) * (0.5 + 0.5 * np.sin(2 * np.pi * 14 * t)) * np.minimum(1, t / 0.2) * np.minimum(1, (d - t) / 0.3)
 
 
-FX = dict(paso=paso, pasos=pasos_rapidos, carton=carton, olfateo=olfateo, bufido=bufido, lamida=lamida, crujido=crujido, clank=clank, chispas=chispas,
+def ronquido(d=2.4):
+    t = t_(d)
+    y = np.zeros(len(t))
+    for k in range(int(d / 1.2)):
+        i = int(k * 1.2 * SR)
+        n = int(0.7 * SR)
+        tt = t_(0.7)
+        s = lowpass(ruido(0.7), 400) * np.sin(np.pi * tt / 0.7) ** 2 * (0.6 + 0.4 * np.sin(2 * np.pi * 28 * tt))
+        y[i:i + n] += 0.6 * s[: len(y) - i]
+    return y
+
+
+def bramido():
+    """Bramido grave del koala: ronquido que sube y baja."""
+    d = 1.1
+    t = t_(d)
+    f = 70 + 25 * np.sin(np.pi * t / d)
+    s = np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.6 * np.sign(np.sin(2 * np.pi * np.cumsum(f * 2) / SR)) * 0.3
+    am = (0.55 + 0.45 * np.sin(2 * np.pi * 9 * t)) * np.sin(np.pi * t / d)
+    return 0.4 * lowpass(s * am, 900)
+
+
+def vidrio():
+    """Chirrido de mano contra el vidrio."""
+    d = 0.45
+    t = t_(d)
+    f = 1300 + 500 * np.sin(2 * np.pi * 3 * t)
+    return 0.18 * np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * t / d) * (0.6 + 0.4 * np.sin(2 * np.pi * 60 * t))
+
+
+def fuego(d=3.0):
+    t = t_(d)
+    base = lowpass(ruido(d), 700) * 0.4
+    y = base * np.minimum(1, t / 0.5) * np.minimum(1, (d - t) / 0.6)
+    for k in range(int(d * 14)):
+        i = int(rng.uniform(0, d - 0.03) * SR)
+        c = ruido(0.02) * np.exp(-t_(0.02) * 250)
+        y[i:i + len(c)] += 0.35 * c
+    return y
+
+
+def arbol_cae():
+    d = 1.4
+    y = np.zeros(int(d * SR))
+    c = crujido() * 1.4
+    y[: len(c)] += c[: len(y)]
+    th = thud() * 1.5
+    i = int(0.85 * SR)
+    y[i:i + len(th)] += th[: len(y) - i]
+    return y
+
+
+def tictac(d=1.6):
+    y = np.zeros(int(d * SR))
+    for k in range(int(d / 0.12)):
+        c = np.sin(2 * np.pi * (2600 if k % 2 else 1900) * t_(0.02)) * np.exp(-t_(0.02) * 300)
+        i = int(k * 0.12 * SR)
+        y[i:i + len(c)] += 0.3 * c
+    return y
+
+
+FX = dict(ronquido=ronquido, bramido=bramido, vidrio=vidrio, fuego=fuego, arbol_cae=arbol_cae, tictac=tictac, paso=paso, pasos=pasos_rapidos, carton=carton, olfateo=olfateo, bufido=bufido, lamida=lamida, crujido=crujido, clank=clank, chispas=chispas,
           viento=viento, castaneo=castaneo, clic=clic, calido=zumbido_calido, frenada=frenada, temblor=temblor, pop=pop, thud=thud, whoosh=whoosh)
 
 

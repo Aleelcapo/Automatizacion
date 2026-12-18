@@ -3,7 +3,7 @@
 cd /home/user/Automatizacion/motion
 find /tmp -maxdepth 1 -name "remotion-webpack-bundle-*" -mmin +150 -exec rm -rf {} + 2>/dev/null
 export REMOTION_BROWSER=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell
-LISTA="dragon:dragon:42_Mascotas_Dragon_Barbudo kinkaju:kinkaju:43_Mascotas_Kinkaju piton:piton:44_Mascotas_Piton_Real tarantula:tarantula:45_Mascotas_Tarantula titi:titi:46_Mascotas_Titi coati:coati:47_Mascotas_Coati cacatua:cacatua:48_Mascotas_Cacatua megalodon:megalodon:49_Mascotas_Megalodon lechuza:lechuza:53_Mascotas_Lechuza nutria:nutria:54_Mascotas_Nutria armadillo:armadillo:58_Mascotas_Armadillo"
+LISTA="dragon:dragon:42_Mascotas_Dragon_Barbudo kinkaju:kinkaju:43_Mascotas_Kinkaju piton:piton:44_Mascotas_Piton_Real tarantula:tarantula:45_Mascotas_Tarantula titi:titi:46_Mascotas_Titi coati:coati:47_Mascotas_Coati cacatua:cacatua:48_Mascotas_Cacatua megalodon:megalodon:49_Mascotas_Megalodon lechuza:lechuza:53_Mascotas_Lechuza nutria:nutria:54_Mascotas_Nutria armadillo:armadillo:58_Mascotas_Armadillo koala:koala:59_Mascotas_Koala"
 TROZO=360
 for item in $LISTA; do
   IFS=: read c d n <<< "$item"
@@ -22,8 +22,9 @@ for item in $LISTA; do
   done
   L=out/${c}_hqlista.txt; : > $L
   for ((p=1; p<=np; p++)); do echo "file '$PWD/out/${c}_hq$p.mp4'" >> $L; done
-  ffmpeg -y -loglevel error -f concat -safe 0 -i $L -i public/$d/voz.wav -i public/$d/musica.wav \
-    -filter_complex "[0:v]scale=1080:1920:flags=lanczos[v];[1:a][2:a]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]" \
+  if [ -f public/$d/efectos.wav ]; then EF="-i public/$d/efectos.wav"; MZ="[3:a]volume=0.55[e];[1:a][2:a][e]amix=inputs=3:normalize=0:duration=first"; else EF=""; MZ="[1:a][2:a]amix=inputs=2:normalize=0"; fi
+  ffmpeg -y -loglevel error -f concat -safe 0 -i $L -i public/$d/voz.wav -i public/$d/musica.wav $EF \
+    -filter_complex "[0:v]scale=1080:1920:flags=lanczos[v];$MZ,loudnorm=I=-14:TP=-1.5:LRA=11[a]" \
     -map "[v]" -map "[a]" -c:v libx264 -crf 16 -preset slow -pix_fmt yuv420p -ar 48000 -c:a aac -b:a 192k -movflags +faststart -shortest \
     ../entregas/videos/$n.mp4 && echo "ARMADO $n"
   exit 0
