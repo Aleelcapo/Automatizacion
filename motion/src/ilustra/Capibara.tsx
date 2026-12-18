@@ -197,7 +197,7 @@ export const Capibara: React.FC<{
 
 // ---------- patio ----------
 let _pasto: THREE.CanvasTexture | null = null;
-const texPasto2 = () =>
+export const texPasto2 = () =>
   (_pasto ??= canvasTex(
     1024,
     1024,

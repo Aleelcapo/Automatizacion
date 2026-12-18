@@ -137,6 +137,163 @@ FX = dict(paso=paso, pasos=pasos_rapidos, carton=carton, olfateo=olfateo, bufido
           viento=viento, castaneo=castaneo, clic=clic, calido=zumbido_calido, frenada=frenada, temblor=temblor, pop=pop, thud=thud, whoosh=whoosh)
 
 
+# ---------- tanda 31-38 (oso hormiguero, puercoespín) ----------
+def ruedas(d=2.4):
+    """Jaula con rueditas rodando sobre el pasto/piso."""
+    t = t_(d)
+    n = ruido(d)
+    y = lowpass(n, 260) * (0.7 + 0.3 * np.sin(2 * np.pi * 7 * t))
+    for k in range(int(d / 0.21)):
+        c = ruido(0.02) * np.exp(-t_(0.02) * 200)
+        i = int(k * 0.21 * SR)
+        y[i:i + len(c)] += 0.25 * c[: len(y) - i]
+    return 0.9 * y * np.minimum(1, t / 0.2) * np.minimum(1, (d - t) / 0.3)
+
+
+def tijera():
+    """Dos cortes de tijera (garras)."""
+    y = np.zeros(int(0.45 * SR))
+    for k, f in enumerate((3200, 2700)):
+        d = 0.09
+        t = t_(d)
+        n = ruido(d)
+        c = (n - lowpass(n, 2500)) * np.exp(-t * 35) * 0.5 + 0.25 * np.sin(2 * np.pi * f * t) * np.exp(-t * 50)
+        i = int(k * 0.2 * SR)
+        y[i:i + len(c)] += c
+    return y
+
+
+def lenguetazos(d=1.6, cada=0.4):
+    """Lengua que entra y sale rápido (2,5 veces por segundo)."""
+    y = np.zeros(int(d * SR))
+    for k in range(int(d / cada)):
+        s = lamida()
+        i = int(k * cada * SR)
+        y[i:i + len(s)] += s[: len(y) - i] * (1 if k % 2 == 0 else 0.8)
+    return y
+
+
+def conteo(d=1.2):
+    """Clics del contador que se aceleran."""
+    y = np.zeros(int(d * SR))
+    tt = 0.0
+    k = 0
+    while tt < d - 0.05:
+        c = clic() * 0.5
+        i = int(tt * SR)
+        y[i:i + len(c)] += c[: len(y) - i]
+        tt += max(0.03, 0.14 * (1 - tt / d))
+        k += 1
+    return y
+
+
+def tictac(d=2.4):
+    y = np.zeros(int(d * SR))
+    for k in range(int(d / 0.5)):
+        dd = 0.04
+        t = t_(dd)
+        f = 1900 if k % 2 == 0 else 1500
+        c = 0.35 * np.sin(2 * np.pi * f * t) * np.exp(-t * 120) + 0.15 * ruido(dd) * np.exp(-t * 300)
+        i = int(k * 0.5 * SR)
+        y[i:i + len(c)] += c
+    return y
+
+
+def gruñido(d=1.1):
+    t = t_(d)
+    f = 85 + 12 * np.sin(2 * np.pi * 3 * t)
+    s = np.sin(2 * np.pi * np.cumsum(f) / SR)
+    s = np.sign(s) * np.abs(s) ** 0.5
+    n = lowpass(ruido(d), 700)
+    return 0.32 * (s * 0.7 + n * 0.8) * (0.6 + 0.4 * np.abs(np.sin(2 * np.pi * 9 * t))) * np.minimum(1, t / 0.08) * np.minimum(1, (d - t) / 0.3)
+
+
+def sonajero(d=1.0):
+    """Púas huecas que chocan: sonajero/maracas."""
+    y = np.zeros(int(d * SR))
+    for k in range(int(d * 70)):
+        tt = rng.uniform(0, d - 0.03)
+        dd = 0.018
+        t = t_(dd)
+        n = ruido(dd)
+        c = (n - lowpass(n, 3000)) * np.exp(-t * 260) * 0.45 + 0.12 * np.sin(2 * np.pi * rng.uniform(1800, 3200) * t) * np.exp(-t * 200)
+        i = int(tt * SR)
+        y[i:i + len(c)] += c * (0.5 + 0.5 * np.sin(np.pi * tt / d))
+    return y
+
+
+def maracas(d=2.0):
+    """Sacudidas rítmicas de la cola (ch-ch-ch)."""
+    y = np.zeros(int(d * SR))
+    for k in range(int(d / 0.14)):
+        s = sonajero(0.1) * 1.4
+        i = int(k * 0.14 * SR)
+        y[i:i + len(s)] += s[: len(y) - i]
+    return y
+
+
+def gemido():
+    """Perro que se pincha: ¡auch! agudo."""
+    d = 0.55
+    t = t_(d)
+    f = 1100 + 500 * np.exp(-t * 8) - 300 * (t / d)
+    s = np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.3 * np.sin(4 * np.pi * np.cumsum(f) / SR)
+    return 0.22 * s * np.minimum(1, t / 0.015) * np.exp(-t * 3.5) * (1 + 0.2 * np.sin(2 * np.pi * 30 * t))
+
+
+def ladrido():
+    d = 0.3
+    t = t_(d)
+    f = 420 * np.exp(-t * 3) + 200
+    s = np.sin(2 * np.pi * np.cumsum(f) / SR)
+    n = lowpass(ruido(d), 2200)
+    y = (0.6 * np.sign(s) * np.abs(s) ** 0.6 + 0.5 * n) * np.minimum(1, t / 0.01) * np.exp(-t * 14)
+    return 0.4 * y
+
+
+def raspa():
+    """Plato que se arrastra por el piso."""
+    d = 0.45
+    t = t_(d)
+    n = ruido(d)
+    return 0.35 * (lowpass(n, 1600) - lowpass(n, 400)) * np.sin(np.pi * t / d) * (0.7 + 0.3 * np.sin(2 * np.pi * 40 * t))
+
+
+def error():
+    """Zumbido de 'no' (tacha roja)."""
+    d = 0.35
+    t = t_(d)
+    s = np.sign(np.sin(2 * np.pi * 150 * t)) * 0.5 + np.sign(np.sin(2 * np.pi * 157 * t)) * 0.5
+    return 0.12 * lowpass(s, 1800) * np.minimum(1, t / 0.01) * np.minimum(1, (d - t) / 0.05)
+
+
+def roer(d=1.5):
+    """Dientes que roen un hueso: crujidos seguidos."""
+    y = np.zeros(int(d * SR))
+    for k in range(int(d / 0.12)):
+        s = crujido() * 0.6
+        i = int(k * 0.12 * SR)
+        y[i:i + len(s)] += s[: len(y) - i]
+    return y
+
+
+def brillo():
+    """Destello suave (algo que se repara o crece)."""
+    d = 0.9
+    t = t_(d)
+    y = sum(np.sin(2 * np.pi * f * t) * np.exp(-np.maximum(0, t - k * 0.08) * 6) * (t > k * 0.08) for k, f in enumerate((1568, 2093, 2637, 3136)))
+    return 0.07 * y
+
+
+def crack_():
+    from musica import crack
+    return crack() * 0.7
+
+
+FX.update(ruedas=ruedas, tijera=tijera, lenguetazos=lenguetazos, conteo=conteo, tictac=tictac, gruñido=gruñido, sonajero=sonajero, maracas=maracas, gemido=gemido, ladrido=ladrido,
+          raspa=raspa, error=error, roer=roer, brillo=brillo, crack=crack_)
+
+
 def main(gid):
     data = json.load(open(os.path.join(ROOT, 'src', 'data', gid + '.json')))
     cues = json.load(open(os.path.join(ROOT, 'guiones', gid + '_efectos.json')))
