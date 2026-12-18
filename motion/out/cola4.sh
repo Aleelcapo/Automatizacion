@@ -15,8 +15,9 @@ for item in $LISTA; do
   for ((p=1; p<=np; p++)); do
     if [ ! -f out/${c}_hq$p.mp4 ]; then
       a=$(( (p-1)*TROZO )); b=$(( p*TROZO-1 )); [ $b -ge $dur ] && b=$((dur-1))
-      npx remotion render src/index.ts $c out/${c}_tmp.mp4 --frames=$a-$b --gl=swangle --scale=2 --crf=14 --bundle-cache=false --timeout=240000 --log=error > out/${c}_hq$p.txt 2>&1 \
-        && mv out/${c}_tmp.mp4 out/${c}_hq$p.mp4 && echo "PARTE $c $p/$np ($a-$b)" || { cp out/${c}_hq$p.txt out/${c}_hq$p.fallo_$(date +%H%M).txt; echo "FALLO $c $p"; }
+      npx remotion render src/index.ts $c out/${c}_tmp.mp4 --frames=$a-$b --gl=swangle --scale=2 --crf=14 --bundle-cache=false --concurrency=1 --timeout=240000 --log=error > out/${c}_hq$p.txt 2>&1 \
+        && ! grep -qE "Shader Error|CONTEXT_LOST|context lost" out/${c}_hq$p.txt \
+        && mv out/${c}_tmp.mp4 out/${c}_hq$p.mp4 && echo "PARTE $c $p/$np ($a-$b)" || { rm -f out/${c}_tmp.mp4; cp out/${c}_hq$p.txt out/${c}_hq$p.fallo_$(date +%H%M).txt; echo "FALLO $c $p"; }
       exit 0
     fi
   done
