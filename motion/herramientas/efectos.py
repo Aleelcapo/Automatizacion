@@ -9,7 +9,7 @@ import sys, os, json
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from musica import SR, ROOT, t_, env, lowpass, pop, thud, whoosh, write_wav, strip  # noqa: E402
+from musica import SR, ROOT, t_, env, lowpass, pop, thud, whoosh, write_wav, strip, crack, splash  # noqa: E402
 
 rng = np.random.default_rng(23)
 
@@ -133,7 +133,85 @@ def temblor(d=1.5):
     return 0.06 * np.sin(2 * np.pi * 330 * t) * (0.5 + 0.5 * np.sin(2 * np.pi * 14 * t)) * np.minimum(1, t / 0.2) * np.minimum(1, (d - t) / 0.3)
 
 
-FX = dict(paso=paso, pasos=pasos_rapidos, carton=carton, olfateo=olfateo, bufido=bufido, lamida=lamida, crujido=crujido, clank=clank, chispas=chispas,
+def trino(d=0.9):
+    """Canto de rana dardo: zumbido de pulsos agudos y rápidos."""
+    t = t_(d)
+    pulsos = (np.sin(2 * np.pi * 16 * t) > 0.2).astype(float)
+    pulsos = lowpass(pulsos, 120)
+    y = np.sin(2 * np.pi * 2900 * t + 0.6 * np.sin(2 * np.pi * 16 * t)) + 0.4 * np.sin(2 * np.pi * 5800 * t)
+    return 0.14 * y * pulsos * np.minimum(1, t / 0.05) * np.minimum(1, (d - t) / 0.12)
+
+
+def chillido():
+    """Llamado de mono capuchino: chillidos cortos que suben y bajan."""
+    y = np.zeros(int(0.9 * SR))
+    for k, (f0, f1) in enumerate(((900, 1700), (1100, 2100), (1500, 900))):
+        d = 0.2
+        t = t_(d)
+        f = f0 + (f1 - f0) * t / d
+        ph = 2 * np.pi * np.cumsum(f) / SR
+        s = (np.sin(ph) + 0.45 * np.sin(2 * ph) + 0.2 * np.sin(3 * ph)) * np.sin(np.pi * t / d) ** 1.5
+        i = int(k * 0.25 * SR)
+        y[i:i + len(s)] += 0.16 * s
+    return y
+
+
+def grito():
+    """Grito largo de mono estresado."""
+    d = 0.8
+    t = t_(d)
+    f = 1300 + 500 * np.sin(np.pi * t / d) + 60 * np.sin(2 * np.pi * 9 * t)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    y = (np.sin(ph) + 0.5 * np.sin(2 * ph) + 0.3 * np.sin(3 * ph)) + 0.15 * ruido(d)
+    return 0.15 * y * np.minimum(1, t / 0.04) * np.minimum(1, (d - t) / 0.15)
+
+
+def vidrio():
+    """Plato o frasco que se rompe: golpe, crujido y pedacitos agudos."""
+    d = 1.0
+    t = t_(d)
+    y = 0.6 * crack()[: len(t)]
+    for k in range(8):
+        f = 3000 + rng.random() * 3500
+        t0 = 0.02 + rng.random() * 0.5
+        c = np.sin(2 * np.pi * f * t_(0.25)) * np.exp(-t_(0.25) * 25)
+        i = int(t0 * SR)
+        y[i:i + len(c)] += 0.12 * c[: len(y) - i]
+    return y
+
+
+def nuez():
+    """Piedra que golpea y parte una nuez."""
+    y = thud()[: int(0.5 * SR)] * 0.8
+    c = crujido()
+    y[int(0.02 * SR):int(0.02 * SR) + len(c)] += 1.2 * c[: len(y) - int(0.02 * SR)]
+    return y
+
+
+def cierre(d=0.5):
+    """Cierre que se abre (dientes rápidos)."""
+    y = np.zeros(int(d * SR))
+    for k in range(int(d / 0.012)):
+        c = ruido(0.006) * np.exp(-t_(0.006) * 900)
+        i = int(k * 0.012 * SR)
+        y[i:i + len(c)] += 0.3 * c * (0.5 + 0.5 * k / (d / 0.012))
+    return y
+
+
+def frasco():
+    """Tapa de frasco que gira y se suelta."""
+    y = np.zeros(int(0.6 * SR))
+    for k in range(4):
+        c = clic()
+        i = int(k * 0.08 * SR)
+        y[i:i + len(c)] += 0.6 * c
+    p = pop()
+    i = int(0.36 * SR)
+    y[i:i + len(p)] += 1.2 * p
+    return y
+
+
+FX = dict(trino=trino, chillido=chillido, grito=grito, vidrio=vidrio, nuez=nuez, cierre=cierre, frasco=frasco, crack=crack, splash=splash, paso=paso, pasos=pasos_rapidos, carton=carton, olfateo=olfateo, bufido=bufido, lamida=lamida, crujido=crujido, clank=clank, chispas=chispas,
           viento=viento, castaneo=castaneo, clic=clic, calido=zumbido_calido, frenada=frenada, temblor=temblor, pop=pop, thud=thud, whoosh=whoosh)
 
 

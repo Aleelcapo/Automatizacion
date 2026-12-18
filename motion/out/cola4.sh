@@ -3,8 +3,8 @@
 cd /home/user/Automatizacion/motion
 find /tmp -maxdepth 1 -name "remotion-webpack-bundle-*" -mmin +150 -exec rm -rf {} + 2>/dev/null
 export REMOTION_BROWSER=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell
-LISTA="dragon:dragon:42_Mascotas_Dragon_Barbudo kinkaju:kinkaju:43_Mascotas_Kinkaju piton:piton:44_Mascotas_Piton_Real tarantula:tarantula:45_Mascotas_Tarantula titi:titi:46_Mascotas_Titi coati:coati:47_Mascotas_Coati cacatua:cacatua:48_Mascotas_Cacatua megalodon:megalodon:49_Mascotas_Megalodon lechuza:lechuza:53_Mascotas_Lechuza nutria:nutria:54_Mascotas_Nutria armadillo:armadillo:58_Mascotas_Armadillo"
-TROZO=360
+LISTA="ranaDardo:rana_dardo:63_Mascotas_Rana_Dardo capuchino:capuchino:64_Mascotas_Capuchino"
+TROZO=120
 for item in $LISTA; do
   IFS=: read c d n <<< "$item"
   [ -f ../entregas/videos/$n.mp4 ] && continue
@@ -22,8 +22,9 @@ for item in $LISTA; do
   done
   L=out/${c}_hqlista.txt; : > $L
   for ((p=1; p<=np; p++)); do echo "file '$PWD/out/${c}_hq$p.mp4'" >> $L; done
-  ffmpeg -y -loglevel error -f concat -safe 0 -i $L -i public/$d/voz.wav -i public/$d/musica.wav \
-    -filter_complex "[0:v]scale=1080:1920:flags=lanczos[v];[1:a][2:a]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]" \
+  EF=public/$d/efectos.wav; [ -f $EF ] || EF=public/$d/musica.wav; GE=0.55; [ -f public/$d/efectos.wav ] || GE=0
+  ffmpeg -y -loglevel error -f concat -safe 0 -i $L -i public/$d/voz.wav -i public/$d/musica.wav -i $EF \
+    -filter_complex "[0:v]scale=1080:1920:flags=lanczos[v];[3:a]volume=$GE[e];[1:a][2:a][e]amix=inputs=3:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]" \
     -map "[v]" -map "[a]" -c:v libx264 -crf 16 -preset slow -pix_fmt yuv420p -ar 48000 -c:a aac -b:a 192k -movflags +faststart -shortest \
     ../entregas/videos/$n.mp4 && echo "ARMADO $n"
   exit 0
