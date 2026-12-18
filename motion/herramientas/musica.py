@@ -261,8 +261,41 @@ def armadura():
     return 0.6 * y / (np.abs(y).max() + 1e-9)
 
 
+def silbido_tapir():
+    """Silbido agudo y chillón del tapir: dos pitidos que suben y bajan, con aire."""
+    d = 1.3; t = t_(d)
+    y = np.zeros(len(t))
+    for t0, dd, f0 in ((0.0, 0.42, 2300), (0.55, 0.6, 2500)):
+        tt = t_(dd)
+        f = f0 + 900 * np.sin(np.pi * tt / dd) - 500 * tt / dd
+        vib = 1 + 0.015 * np.sin(2 * np.pi * 28 * tt)
+        c = np.sin(2 * np.pi * np.cumsum(f * vib) / SR) * np.sin(np.pi * tt / dd) ** 0.6
+        c += 0.25 * np.sin(2 * np.pi * np.cumsum(2 * f * vib) / SR) * np.sin(np.pi * tt / dd)
+        n = rng.standard_normal(len(tt))
+        c += 0.25 * (n - lowpass(n, 2000)) * np.sin(np.pi * tt / dd)
+        i = int(t0 * SR)
+        y[i:i + len(c)] += c[:len(y) - i]
+    return 0.5 * y / (np.abs(y).max() + 1e-9)
+
+
+def chillido_zorro():
+    """Chillidos y parloteo agudo de zorro volador (murciélago frugívoro)."""
+    d = 1.2; t = t_(d)
+    y = np.zeros(len(t))
+    for k, (t0, dd, f0) in enumerate(((0.0, 0.14, 2600), (0.17, 0.1, 3100), (0.3, 0.22, 2800), (0.6, 0.09, 3300), (0.72, 0.3, 2500))):
+        tt = t_(dd)
+        f = f0 * (1 + 0.25 * np.sin(np.pi * tt / dd)) + 300 * np.sign(np.sin(2 * np.pi * 45 * tt))
+        c = np.sin(2 * np.pi * np.cumsum(f) / SR)
+        c = np.tanh(2.5 * c) * np.sin(np.pi * tt / dd) ** 0.5
+        i = int(t0 * SR)
+        y[i:i + len(c)] += c[:len(y) - i] * (1 - k * 0.08)
+    n = rng.standard_normal(len(t))
+    y = y + 0.15 * (n - lowpass(n, 3000)) * (np.abs(y) > 0.05)
+    return 0.45 * y / (np.abs(y).max() + 1e-9)
+
+
 SFX = dict(abismo=abismo, crack=crack, chillido=chillido, chirrido=chirrido, armadura=armadura, coin=coin, pop=pop, thud=thud, splash=splash, thunder=thunder, drop=drop, reel=reel,
-           gavel=gavel, stamp=stamp)
+           gavel=gavel, stamp=stamp, silbido_tapir=silbido_tapir, chillido_zorro=chillido_zorro)
 
 
 def strip(x):

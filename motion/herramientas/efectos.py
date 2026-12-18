@@ -9,7 +9,7 @@ import sys, os, json
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from musica import SR, ROOT, t_, env, lowpass, pop, thud, whoosh, write_wav, strip  # noqa: E402
+from musica import SR, ROOT, t_, env, lowpass, pop, thud, whoosh, write_wav, strip, splash, drop, crack, silbido_tapir, chillido_zorro  # noqa: E402
 
 rng = np.random.default_rng(23)
 
@@ -133,8 +133,63 @@ def temblor(d=1.5):
     return 0.06 * np.sin(2 * np.pi * 330 * t) * (0.5 + 0.5 * np.sin(2 * np.pi * 14 * t)) * np.minimum(1, t / 0.2) * np.minimum(1, (d - t) / 0.3)
 
 
+def burbujas(d=1.2):
+    y = np.zeros(int(d * SR))
+    for k in range(10):
+        t0 = rng.uniform(0, d - 0.08)
+        dd = 0.04 + rng.random() * 0.04
+        tt = t_(dd)
+        f0 = 350 + rng.random() * 600
+        b = np.sin(2 * np.pi * np.cumsum(f0 * (1 + 2 * tt / dd)) / SR) * np.sin(np.pi * tt / dd)
+        i = int(t0 * SR)
+        y[i:i + len(b)] += 0.25 * b[: len(y) - i]
+    return y
+
+
+def rugido():
+    """Gruñido grave de felino."""
+    d = 1.1
+    t = t_(d)
+    n = ruido(d)
+    am = 0.6 + 0.4 * np.sin(2 * np.pi * 26 * t)
+    tono = np.sin(2 * np.pi * np.cumsum(95 + 30 * np.sin(np.pi * t / d)) / SR)
+    y = (0.6 * lowpass(n, 600) + 0.5 * tono) * am * np.minimum(1, t / 0.08) * np.minimum(1, (d - t) / 0.3)
+    return 0.7 * y / (np.abs(y).max() + 1e-9)
+
+
+def aleteo(d=1.0, cada=0.16):
+    """Aletazos de alas grandes de cuero."""
+    y = np.zeros(int(d * SR))
+    for k in range(int(d / cada)):
+        dd = 0.12
+        tt = t_(dd)
+        n = ruido(dd)
+        s = (lowpass(n, 1200) - lowpass(n, 150)) * np.sin(np.pi * tt / dd) ** 2
+        i = int(k * cada * SR)
+        y[i:i + len(s)] += 0.7 * s[: len(y) - i]
+    return y
+
+
+def gota():
+    d = 0.25
+    t = t_(d)
+    return 0.3 * np.sin(2 * np.pi * np.cumsum(900 + 1400 * t / d) / SR) * np.exp(-t * 18)
+
+
+def caida():
+    """Cosas que caen de la mesa: golpes y rebotes."""
+    y = np.zeros(int(1.0 * SR))
+    for k, (t0, g) in enumerate(((0.0, 1), (0.12, 0.7), (0.3, 0.8), (0.45, 0.5), (0.62, 0.35))):
+        s = (clank() * 0.5 if k % 2 else thud() * 0.8)[: int(0.35 * SR)] * g
+        i = int(t0 * SR)
+        y[i:i + len(s)] += s[: len(y) - i]
+    return y
+
+
 FX = dict(paso=paso, pasos=pasos_rapidos, carton=carton, olfateo=olfateo, bufido=bufido, lamida=lamida, crujido=crujido, clank=clank, chispas=chispas,
-          viento=viento, castaneo=castaneo, clic=clic, calido=zumbido_calido, frenada=frenada, temblor=temblor, pop=pop, thud=thud, whoosh=whoosh)
+          viento=viento, castaneo=castaneo, clic=clic, calido=zumbido_calido, frenada=frenada, temblor=temblor, pop=pop, thud=thud, whoosh=whoosh,
+          chapoteo=splash, plop=drop, crack=crack, burbujas=burbujas, rugido=rugido, aleteo=aleteo, gota=gota, caida=caida,
+          tapir=silbido_tapir, zorro=chillido_zorro)
 
 
 def main(gid):

@@ -45,6 +45,7 @@ import {DURACION_CACATUA, CacatuaVideo} from './ilustra/Cacatua';
 import {DURACION_MEGALODON, MegalodonVideo} from './ilustra/Megalodon';
 import {DURACION_LECHUZA, LechuzaVideo} from './ilustra/Lechuza';
 import {DURACION_NUTRIA, NutriaVideo} from './ilustra/Nutria';
+import {DURACION_TAPIR, TapirVideo} from './ilustra/Tapir';
 import {DURACION_ARMADILLO, DURACION_ARMADILLO_EXTRA, ArmadilloVideo, ArmadilloProximo, ArmadilloFicha, ArmadilloIlustrado} from './ilustra/Armadillo';
 import {DURACION_CAPIBARA, CapibaraVideo} from './ilustra/Capibara';
 
@@ -115,6 +116,7 @@ export const Root: React.FC = () => (
     <Composition id="armadilloProximo" component={ArmadilloProximo} durationInFrames={Math.ceil(DURACION_ARMADILLO_EXTRA * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="armadilloIlustrado" component={ArmadilloIlustrado} durationInFrames={Math.ceil(DURACION_ARMADILLO * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="armadilloFicha" component={ArmadilloFicha} durationInFrames={Math.ceil(DURACION_ARMADILLO_EXTRA * FPS)} fps={FPS} width={W} height={H} />
+    <Composition id="tapir" component={TapirVideo} durationInFrames={Math.ceil(DURACION_TAPIR * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="capibara" component={CapibaraVideo} durationInFrames={Math.ceil(DURACION_CAPIBARA * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="extintor" component={ExtintorVideo} durationInFrames={Math.ceil(DURACION_EXTINTOR * FPS)} fps={FPS} width={W} height={H} />
   </>
