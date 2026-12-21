@@ -1,7 +1,7 @@
 """Reparto: especificaciones de cada personaje y su vestuario."""
 import bpy, os
 from humans import make_human
-from look import parts, set_skin, tint, outline, eyes_fix, pose, toon_skin, toon_cloth, caricature
+from look import parts, set_skin, tint, outline, eyes_fix, pose, toon_skin, toon_cloth, caricature, toonify, toon_eyes
 from poses import P
 HERE = os.path.dirname(os.path.abspath(__file__))
 TEX = os.path.join(HERE, 'tex')
@@ -57,7 +57,7 @@ def outfit(kind, kit='ajax'):
         s, b, p, sh = KITS[kit]
         return [SHIRT, SHORTS, SHOES], [(SHIRT, ('kit', s, b, kit == 'spartak')), (SHORTS, p), (SHOES, sh)]
     if kind == 'casual':
-        return ['namuhekam_male_polo_shirt', 'elvs_male_trouser', 'culturalibre_sneakers'], [('polo', (0.03, 0.03, 0.035)), ('trouser', (0.05, 0.05, 0.06)), ('sneakers', (0.85, 0.85, 0.85))]
+        return ['namuhekam_male_polo_shirt', 'elvs_male_trouser', 'culturalibre_sneakers'], [('polo', (0.05, 0.05, 0.06)), ('trouser', (0.05, 0.05, 0.06)), ('sneakers', (0.85, 0.85, 0.85))]
     if kind == 'suit':
         return ['toigo_male_suit_tie_and_jacket', 'punkduck_running_shoes_01'], [('suit', (0.04, 0.045, 0.06)), ('shoes', (0.02, 0.02, 0.02))]
     if kind == 'prison':
@@ -86,9 +86,14 @@ CAST = {
  'guest':    dict(gender=0.0, age=0.5, muscle=0.4, weight=0.55, skin='middleage_african_female', hair='afro01', hair_col=(0.02, 0.02, 0.02)),
 }
 
+# rasgos de dibujo animado: ojos grandes, mandíbula marcada, cabeza más cuadrada
+TOON_TARGETS = {'l-eye-scale-incr': 1.0, 'r-eye-scale-incr': 1.0, 'chin-width-incr': 0.6, 'chin-prominent-incr': 0.5,
+                'head-square': 0.5, 'eyebrows-trans-down': 0.3}
+
 def build(name, kind='kit', kit='ajax', who=None, outline_px=0.006):
     spec = dict(CAST[who or name]); clothes, rules = outfit(kind, kit)
     spec['clothes'] = clothes
+    spec['targets'] = {**TOON_TARGETS, **spec.get('targets', {})}
     base = make_human(spec)
     b, rig, kids = parts(base)
     rig.name = name; base.name = name + '.body'
@@ -100,7 +105,12 @@ def build(name, kind='kit', kit='ajax', who=None, outline_px=0.006):
     dress(kids, rules); eyes_fix(kids)
     toon_skin(base)
     for k in kids:
-        if 'eye' not in k.name.lower(): toon_cloth(k)
+        n = k.name.lower()
+        if 'eye' not in n and 'poly' not in n: toon_cloth(k)
+        elif 'brow' not in n and 'lash' not in n: toon_eyes(k)
+    for o in [base] + kids:
+        if any(w in o.name.lower() for w in ('eye', 'lash', 'brow', 'poly')): continue
+        for m in o.data.materials: toonify(m)
     caricature(rig, **spec.get('cari', {}))
     for o in [base] + kids: o.pass_index = 1   # máscara para el contorno en composición
     return rig

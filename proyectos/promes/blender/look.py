@@ -82,7 +82,7 @@ def mirror(d):
         if k.endswith('.L'): out[k[:-2] + '.R'] = (x, -y, -z)
     return out
 
-KUWA = 5
+KUWA = 9
 def setup_outline_compositor(scene, px=3, color=(0.97, 0.96, 0.93)):
     """Contorno claro alrededor de la silueta de los personajes (pass_index=1), en composición."""
     scene.view_layers[0].use_pass_object_index = True
@@ -103,7 +103,7 @@ def setup_outline_compositor(scene, px=3, color=(0.97, 0.96, 0.93)):
     nt.links.new(rl.outputs['Image'], kw.inputs[0])
     km = nt.nodes.new('CompositorNodeMixRGB'); nt.links.new(idm.outputs[0], km.inputs[0])
     nt.links.new(rl.outputs['Image'], km.inputs[1]); nt.links.new(kw.outputs[0], km.inputs[2])
-    hs = nt.nodes.new('CompositorNodeHueSat'); hs.inputs['Saturation'].default_value = 1.18
+    hs = nt.nodes.new('CompositorNodeHueSat'); hs.inputs['Saturation'].default_value = 1.08
     nt.links.new(km.outputs[0], hs.inputs['Image'])
     nt.links.new(sub.outputs[0], mix.inputs[0]); nt.links.new(hs.outputs[0], mix.inputs[1])
     nt.links.new(mix.outputs[0], comp.inputs[0])
@@ -111,7 +111,7 @@ def setup_outline_compositor(scene, px=3, color=(0.97, 0.96, 0.93)):
 
 
 # ---------- estilo animado (como el video de referencia) ----------
-def toon_skin(base, sat=1.3, val=1.06):
+def toon_skin(base, sat=1.12, val=1.1, flatten=0.7):
     """Piel lisa y saturada: reemplaza el material realista de MakeHuman por textura + principled simple."""
     for m in base.data.materials:
         nt = m.node_tree; grp = next((n for n in nt.nodes if n.type == 'GROUP'), None)
@@ -120,8 +120,20 @@ def toon_skin(base, sat=1.3, val=1.06):
         if not img: continue
         out = next(n for n in nt.nodes if n.type == 'OUTPUT_MATERIAL')
         tx = nt.nodes.new('ShaderNodeTexImage'); tx.image = img
+        # aplanar: mezclar con el color medio de la piel, pero conservar zonas oscuras (barba, cejas)
+        import numpy as np
+        px = np.empty(len(img.pixels), dtype=np.float32); img.pixels.foreach_get(px); px = px.reshape(-1, 4)[::7, :3]
+        lum = px.mean(1); sk = px[(lum > np.percentile(lum, 35)) & (lum < np.percentile(lum, 90))].mean(0)
+        flat = nt.nodes.new('ShaderNodeRGB'); flat.outputs[0].default_value = (*sk, 1)
+        bw = nt.nodes.new('ShaderNodeRGBToBW'); nt.links.new(tx.outputs[0], bw.inputs[0])
+        mr = nt.nodes.new('ShaderNodeMapRange'); nt.links.new(bw.outputs[0], mr.inputs[0])
+        L = float(sk @ np.array([0.2126, 0.7152, 0.0722]))
+        mr.inputs[1].default_value = L * 0.45; mr.inputs[2].default_value = L * 0.8
+        mr.inputs[3].default_value = 0.0; mr.inputs[4].default_value = flatten
+        mx = nt.nodes.new('ShaderNodeMix'); mx.data_type = 'RGBA'; nt.links.new(mr.outputs[0], mx.inputs[0])
+        nt.links.new(tx.outputs[0], mx.inputs[6]); nt.links.new(flat.outputs[0], mx.inputs[7])
         hs = nt.nodes.new('ShaderNodeHueSaturation'); hs.inputs['Saturation'].default_value = sat; hs.inputs['Value'].default_value = val
-        nt.links.new(tx.outputs[0], hs.inputs['Color'])
+        nt.links.new(mx.outputs[2], hs.inputs['Color'])
         b = nt.nodes.new('ShaderNodeBsdfPrincipled'); nt.links.new(hs.outputs[0], b.inputs['Base Color'])
         b.inputs['Roughness'].default_value = 0.72
         if 'Specular IOR Level' in b.inputs: b.inputs['Specular IOR Level'].default_value = 0.3
@@ -139,9 +151,44 @@ def toon_cloth(obj):
                 b.inputs['Roughness'].default_value = max(0.7, b.inputs['Roughness'].default_value)
                 if 'Sheen Weight' in b.inputs: b.inputs['Sheen Weight'].default_value = 0
 
-def caricature(rig, head=1.2, hand=1.28, foot=1.12, neck=1.08):
+def caricature(rig, head=1.28, hand=1.3, foot=1.12, neck=1.08):
     """Proporciones de personaje animado: cabeza, manos y pies más grandes."""
     for n, s in (('head', head), ('wrist.L', hand), ('wrist.R', hand), ('foot.L', foot), ('foot.R', foot),
                  ('neck01', neck)):
         pb = rig.pose.bones.get(n)
         if pb: pb.scale = (s, s, s)
+
+
+def toonify(m, diff=0.78, size=0.62, smooth=0.18, rim=0.22):
+    """Sombreado tipo dibujo: Toon BSDF (sombras por bandas) + brillo de borde, mezclado con el principled."""
+    if not m or not m.node_tree: return
+    nt = m.node_tree; out = next((n for n in nt.nodes if n.type == 'OUTPUT_MATERIAL' and n.is_active_output), None)
+    b = next((n for n in nt.nodes if n.type == 'BSDF_PRINCIPLED' and n.outputs[0].is_linked), None)
+    if not out or not b: return
+    for l in list(b.inputs['Alpha'].links): nt.links.remove(l)
+    b.inputs['Alpha'].default_value = 1.0
+    bc = b.inputs['Base Color']; src = bc.links[0].from_socket if bc.is_linked else None
+    toon = nt.nodes.new('ShaderNodeBsdfToon'); toon.component = 'DIFFUSE'
+    toon.inputs['Size'].default_value = size; toon.inputs['Smooth'].default_value = smooth
+    if src: nt.links.new(src, toon.inputs['Color'])
+    else: toon.inputs['Color'].default_value = bc.default_value
+    mx = nt.nodes.new('ShaderNodeMixShader'); mx.inputs[0].default_value = diff
+    nt.links.new(b.outputs[0], mx.inputs[1]); nt.links.new(toon.outputs[0], mx.inputs[2])
+    lw = nt.nodes.new('ShaderNodeLayerWeight'); lw.inputs['Blend'].default_value = 0.35
+    cr = nt.nodes.new('ShaderNodeMapRange'); nt.links.new(lw.outputs['Facing'], cr.inputs[0])
+    cr.inputs[1].default_value = 0.55; cr.inputs[2].default_value = 0.8; cr.inputs[4].default_value = rim
+    em = nt.nodes.new('ShaderNodeEmission'); em.inputs[0].default_value = (1.0, 0.92, 0.8, 1)
+    ad = nt.nodes.new('ShaderNodeMixShader'); nt.links.new(cr.outputs[0], ad.inputs[0])
+    nt.links.new(mx.outputs[0], ad.inputs[1]); nt.links.new(em.outputs[0], ad.inputs[2])
+    nt.links.new(ad.outputs[0], out.inputs['Surface'])
+
+def toon_eyes(obj):
+    """Ojos de dibujo: sin venas ni rojo, blanco limpio e iris oscuro."""
+    for m in obj.data.materials:
+        nt = m.node_tree; b = next(n for n in nt.nodes if n.type == 'BSDF_PRINCIPLED')
+        tex = next((n for n in nt.nodes if n.type == 'TEX_IMAGE' and n.image), None)
+        if not tex: continue
+        bw = nt.nodes.new('ShaderNodeRGBToBW'); nt.links.new(tex.outputs[0], bw.inputs[0])
+        mr = nt.nodes.new('ShaderNodeMapRange'); nt.links.new(bw.outputs[0], mr.inputs[0])
+        mr.inputs[1].default_value = 0.3; mr.inputs[2].default_value = 0.45; mr.inputs[3].default_value = 0.03; mr.inputs[4].default_value = 0.95
+        nt.links.new(mr.outputs[0], b.inputs['Base Color']); b.inputs['Roughness'].default_value = 0.1
