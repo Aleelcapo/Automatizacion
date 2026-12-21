@@ -9,6 +9,7 @@ import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 
 const q = new URLSearchParams(location.search);
 const scale = parseFloat(q.get('scale') || '1');
+const OVERLAY = q.get('overlay') === '1'; // solo gráficos 2D con transparencia (para componer sobre Blender)
 const RW = Math.round(W * scale), RH = Math.round(H * scale);
 await document.fonts.load('900 80px Inter'); await document.fonts.load('900 80px Poppins'); await document.fonts.load('800 80px Poppins'); await document.fonts.load('700 20px "JetBrains Mono"');
 
@@ -57,9 +58,8 @@ function frame(f) {
   const dist = c.pos.distanceTo(c.look);
   const ap = sh.dof ?? (dist < 1.2 ? 0.0 : dist < 7 ? 0.012 / dist : 0);
   bokeh.enabled = ap > 0; bokeh.uniforms.focus.value = dist; bokeh.uniforms.aperture.value = ap; bokeh.uniforms.maxblur.value = 0.009 * scale;
-  for (const p of allPeople) p.tick(t);
-  composer.render();
-  g2.drawImage(renderer.domElement, 0, 0);
+  if (OVERLAY) g2.clearRect(0, 0, RW, RH);
+  else { for (const p of allPeople) p.tick(t); composer.render(); g2.drawImage(renderer.domElement, 0, 0); }
   // viñeta
   const vg = g2.createRadialGradient(RW / 2, RH / 2, RH * 0.3, RW / 2, RH / 2, RH * 0.75);
   vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,0.35)'); g2.fillStyle = vg; g2.fillRect(0, 0, RW, RH);
@@ -69,7 +69,7 @@ function frame(f) {
   const fi = clamp(1 - t / 0.25); if (fi > 0) { g2.fillStyle = `rgba(0,0,0,${fi})`; g2.fillRect(0, 0, RW, RH); }
 }
 window.NFRAMES = Math.ceil(story.END * FPS);
-window.renderFrame = (f) => { frame(f); return out.toDataURL('image/jpeg', 0.93); };
+window.renderFrame = (f) => { frame(f); return out.toDataURL(OVERLAY ? 'image/png' : 'image/jpeg', 0.93); };
 window.SHOTS = story.SHOTS.map(s => [s.a, s.b, s.env]);
 window.EVENTS = { shots: story.SHOTS.map(s => ({ a: s.a, b: s.b, env: s.env })), G: story.G.map(({ k, t0, t1, text, gold }) => ({ k, t0, t1, text, gold })), kicks: story.KICKS, end: story.END };
 window.READY = true;

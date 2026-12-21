@@ -1,3 +1,5 @@
 entregas/*.zip
 entregas/zip_partes/
 proyectos/*/src/node_modules/
+proyectos/promes/blender/tex/
+proyectos/promes/blender/__pycache__/
