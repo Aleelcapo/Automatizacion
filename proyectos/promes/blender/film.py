@@ -258,7 +258,7 @@ assert len(SHOTS) == len(EV['shots']), (len(SHOTS), len(EV['shots']))
 # ---------------------------------------------------------------- render
 def setup_render(sc, samples):
     sc.render.engine = 'CYCLES'; c = sc.cycles; c.samples = samples; c.use_denoising = True; c.denoiser = 'OPENIMAGEDENOISE'
-    c.max_bounces = 4; c.diffuse_bounces = 2; c.glossy_bounces = 1; c.transmission_bounces = 2; c.transparent_max_bounces = 8
+    c.max_bounces = 3; c.diffuse_bounces = 1; c.glossy_bounces = 1; c.adaptive_threshold = 0.04; c.transmission_bounces = 2; c.transparent_max_bounces = 8
     c.caustics_reflective = c.caustics_refractive = False; c.use_adaptive_sampling = True; c.blur_glossy = 1.0
     sc.render.resolution_x = 576; sc.render.resolution_y = 1024; sc.render.resolution_percentage = 100
     sc.render.use_persistent_data = True
