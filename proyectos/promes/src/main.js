@@ -1,15 +1,20 @@
 import { THREE, W, H, FPS, clamp } from './engine.js';
 import * as WORLD from './world.js';
 import { buildStory, drawOverlay } from './story.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { BokehPass } from 'three/addons/postprocessing/BokehPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 
 const q = new URLSearchParams(location.search);
 const scale = parseFloat(q.get('scale') || '1');
 const RW = Math.round(W * scale), RH = Math.round(H * scale);
-await document.fonts.load('900 80px Inter'); await document.fonts.load('700 20px "JetBrains Mono"');
+await document.fonts.load('900 80px Inter'); await document.fonts.load('900 80px Poppins'); await document.fonts.load('800 80px Poppins'); await document.fonts.load('700 20px "JetBrains Mono"');
 
 const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
 renderer.setPixelRatio(1); renderer.setSize(RW, RH);
-renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.1;
 const out = document.createElement('canvas'); out.width = RW; out.height = RH; document.body.appendChild(out);
 const g2 = out.getContext('2d');
 
@@ -19,7 +24,19 @@ for (const k of ['stadium', 'cell', 'street', 'training', 'studio', 'port', 'par
 const scene = new THREE.Scene();
 for (const k in E) { scene.add(E[k].g); E[k].g.visible = false; }
 const camera = new THREE.PerspectiveCamera(40, RW / RH, 0.01, 2000);
+const fill = new THREE.DirectionalLight(0xfff1e2, 1.25); scene.add(fill); scene.add(fill.target);
+const amb = new THREE.AmbientLight(0xffffff, 0.35); scene.add(amb);
 const story = buildStory(T, E);
+const rt = new THREE.WebGLRenderTarget(RW, RH, { type: THREE.HalfFloatType, samples: 4 });
+const composer = new EffectComposer(renderer, rt);
+composer.addPass(new RenderPass(scene, camera));
+const bokeh = new BokehPass(scene, camera, { focus: 3, aperture: 0.002, maxblur: 0.008 });
+composer.addPass(bokeh);
+const bloom = new UnrealBloomPass(new THREE.Vector2(RW, RH), 0.28, 0.55, 1.05);
+composer.addPass(bloom);
+composer.addPass(new OutputPass());
+const allPeople = [];
+for (const k in E) E[k].g.traverse(o => { if (o.userData.person) allPeople.push(o.userData.person); });
 
 function frame(f) {
   const t = f / FPS;
@@ -36,7 +53,12 @@ function frame(f) {
   // sacudida
   for (const k of story.KICKS) { const d = t - k; if (d >= 0 && d < 7 / FPS) { const a = (1 - d * FPS / 7) * 0.012 * (Math.floor(d * FPS) % 2 ? 1 : -1); camera.rotateZ(a); camera.rotateX(a * 0.6); } }
   camera.updateProjectionMatrix();
-  renderer.render(scene, camera);
+  { const right = new THREE.Vector3(1, 0, 0).applyQuaternion(camera.quaternion); fill.position.copy(camera.position).addScaledVector(right, 1.5).add(new THREE.Vector3(0, 1.5, 0)); fill.target.position.copy(c.look); fill.target.updateMatrixWorld(); fill.intensity = sh.fill ?? 1.25; }
+  const dist = c.pos.distanceTo(c.look);
+  const ap = sh.dof ?? (dist < 1.2 ? 0.0 : dist < 7 ? 0.012 / dist : 0);
+  bokeh.enabled = ap > 0; bokeh.uniforms.focus.value = dist; bokeh.uniforms.aperture.value = ap; bokeh.uniforms.maxblur.value = 0.009 * scale;
+  for (const p of allPeople) p.tick(t);
+  composer.render();
   g2.drawImage(renderer.domElement, 0, 0);
   // viñeta
   const vg = g2.createRadialGradient(RW / 2, RH / 2, RH * 0.3, RW / 2, RH / 2, RH * 0.75);

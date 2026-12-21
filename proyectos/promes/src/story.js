@@ -1,5 +1,6 @@
 // Planos, cámara y gráficos sincronizados con la voz (timing.json).
-import { THREE, v3, lv, sstep, ease, clamp, lerp, POSES, phone } from './engine.js';
+import { THREE, v3, lv, sstep, ease, clamp, lerp, phone } from './engine.js';
+import { POSES } from './person.js';
 
 export function buildStory(T, E) {
   const beat = id => T.beats.find(b => b.id === id);
@@ -20,8 +21,8 @@ export function buildStory(T, E) {
   // teléfonos del estudio
   const st = E.studio;
   const phL = phone(st.starTex), phR = phone(st.ghostTex);
-  phL.position.set(0.2, 1.22, 0.47); phL.rotation.set(-0.35, 0.2, 0.08);
-  phR.position.set(-0.2, 1.22, 0.47); phR.rotation.set(-0.35, -0.2, -0.08);
+  phL.position.set(0.19, 1.34, 0.5); phL.rotation.set(-0.35, 0.2, 0.08);
+  phR.position.set(-0.19, 1.34, 0.5); phR.rotation.set(-0.35, -0.2, -0.08);
   st.player.root.add(phL, phR);
   const offTex = new THREE.CanvasTexture(Object.assign(document.createElement('canvas'), { width: 4, height: 4 }));
 
@@ -208,8 +209,12 @@ export function buildStory(T, E) {
   add('chip', w('apelacion', 'ocho'), S('final') - w('apelacion', 'ocho'), { text: '8,5 AÑOS', sub: 'PIDE LA FISCALÍA', x: 0.5, y: 0.74, gold: true });
   add('stamp', w('final', 'carcel'), END - w('final', 'carcel'), { text: 'CÁRCEL', x: 0.5, y: 0.74, rot: -0.1 });
 
+  add('speed', 0.0, w('hook', 'acabo') - 0.0);
+  add('speed', w('ascenso', 'spartak'), w('ascenso', 'campeon') - w('ascenso', 'spartak'));
+  add('speed', w('final', 'uno'), w('final', 'el') - w('final', 'uno'));
   // sacudidas de cámara en impactos
   const KICKS = G.filter(g => g.k === 'stamp' || g.k === 'burst' || (g.k === 'chip' && g.gold)).map(g => g.t0 + PRE);
+  G.sort((a, b) => (a.k === 'speed' ? -1 : 0) - (b.k === 'speed' ? -1 : 0));
 
   // ---------- subtítulos ----------
   const NUM = { diez: '10', dieciseis: '16', cincuenta: '50', dieciocho: '18', seis: '6', ocho: '8' };
@@ -256,7 +261,7 @@ export function drawOverlay(g, W, H, t, story) {
     g.translate(e.x * W, e.y * H); g.globalAlpha = out;
     if (e.k === 'chip') {
       const s = popScale(k); g.scale(s, s);
-      g.font = `900 ${(e.small ? 62 : 96) * S}px Inter`; const tw = g.measureText(e.text).width;
+      g.font = `900 ${(e.small ? 60 : 92) * S}px Poppins`; const tw = g.measureText(e.text).width;
       const pw = tw + 80 * S, ph = (e.small ? 110 : 150) * S;
       g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 24 * S; g.shadowOffsetY = 8 * S;
       if (e.gold) { const gr = g.createLinearGradient(0, -ph / 2, 0, ph / 2); gr.addColorStop(0, '#ffe47a'); gr.addColorStop(1, '#d99a12'); g.fillStyle = gr; }
@@ -265,11 +270,11 @@ export function drawOverlay(g, W, H, t, story) {
       g.lineWidth = 7 * S; g.strokeStyle = e.gold ? '#5a3a05' : '#f4f4f4'; g.stroke();
       g.fillStyle = e.gold ? '#2a1a02' : '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle';
       g.fillText(e.text, 0, 6 * S);
-      if (e.sub) { g.font = `900 ${46 * S}px Inter`; g.lineWidth = 10 * S; g.strokeStyle = '#111'; g.strokeText(e.sub, 0, ph / 2 + 52 * S); g.fillStyle = '#fff'; g.fillText(e.sub, 0, ph / 2 + 52 * S); }
+      if (e.sub) { g.font = `800 ${46 * S}px Poppins`; g.lineWidth = 10 * S; g.strokeStyle = '#111'; g.strokeText(e.sub, 0, ph / 2 + 52 * S); g.fillStyle = '#fff'; g.fillText(e.sub, 0, ph / 2 + 52 * S); }
     } else if (e.k === 'stamp') {
       const s = k < 1 ? lerp(2.4, 1, ease(k)) : 1; g.rotate(e.rot || 0); g.scale(s, s);
       g.globalAlpha = out * clamp(k * 2);
-      g.font = `900 ${120 * S}px Inter`; const tw = g.measureText(e.text).width; const pw = tw + 70 * S, ph = 170 * S;
+      g.font = `900 ${116 * S}px Poppins`; const tw = g.measureText(e.text).width; const pw = tw + 70 * S, ph = 170 * S;
       g.fillStyle = 'rgba(20,6,6,0.55)'; rr(g, -pw / 2, -ph / 2, pw, ph, 14 * S); g.fill();
       g.lineWidth = 12 * S; g.strokeStyle = '#e3241f'; g.stroke();
       g.fillStyle = '#ff3b30'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(e.text, 0, 8 * S);
@@ -277,10 +282,16 @@ export function drawOverlay(g, W, H, t, story) {
       const s = popScale(k); g.scale(s, s);
       const v = Math.round(e.to * ease(lt / 0.7));
       const txt = String(v).replace(/\B(?=(\d{3})+(?!\d))/g, '.') + (e.suffix || '');
-      g.font = `900 ${190 * S}px Inter`; g.textAlign = 'center'; g.textBaseline = 'middle';
+      g.font = `900 ${190 * S}px Poppins`; g.textAlign = 'center'; g.textBaseline = 'middle';
       g.lineJoin = 'round'; g.lineWidth = 26 * S; g.strokeStyle = '#111'; g.strokeText(txt, 0, 0);
       g.fillStyle = YEL; g.fillText(txt, 0, 0);
-      if (e.sub) { g.font = `900 ${58 * S}px Inter`; g.lineWidth = 14 * S; g.strokeText(e.sub, 0, 130 * S); g.fillStyle = '#fff'; g.fillText(e.sub, 0, 130 * S); }
+      if (e.sub) { g.font = `800 ${56 * S}px Poppins`; g.lineWidth = 14 * S; g.strokeText(e.sub, 0, 130 * S); g.fillStyle = '#fff'; g.fillText(e.sub, 0, 130 * S); }
+    } else if (e.k === 'speed') {
+      g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 0.55 * clamp(lt / 0.15) * out;
+      const cx = W / 2, cy = H * 0.5; const fr = Math.floor(t * 30 / 2);
+      for (let i = 0; i < 46; i++) { const a = i / 46 * Math.PI * 2 + ((fr * 7 + i * 13) % 10) * 0.012; const r0 = H * (0.32 + ((i * 37 + fr * 11) % 17) / 60), r1 = H * 0.95;
+        const w = (3 + (i * 7 % 5)) * S;
+        g.beginPath(); g.moveTo(cx + Math.cos(a - 0.004) * r0, cy + Math.sin(a - 0.004) * r0); g.lineTo(cx + Math.cos(a) * r1 + Math.cos(a + 1.57) * w * 4, cy + Math.sin(a) * r1 + Math.sin(a + 1.57) * w * 4); g.lineTo(cx + Math.cos(a) * r1 - Math.cos(a + 1.57) * w * 4, cy + Math.sin(a) * r1 - Math.sin(a + 1.57) * w * 4); g.closePath(); g.fillStyle = '#fff'; g.fill(); }
     } else if (e.k === 'burst') {
       const p = clamp(lt / (e.t1 - e.t0)); const s = (0.4 + 1.1 * ease(p * 2.5)) * S; g.scale(s, s); g.rotate(p * 0.4);
       g.globalAlpha = 1 - clamp((p - 0.6) / 0.4);
@@ -296,7 +307,7 @@ export function drawOverlay(g, W, H, t, story) {
   if (c) {
     const vis = c.filter(x => t >= x.s - 0.04);
     if (vis.length) {
-      const fs = 82 * S; g.font = `900 ${fs}px Inter`; g.textBaseline = 'middle';
+      const fs = 80 * S; g.font = `800 ${fs}px Poppins`; g.textBaseline = 'middle';
       const sp = 22 * S; const ws = vis.map(x => g.measureText(x.x).width);
       const full = c.map(x => g.measureText(x.x).width).reduce((a, b) => a + b, 0) + sp * (c.length - 1);
       let lines = [[]], lw = [0]; const maxW = W * 0.86;
@@ -307,10 +318,12 @@ export function drawOverlay(g, W, H, t, story) {
         ln.forEach(i => {
           const wd = vis[i]; const age = t - wd.s; const sc = age < 0.1 ? lerp(1.1, 1, clamp(age / 0.1)) : 1;
           g.save(); g.translate(x0 + ws[i] / 2, y); g.scale(sc, sc); g.textAlign = 'center';
-          g.lineJoin = 'round'; g.lineWidth = 16 * S; g.strokeStyle = '#121212';
-          g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowBlur = 14 * S; g.shadowOffsetY = 6 * S;
+          g.lineJoin = 'round'; g.lineWidth = 15 * S; g.strokeStyle = wd.key ? '#5c0a0a' : '#3a0a0c';
+          g.shadowColor = 'rgba(0,0,0,0.6)'; g.shadowBlur = 10 * S; g.shadowOffsetY = 7 * S;
           g.strokeText(wd.x, 0, 0); g.shadowColor = 'transparent';
-          g.fillStyle = wd.key ? YEL : '#ffffff'; g.fillText(wd.x, 0, 0); g.restore();
+          if (wd.key) { const gr = g.createLinearGradient(0, -fs * 0.45, 0, fs * 0.4); gr.addColorStop(0, '#fff1a8'); gr.addColorStop(0.45, '#ffd23a'); gr.addColorStop(1, '#ff9d00'); g.fillStyle = gr; }
+          else g.fillStyle = '#ffffff';
+          g.fillText(wd.x, 0, 0); g.restore();
           x0 += ws[i] + sp;
         });
       });

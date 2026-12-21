@@ -1,5 +1,6 @@
 // Escenarios 3D. Cada uno devuelve { g, light(), update(t) } y se muestra solo cuando está activo.
-import { THREE, mat, flat, box, cyl, sph, plane, canvasTex, glow, skyDome, rng, Person, ball, trophy, textTex, ink, blob } from './engine.js';
+import { THREE, mat, flat, box, cyl, sph, plane, canvasTex, glow, skyDome, rng, ball, trophy, textTex, ink, blob } from './engine.js';
+import { Person } from './person.js';
 
 function lights(g, o) {
   const hemi = new THREE.HemisphereLight(o.sky ?? 0xbfd4ff, o.ground ?? 0x4a3a30, o.hemi ?? 0.9); g.add(hemi);
@@ -105,9 +106,9 @@ export function stadium() {
   confG.setAttribute('position', new THREE.BufferAttribute(cp, 3)); confG.setAttribute('color', new THREE.BufferAttribute(cc, 3));
   const confetti = new THREE.Points(confG, new THREE.PointsMaterial({ size: 0.12, vertexColors: true })); confetti.visible = false; g.add(confetti);
 
-  const player = new Person({ beard: true, shirt: 0xf07a1a, shorts: 0xffffff, socks: 0xf07a1a });
+  const player = new Person({ face: 'promes',  beard: true, shirt: 0xf07a1a, shorts: 0xffffff, socks: 0xf07a1a });
   g.add(player.root);
-  const rival = new Person({ skin: 0xd8a882, hair: 0x5a3a20, shirt: 0x1d2e6e, shorts: 0x1d2e6e, socks: 0x1d2e6e, beard: false }); g.add(rival.root); rival.root.visible = false;
+  const rival = new Person({ face: 'rival',  hair: 0x5a3a20, shirt: 0x1d2e6e, shorts: 0x1d2e6e, socks: 0x1d2e6e, beard: false }); g.add(rival.root); rival.root.visible = false;
   const bl = ball(); g.add(bl);
   const tro = trophy(); tro.scale.setScalar(1.6);
   const env = {
@@ -151,7 +152,7 @@ export function cell() {
   const bars = new THREE.Group(); g.add(bars); bars.position.z = 1.5;
   for (let i = -10; i <= 10; i++) cyl(0.035, 0.035, 3.4, 0x2b2e36, i * 0.24, 1.7, 0, bars);
   for (const y of [0.15, 1.7, 3.3]) { const b = cyl(0.04, 0.04, 5, 0x2b2e36, 0, y, 0, bars); b.rotation.z = Math.PI / 2; }
-  const p = new Person({ beard: true, shirt: 0xd9732e, shorts: 0xd9732e, socks: 0xd9732e, trousers: true, longSleeve: true });
+  const p = new Person({ face: 'promes',  beard: true, shirt: 0xd9732e, shorts: 0xd9732e, socks: 0xd9732e, trousers: true, longSleeve: true });
   p.at(-0.6, 0, -0.75, 0); g.add(p.root);
   return { g, player: p, bars, fog: [0x0a0f1a, 6, 30], update() {} };
 }
@@ -193,7 +194,7 @@ export function street() {
   }
   // árboles y bicis (simples)
   for (let k = -3; k <= 3; k++) { cyl(0.12, 0.16, 2.6, 0x5a4030, k * 8 + 2, 1.3, 5.6, g); sph(1.4, 0x4d8a3c, k * 8 + 2, 3.4, 5.6, g); }
-  const kid = new Person({ scale: 0.72, beard: false, shirt: 0x2a62c9, shorts: 0x1c1c22, socks: 0xffffff });
+  const kid = new Person({ face: 'promesKid',  scale: 0.72, beard: false, shirt: 0x2a62c9, shorts: 0x1c1c22, socks: 0xffffff });
   kid.head.scale.setScalar(1.18); g.add(kid.root);
   const bl = ball(0.12); g.add(bl);
   return { g, kid, ball: bl, fog: [0xc6dcf2, 30, 140], update() {} };
@@ -218,11 +219,11 @@ export function training() {
   const gg = new THREE.Group(); gg.position.set(0, 0, -20); g.add(gg);
   for (const x of [-2.5, 2.5]) cyl(0.06, 0.06, 2, 0xffffff, x, 1, 0, gg);
   const bar = cyl(0.06, 0.06, 5, 0xffffff, 0, 2, 0, gg); bar.rotation.z = Math.PI / 2;
-  const kid = new Person({ scale: 0.8, shirt: 0xffffff, shorts: 0xffffff, socks: 0xffffff, stripe: { base: '#ffffff', band: '#d0202a', type: 'vert' } });
+  const kid = new Person({ face: 'promesKid',  scale: 0.8, shirt: 0xffffff, shorts: 0xffffff, socks: 0xffffff, stripe: { base: '#ffffff', band: '#d0202a', type: 'vert' } });
   kid.head.scale.setScalar(1.12); g.add(kid.root);
-  const coach = new Person({ skin: 0xe0b08a, hairStyle: 'bald', shirt: 0x1d2433, shorts: 0x1d2433, longSleeve: true, trousers: true, beard: false });
+  const coach = new Person({ face: 'coach',  hairStyle: 'bald', shirt: 0x1d2433, shorts: 0x1d2433, longSleeve: true, trousers: true, beard: false });
   g.add(coach.root);
-  const pro = new Person({ beard: true, shirt: 0xd8262e, shorts: 0xffffff, socks: 0xd8262e }); g.add(pro.root);
+  const pro = new Person({ face: 'promes',  beard: true, shirt: 0xd8262e, shorts: 0xffffff, socks: 0xd8262e }); g.add(pro.root);
   const bl = ball(); g.add(bl);
   return { g, kid, coach, pro, ball: bl, fog: [0xcfe1f3, 40, 220], update() {} };
 }
@@ -237,7 +238,7 @@ export function studio() {
   // bokeh de fondo
   const r = rng(11);
   for (let i = 0; i < 40; i++) glow(r() < 0.5 ? 0x4a7dff : 0xff4a4a, 0.6 + r() * 1.6, (r() - 0.5) * 18, 1 + r() * 6, -6 - r() * 8, g, 0.25 + r() * 0.3);
-  const p = new Person({ beard: true, shirt: 0x39425a, shorts: 0x23262f, longSleeve: true, trousers: true });
+  const p = new Person({ face: 'promes',  beard: true, shirt: 0x39425a, shorts: 0x23262f, longSleeve: true, trousers: true });
   g.add(p.root);
   // pantallas de los teléfonos
   const starTex = canvasTex(256, 512, (c, w, h) => {
@@ -314,9 +315,9 @@ export function port() {
   // farolas del puerto
   for (let k = -3; k <= 3; k++) { cyl(0.12, 0.12, 10, 0x50545e, k * 20, 5, 4, g); glow(0xffd59a, 4, k * 20, 10, 4, g, 0.85); }
   // agente de aduanas con linterna
-  const officer = new Person({ skin: 0xe0b08a, hair: 0x4a3020, shirt: 0x1d2a44, shorts: 0x1d2a44, longSleeve: true, trousers: true, cap: 0x1d2a44, beard: false });
+  const officer = new Person({ face: 'officer',  hair: 0x4a3020, shirt: 0x1d2a44, shorts: 0x1d2a44, longSleeve: true, trousers: true, cap: 0x1d2a44, beard: false });
   g.add(officer.root);
-  const flash = new THREE.SpotLight(0xffffff, 40, 12, 0.35, 0.5); g.add(flash); g.add(flash.target);
+  const flash = new THREE.SpotLight(0xffffff, 12, 12, 0.35, 0.6); g.add(flash); g.add(flash.target);
   const dog = new THREE.Group(); g.add(dog);
   const dbody = cap(0.16, 0.45, 0x2a1d14, dog); dbody.rotation.z = Math.PI / 2; dbody.position.y = 0.5;
   sph(0.15, 0x2a1d14, 0.42, 0.68, 0, dog); box(0.16, 0.1, 0.12, 0x2a1d14, 0.58, 0.64, 0, dog);
@@ -341,10 +342,10 @@ export function party() {
   // mesa
   box(4, 0.1, 1.4, 0xf2f2f2, 0, 0.9, -1.5, g); for (const x of [-1.8, 1.8]) for (const z of [-2, -1]) box(0.08, 0.9, 0.08, 0x5a3a2a, x, 0.45, z, g);
   for (let i = 0; i < 5; i++) cyl(0.05, 0.05, 0.2, [0x2a8a3a, 0xc83a3a, 0xf0c040][i % 3], -1.5 + i * 0.75, 1.05, -1.5, g);
-  const p = new Person({ beard: true, shirt: 0xf2f2f2, shorts: 0x2a2a35, trousers: true }); g.add(p.root);
-  const cousin = new Person({ skin: 0x6b4029, shirt: 0x7a2a3a, shorts: 0x2a2a35, trousers: true, beard: false }); g.add(cousin.root);
+  const p = new Person({ face: 'promes',  beard: true, shirt: 0xf2f2f2, shorts: 0x2a2a35, trousers: true }); g.add(p.root);
+  const cousin = new Person({ face: 'cousin',  shirt: 0x7a2a3a, shorts: 0x2a2a35, trousers: true, beard: false }); g.add(cousin.root);
   const fam = [];
-  for (let i = 0; i < 5; i++) { const f = new Person({ skin: [0x6b4029, 0x8a5a3c, 0x5a3622][i % 3], shirt: [0xe8b23a, 0x3a6ad8, 0xd85a8a, 0x5ad88a, 0xffffff][i], shorts: 0x2a2a35, trousers: true, hairStyle: i % 2 ? 'long' : undefined }); g.add(f.root); fam.push(f); }
+  for (let i = 0; i < 5; i++) { const f = new Person({ face: ['fam1', 'fam2', 'fam3'][i % 3],  shirt: [0xe8b23a, 0x3a6ad8, 0xd85a8a, 0x5ad88a, 0xffffff][i], shorts: 0x2a2a35, trousers: true, hairStyle: i % 2 ? 'long' : undefined }); g.add(f.root); fam.push(f); }
   return { g, player: p, cousin, fam, fog: [0x251a3a, 10, 60], update(t) { bulbs.forEach((b, i) => b.material.opacity = 0.75 + 0.25 * Math.sin(t * 3 + i)); } };
 }
 
@@ -366,7 +367,7 @@ export function dataroom() {
   // escritorio y agente
   box(3.2, 0.1, 1.2, 0x2a3040, 0, 0.85, -2, g); for (const x of [-1.5, 1.5]) box(0.1, 0.85, 1.1, 0x1d2230, x, 0.42, -2, g);
   for (const x of [-0.8, 0.8]) { box(0.9, 0.55, 0.05, 0x111, x, 1.25, -2.4, g); plane(0.82, 0.47, new THREE.MeshBasicMaterial({ map: scrT, toneMapped: false }), x, 1.25, -2.37, g); }
-  const agent = new Person({ skin: 0xe0b08a, hair: 0x6a4a2a, shirt: 0x2d3c5a, shorts: 0x22283a, longSleeve: true, trousers: true, beard: false, hairStyle: 'long' });
+  const agent = new Person({ face: 'agent',  hair: 0x6a4a2a, shirt: 0x2d3c5a, shorts: 0x22283a, longSleeve: true, trousers: true, beard: false, hairStyle: 'long' });
   g.add(agent.root);
   box(0.7, 0.08, 0.6, 0x222833, 0, 0.5, -1.0, g);
   // burbujas de chat
@@ -407,7 +408,7 @@ export function court() {
   const emT = canvasTex(256, 256, (c, w, h) => { c.fillStyle = '#c9a23a'; c.beginPath(); c.arc(128, 128, 120, 0, 7); c.fill(); c.strokeStyle = '#5a3a10'; c.lineWidth = 8; c.beginPath(); c.moveTo(128, 50); c.lineTo(128, 200); c.moveTo(60, 90); c.lineTo(196, 90); c.moveTo(90, 210); c.lineTo(166, 210); c.stroke(); for (const x of [60, 196]) { c.beginPath(); c.moveTo(x, 90); c.lineTo(x - 25, 150); c.lineTo(x + 25, 150); c.closePath(); c.stroke(); } });
   const em = plane(2.2, 2.2, mat(0xffffff, { map: emT, transparent: true }), 0, 6.3, -5.8, g);
   // juez
-  const judge = new Person({ skin: 0xe6b898, hair: 0xb8b8b8, shirt: 0x141418, shorts: 0x141418, longSleeve: true, trousers: true, robe: true, jabot: true, beard: false });
+  const judge = new Person({ face: 'judge',  hair: 0xb8b8b8, shirt: 0x141418, shorts: 0x141418, longSleeve: true, trousers: true, robe: true, jabot: true, beard: false });
   judge.at(0, 1.25, -4.8, 0); g.add(judge.root);
   const gavel = new THREE.Group(); cyl(0.05, 0.05, 0.22, 0x3a2010, 0, 0, 0, gavel).rotation.z = Math.PI / 2; cyl(0.015, 0.015, 0.3, 0x3a2010, 0, -0.15, 0, gavel);
   judge.hold('R', gavel); gavel.rotation.x = Math.PI / 2;
@@ -418,11 +419,11 @@ export function court() {
   for (const [x, z] of [[-0.25, -0.25], [0.25, -0.25], [-0.25, 0.25], [0.25, 0.25]]) box(0.05, 0.5, 0.05, 0x3a2010, x, 0.25, z, chair);
   // mesas laterales
   for (const x of [-4, 4]) { box(2.6, 0.1, 1.1, 0x5a3218, x, 0.85, -1, g); box(2.4, 0.8, 0.08, 0x4a2a18, x, 0.42, -0.5, g); }
-  const pros = new Person({ skin: 0xe0b08a, hair: 0x2a2018, shirt: 0x141418, shorts: 0x141418, longSleeve: true, trousers: true, robe: true, jabot: true, beard: false, hairStyle: 'long' });
+  const pros = new Person({ face: 'pros',  hair: 0x2a2018, shirt: 0x141418, shorts: 0x141418, longSleeve: true, trousers: true, robe: true, jabot: true, beard: false, hairStyle: 'long' });
   pros.at(4, 0, -1.6, -0.4); g.add(pros.root);
-  const defendant = new Person({ beard: true, shirt: 0xf2f2f2, shorts: 0x1d2433, longSleeve: true, trousers: true, tie: 0x1d2433 }); g.add(defendant.root);
+  const defendant = new Person({ face: 'promes',  beard: true, shirt: 0xf2f2f2, shorts: 0x1d2433, longSleeve: true, trousers: true, tie: 0x1d2433 }); g.add(defendant.root);
   const fill = new THREE.DirectionalLight(0xffe0c0, 1.6); fill.position.set(-3, 5, -8); g.add(fill);
-  const spot = new THREE.SpotLight(0xfff0d0, 60, 14, 0.32, 0.6); spot.position.set(0, 8, 2); spot.target.position.set(0, 0, 0.6); g.add(spot, spot.target);
+  const spot = new THREE.SpotLight(0xfff0d0, 25, 14, 0.32, 0.6); spot.position.set(0, 8, 2); spot.target.position.set(0, 0, 0.6); g.add(spot, spot.target);
   const spotCone = new THREE.Mesh(new THREE.ConeGeometry(1.6, 8, 24, 1, true), new THREE.MeshBasicMaterial({ color: 0xfff0d0, transparent: true, opacity: 0.08, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide }));
   spotCone.position.set(0, 4.3, 0.8); g.add(spotCone);
   return { g, judge, gavel, chair, defendant, pros, spot, spotCone, fog: [0x2a1d14, 10, 60], update() {} };
@@ -449,8 +450,8 @@ export function dubai() {
   cyl(0.3, 1.5, 60, 0xb8c4d8, 0, y + 30, 0, tw, { th: 0.15 });
   // palmeras
   for (let k = -6; k <= 6; k++) { const x = k * 9, z = -9; cyl(0.25, 0.35, 7, 0x8a6a40, x, 3.5, z, g); for (let f = 0; f < 6; f++) { const l = box(3, 0.08, 0.6, 0x3e8a3a, x + Math.cos(f) * 1.3, 7.2, z + Math.sin(f) * 1.3, g, { th: 0.03 }); l.rotation.y = -f; l.rotation.z = -0.35; } }
-  const player = new Person({ beard: true, shirt: 0xf2f2f2, shorts: 0x2a2a35, trousers: true, longSleeve: true }); g.add(player.root);
-  const cops = [0, 1].map(() => { const c = new Person({ skin: 0xa87a5a, hair: 0x111, shirt: 0xd8cfb0, shorts: 0x5a4a30, trousers: true, longSleeve: true, cap: 0x2a3a2a, beard: true }); g.add(c.root); return c; });
+  const player = new Person({ face: 'promes',  beard: true, shirt: 0xf2f2f2, shorts: 0x2a2a35, trousers: true, longSleeve: true }); g.add(player.root);
+  const cops = [0, 1].map(() => { const c = new Person({ face: 'cop',  hair: 0x111, shirt: 0xd8cfb0, shorts: 0x5a4a30, trousers: true, longSleeve: true, cap: 0x2a3a2a, beard: true }); g.add(c.root); return c; });
   // coche patrulla
   const car = new THREE.Group(); g.add(car);
   box(4.4, 0.9, 1.9, 0xf4f4f4, 0, 0.75, 0, car); box(2.4, 0.7, 1.7, 0x2a3c5a, -0.2, 1.5, 0, car);
