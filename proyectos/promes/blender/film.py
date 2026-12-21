@@ -275,7 +275,7 @@ def run_shot(i):
     c = S()
     import inspect
     (sh['setup'](c, E) if len(inspect.signature(sh['setup']).parameters) == 2 else sh['setup'](c))
-    setup_outline_compositor(sc, px=2)
+    setup_outline_compositor(sc, px=3)
     camo = bpy.data.objects.new('cam', bpy.data.cameras.new('cam')); sc.collection.objects.link(camo); sc.camera = camo
     camo.data.sensor_fit = 'VERTICAL'; camo.data.clip_end = 1000
     f0 = int(math.ceil(a * FPS - 1e-6)); f1 = int(math.ceil(b * FPS - 1e-6)) if i < len(SHOTS) - 1 else int(math.ceil(EV['end'] * FPS))

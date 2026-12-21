@@ -1,7 +1,7 @@
 """Reparto: especificaciones de cada personaje y su vestuario."""
 import bpy, os
 from humans import make_human
-from look import parts, set_skin, tint, outline, eyes_fix, pose
+from look import parts, set_skin, tint, outline, eyes_fix, pose, toon_skin, toon_cloth, caricature
 from poses import P
 HERE = os.path.dirname(os.path.abspath(__file__))
 TEX = os.path.join(HERE, 'tex')
@@ -33,7 +33,7 @@ def kit_material(obj, shirt, band):
         out = mix.outputs[2]
         if tex:
             bw = nt.nodes.new('ShaderNodeRGBToBW'); nt.links.new(tex.outputs[0], bw.inputs[0])
-            mr = nt.nodes.new('ShaderNodeMapRange'); nt.links.new(bw.outputs[0], mr.inputs[0]); mr.inputs[3].default_value = 0.55; mr.inputs[4].default_value = 1.15
+            mr = nt.nodes.new('ShaderNodeMapRange'); nt.links.new(bw.outputs[0], mr.inputs[0]); mr.inputs[3].default_value = 0.78; mr.inputs[4].default_value = 1.08
             mul = nt.nodes.new('ShaderNodeMix'); mul.data_type = 'RGBA'; mul.blend_type = 'MULTIPLY'; mul.inputs[0].default_value = 1
             nt.links.new(out, mul.inputs[6]); nt.links.new(mr.outputs[0], mul.inputs[7]); out = mul.outputs[2]
         nt.links.new(out, bsdf.inputs['Base Color']); bsdf.inputs['Roughness'].default_value = 0.55
@@ -76,7 +76,7 @@ def outfit(kind, kit='ajax'):
 
 CAST = {
  'promes':   dict(gender=1.0, age=0.5, muscle=0.85, weight=0.55, height=0.45, skin='young_african_male', skin_tex=SKIN_PROMES, eyebrows='eyebrow001', hair='short02', hair_col=(0.012, 0.01, 0.01)),
- 'promesKid': dict(gender=1.0, age=0.18, muscle=0.5, weight=0.45, height=0.3, skin='young_african_male', eyebrows='eyebrow001'),
+ 'promesKid': dict(cari=dict(head=1.3), gender=1.0, age=0.18, muscle=0.5, weight=0.45, height=0.3, skin='young_african_male', eyebrows='eyebrow001'),
  'coach':    dict(gender=1.0, age=0.85, muscle=0.5, weight=0.7, race={'african': 0, 'asian': 0, 'caucasian': 1}, skin='old_caucasian_male', hair='short01', hair_col=(0.5, 0.5, 0.5)),
  'judge':    dict(gender=1.0, age=0.8, muscle=0.4, weight=0.6, race={'african': 0, 'asian': 0, 'caucasian': 1}, skin='old_caucasian_male', hair='short01', hair_col=(0.6, 0.6, 0.6)),
  'cop':      dict(gender=1.0, age=0.6, muscle=0.7, weight=0.6, race={'african': 0, 'asian': 0, 'caucasian': 1}, skin='middleage_caucasian_male', hair='short02', hair_col=(0.08, 0.06, 0.05)),
@@ -98,6 +98,10 @@ def build(name, kind='kit', kit='ajax', who=None, outline_px=0.006):
         for k in kids:
             if spec.get('hair') and spec['hair'] in k.name: tint(k, spec['hair_col'], keep=0.8)
     dress(kids, rules); eyes_fix(kids)
+    toon_skin(base)
+    for k in kids:
+        if 'eye' not in k.name.lower(): toon_cloth(k)
+    caricature(rig, **spec.get('cari', {}))
     for o in [base] + kids: o.pass_index = 1   # máscara para el contorno en composición
     return rig
 

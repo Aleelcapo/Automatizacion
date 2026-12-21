@@ -16,7 +16,7 @@ def set_skin(base, path):
                 for k in n.node_tree.nodes:
                     if k.type == 'TEX_IMAGE' and 'Diffuse' in k.name: k.image = img
 
-def tint(obj, color, keep=0.6, rough=None, flat=False):
+def tint(obj, color, keep=0.3, rough=None, flat=False):
     """Recolorea un material conservando las arrugas de la textura."""
     for m in obj.data.materials:
         nt = m.node_tree; bsdf = next(n for n in nt.nodes if n.type == 'BSDF_PRINCIPLED')
@@ -82,7 +82,8 @@ def mirror(d):
         if k.endswith('.L'): out[k[:-2] + '.R'] = (x, -y, -z)
     return out
 
-def setup_outline_compositor(scene, px=3, color=(0.93, 0.93, 0.9)):
+KUWA = 5
+def setup_outline_compositor(scene, px=3, color=(0.97, 0.96, 0.93)):
     """Contorno claro alrededor de la silueta de los personajes (pass_index=1), en composición."""
     scene.view_layers[0].use_pass_object_index = True
     scene.use_nodes = True; nt = scene.node_tree; nt.nodes.clear()
@@ -95,6 +96,52 @@ def setup_outline_compositor(scene, px=3, color=(0.93, 0.93, 0.9)):
     sub = nt.nodes.new('CompositorNodeMath'); sub.operation = 'SUBTRACT'; sub.use_clamp = True
     nt.links.new(blur.outputs[0], sub.inputs[0]); nt.links.new(idm.outputs[0], sub.inputs[1])
     mix = nt.nodes.new('CompositorNodeMixRGB'); mix.inputs[2].default_value = (*color, 1)
-    nt.links.new(sub.outputs[0], mix.inputs[0]); nt.links.new(rl.outputs['Image'], mix.inputs[1])
+    # estilo animado: filtro pictórico (Kuwahara) solo sobre los personajes y colores más saturados
+    kw = nt.nodes.new('CompositorNodeKuwahara'); kw.variation = 'ANISOTROPIC'
+    if 'Size' in kw.inputs: kw.inputs['Size'].default_value = KUWA
+    else: kw.size = KUWA
+    nt.links.new(rl.outputs['Image'], kw.inputs[0])
+    km = nt.nodes.new('CompositorNodeMixRGB'); nt.links.new(idm.outputs[0], km.inputs[0])
+    nt.links.new(rl.outputs['Image'], km.inputs[1]); nt.links.new(kw.outputs[0], km.inputs[2])
+    hs = nt.nodes.new('CompositorNodeHueSat'); hs.inputs['Saturation'].default_value = 1.18
+    nt.links.new(km.outputs[0], hs.inputs['Image'])
+    nt.links.new(sub.outputs[0], mix.inputs[0]); nt.links.new(hs.outputs[0], mix.inputs[1])
     nt.links.new(mix.outputs[0], comp.inputs[0])
     return mix
+
+
+# ---------- estilo animado (como el video de referencia) ----------
+def toon_skin(base, sat=1.3, val=1.06):
+    """Piel lisa y saturada: reemplaza el material realista de MakeHuman por textura + principled simple."""
+    for m in base.data.materials:
+        nt = m.node_tree; grp = next((n for n in nt.nodes if n.type == 'GROUP'), None)
+        if not grp: continue
+        img = next((k.image for k in grp.node_tree.nodes if k.type == 'TEX_IMAGE' and 'Diffuse' in k.name and k.image), None)
+        if not img: continue
+        out = next(n for n in nt.nodes if n.type == 'OUTPUT_MATERIAL')
+        tx = nt.nodes.new('ShaderNodeTexImage'); tx.image = img
+        hs = nt.nodes.new('ShaderNodeHueSaturation'); hs.inputs['Saturation'].default_value = sat; hs.inputs['Value'].default_value = val
+        nt.links.new(tx.outputs[0], hs.inputs['Color'])
+        b = nt.nodes.new('ShaderNodeBsdfPrincipled'); nt.links.new(hs.outputs[0], b.inputs['Base Color'])
+        b.inputs['Roughness'].default_value = 0.72
+        if 'Specular IOR Level' in b.inputs: b.inputs['Specular IOR Level'].default_value = 0.3
+        nt.links.new(b.outputs[0], out.inputs[0])
+
+def toon_cloth(obj):
+    """Ropa plana: sin mapas de normales (arrugas) y mate."""
+    for m in obj.data.materials:
+        if not m or not m.node_tree: continue
+        nt = m.node_tree
+        for l in list(nt.links):
+            if l.to_socket.name in ('Normal', 'Coat Normal'): nt.links.remove(l)
+        for b in nt.nodes:
+            if b.type == 'BSDF_PRINCIPLED':
+                b.inputs['Roughness'].default_value = max(0.7, b.inputs['Roughness'].default_value)
+                if 'Sheen Weight' in b.inputs: b.inputs['Sheen Weight'].default_value = 0
+
+def caricature(rig, head=1.2, hand=1.28, foot=1.12, neck=1.08):
+    """Proporciones de personaje animado: cabeza, manos y pies más grandes."""
+    for n, s in (('head', head), ('wrist.L', hand), ('wrist.R', hand), ('foot.L', foot), ('foot.R', foot),
+                 ('neck01', neck)):
+        pb = rig.pose.bones.get(n)
+        if pb: pb.scale = (s, s, s)
