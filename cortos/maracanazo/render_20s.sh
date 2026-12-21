@@ -7,7 +7,7 @@ CHROME=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux
 for a in $(seq 0 100 617); do
   b=$((a + 99)); [ $b -gt 617 ] && b=617
   [ -f $OUT/done_$a ] && continue
-  C=3; [ $a -eq 400 ] && C=2
+  C=3; [ $a -eq 400 ] && C=2; [ $a -eq 500 ] && C=1
   tmp=out/mar/chunk_$a; rm -rf $tmp
   npx remotion render out/mar/bundle MaracanaShort $tmp --sequence --image-format=jpeg --jpeg-quality=95 --frames=$a-$b \
     --gl=swangle --browser-executable=$CHROME --concurrency=$C --timeout=600000 --log=info >> out/mar/render.log 2>&1 || { echo "chunk $a failed" >> out/mar/render.log; continue; }
