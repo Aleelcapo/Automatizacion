@@ -8,4 +8,4 @@ import {S04} from './S04';
 import {S09} from './S09';
 const at = (C: React.FC<{t: number}>) => () => <C t={useCurrentFrame() / FPS} />;
 const shots = {'S01-botas': at(S01), 'S03-mapa': at(S03), 'S02-escena': at(S02), 'S04-corte': at(S04), 'S09-interior': at(S09)};
-export const Root = () => <><Composition id="Intro" component={Film} width={W} height={H} fps={FPS} durationInFrames={21 * FPS} />{Object.entries(shots).map(([id, C]) => <Composition key={id} id={id} component={C} width={W} height={H} fps={FPS} durationInFrames={180} />)}</>;
+export const Root = () => <><Composition id="Intro" component={Film} width={W} height={H} fps={FPS} durationInFrames={18.5 * FPS} />{Object.entries(shots).map(([id, C]) => <Composition key={id} id={id} component={C} width={W} height={H} fps={FPS} durationInFrames={180} />)}</>;

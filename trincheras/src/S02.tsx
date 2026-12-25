@@ -40,7 +40,7 @@ const Plume: React.FC<{x: number; y: number; s: number; t: number; seed: string}
 };
 
 export const S02: React.FC<{t: number}> = ({t}) => {
-  const up = ease((t + .45) / 3.2), z = lerp(1.1, 1, up) + Math.max(0, t - 2.4) * .022, cam = lerp(640, 0, up);
+  const up = ease((t + .45) / 2.75), z = lerp(1.1, 1, up) + Math.max(0, t - 2.4) * .022, cam = lerp(640, 0, up);
   const water = 1310;
   return <Svg>
     <defs>
@@ -76,8 +76,8 @@ export const S02: React.FC<{t: number}> = ({t}) => {
     </g>
     <Rain t={t} n={46} seed="front" o={.5} len={150} />
     {/* "pasan días parados": la luz cae y vuelve dos veces */}
-    <rect width={W} height={1920} fill="#0a1430" opacity={t > 3.3 && t < 6.1 ? .66 * Math.sin((t - 3.3) / 2.8 * Math.PI * 2) ** 2 : 0} />
+    <rect width={W} height={1920} fill="#0a1430" opacity={t > 2.6 && t < 5.1 ? .66 * Math.sin((t - 2.6) / 2.5 * Math.PI * 2) ** 2 : 0} />
     <Vignette o={.72} />
-    <Label x={262} y={196} t="1914" o={fade(t, 1.35, 5.9, .25)} c="#f1ead2" size={78} />
+    <Label x={262} y={196} t="1914" o={fade(t, .7, 5.2, .25)} c="#f1ead2" size={78} />
   </Svg>;
 };

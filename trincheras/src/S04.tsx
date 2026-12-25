@@ -43,13 +43,13 @@ const Bag: React.FC<{x: number; y: number; r?: number; s?: number}> = ({x, y, r 
 
 const FLOOR = 1500, XL = 392, XR = 818;
 export const S04: React.FC<{t: number; rise?: number}> = ({t, rise}) => {
-  const push = ease((t - 4.45) / 1.5); const r = rise ?? ease((t - 3.2) / 1.3), z = 1 + t * .012 + push * .55, lvl = lerp(FLOOR - 26, FLOOR - 176, r), wob = (x: number) => Math.sin(x * .03 + t * 2.2) * 3.5;
+  const push = ease((t - 3.85) / 1.4); const r = rise ?? ease((t - 2.85) / 1.2), z = 1 + t * .012 + push * .55, lvl = lerp(FLOOR - 26, FLOOR - 176, r), wob = (x: number) => Math.sin(x * .03 + t * 2.2) * 3.5;
   const surf: P[] = [[-60, 742], [40, 730], [120, 748], [190, 730], [250, 690], [310, 640], [366, 624], [398, 650]];
   const right: P[] = [[812, 640], [850, 606], [920, 610], [980, 660], [1040, 690], [1140, 684]];
   const wallL: P[] = [[398, 650], [404, 900], [396, 1180]], step = `L402 1240L506 1246L510 ${FLOOR}`;
   const ground = `${sp(surf)}L404 900L398 1240L506 1246L510 ${FLOOR}L800 ${FLOOR + 6}L812 1200L806 900L812 640${sp(right).replace(/^M[^C]*/, '')}V2000H-60Z`;
   const strata = [{y: 860, c: '#3b2c1c'}, {y: 1070, c: '#33291f'}, {y: 1290, c: '#28282a'}, {y: 1640, c: '#1d242c'}];
-  const table = 1330, temp = lerp(19, 4, ease((t - .35) / 1.7));
+  const table = 1330, temp = lerp(19, 4, ease((t - .25) / 1.5));
   const ty = (v: number) => 1150 - v * 13.5;
   return <Svg>
     <Tactical t={t} seed="s4" />
@@ -105,6 +105,6 @@ export const S04: React.FC<{t: number; rise?: number}> = ({t, rise}) => {
         {[0, 15].map(v => <text key={v} x={984} y={ty(v) + 13} fontFamily='"Saira Semi Condensed"' fontWeight={700} fontSize={38} fill="#ffc861">{v}°</text>)}
       </g>
     </g>
-    <Label x={540} y={300} t="0–15 °C" o={fade(t, 2.75, 5.05, .3)} c="#ffc861" size={74} />
+    <Label x={540} y={300} t="0–15 °C" o={fade(t, 2.35, 4.45, .3)} c="#ffc861" size={74} />
   </Svg>;
 };

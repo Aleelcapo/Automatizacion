@@ -28,8 +28,8 @@ const Arrow: React.FC<{pts: P[]; c: string; k: number; w?: number; id: string}> 
 };
 
 export const S03: React.FC<{t: number}> = ({t}) => {
-  const z = 1 + t * .02, coast = sp(G(COAST)), uk = sp(G(UK)), front = sp(G(FRONT)), fk = ease((t - .25) / 1.2), n = Math.round(20000 * (1 - Math.pow(1 - clamp((t - 1.45) / 1.0), 3)));
-  const sector = sp(G([[2.96, 50.82], [2.92, 50.68], [2.78, 50.53]])), focus = geo(2.9, 50.68), sk = ease((t - 1.25) / .4), lk = ease((t - 1.35) / .3), pu = (t * .9) % 1;
+  const z = 1 + t * .02, coast = sp(G(COAST)), uk = sp(G(UK)), front = sp(G(FRONT)), fk = ease((t - .25) / 1.2), n = Math.round(20000 * (1 - Math.pow(1 - clamp((t - 1.15) / .9), 3)));
+  const sector = sp(G([[2.96, 50.82], [2.92, 50.68], [2.78, 50.53]])), focus = geo(2.9, 50.68), sk = ease((t - 1.0) / .35), lk = ease((t - 1.05) / .25), pu = (t * .9) % 1;
   const en = [[[6.9, 51.3], [5.0, 51.25], [3.45, 50.86]], [[7.3, 50.2], [5.4, 50.45], [3.4, 50.12]], [[7.4, 49.0], [6.3, 49.75], [5.0, 49.52]]] as P[][];
   const al = [[[1.25, 51.0], [1.7, 50.55], [2.45, 50.62]], [[2.05, 48.6], [2.1, 49.2], [2.55, 49.5]], [[4.3, 47.9], [4.2, 48.5], [4.75, 48.88]]] as P[][];
   return <Svg>
