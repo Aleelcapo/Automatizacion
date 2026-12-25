@@ -16,7 +16,7 @@ const BORDERS: P[][] = [
 const RIVERS: P[][] = [[[8, 50], [7.6, 50.35], [7.1, 50.75], [6.95, 51.0], [6.6, 51.5], [6.1, 51.85], [5.2, 51.95], [4.2, 51.95]], [[5.4, 48.1], [5.6, 48.7], [5.4, 49.16], [4.95, 49.7], [4.86, 50.45], [5.57, 50.65], [5.9, 51.4], [5.3, 51.75]], [[1.55, 49.1], [2.35, 48.86], [3.4, 48.5], [4.1, 48.2]], [[2.4, 48.82], [3.1, 48.97], [3.95, 49.04], [4.7, 48.7]], [[1.6, 50.18], [2.3, 49.9], [2.95, 49.93], [3.3, 49.85]], [[7.6, 47.6], [7.55, 48.1], [7.8, 48.6], [8.2, 49.1]]];
 const CITIES: P[] = [[2.35, 48.86], [4.35, 50.85], [2.89, 50.85], [4.03, 49.25], [5.38, 49.16], [1.85, 50.95], [3.06, 50.63], [6.96, 50.94], [6.18, 48.69], [2.3, 49.89]];
 
-const Arrow: React.FC<{pts: P[]; c: string; k: number; w?: number; id: string}> = ({pts, c, k, w = 30, id}) => {
+export const Arrow: React.FC<{pts: P[]; c: string; k: number; w?: number; id: string}> = ({pts, c, k, w = 30, id}) => {
   if (k <= .02) return null;
   const N = 40, [a, b, d] = pts, q = (u: number): P => [(1 - u) ** 2 * a[0] + 2 * u * (1 - u) * b[0] + u * u * d[0], (1 - u) ** 2 * a[1] + 2 * u * (1 - u) * b[1] + u * u * d[1]];
   const L: P[] = [], R: P[] = []; let n: P = [0, 0], e: P = a;
@@ -27,7 +27,7 @@ const Arrow: React.FC<{pts: P[]; c: string; k: number; w?: number; id: string}> 
     <path d={path} fill="none" stroke={c} strokeWidth={22} opacity={.12} /><path d={path} fill={`url(#${id})`} stroke={c} strokeWidth={3.5} /></g>;
 };
 
-export const S03: React.FC<{t: number}> = ({t}) => {
+export const S03: React.FC<{t: number; plain?: boolean; over?: React.ReactNode}> = ({t, plain, over}) => {
   const z = 1 + t * .02, coast = sp(G(COAST)), uk = sp(G(UK)), front = sp(G(FRONT)), fk = ease((t - .25) / 1.2), n = Math.round(20000 * (1 - Math.pow(1 - clamp((t - 1.15) / .9), 3)));
   const sector = sp(G([[2.96, 50.82], [2.92, 50.68], [2.78, 50.53]])), focus = geo(2.9, 50.68), sk = ease((t - 1.0) / .35), lk = ease((t - 1.05) / .25), pu = (t * .9) % 1;
   const en = [[[6.9, 51.3], [5.0, 51.25], [3.45, 50.86]], [[7.3, 50.2], [5.4, 50.45], [3.4, 50.12]], [[7.4, 49.0], [6.3, 49.75], [5.0, 49.52]]] as P[][];
@@ -52,13 +52,13 @@ export const S03: React.FC<{t: number}> = ({t}) => {
       {/* línea del frente: doble trazo, un color por bando */}
       <g transform="translate(7 -3)"><Glow d={front} c="#ff8a3c" w={5} draw={fk} /></g><g transform="translate(-7 3)"><Glow d={front} c="#4fd6ea" w={5} draw={fk} /></g>
       {/* sector británico */}
-      <g opacity={sk}><Glow d={sector} c="#ff5a4c" w={10} o={.75 + .25 * Math.sin(t * 5)} /><circle cx={focus[0]} cy={focus[1]} r={40 + pu * 90} fill="none" stroke="#ff5a4c" strokeWidth={5} opacity={1 - pu} /></g>
+      {over}{!plain && <><g opacity={sk}><Glow d={sector} c="#ff5a4c" w={10} o={.75 + .25 * Math.sin(t * 5)} /><circle cx={focus[0]} cy={focus[1]} r={40 + pu * 90} fill="none" stroke="#ff5a4c" strokeWidth={5} opacity={1 - pu} /></g>
       <g opacity={lk}>
         <path d={`M${focus[0]} ${focus[1]}L430 420V384`} stroke="#ffc861" strokeWidth={2.5} fill="none" opacity={.75} pathLength={1} strokeDasharray="1" strokeDashoffset={1 - lk} /><circle cx={focus[0]} cy={focus[1]} r={10} fill="#04070d" stroke="#ffc861" strokeWidth={3} />
         <Label x={510} y={356} t={'+' + String(n).replace(/\B(?=(\d{3})+$)/g, '.')} size={92} />
         {/* pie en silueta */}
         <g transform="translate(206 226) scale(.115)"><path d="M250 100L262 860C282 1000 226 1100 226 1268C260 1330 380 1330 500 1304C640 1312 770 1334 930 1310C950 1250 890 1216 800 1190C700 1138 610 1068 548 990C518 900 520 700 530 100Z" fill="#ff5a4c" opacity={.28 + .14 * Math.sin(t * 5)} stroke="#ff5a4c" strokeWidth={34} strokeLinejoin="round" /></g>
-      </g>
+      </g></>}
     </g>
   </Svg>;
 };

@@ -9,7 +9,7 @@ for a, b, t in W:
 ch = []
 for a, b, t in words:
     c = ch[-1] if ch else None
-    if c and c[3] < 2 and c[2][-1] not in ".,?" and a - c[1] < .3 and len(c[2] + t) < 17: c[1] = b; c[2] += " " + t; c[3] += 1
+    if c and c[3] < 2 and c[2][-1] not in ".,?:" and a - c[1] < .3 and len(c[2] + t) < 17: c[1] = b; c[2] += " " + t; c[3] += 1
     else: ch.append([a, b, t, 1])
 os.makedirs("out/subs", exist_ok=True)
 html = """<style>@font-face{font-family:I;font-weight:700;src:url(file://%s/node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2)}body{margin:0;background:transparent}
