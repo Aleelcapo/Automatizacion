@@ -1,5 +1,5 @@
 import React from 'react';
-import {Glow, H, Label, P, PAL, Pal, Rain, Shape, Svg, Tactical, W, ease, lerp, range, rnd, sp} from './kit';
+import {Glow, fade, H, Label, P, PAL, Pal, Rain, Shape, Svg, Tactical, W, ease, lerp, range, rnd, sp} from './kit';
 
 const dim = (p: Pal): Pal => p;
 const CY = '#5fd4e6';
@@ -43,7 +43,7 @@ const Bag: React.FC<{x: number; y: number; r?: number; s?: number}> = ({x, y, r 
 
 const FLOOR = 1500, XL = 392, XR = 818;
 export const S04: React.FC<{t: number; rise?: number}> = ({t, rise}) => {
-  const r = rise ?? ease(t / 3.4), z = 1 + t * .012, lvl = lerp(FLOOR - 26, FLOOR - 176, r), wob = (x: number) => Math.sin(x * .03 + t * 2.2) * 3.5;
+  const push = ease((t - 4.7) / 1.5); const r = rise ?? ease((t - .5) / 3.4), z = 1 + t * .012 + push * .55, lvl = lerp(FLOOR - 26, FLOOR - 176, r), wob = (x: number) => Math.sin(x * .03 + t * 2.2) * 3.5;
   const surf: P[] = [[-60, 742], [40, 730], [120, 748], [190, 730], [250, 690], [310, 640], [366, 624], [398, 650]];
   const right: P[] = [[812, 640], [850, 606], [920, 610], [980, 660], [1040, 690], [1140, 684]];
   const wallL: P[] = [[398, 650], [404, 900], [396, 1180]], step = `L402 1240L506 1246L510 ${FLOOR}`;
@@ -55,7 +55,7 @@ export const S04: React.FC<{t: number; rise?: number}> = ({t, rise}) => {
     <Tactical t={t} seed="s4" />
     <defs><clipPath id="gr4"><path d={ground} /></clipPath><linearGradient id="w4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#5f9fb8" stopOpacity=".6" /><stop offset="1" stopColor="#4c5a50" stopOpacity=".62" /></linearGradient>
       <linearGradient id="skyfog" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#5d7a8c" stopOpacity="0" /><stop offset="1" stopColor="#5d7a8c" stopOpacity=".2" /></linearGradient></defs>
-    <g transform={`translate(600 1120) scale(${z}) translate(-600 -1120)`}>
+    <g transform={`translate(${lerp(600, 560, push)} ${lerp(1120, 1080, push)}) scale(${z}) translate(${lerp(-600, -620, push)} ${lerp(-1120, -1330, push)})`}>
       <rect x={-60} y={250} width={W + 120} height={520} fill="url(#skyfog)" />
       <Rain t={t} n={60} seed="s4" o={.42} len={70} c="#8fc3e0" bottom={760} />
       {/* alambrada */}
@@ -87,7 +87,7 @@ export const S04: React.FC<{t: number; rise?: number}> = ({t, rise}) => {
       <g transform="translate(470 1232) rotate(-5)"><Shape d="M-16 0L-12 -120C-10 -150 -8 -160 -8 -180V-440H8V-180C12 -150 16 -120 18 0Z" p={PAL.wood} dx={8} sw={3} hx={4} /><path d="M0 -440V-468M-10 -200H12" stroke="#99a4a9" strokeWidth={7} /><path d="M8 -166l20 12" stroke="#5d666b" strokeWidth={7} strokeLinecap="round" /></g>
       {/* soldado */}
       <g transform={`translate(664 ${FLOOR - 8})`} style={{filter: `drop-shadow(0 0 3px ${CY}) drop-shadow(0 0 9px ${CY}88)`}}><SideSoldier t={t} /></g>
-      {range(5).map(i => { const c = (t * .5 + i / 5) % 1; return <circle key={i} cx={530 - c * 74} cy={796 - c * 20} r={8 + c * 26} fill="#cfe2ea" opacity={Math.sin(c * 3.14) * .2} />; })}
+      {range(5).map(i => { const c = (t * .5 + i / 5) % 1; return <circle key={i} cx={530 - c * 74} cy={796 - c * 20} r={8 + c * 26} fill="#cfe2ea" opacity={Math.sin(c * 3.14) * .13} />; })}
       {/* agua y barro */}
       <path d={`${sp(range(9).map(i => { const x = 512 + i * 36; return [Math.min(x, 802), lvl + wob(x)] as P; }))}L802 ${FLOOR + 6}H510Z`} fill="url(#w4)" />
       <path d={`${sp(range(9).map(i => [510 + i * 36.5, FLOOR - 34 + Math.sin(i * 1.7) * 7] as P))}V${FLOOR + 6}H510Z`} fill="#3b2c1c" opacity={.55} />
@@ -105,6 +105,6 @@ export const S04: React.FC<{t: number; rise?: number}> = ({t, rise}) => {
         {[0, 15].map(v => <text key={v} x={984} y={ty(v) + 13} fontFamily='"Saira Semi Condensed"' fontWeight={700} fontSize={38} fill="#ffc861">{v}°</text>)}
       </g>
     </g>
-    <Label x={540} y={300} t="0–15 °C" c="#ffc861" size={74} />
+    <Label x={540} y={300} t="0–15 °C" o={fade(t, 1.6, 5.6)} c="#ffc861" size={74} />
   </Svg>;
 };

@@ -1,9 +1,11 @@
 import React from 'react';
 import {Composition, useCurrentFrame} from 'remotion';
 import {FPS, H, W} from './kit';
+import {Film} from './Film';
+import {S01} from './S01'; import {S03} from './S03';
 import {S02} from './S02';
 import {S04} from './S04';
 import {S09} from './S09';
 const at = (C: React.FC<{t: number}>) => () => <C t={useCurrentFrame() / FPS} />;
-const shots = {'S02-escena': at(S02), 'S04-corte': at(S04), 'S09-interior': at(S09)};
-export const Root = () => <>{Object.entries(shots).map(([id, C]) => <Composition key={id} id={id} component={C} width={W} height={H} fps={FPS} durationInFrames={180} />)}</>;
+const shots = {'S01-botas': at(S01), 'S03-mapa': at(S03), 'S02-escena': at(S02), 'S04-corte': at(S04), 'S09-interior': at(S09)};
+export const Root = () => <><Composition id="Intro" component={Film} width={W} height={H} fps={FPS} durationInFrames={21 * FPS} />{Object.entries(shots).map(([id, C]) => <Composition key={id} id={id} component={C} width={W} height={H} fps={FPS} durationInFrames={180} />)}</>;

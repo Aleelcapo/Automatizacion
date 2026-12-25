@@ -25,6 +25,10 @@ export const sp = (p: P[], closed = false, k = 1 / 6) => {
 export const mix = (a: P[], b: P[], t: number): P[] => a.map((q, i) => [lerp(q[0], b[i][0], t), lerp(q[1], b[i][1], t)]);
 export const useUid = () => 'i' + useId().replace(/[^a-zA-Z0-9]/g, '');
 
+/** Parpadeo: 0 abierto, 1 cerrado. */
+export const blinkAt = (t: number, times: number[], base = 0) => times.reduce((m, b) => Math.max(m, 1 - Math.abs(t - b) / .11), base);
+export const fade = (t: number, a: number, b: number, d = .35) => clamp((t - a) / d) * clamp((b - t) / d);
+
 export type Pal = {fill: string; shade: string; hi: string; line: string};
 export const PAL = {
   coat: {fill: '#7b7450', shade: '#5b5639', hi: '#a9a079', line: '#2e2b1a'},
@@ -33,7 +37,7 @@ export const PAL = {
   skin: {fill: '#cb9270', shade: '#a66e50', hi: '#ebbd9c', line: '#5c3524'},
   wool: {fill: '#85888a', shade: '#62666a', hi: '#adb1b3', line: '#33363a'},
   puttee: {fill: '#746a48', shade: '#534b32', hi: '#9c9168', line: '#2b2617'},
-  leather: {fill: '#5b3d29', shade: '#3e281a', hi: '#93694a', line: '#1f130b'},
+  leather: {fill: '#54402c', shade: '#39291b', hi: '#96785a', line: '#1c130b'},
   wood: {fill: '#6a5338', shade: '#4b3a26', hi: '#927650', line: '#291e12'},
   bag: {fill: '#8d8261', shade: '#665d43', hi: '#b5aa86', line: '#38321f'},
   brass: {fill: '#b9913f', shade: '#84642a', hi: '#efd18a', line: '#443112'},

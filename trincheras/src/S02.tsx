@@ -1,5 +1,5 @@
 import React from 'react';
-import {H, Label, P, PAL, Rain, Shape, Svg, Vignette, W, lerp, range, rnd, sp} from './kit';
+import {H, Label, blinkAt, ease, fade, P, PAL, Rain, Shape, Svg, Vignette, W, lerp, range, rnd, sp} from './kit';
 import {Soldier} from './Soldier';
 
 const VY = 700;
@@ -40,7 +40,7 @@ const Plume: React.FC<{x: number; y: number; s: number; t: number; seed: string}
 };
 
 export const S02: React.FC<{t: number}> = ({t}) => {
-  const z = 1 + t * .012;
+  const up = ease((t + .5) / 3.7), z = lerp(1.1, 1, up) + Math.max(0, t - 2.4) * .014, cam = lerp(640, 0, up);
   const water = 1310;
   return <Svg>
     <defs>
@@ -48,7 +48,7 @@ export const S02: React.FC<{t: number}> = ({t}) => {
       <linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#8c846b" /><stop offset=".25" stopColor="#6a5f47" /><stop offset="1" stopColor="#3a3222" /></linearGradient>
       <radialGradient id="breath"><stop offset="0" stopColor="#eef1ea" stopOpacity=".55" /><stop offset="1" stopColor="#eef1ea" stopOpacity="0" /></radialGradient>
     </defs>
-    <g transform={`translate(540 760) scale(${z}) translate(-540 -760)`}>
+    <g transform={`translate(540 760) scale(${z}) translate(-540 ${-760 - cam})`}>
       <rect x={-40} width={W + 80} height={760} y={-40} fill="url(#sky)" />
       {range(7).map(i => { const y = 40 + i * 82, x = ((rnd('cl' + i, -200, 1000) + t * (8 + i * 2)) % 1400) - 200; return <g key={i} opacity={.55}><path d={`M${x - 330} ${y + 40}C${x - 260} ${y - 20} ${x - 160} ${y - 6} ${x - 110} ${y - 34}C${x - 20} ${y - 74} ${x + 90} ${y - 40} ${x + 130} ${y - 14}C${x + 230} ${y - 24} ${x + 330} ${y + 2} ${x + 390} ${y + 34}C${x + 260} ${y + 62} ${x + 120} ${y + 44} ${x} ${y + 60}C${x - 120} ${y + 74} ${x - 240} ${y + 50} ${x - 330} ${y + 40}Z`} fill={i % 2 ? '#7f8781' : '#aaada2'} /></g>; })}
       <Plume x={330} y={560} s={1} t={t} seed="a" /><Plume x={130} y={440} s={.75} t={t + 3} seed="b" />
@@ -59,23 +59,23 @@ export const S02: React.FC<{t: number}> = ({t}) => {
       <rect x={280} y={540} width={190} height={760} fill="#a3a393" opacity={.2} />
       <WallView w={R} id="R" dark={.3} /><WallView w={L} id="L" dark={.08} />
       {/* agua */}
-      <path d={`M-40 1905L120 1545L292 ${water - 48}H452L560 1500L820 2000H-40Z`} fill="url(#wat)" />
+      <path d={`M-40 1905L120 1545L292 ${water - 48}H452L560 1500L1160 2900H-40Z`} fill="url(#wat)" />
       <path d={`M292 ${water - 48}H452L470 1300H276Z`} fill="#a9a48d" opacity={.6} />
       <g transform="translate(372 716) scale(.2)"><Soldier t={t + 2} moustache={null} look={[8, 3]} tilt={4} seed="k2" /></g><path d="M282 700h180v600h-180z" fill="#a3a393" opacity={.14} />
-      <g transform="translate(172 742) scale(.325)"><Soldier t={t + 1} hair="#6b4324" moustache={null} blink={.25} look={[4, 8]} tilt={6} seed="k1" /></g>
+      <g transform="translate(172 742) scale(.325)"><Soldier t={t + 1} hair="#6b4324" moustache={null} blink={blinkAt(t, [1.6, 3.9], .25)} look={[4, 8]} tilt={6 + Math.sin(t * .7) * 2} seed="k1" /></g>
       {/* agua por delante de las piernas */}
-      <path d={sp([[-40, 1530], [40, 1520], [110, 1532], [200, 1518], [290, 1528], [360, 1520], [470, 1524], [620, 1530]]) + 'L820 2000H-40Z'} fill="url(#wat)" />
+      <path d={sp([[-40, 1530], [40, 1520], [110, 1532], [200, 1518], [290, 1528], [360, 1520], [470, 1524], [620, 1530]]) + 'L1160 2900H-40Z'} fill="url(#wat)" />
       <path d={`M300 ${water - 6}C330 ${water - 12} 420 ${water - 12} 450 ${water - 6}L560 1530H190Z`} fill="#756a51" opacity={.9} />
-      {range(30).map(i => { const y = 1310 + Math.pow(rnd('wy' + i, 0, 1), 1.2) * 600, k = (y - 1250) / 600, x = 372 + (rnd('wx' + i, -1, 1)) * (60 + k * 420), w = 18 + k * 90; return <path key={i} d={`M${x - w + Math.sin(t * 1.5 + i) * 8} ${y}q${w / 2} ${-7 * k - 2} ${w} 0t${w} 0`} stroke={i % 3 ? '#a59b7e' : '#2f281a'} strokeWidth={2 + k * 2.4} fill="none" opacity={.6} strokeLinecap="round" />; })}
-      {range(16).map(i => { const c = (t * 1.1 + rnd('sp' + i, 0, 1)) % 1, y = rnd('sy' + i, 1350, 1880), k = (y - 1250) / 600, x = 372 + rnd('sx' + i, -1, 1) * (60 + k * 380); return <ellipse key={i} cx={x} cy={y} rx={(8 + c * 46) * (k + .3)} ry={(3 + c * 13) * (k + .3)} fill="none" stroke="#c9c2a6" strokeWidth={2.6} opacity={(1 - c) * .8} />; })}
+      {range(56).map(i => { const y = 1310 + Math.pow(rnd('wy' + i, 0, 1), 1.2) * 1300, k = (y - 1250) / 600, x = 372 + (rnd('wx' + i, -1, 1)) * (60 + k * 420), w = 18 + k * 90; return <path key={i} d={`M${x - w + Math.sin(t * 1.5 + i) * 8} ${y}q${w / 2} ${-7 * k - 2} ${w} 0t${w} 0`} stroke={i % 3 ? '#a59b7e' : '#2f281a'} strokeWidth={2 + k * 2.4} fill="none" opacity={.6} strokeLinecap="round" />; })}
+      {range(34).map(i => { const c = (t * 1.1 + rnd('sp' + i, 0, 1)) % 1, y = rnd('sy' + i, 1350, 2560), k = (y - 1250) / 600, x = 372 + rnd('sx' + i, -1, 1) * (60 + k * 380); return <ellipse key={i} cx={x} cy={y} rx={(8 + c * 46) * (k + .3)} ry={(3 + c * 13) * (k + .3)} fill="none" stroke="#c9c2a6" strokeWidth={2.6} opacity={(1 - c) * .8} />; })}
       <Rain t={t} n={60} seed="back" o={.32} len={60} />
       {/* primer plano */}
-      <g transform="translate(672 742) scale(.93)"><Soldier t={t} blink={.22} look={[-3, 2]} tilt={-2} seed="main" /></g>
+      <g transform="translate(672 742) scale(.93)"><Soldier t={t} blink={blinkAt(t, [2.5, 4.6], .2)} look={[lerp(-9, -1, ease((t - 3) / .5)), lerp(4, 1, ease((t - 3) / .5))]} tilt={-3 + Math.sin(t * .8) * 1.6} seed="main" /></g>
       {/* vapor del aliento */}
       {range(7).map(i => { const c = (t * .42 + i / 7) % 1; return <circle key={i} cx={640 - c * 150 + Math.sin(i * 4) * 14} cy={892 + c * -24 + Math.cos(i * 3) * 16} r={26 + c * 84} fill="url(#breath)" opacity={Math.sin(c * 3.14) * .5} />; })}
     </g>
     <Rain t={t} n={46} seed="front" o={.5} len={150} />
     <Vignette o={.72} />
-    <Label x={262} y={196} t="1914" c="#f1ead2" size={78} />
+    <Label x={262} y={196} t="1914" o={fade(t, 2.7, 5.7)} c="#f1ead2" size={78} />
   </Svg>;
 };
