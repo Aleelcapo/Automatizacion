@@ -1,16 +1,18 @@
 # Buzo que sube demasiado rápido
 
-Narrador: `audio/voz/buzo_narrador.mp3` (voz del usuario). Pista: `audio/voces.py <onnx> buzo` y `audio/mezcla_buzo.py`.
+Narrador: `audio/voz/buzo_narrador.mp3` (voz del usuario). Pista: `audio/clona.py` y `audio/mezcla_buzo.py`.
 
 ## Diálogos (segundos en la pista final)
 
-- 3.5 s. Buzo: ¡El chaleco se infla solo! ¡Estoy subiendo!
-- 13.2 s. Compañera: ¡Vienes muy rápido! ¡Frena!
-- 24.9 s. Compañera: ¡Suelta el aire! ¡Sigue respirando!
-- 41.9 s. Buzo: Estoy bien. Todo está bien.
-- 55.2 s. Buzo: ¡No puedo mover las piernas!
-- 63.6 s. Compañera: ¡No bajes! ¡Oxígeno, ya!
-- 78.7 s. Buzo: Ya puedo mover las piernas.
+- 3.5 s. Buzo (A): ¡El chaleco se infla solo! ¡No puedo parar!
+- 12.1 s. Compañera (B): ¡Vienes muy rápido! ¡Frena!
+- 23.9 s. Compañera (B): ¡Respira! ¡No dejes de respirar!
+- 41.1 s. Buzo (A): Estoy bien. No fue nada.
+- 53.9 s. Buzo (A): No siento las piernas.
+- 61.9 s. Compañera (B): ¡No bajes! ¡Oxígeno, ya!
+- 77.2 s. Buzo (A): Ya puedo moverlas.
+
+Voces de la serie en `audio/voz/muestras/`: A hombre protagonista, B mujer firme, C hombre joven, D mujer mayor (D es diseñada por computadora). Se generan con `audio/clona.py`.
 
 ## Fuentes
 
