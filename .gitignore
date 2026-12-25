@@ -1,2 +1,4 @@
 entregas/*.zip
 entregas/zip_partes/
+node_modules/
+trincheras/out/
