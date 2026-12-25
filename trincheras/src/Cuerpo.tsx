@@ -51,8 +51,8 @@ export const Hand: React.FC<{curl?: number; p?: Pal; thumb?: 1 | -1}> = ({curl =
 </g>; };
 
 /** Puño que baja desde arriba con manga. El objeto agarrado va debajo, en (0,0). */
-export const FistDown: React.FC<{s?: number}> = ({s = 2}) => <g transform={`scale(${s})`}>
-  <Shape d="M-96 -900L-74 -96C-30 -74 40 -74 84 -96L130 -900Z" p={PAL.coat} dx={30} sw={4.5}><path d="M-80 -260C-40 -230 20 -230 60 -270M-84 -420C-30 -380 40 -400 90 -440" stroke={PAL.coat.line} strokeWidth={4} fill="none" opacity={.6} /></Shape><Shape d="M-84 -150L-78 -84C-30 -62 44 -62 88 -84L92 -150C40 -128 -40 -128 -84 -150Z" p={PAL.coat} dx={24} sw={4} />
+export const FistDown: React.FC<{s?: number; coat?: Pal}> = ({s = 2, coat = PAL.coat}) => <g transform={`scale(${s})`}>
+  <Shape d="M-96 -900L-74 -96C-30 -74 40 -74 84 -96L130 -900Z" p={coat} dx={30} sw={4.5}><path d="M-80 -260C-40 -230 20 -230 60 -270M-84 -420C-30 -380 40 -400 90 -440" stroke={coat.line} strokeWidth={4} fill="none" opacity={.6} /></Shape><Shape d="M-84 -150L-78 -84C-30 -62 44 -62 88 -84L92 -150C40 -128 -40 -128 -84 -150Z" p={coat} dx={24} sw={4} />
   <g transform="scale(1 -1) translate(268 -536)"><Fist /></g></g>;
 
 /** Media de lana tejida; puño arriba en (0,0), punta hacia la derecha. */
