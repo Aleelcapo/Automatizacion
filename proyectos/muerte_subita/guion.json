@@ -1,0 +1,16 @@
+[
+ {"id":"hook","t":"En el fútbol, la muerte súbita es un gol que termina todo en un segundo. Antonio Puerta conoció las dos.","k":["MUERTE","SÚBITA","DOS"]},
+ {"id":"schalke","t":"Abril de 2006. Semifinal de la Copa UEFA contra el Schalke. Prórroga, minuto ciento uno.","k":["SEMIFINAL","101"]},
+ {"id":"gol","t":"Zurdazo de Puerta, y el Sánchez Pizjuán explota.","k":["ZURDAZO","EXPLOTA"]},
+ {"id":"final","t":"Semanas después, el Sevilla gana su primera copa europea: cuatro a cero en Eindhoven. Tenía veintiún años.","k":["PRIMERA","4-0"]},
+ {"id":"getafe","t":"Pero el veinticinco de agosto de 2007, en la primera fecha de liga contra el Getafe, pasada la media hora...","k":["GETAFE"]},
+ {"id":"cae","t":"Puerta se agacha, cae de rodillas y se desploma.","k":["RODILLAS"]},
+ {"id":"levanta","t":"Los médicos lo atienden. Se levanta y sale caminando. El estadio respira.","k":["CAMINANDO","RESPIRA"]},
+ {"id":"vestuario","t":"Pero en el vestuario, su corazón vuelve a pararse.","k":["CORAZÓN"]},
+ {"id":"hospital","t":"Lo reaniman y lo llevan al hospital. Tres días después, Antonio Puerta muere. Tenía veintidós años.","k":["22","AÑOS"]},
+ {"id":"causa","t":"La causa: una enfermedad hereditaria del corazón, casi imposible de detectar.","k":["HEREDITARIA"]},
+ {"id":"aitor","t":"Dos meses después nació su hijo, Aitor.","k":["AITOR"]},
+ {"id":"dorsal","t":"El Sevilla retiró su número dieciséis. Solo volverá si su hijo juega en el club.","k":["16","HIJO"]},
+ {"id":"legado","t":"Y su caso impulsó que los estadios tengan desfibriladores listos en cada partido.","k":["DESFIBRILADORES"]},
+ {"id":"cierre","t":"Porque hay muertes súbitas que no terminan un partido. Terminan una vida.","k":["VIDA"]}
+]

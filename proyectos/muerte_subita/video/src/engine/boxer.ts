@@ -1,6 +1,7 @@
 // Carga del boxeador (GLB riggeado) y poses por dirección de huesos.
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+import * as SkeletonUtils from 'three/examples/jsm/utils/SkeletonUtils.js';
 import { toonMaterial } from './toon';
 
 export const CHAR_LAYER = 1;
@@ -13,9 +14,10 @@ export type Boxer = {
   height: number;
 };
 
+const _cache: Record<string, Promise<THREE.Object3D>> = {};
 export async function loadBoxer(url: string): Promise<Boxer> {
-  const gltf = await new GLTFLoader().loadAsync(url);
-  const root = gltf.scene;
+  if (!_cache[url]) _cache[url] = new GLTFLoader().loadAsync(url).then((g) => g.scene);
+  const root = SkeletonUtils.clone(await _cache[url]);
   const bones: Record<string, THREE.Bone> = {};
   const meshes: THREE.Mesh[] = [];
   root.traverse((o: any) => {
@@ -30,12 +32,16 @@ export async function loadBoxer(url: string): Promise<Boxer> {
       if (name.startsWith('skin')) m = toonMaterial({ map, spec: 0.55, shininess: 16, rim: 0.4, shadeTint: 0x8a4a48 });
       else if (name.startsWith('glove')) m = toonMaterial({ color: src.color, spec: 1.6, shininess: 26, rim: 0.3, shadeTint: 0x5a1020 });
       else if (name.startsWith('cuff')) m = toonMaterial({ color: src.color, spec: 0.3, rim: 0.2 });
+      else if (name.startsWith('shirt')) m = toonMaterial({ map, spec: 0.35, shininess: 12, rim: 0.3, shadeTint: 0x6a6a90 });
+      else if (name.startsWith('socks')) m = toonMaterial({ map, spec: 0.4, shininess: 14, rim: 0.2, shadeTint: 0x6a6a90 });
+      else if (name.startsWith('pants')) m = toonMaterial({ color: src.color, spec: 0.3, rim: 0.2, shadeTint: 0x505070 });
       else if (name.startsWith('trunks')) m = toonMaterial({ map, spec: 0.5, shininess: 14, rim: 0.25, shadeTint: 0x6a6a8a });
       else if (name.startsWith('boots')) m = toonMaterial({ color: src.color, spec: 0.6, rim: 0.2, shadeTint: 0x6a6a8a });
       else if (name.startsWith('hair')) m = toonMaterial({ color: 0x1a1210, spec: 0.25, shininess: 10, rim: 0.12 });
       else if (name.startsWith('brow')) m = toonMaterial({ color: 0x120c0a, map: src.map ?? null, alphaTest: 0.35, rim: 0 });
       else if (name.startsWith('eye')) m = new THREE.MeshBasicMaterial({ map });
       else m = toonMaterial({ color: src.color, map });
+      (m as any).userData.role = name;
       o.material = m;
       o.castShadow = true;
       o.receiveShadow = true;
