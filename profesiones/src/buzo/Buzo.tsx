@@ -30,10 +30,15 @@ export const Mascara: React.FC<{tilt?: number; t: number; luz?: number}> = ({til
   <Shape d="M-70 256C-40 238 40 238 70 256C84 296 78 346 52 372C20 388 -20 388 -52 372C-78 346 -84 296 -70 256Z" p={PAL.metal} dx={22} sw={5}><circle cy={314} r={34} fill="#2a1d25" stroke="#12080d" strokeWidth={5} />{[-16, 0, 16].map(y => <path key={y} d={`M-22 ${314 + y}h44`} stroke="#8f8890" strokeWidth={5} />)}</Shape>
   <Shape d="M-46 -214H46L56 -160H-56Z" p={PAL.dark} dx={12} sw={4.5} /><circle cy={-188} r={24} fill="#fff6e0" opacity={luz} stroke="#12080d" strokeWidth={5} /><circle cy={-188} r={90 + Math.sin(t * 3) * 4} fill="url(#faro)" opacity={luz} /></g>; };
 
+/** Mascarilla de oxígeno, sobre la cara. */
+const Oxigeno: React.FC<{o: number; t: number; tilt: number}> = ({o, t, tilt}) => { const v = .5 + .5 * Math.sin(t * 2.4); return <g opacity={clamp(o * 3)} transform={`rotate(${tilt} 0 220) translate(0 ${(1 - o) * 240})`}>
+  <path d="M-66 92C-110 74 -140 50 -160 20M66 92C110 74 140 50 160 20" stroke="#d9f5ef" strokeWidth={9} fill="none" opacity={.85} /><path d="M0 206C10 330 -60 420 -190 470C-300 520 -380 700 -420 1000" stroke="#0c3a35" strokeWidth={34} fill="none" /><path d="M0 206C10 330 -60 420 -190 470C-300 520 -380 700 -420 1000" stroke="#7fd8cb" strokeWidth={22} fill="none" />
+  <path d="M0 34C34 34 46 60 62 92C80 130 74 176 40 196C16 208 -16 208 -40 196C-74 176 -80 130 -62 92C-46 60 -34 34 0 34Z" fill="#9fe9dd" fillOpacity={.42} stroke="#d9f5ef" strokeWidth={7} /><path d="M-40 88C-54 116 -54 146 -42 166" stroke="#fff" strokeWidth={7} fill="none" strokeLinecap="round" opacity={.8} /><ellipse cx={4} cy={134} rx={36} ry={30} fill="#fff" opacity={.34 * v} /><Shape d="M-24 186H24V226H-24Z" p={PAL.metal} dx={8} sw={4} /></g>; };
+
 export type Pose = {codoI: P; manoI: P; codoD: P; manoD: P; rodI: P; pieI: P; rodD: P; pieD: P; aleI?: number; aleD?: number};
 export const SUBE: Pose = {codoI: [-610, 660], manoI: [-740, 250], codoD: [600, 840], manoD: [400, 780], rodI: [-250, 2130], pieI: [-190, 2760], rodD: [230, 2050], pieD: [330, 2660], aleI: 8, aleD: -14};
 /** Buzo de cuerpo entero, de frente. Ojos en y=0; mide unas 3600 unidades con aletas. inf: chaleco inflado 0..1. */
-export const Buzo: React.FC<PersonaProps & {pose?: Pose; inf?: number; equipo?: boolean}> = ({pose: q = SUBE, inf = .6, equipo = true, ...pr}) => {
+export const Buzo: React.FC<PersonaProps & {pose?: Pose; inf?: number; equipo?: boolean; oxi?: number; seco?: boolean}> = ({pose: q = SUBE, inf = .6, equipo = true, oxi = 0, seco, ...pr}) => {
   const {t = 0, tilt = 0, look: k} = pr, g = inf * 52, piso = (d: string) => <path d={d} stroke="#6d5563" strokeWidth={4} fill="none" opacity={.6} strokeLinecap="round" />;
   const brazo = (h: P, c: P, m: P, s: 1 | -1) => <g><Shape d={tubo([h, medio(h, c), c, medio(c, m), medio(c, m, .86)], [118, 104, 88, 80, 62])} p={TRAJE} dx={s * 30} sw={6}><path d={`M${medio(h, c, .2)}L${c}L${medio(c, m, .8)}`} stroke={FRANJA.fill} strokeWidth={26} fill="none" /></Shape><Guante en={m} de={c} s={s} /></g>;
   const pierna = (h: P, r: P, p: P, s: number, al: number) => <g><Aleta en={p} r={al} /><Shape d={tubo([h, medio(h, r), r, medio(r, p, .4), p], [172, 156, 112, 116, 66])} p={TRAJE} dx={36} sw={6}><path d={`M${h[0] + s * 104} ${h[1]}L${r[0] + s * 70} ${r[1]}L${p[0] + s * 36} ${p[1]}`} stroke={FRANJA.fill} strokeWidth={24} fill="none" /><path d={`M${r[0] - 90} ${r[1] - 60}q90 60 180 0M${r[0] - 90} ${r[1] + 50}q90 -50 180 0`} stroke="#120a0f" strokeWidth={6} fill="none" /></Shape></g>;
@@ -57,7 +62,7 @@ export const Buzo: React.FC<PersonaProps & {pose?: Pose; inf?: number; equipo?: 
     {/* capucha y cara */}
     {equipo ? <><g transform={`rotate(${tilt} 0 220)`}><Shape d="M-160 -120C-140 -250 140 -250 160 -120C206 20 200 200 150 300C60 340 -60 340 -150 300C-200 200 -206 20 -160 -120Z" p={TRAJE} dx={40} sw={6} /></g><Cabeza {...pr} /><Mascara tilt={tilt} t={t} /></>
       : <><Shape d="M-84 150H84V330C40 380 -40 380 -84 330Z" p={k.skin} dx={30}><path d="M-90 170C-40 262 50 262 90 170V250C40 300 -40 300 -90 250Z" fill={k.skin.shade} opacity={.85} /></Shape><Shape d="M-176 268C-120 340 120 340 176 268C214 320 204 400 160 440C60 480 -60 480 -160 440C-204 400 -214 320 -176 268Z" p={TRAJE} dx={34} sw={6}><path d="M-170 380C-60 440 60 440 170 380" stroke={FRANJA.fill} strokeWidth={16} fill="none" /></Shape><Cabeza {...pr} />
-        {range(12).map(i => { const c = (t * .5 + rnd('go' + i, 0, 1)) % 1, x = (i % 2 ? 1 : -1) * rnd('gx' + i, 92, 128); return <path key={i} d={`M${x} ${-120 + c * 300}c-9 14 -9 26 0 28c9 -2 9 -14 0 -28Z`} fill="#dffbf6" opacity={.65 * Math.sin(c * 3.14)} />; })}</>}
+        {oxi > 0 && <Oxigeno o={oxi} t={t} tilt={tilt} />}{oxi === 0 && !seco && range(12).map(i => { const c = (t * .5 + rnd('go' + i, 0, 1)) % 1, x = (i % 2 ? 1 : -1) * rnd('gx' + i, 92, 128); return <path key={i} d={`M${x} ${-120 + c * 300}c-9 14 -9 26 0 28c9 -2 9 -14 0 -28Z`} fill="#dffbf6" opacity={.65 * Math.sin(c * 3.14)} />; })}</>}
   </g>;
 };
 
