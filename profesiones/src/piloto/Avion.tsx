@@ -1,19 +1,21 @@
 import React from 'react';
-import {C, Cam, Label, Layer, PAL, Shape, Svg, Vignette, ease, lerp, range, rnd, sp, P} from '../kit';
+import {C, Cam, Glow, Layer, PAL, Shape, Svg, Vignette, ease, lerp, range, rnd, sp, P} from '../kit';
 
-const FUS = 'M-470 26C-462 -14 -420 -44 -360 -58C-250 -70 200 -70 330 -58C400 -52 470 -30 520 -16C526 -8 520 4 506 8C420 30 330 52 240 60C40 72 -300 74 -380 66C-430 60 -466 48 -470 26Z';
+export const FUS = 'M-470 26C-462 -14 -420 -44 -360 -58C-250 -70 200 -70 330 -58C400 -52 470 -30 520 -16C526 -8 520 4 506 8C420 30 330 52 240 60C40 72 -300 74 -380 66C-430 60 -466 48 -470 26Z';
 /** Avión de pasajeros de costado, volando hacia la izquierda. Origen en el centro del fuselaje. */
-export const Jet: React.FC<{t: number; luz?: number}> = ({t, luz = .25}) => {
-  const p = {fill: '#a898a2', shade: '#5a4654', hi: '#ffe9dc', line: '#22121a'}, w = {fill: '#8b7a87', shade: '#4a3745', hi: '#f0d9d2', line: '#22121a'};
+export const Jet: React.FC<{t: number; luz?: number; dentro?: boolean; tren?: number}> = ({t, luz = .25, dentro, tren = 0}) => {
+  const p = dentro ? {fill: '#2f5750', shade: '#16302c', hi: '#a5efe4', line: '#071613'} : {fill: '#a898a2', shade: '#5a4654', hi: '#ffe9dc', line: '#22121a'}, w = dentro ? {fill: '#274a44', shade: '#122823', hi: '#7fd8cc', line: '#071613'} : {fill: '#8b7a87', shade: '#4a3745', hi: '#f0d9d2', line: '#22121a'};
   const motor = (x: number, y: number, s: number) => <g transform={`translate(${x} ${y}) scale(${s})`}>
     <Shape d="M-96 -34C-60 -44 30 -42 74 -22L104 -6V12L70 26C20 42 -60 44 -96 34C-106 14 -106 -14 -96 -34Z" p={w} dx={0} dy={18} sw={4}><path d="M-78 -44V44M34 -44V44" stroke="#33222c" strokeWidth={3} /></Shape>
     <ellipse cx={-97} cy={0} rx={11} ry={35} fill="#12090e" stroke="#c9b6bd" strokeWidth={4} /></g>;
   return <g>
+    {dentro && <><Glow d={FUS} c={C.teal} w={5} /><Glow d="M388 -46L468 -250C474 -262 520 -264 534 -254L520 -18" c={C.teal} w={5} /></>}
+    {tren > 0 && <g transform={`translate(0 ${lerp(-70, 0, tren)})`}>{[[-352, 40], [60, 60], [96, 60]].map(([x, y], i) => <g key={i}><path d={`M${x} ${y}V${i ? 176 : 170}`} stroke="#22121a" strokeWidth={15} /><path d={`M${x} ${y}V${i ? 176 : 170}`} stroke="#8f8890" strokeWidth={7} /><circle cx={x} cy={184} r={i ? 27 : 21} fill="#1a1116" stroke="#0b0709" strokeWidth={4} /><circle cx={x} cy={184} r={9} fill="#8f8890" /></g>)}</g>}
     {/* ala y motor del lado lejano */}
-    <Shape d="M-60 -40L120 -196L168 -200L112 -36Z" p={{...w, fill: '#5e4b58'}} sw={3.5} />
-    <Shape d="M388 -46L468 -250C474 -262 520 -264 534 -254L520 -18Z" p={{fill: '#7d2f3d', shade: '#4d1c28', hi: '#ffb9a6', line: '#22121a'}} dx={-18} dy={0} sw={4}><path d="M380 -120L560 -150M380 -90L560 -116" stroke="#d9a49a" strokeWidth={7} opacity={.7} /></Shape>
+    <Shape d="M-60 -40L120 -196L168 -200L112 -36Z" p={{...w, fill: dentro ? '#1b3833' : '#5e4b58'}} sw={3.5} />
+    <Shape d="M388 -46L468 -250C474 -262 520 -264 534 -254L520 -18Z" p={dentro ? w : {fill: '#7d2f3d', shade: '#4d1c28', hi: '#ffb9a6', line: '#22121a'}} dx={-18} dy={0} sw={4}><path d="M380 -120L560 -150M380 -90L560 -116" stroke={dentro ? '#5faea3' : '#d9a49a'} strokeWidth={7} opacity={.7} /></Shape>
     <Shape d={FUS} p={p} dx={0} dy={34} hx={0} hy={9} sw={4}>
-      <path d="M-480 40C-300 58 200 58 520 0V90H-480Z" fill="#5a2a3a" opacity={.55} /><path d="M-470 14C-200 22 250 22 520 -10" stroke="#7d2f3d" strokeWidth={8} fill="none" />
+      <path d="M-480 40C-300 58 200 58 520 0V90H-480Z" fill={dentro ? '#0d2420' : '#5a2a3a'} opacity={.55} /><path d="M-470 14C-200 22 250 22 520 -10" stroke={dentro ? C.teal : '#7d2f3d'} strokeWidth={dentro ? 4 : 8} fill="none" />
       {range(46).map(i => { const x = -322 + i * 15.2; return x > 380 ? null : <rect key={i} x={x} y={-22} width={7.5} height={12} rx={3.5} fill={rnd('v' + i, 0, 1) < luz ? '#e9b98a' : '#1b0f16'} />; })}
       {[-352, -120, 200].map(x => <rect key={x} x={x} y={-32} width={20} height={48} rx={6} fill="none" stroke="#33222c" strokeWidth={2.5} />)}
       {[-250, 20, 260].map(x => <path key={x} d={`M${x} -80V80`} stroke="#4a3745" strokeWidth={1.8} opacity={.7} />)}
@@ -35,7 +37,7 @@ const Nube: React.FC<{x: number; y: number; s: number; id: string; c: [string, s
 };
 
 /** Plano exterior: el avión planea de noche sobre el océano. */
-export const Avion: React.FC<{t: number; cam?: Cam}> = ({t, cam}) => {
+export const Avion: React.FC<{t: number; cam?: Cam; av?: {x?: number; y?: number; rot?: number; esc?: number}; foco?: [number, number, number]; extra?: React.ReactNode; label?: React.ReactNode; silueta?: number}> = ({t, cam, av: {x: ax = 0, y: ay = 0, rot = 0, esc = 1} = {}, foco = [540, 960, 1], extra, label, silueta = 0}) => {
   const c = cam ?? {z: lerp(-.1, .12, ease(t / 6)), x: lerp(-60, 50, t / 6), y: lerp(-40, 30, ease(t / 6)), r: lerp(-2.5, 1, ease(t / 6))}, HZ = 1240;
   const pasa = (v: number, i: number, a: number) => ((rnd('nx' + a + i, 0, 1800) + t * v) % 1900) - 400;
   return <Svg>
@@ -44,6 +46,7 @@ export const Avion: React.FC<{t: number; cam?: Cam}> = ({t, cam}) => {
       <linearGradient id="mar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#64323f" /><stop offset=".22" stopColor="#33202c" /><stop offset="1" stopColor="#0e080d" /></linearGradient>
       <radialGradient id="hal"><stop offset="0" stopColor="#ffdcc4" stopOpacity=".55" /><stop offset="1" stopColor="#ffdcc4" stopOpacity="0" /></radialGradient>
     </defs>
+    <g transform={`translate(540 960) scale(${foco[2]}) translate(${-foco[0]} ${-foco[1]})`}>
     <Layer cam={c} d={9}>
       <rect x={-500} y={-500} width={2080} height={HZ + 500} fill="url(#cie)" />
       {range(120).map(i => <circle key={i} cx={rnd('sx' + i, -200, 1280)} cy={rnd('sy' + i, -200, 1000)} r={rnd('sr' + i, 1.2, 3.4)} fill={C.warm} opacity={rnd('so' + i, .25, .9) * (.75 + .25 * Math.sin(t * 2.4 + i))} />)}
@@ -57,12 +60,12 @@ export const Avion: React.FC<{t: number; cam?: Cam}> = ({t, cam}) => {
     <Layer cam={c} d={4}>{range(6).map(i => <Nube key={i} id={'f' + i} x={pasa(26, i, 1)} y={HZ - 20 + i * 14} s={rnd('fs' + i, .35, .7)} c={['#4e2a38', '#6d3c49', '#8d5159']} />)}</Layer>
     <Layer cam={c} d={2}>{range(4).map(i => <Nube key={i} id={'m' + i} x={pasa(120, i, 2)} y={1430 + i * 70} s={rnd('ms' + i, .8, 1.15)} c={['#2b1822', '#42242f', '#5d343f']} />)}</Layer>
     <Layer cam={c} d={1}>
-      <g transform={`translate(530 ${850 + Math.sin(t * .9) * 10}) rotate(${-4 + Math.sin(t * .7) * .8})`}>
+      <g transform={`translate(${530 + ax} ${850 + ay + Math.sin(t * .9) * 10}) rotate(${-4 + rot + Math.sin(t * .7) * .8}) scale(${esc})`}>
         {range(9).map(i => { const y = -90 + i * 26, x = 420 + ((t * 700 + rnd('w' + i, 0, 900)) % 900); return <path key={i} d={`M${x - 700} ${y}h${rnd('wl' + i, 60, 200)}`} stroke="#f3e6dc" strokeWidth={2.4} opacity={.16} strokeLinecap="round" />; })}
-        <Jet t={t} /></g>
+        {extra}<g style={silueta ? {filter: `brightness(${1 - silueta * .75})`} : undefined}><Jet t={t} /></g></g>
     </Layer>
     <Layer cam={c} d={.55} blur={9}><g opacity={.8}><Nube id="c1" x={pasa(520, 1, 3) - 100} y={1840} s={1.7} c={['#1b0e15', '#2a1620', '#3a202b']} /><Nube id="c2" x={1050} y={1990} s={1.8} c={['#1b0e15', '#2a1620', '#3a202b']} /></g></Layer>
-    <Vignette o={.6} />
-    <Label x={300} y={330} t="10.000 M" c={C.warm} size={84} />
+    </g>
+    <Vignette o={.6} />{label}
   </Svg>;
 };
