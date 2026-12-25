@@ -4,3 +4,4 @@ node_modules/
 trincheras/out/
 profesiones/out/
 profesiones/audio/*.wav
+__pycache__/
