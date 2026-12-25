@@ -26,7 +26,7 @@ Y tú, ¿habrías mantenido la mano quieta?
 
 - a, tras "¿Qué haces?". Enfermera (B): ¡Doctor, la presión está cayendo!
 - b, tras "no lo sueltas". Cirujano (A): Lo tengo. Nadie se mueva.
-- c, tras "en medio de la sangre". Asistente (C): ¡Pinza ahí, rápido!
+- c, tras "en medio de la sangre". Asistente (C): ¡Pon la pinza ahí, rápido!
 - d, tras "un nervio". Cirujano (A): No. Primero quiero ver.
 - e, tras "La sutura aguanta". Enfermera (B): La presión está subiendo.
 
