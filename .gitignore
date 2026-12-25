@@ -3,3 +3,8 @@ entregas/zip_partes/
 proyectos/*/src/node_modules/
 proyectos/promes/blender/tex/
 proyectos/promes/blender/__pycache__/
+proyectos/muerte_subita/video/node_modules/
+proyectos/muerte_subita/video/out/
+proyectos/muerte_subita/blender/__pycache__/
+proyectos/muerte_subita/video/public/*.glb
+proyectos/muerte_subita/blender/tex/

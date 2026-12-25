@@ -18,7 +18,7 @@ def make_human(spec):
     for k in ['gender', 'age', 'muscle', 'weight', 'proportions', 'height']:
         if k in spec: ph[k] = spec[k]
     ph['race'] = spec.get('race', {'african': 1.0, 'asian': 0.0, 'caucasian': 0.0})
-    info['rig'] = 'default'
+    info['rig'] = spec.get('rig', 'default')
     info['skin_mhmat'] = asset('skins', spec['skin'], '.mhmat')
     info['skin_material_type'] = 'ENHANCED_SSS' if spec.get('sss') else 'ENHANCED'
     info['eyes'] = asset('eyes', 'low-poly', '.mhclo') if os.path.isdir(os.path.join(D, 'eyes', 'low-poly')) else ''
