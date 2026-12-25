@@ -6,7 +6,8 @@ import {Boot} from './Boot';
 const lift = (t: number) => { const strain = ease(t / 1.1) * 26 + Math.sin(t * 40) * 2.2 * clamp(t * 2) * clamp((1.5 - t) * 3), up = ease((t - 1.15) / .55) * 190, down = ease((t - 2.35) / .6); return (strain + up) * (1 - down) - ease((t - 2.5) / .4) * 26 * 0; };
 const Ripples: React.FC<{x: number; y: number; t: number; w: number; o?: number}> = ({x, y, t, w, o = 1}) => <g>{range(4).map(i => { const c = (t * .55 + i / 4) % 1; return <ellipse key={i} cx={x} cy={y} rx={w * (.52 + c * .62)} ry={w * (.52 + c * .62) * .17} fill="none" stroke={i % 2 ? '#cbbf9c' : '#33291a'} strokeWidth={lerp(6, 2, c)} opacity={(1 - c) * .65 * o} />; })}</g>;
 
-export const S01: React.FC<{t: number}> = ({t}) => {
+export const S01: React.FC<{t: number}> = ({t: real}) => {
+  const t = real * 1.1; // ajustado a la primera frase
   const h = lift(t), rot = h * .035, z = 1.04 + t * .022, F = {x: 96, y: 262, s: .86}, WL = 1398, BL = 1176; // líneas de agua
   const splash = t - 2.85, pop = t - 1.32;
   const sole = F.y + 1456 * F.s - h;

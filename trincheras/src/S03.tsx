@@ -28,8 +28,8 @@ const Arrow: React.FC<{pts: P[]; c: string; k: number; w?: number; id: string}> 
 };
 
 export const S03: React.FC<{t: number}> = ({t}) => {
-  const z = 1 + t * .02, coast = sp(G(COAST)), uk = sp(G(UK)), front = sp(G(FRONT)), fk = ease((t - .35) / 1.5), n = Math.round(20000 * (1 - Math.pow(1 - clamp((t - 1.9) / 1.5), 3)));
-  const sector = sp(G([[2.96, 50.82], [2.92, 50.68], [2.78, 50.53]])), focus = geo(2.9, 50.68), sk = ease((t - 1.7) / .5), lk = ease((t - 1.8) / .4), pu = (t * .9) % 1;
+  const z = 1 + t * .02, coast = sp(G(COAST)), uk = sp(G(UK)), front = sp(G(FRONT)), fk = ease((t - .25) / 1.2), n = Math.round(20000 * (1 - Math.pow(1 - clamp((t - 1.45) / 1.0), 3)));
+  const sector = sp(G([[2.96, 50.82], [2.92, 50.68], [2.78, 50.53]])), focus = geo(2.9, 50.68), sk = ease((t - 1.25) / .4), lk = ease((t - 1.35) / .3), pu = (t * .9) % 1;
   const en = [[[6.9, 51.3], [5.0, 51.25], [3.45, 50.86]], [[7.3, 50.2], [5.4, 50.45], [3.4, 50.12]], [[7.4, 49.0], [6.3, 49.75], [5.0, 49.52]]] as P[][];
   const al = [[[1.25, 51.0], [1.7, 50.55], [2.45, 50.62]], [[2.05, 48.6], [2.1, 49.2], [2.55, 49.5]], [[4.3, 47.9], [4.2, 48.5], [4.75, 48.88]]] as P[][];
   return <Svg>
@@ -47,8 +47,8 @@ export const S03: React.FC<{t: number}> = ({t}) => {
       </g>
       <Glow d={coast} c="#7db9d8" w={3.5} o={.8} draw={ease((t + .4) / 1.2)} /><Glow d={uk} c="#7db9d8" w={3.5} o={.8} />
       {G(CITIES).map(([x, y], i) => <g key={i}><circle cx={x} cy={y} r={11} fill="none" stroke="#a9cfe0" strokeWidth={2} opacity={.5} /><circle cx={x} cy={y} r={4.5} fill="#cfe6f0" opacity={.8} /></g>)}
-      {en.map((a, i) => <Arrow key={i} id={'en' + i} pts={G(a)} c="#ff8a3c" k={ease((t - .5 - i * .16) / .9)} w={44} />)}
-      {al.map((a, i) => <Arrow key={i} id={'al' + i} pts={G(a)} c="#4fd6ea" k={ease((t - .85 - i * .16) / .9)} w={34} />)}
+      {en.map((a, i) => <Arrow key={i} id={'en' + i} pts={G(a)} c="#ff8a3c" k={ease((t - .35 - i * .12) / .8)} w={44} />)}
+      {al.map((a, i) => <Arrow key={i} id={'al' + i} pts={G(a)} c="#4fd6ea" k={ease((t - .6 - i * .12) / .8)} w={34} />)}
       {/* línea del frente: doble trazo, un color por bando */}
       <g transform="translate(7 -3)"><Glow d={front} c="#ff8a3c" w={5} draw={fk} /></g><g transform="translate(-7 3)"><Glow d={front} c="#4fd6ea" w={5} draw={fk} /></g>
       {/* sector británico */}
