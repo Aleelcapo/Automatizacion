@@ -39,7 +39,7 @@ const Plume: React.FC<{x: number; y: number; s: number; t: number; seed: string}
   return <g opacity={.62}>{([['#5b605b', 0, 1], ['#6f746d', .2, .78], ['#878c83', .42, .46]] as [string, number, number][]).map(([c, o, k]) => <g key={c} fill={c}>{puffs.map((p, i) => <circle key={i} cx={p.X - p.r * o} cy={p.Y - p.r * o * .8} r={p.r * k} />)}</g>)}</g>;
 };
 
-export const S02: React.FC<{t: number}> = ({t}) => {
+export const S02: React.FC<{t: number; empty?: boolean}> = ({t, empty}) => {
   const up = ease((t + .45) / 2.75), z = lerp(1.1, 1, up) + Math.max(0, t - 2.4) * .022, cam = lerp(640, 0, up);
   const water = 1310;
   return <Svg>
@@ -61,8 +61,8 @@ export const S02: React.FC<{t: number}> = ({t}) => {
       {/* agua */}
       <path d={`M-40 1905L120 1545L292 ${water - 48}H452L560 1500L1160 2900H-40Z`} fill="url(#wat)" />
       <path d={`M292 ${water - 48}H452L470 1300H276Z`} fill="#a9a48d" opacity={.6} />
-      <g transform="translate(372 716) scale(.2)"><Soldier t={t + 2} moustache={null} look={[8, 3]} tilt={4} seed="k2" /></g><path d="M282 700h180v600h-180z" fill="#a3a393" opacity={.14} />
-      <g transform="translate(172 742) scale(.325)"><Soldier t={t + 1} hair="#6b4324" moustache={null} blink={blinkAt(t, [1.6, 3.9], .25)} look={[4, 8]} tilt={6 + Math.sin(t * .7) * 2} seed="k1" /></g>
+      {!empty && <g transform="translate(372 716) scale(.2)"><Soldier t={t + 2} moustache={null} look={[8, 3]} tilt={4} seed="k2" /></g>}<path d="M282 700h180v600h-180z" fill="#a3a393" opacity={.14} />
+      {!empty && <g transform="translate(172 742) scale(.325)"><Soldier t={t + 1} hair="#6b4324" moustache={null} blink={blinkAt(t, [1.6, 3.9], .25)} look={[4, 8]} tilt={6 + Math.sin(t * .7) * 2} seed="k1" /></g>}
       {/* agua por delante de las piernas */}
       <path d={sp([[-40, 1530], [40, 1520], [110, 1532], [200, 1518], [290, 1528], [360, 1520], [470, 1524], [620, 1530]]) + 'L1160 2900H-40Z'} fill="url(#wat)" />
       <path d={`M300 ${water - 6}C330 ${water - 12} 420 ${water - 12} 450 ${water - 6}L560 1530H190Z`} fill="#756a51" opacity={.9} />
@@ -70,14 +70,14 @@ export const S02: React.FC<{t: number}> = ({t}) => {
       {range(34).map(i => { const c = (t * 1.1 + rnd('sp' + i, 0, 1)) % 1, y = rnd('sy' + i, 1350, 2560), k = (y - 1250) / 600, x = 372 + rnd('sx' + i, -1, 1) * (60 + k * 380); return <ellipse key={i} cx={x} cy={y} rx={(8 + c * 46) * (k + .3)} ry={(3 + c * 13) * (k + .3)} fill="none" stroke="#c9c2a6" strokeWidth={2.6} opacity={(1 - c) * .8} />; })}
       <Rain t={t} n={60} seed="back" o={.32} len={60} />
       {/* primer plano */}
-      <g transform="translate(672 742) scale(.93)"><Soldier t={t} blink={blinkAt(t, [2.5, 4.6], .2)} look={[lerp(-9, -1, ease((t - 3) / .5)), lerp(4, 1, ease((t - 3) / .5))]} tilt={-3 + Math.sin(t * .8) * 1.6} seed="main" /></g>
+      {!empty && <g transform="translate(672 742) scale(.93)"><Soldier t={t} blink={blinkAt(t, [2.5, 4.6], .2)} look={[lerp(-9, -1, ease((t - 3) / .5)), lerp(4, 1, ease((t - 3) / .5))]} tilt={-3 + Math.sin(t * .8) * 1.6} seed="main" /></g>}
       {/* vapor del aliento */}
-      {range(7).map(i => { const c = (t * .42 + i / 7) % 1; return <circle key={i} cx={640 - c * 150 + Math.sin(i * 4) * 14} cy={892 + c * -24 + Math.cos(i * 3) * 16} r={26 + c * 84} fill="url(#breath)" opacity={Math.sin(c * 3.14) * .5} />; })}
+      {!empty && range(7).map(i => { const c = (t * .42 + i / 7) % 1; return <circle key={i} cx={640 - c * 150 + Math.sin(i * 4) * 14} cy={892 + c * -24 + Math.cos(i * 3) * 16} r={26 + c * 84} fill="url(#breath)" opacity={Math.sin(c * 3.14) * .5} />; })}
     </g>
     <Rain t={t} n={46} seed="front" o={.5} len={150} />
     {/* "pasan días parados": la luz cae y vuelve dos veces */}
-    <rect width={W} height={1920} fill="#0a1430" opacity={t > 2.6 && t < 5.1 ? .66 * Math.sin((t - 2.6) / 2.5 * Math.PI * 2) ** 2 : 0} />
+    <rect width={W} height={1920} fill="#0a1430" opacity={!empty && t > 2.6 && t < 5.1 ? .66 * Math.sin((t - 2.6) / 2.5 * Math.PI * 2) ** 2 : 0} />
     <Vignette o={.72} />
-    <Label x={262} y={196} t="1914" o={fade(t, .7, 5.2, .25)} c="#f1ead2" size={78} />
+    <Label x={262} y={196} t="1914" o={empty ? 0 : fade(t, .7, 5.2, .25)} c="#f1ead2" size={78} />
   </Svg>;
 };

@@ -144,7 +144,7 @@ export const Soldier: React.FC<SoldierProps> = (pr) => {
 };
 
 /** Puño cerrado sobre la correa del fusil. */
-const Fist = () => { const sk = PAL.skin; return <g transform="translate(-268 536) rotate(-10)">
+export const Fist = () => { const sk = PAL.skin; return <g transform="translate(-268 536) rotate(-10)">
   <Shape d="M-66 62C-80 10 -78 -50 -50 -78C-10 -96 40 -86 60 -62C76 -20 72 40 54 74C20 92 -40 90 -66 62Z" p={sk} dx={22} sw={4.5} />
   {[0, 1, 2, 3].map(i => <g key={i} transform={`translate(${i === 3 ? 6 : i === 0 ? 4 : 0} ${-70 + i * 35})`}>
     <Shape d="M-52 2C-54 -10 -40 -17 -20 -17H36C56 -17 66 -8 66 2C66 14 56 20 36 20H-22C-42 20 -52 14 -52 2Z" p={sk} dx={10} dy={9} hx={4} hy={5} sw={4} />

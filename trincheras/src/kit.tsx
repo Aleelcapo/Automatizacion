@@ -29,6 +29,7 @@ export const useUid = () => 'i' + useId().replace(/[^a-zA-Z0-9]/g, '');
 export const blinkAt = (t: number, times: number[], base = 0) => times.reduce((m, b) => Math.max(m, 1 - Math.abs(t - b) / .11), base);
 export const fade = (t: number, a: number, b: number, d = .35) => clamp((t - a) / d) * clamp((b - t) / d);
 
+export const mixc = (a: string, b: string, t: number) => { const h = (s: string) => [1, 3, 5].map(i => parseInt(s.slice(i, i + 2), 16)), A = h(a), B = h(b), k = clamp(t); return '#' + A.map((v, i) => Math.round(lerp(v, B[i], k)).toString(16).padStart(2, '0')).join(''); };
 export type Pal = {fill: string; shade: string; hi: string; line: string};
 export const PAL = {
   coat: {fill: '#7b7450', shade: '#5b5639', hi: '#a9a079', line: '#2e2b1a'},

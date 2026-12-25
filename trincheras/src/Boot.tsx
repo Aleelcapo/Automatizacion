@@ -3,17 +3,18 @@ import {P, PAL, Shape, range, rnd, sp, useUid} from './kit';
 
 const BOOT = sp([[204, 786], [214, 900], [226, 1000], [196, 1090], [166, 1190], [164, 1300], [178, 1388], [560, 1384], [980, 1388], [1002, 1330], [992, 1256], [930, 1196], [830, 1150], [722, 1090], [642, 1010], [594, 900], [588, 786]], true, 1 / 7);
 /** Bota "ammunition" por fuera, dedos a la derecha, con venda de pierna. Misma escala que el corte del plano 9. */
-export const Boot: React.FC<{seed: string; dark?: number; wet?: number}> = ({seed, dark = 0, wet = 1}) => {
+export const Boot: React.FC<{seed: string; dark?: number; wet?: number; leg?: boolean}> = ({seed, dark = 0, wet = 1, leg = true}) => {
   const id = useUid();
   const eye = range(7).map(i => { const u = i / 6; return [540 + u * u * 120, 838 + u * 232] as P; });
   return <g style={dark ? {filter: `brightness(${1 - dark})`} : undefined}>
     {/* pantalón y venda */}
-    <Shape d="M196 -900H640C632 -300 606 300 598 830C470 866 320 866 196 830C176 300 188 -300 196 -900Z" p={PAL.puttee} dx={92} dy={0} hx={18} hw={5}>
+    {!leg && <path d="M204 790C240 750 552 750 588 790L560 860H230Z" fill="#17100a" stroke="#1c130b" strokeWidth={7} />}
+    {leg && <Shape d="M196 -900H640C632 -300 606 300 598 830C470 866 320 866 196 830C176 300 188 -300 196 -900Z" p={PAL.puttee} dx={92} dy={0} hx={18} hw={5}>
       {range(24).map(i => { const y = 850 - i * 74; return <g key={i}><path d={`M160 ${y}C300 ${y + 50} 470 ${y + 24} 660 ${y - 62}`} stroke="#2b2617" strokeWidth={9} fill="none" /><path d={`M160 ${y + 11}C300 ${y + 61} 470 ${y + 35} 660 ${y - 51}`} stroke="#a89d74" strokeWidth={4} fill="none" opacity={.6} />
         {range(9).map(k => <path key={k} d={`M${200 + k * 48 + (i % 3) * 9} ${y - 24}l10 ${-26}`} stroke="#4c452d" strokeWidth={3.4} opacity={.6} />)}</g>; })}
       {range(40).map(i => <ellipse key={i} cx={rnd(seed + 'a' + i, 190, 620)} cy={860 - Math.pow(rnd(seed + 'b' + i, 0, 1), 1.6) * 700} rx={rnd(seed + 'c' + i, 5, 30)} ry={rnd(seed + 'd' + i, 4, 18)} fill="#4a3a26" opacity={.65} />)}
       <path d="M150 640C240 600 300 700 380 650C470 590 540 700 680 620V900H150Z" fill="#4a3a26" opacity={.5} />
-    </Shape>
+    </Shape>}
     {/* suela y taco */}
     <path d="M176 1386C300 1398 420 1392 520 1384C640 1384 800 1400 976 1392C996 1396 996 1418 978 1424C800 1436 640 1420 520 1420C420 1424 300 1430 178 1424C160 1416 160 1394 176 1386Z" fill="#6b4a30" stroke="#1f130b" strokeWidth={6} />
     <path d="M186 1426C300 1432 420 1426 520 1422C640 1422 800 1438 960 1428C966 1442 956 1454 936 1456C800 1464 640 1450 440 1452H190Z" fill="#3e281a" stroke="#1f130b" strokeWidth={6} /><path d="M190 1452H436V1510H194Z" fill="#4a3020" stroke="#1f130b" strokeWidth={6} />
