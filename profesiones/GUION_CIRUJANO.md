@@ -1,6 +1,6 @@
 # Cirujano que corta una arteria
 
-## Texto del narrador (para grabar)
+## Texto del narrador (voz del usuario, imitada con `audio/clona.py`, letra N)
 
 Eres cirujano y acabas de cortar una arteria. ¿Qué haces?
 
@@ -12,7 +12,7 @@ Esa presión te da lo más valioso: tiempo. Avisas a todo el equipo. Anestesia v
 
 Ahora necesitas ver. Aspiras, separas y buscas la arteria.
 
-Pones una pinza antes de la herida y otra después. Como cerrar una manguera por los dos lados. Recién ahí levantas el dedo y coses.
+Pones una pinza antes de la herida y otra después. Como cerrar una manguera por los dos lados. Solo entonces levantas el dedo y coses.
 
 El error: meter pinzas a ciegas en medio de la sangre. Parece lógico. Pero puedes romper más la arteria, o aplastar un nervio.
 
