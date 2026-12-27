@@ -14,8 +14,15 @@ def pad(fs,a,b,vol):
         for c in(-.004,.004):add(sum(np.sin(2*np.pi*f*(1+c)*h*x+i)/h**1.7 for h in range(1,7))*e,a,vol,np.sign(c)*.5)
 hz=lambda m:440*2**((m-69)/12)
 # cajita de música en re menor; se frena al apagarse la lámpara
-for i,m in enumerate([74,77,81,77,76,79,82,79,74,77,81]):add(bell(hz(m)),.3+i*.34+max(0,i-8)*.07,.13,.3*np.sin(i))
-add(noise(.05,1500,7000)*np.exp(-np.arange(2400)/300),4.05,.3);add(noise(.05,900,5000)*np.exp(-np.arange(2400)/400),4.30,.45)
+for i,m in enumerate([74,77,81,77,76,79,82,79,74,77,81]):add(bell(hz(m)),.3+i*.34+max(0,i-8)*.07,.42,.3*np.sin(i))
+add(noise(.05,1500,7000)*np.exp(-np.arange(2400)/300),4.05,.6);add(noise(.05,900,5000)*np.exp(-np.arange(2400)/400),4.30,.8)
+# cuarto: acorde cálido, grillos y viento tras la ventana
+pad([hz(m) for m in(50,57,62,65)],0,4.7,.05)
+add(noise(4.8,120,700)*(.6+.4*np.sin(2*np.pi*.35*np.arange(int(4.8*SR))/SR)),0,.10)
+for i in range(6):
+    x=np.arange(int(.32*SR))/SR;add(np.sin(2*np.pi*4300*x)*(np.sin(2*np.pi*28*x)>0)*np.sin(np.pi*x/.32),.5+i*.68,.035,.6)
+# el bebé frunce el ceño: golpe cómico grave
+for a,m in((1.5,50),(1.68,45)):add(bell(hz(m),.6,7),a,.5)
 # etiquetas
 for a in(1.5,7.4):
     x=np.arange(int(.12*SR))/SR;add(np.sin(2*np.pi*(380*x+1900*x*x))*np.exp(-30*x),a,.28)
@@ -33,6 +40,8 @@ for a,v in((10.75,.55),(12.0,.7),(13.75,.6)):
 for a in(4.8,9.4,12.0,13.72):
     x=np.arange(int(1.4*SR))/SR;add(np.sin(2*np.pi*(42*x+9*(1-np.exp(-9*x))))*np.exp(-3.2*x),a,.55)
 x=np.arange(int(1.2*SR))/SR;add(noise(1.2,400,6000)*(x/1.2)**3,10.8,.22)
+# equilibrio de volumen entre escenas
+out*=env([(0,.62),(4.6,.62),(5,1.3),(9.1,1.3),(9.5,1),(16,1)])[:,None]
 # reverberación sencilla
 ir=R.normal(size=(int(1.5*SR),2))*np.exp(-4.5*np.arange(int(1.5*SR))/SR)[:,None];N=2**21
 wet=np.stack([np.fft.irfft(np.fft.rfft(out[:,c],N)*np.fft.rfft(ir[:,c],N),N)[:n] for c in(0,1)],1);out+=wet*.012
