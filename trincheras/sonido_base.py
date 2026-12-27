@@ -83,3 +83,23 @@ def mezclar(salida, cortes):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", "-c:a", "pcm_s24le", salida], input=mix.T.astype(np.float32).tobytes(), check=True)
 def cortes(f, nombre):
     import re; return [float(x) for x in re.search(nombre + r" = \[([^\]]+)\]", open(f).read()).group(1).split(",")]
+
+def musica(C, prog, sem=7, g=.4, pulsos=(), hi=1200, motivo=.12, bajo=.32):
+    """Colchón + piano sobre una progresión. prog: [(segundo, [notas midi]), ...]; el bajo es la nota más grave una octava abajo."""
+    r = np.random.default_rng(sem); P_ = prog + [(C[-1], None)]
+    for (t, n), (t2, _) in zip(P_, P_[1:]):
+        d = t2 - t + 1.0; pad(n, t - .2 if t else 0, min(d, DUR - t), g, hi); pad([n[0] - 24, n[0] - 12], max(0, t - .1), min(d, DUR - t), bajo, 260)
+        x = t + .1; k = 0
+        while x < t2 - .5: piano(int(r.choice(n[1:])) + (12 if r.random() < .75 else 24), x, motivo * (1 if k == 0 else .8), r.uniform(-.3, .3)); x += float(r.choice([1.2, 1.5, 1.8, 2.1])); k += 1
+    for a, b_, nn, gg, cr in pulsos: pulso(a, b_, nn, gg, cr)
+def latidos(t0, t1, por_min, a=.9, fin=None):
+    t = t0
+    while t < t1: heart(t, a); t += 60 / (por_min if fin is None else np.interp(t, [t0, t1], [por_min, fin]))
+def respiro(t, d=1.2, g_=.06): fx.add(band(noise(d), 400, 2400) * np.sin(np.pi * T(d) / d) ** 2, t, g_)
+def mar(sc, g_=.1): capa(90, 700, g_, sc, .9); capa(700, 3600, g_ * .28, sc, 1.5)
+def explosion(t, g_=.6, pan=0): g_ *= .42; wet.add(shell(), t, g_, pan); fx.add(boom(70, 24, 2.2), t, g_ * .8, pan); fx.add(norm(band(noise(1.4), 200, 3000)) * ad(1.4, .004, .22), t, g_ * .4, pan)
+def silbido(t, d=.5, g_=.05): fx.add(chirp(1500, 500, d) * np.sin(np.pi * T(d) / d), t, g_)
+def golpe(t, g_=.4): fx.add(boom(95, 42, .8), t, g_); knock(t, g_ * .7)
+def pop_(t, f=700, g_=.07): wet.add(chirp(f, f * 1.04, .4) * ad(.4, .006, .12), t, g_, R.uniform(-.4, .4))
+def sirena(t, d, g_=.04): y = np.sin(2 * np.pi * np.cumsum(430 + 170 * np.sin(2 * np.pi * T(d) / 3.2)) / SR); wet.add(band(np.tanh(2 * y), 300, 2500) * np.sin(np.pi * T(d) / d) ** .5, t, g_)
+def baja(t, d=1.5, a=460, b_=140, g_=.06): wet.add(chirp(a, b_, d) * np.sin(np.pi * T(d) / d), t, g_)

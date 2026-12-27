@@ -1,16 +1,18 @@
 import React from 'react';
-import {P, PAL, Shape, clamp, range, rnd, sp, useUid} from './kit';
+import {P, PAL, Shape, clamp, mixc, range, rnd, sp, useUid} from './kit';
 
-export type SoldierProps = {t?: number; blink?: number; look?: P; moustache?: string | null; hair?: string; tilt?: number; rifle?: boolean; seed?: string; dirt?: number; gear?: 'cap' | 'bandage' | 'helmet' | 'hair'};
+export type SoldierProps = {t?: number; blink?: number; look?: P; moustache?: string | null; hair?: string; tilt?: number; rifle?: boolean; seed?: string; dirt?: number; gear?: 'cap' | 'bandage' | 'helmet' | 'hair' | 'sailor' | 'officer' | 'm1'; mood?: Mood};
+/** Gesto: up cejas arriba, ang >0 preocupado / <0 enojado, open boca abierta, wide ojos abiertos, curve >0 sonrisa / <0 mueca. */
+export type Mood = {up?: number; ang?: number; open?: number; wide?: number; curve?: number; red?: number; sweat?: number};
 
-const Eye: React.FC<{x: number; s: 1 | -1; blink: number; look: P; id: string}> = ({x, s, blink, look, id}) => {
-  const open = 17 * (1 - blink), m = (v: number) => x + s * v; // s=1: comisura externa hacia +x
+const Eye: React.FC<{x: number; s: 1 | -1; blink: number; look: P; id: string; wide?: number; red?: number}> = ({x, s, blink, look, id, wide = 0, red = 0}) => {
+  const open = (17 + wide * 15) * (1 - blink), m = (v: number) => x + s * v; // s=1: comisura externa hacia +x
   const top = `M${m(-33)} 14C${m(-20)} ${10 - open} ${m(10)} ${6 - open} ${m(34)} 11`;
   const eye = `${top}C${m(20)} ${15 + 11 * (1 - blink * .8)} ${m(-14)} ${18 + 10 * (1 - blink * .8)} ${m(-33)} 14Z`;
   return <g>
     <path d={`M${m(-44)} -8C${m(-20)} -30 ${m(26)} -30 ${m(48)} 6C${m(40)} 40 ${m(-10)} 52 ${m(-42)} 26Z`} fill="#8f5942" opacity={.42} />
     <clipPath id={id}><path d={eye} /></clipPath>
-    <path d={eye} fill="#ddd5c7" />
+    <path d={eye} fill={red ? mixc('#ddd5c7', '#d9706a', red) : '#ddd5c7'} />
     <g clipPath={`url(#${id})`}>
       <circle cx={x + look[0]} cy={12 + look[1]} r={16.5} fill="#4d5a55" stroke="#20292a" strokeWidth={3} />
       {range(12).map(i => <path key={i} d={`M${x + look[0]} ${12 + look[1]}l${Math.cos(i * .524) * 14} ${Math.sin(i * .524) * 14}`} stroke="#8b9a8d" strokeWidth={1.4} opacity={.6} />)}
@@ -34,7 +36,8 @@ const Brow: React.FC<{x: number; s: 1 | -1; c: string}> = ({x, s, c}) => <g stro
 
 /** Pelo y venda limpia en la cabeza. */
 const Bandage: React.FC<{seed: string; hair: string; bare?: boolean}> = ({seed, hair, bare}) => <g>
-  <Shape d="M-146 -60C-170 -160 -120 -250 0 -256C120 -250 170 -160 146 -60C130 -92 80 -104 0 -104C-80 -104 -130 -92 -146 -60Z" p={{fill: hair, shade: '#26180f', hi: '#6e4d33', line: '#1c110a'}} dx={40}>{range(46).map(i => <path key={i} d={`M${rnd(seed + 'pa' + i, -130, 130)} ${rnd(seed + 'pb' + i, -250, -130)}q10 24 ${rnd(seed + 'pc' + i, -16, 16)} 60`} stroke={i % 3 ? '#26180f' : '#6e4d33'} strokeWidth={3.5} fill="none" opacity={.8} />)}</Shape>
+  {bare && <path d="M-137 -60V-120C-134 -200 -80 -226 0 -226C80 -226 134 -200 137 -120V-60C100 -80 -100 -80 -137 -60Z" fill="#cb9270" />}
+  <Shape d={bare ? 'M-152 -34C-176 -150 -140 -262 6 -270C146 -266 176 -150 152 -34C146 -70 140 -108 118 -142C84 -152 50 -164 26 -186C-10 -156 -70 -140 -122 -142C-138 -110 -146 -70 -152 -34Z' : 'M-146 -60C-170 -160 -120 -250 0 -256C120 -250 170 -160 146 -60C130 -92 80 -104 0 -104C-80 -104 -130 -92 -146 -60Z'} p={{fill: hair, shade: '#26180f', hi: '#6e4d33', line: '#1c110a'}} dx={40}>{range(46).map(i => <path key={i} d={`M${rnd(seed + 'pa' + i, -130, 130)} ${rnd(seed + 'pb' + i, -250, -130)}q10 24 ${rnd(seed + 'pc' + i, -16, 16)} 60`} stroke={i % 3 ? '#26180f' : '#6e4d33'} strokeWidth={3.5} fill="none" opacity={.8} />)}</Shape>
   {!bare && <Shape d="M-152 -74C-160 -120 -160 -150 -150 -176C-70 -206 70 -206 150 -176C160 -150 160 -120 152 -74C80 -100 -80 -100 -152 -74Z" p={{fill: '#d9d2c0', shade: '#aca48f', hi: '#f6f1e3', line: '#5f5846'}} dx={50}>
     <path d="M-160 -96C-60 -150 60 -124 160 -160M-160 -140C-60 -112 60 -168 160 -118M-160 -168C-70 -196 60 -186 160 -150" stroke="#9a917a" strokeWidth={4} fill="none" /></Shape>}</g>;
 /** Casco de acero alemán, sin insignias, con escarcha. */
@@ -46,9 +49,10 @@ const Helmet: React.FC<{seed: string}> = ({seed}) => { const p = {fill: '#6a736f
   {range(60).map(i => <circle key={i} cx={rnd(seed + 'ic' + i, -96, 96)} cy={rnd(seed + 'id' + i, 118, 212)} r={rnd(seed + 'ie' + i, 1.5, 4.5)} fill="#eef6fa" opacity={.55} />)}{[-62, 62].map(x => <path key={x} d={`M${x - 34} -22q34 -16 68 0`} stroke="#eef6fa" strokeWidth={6} strokeDasharray="5 9" strokeLinecap="round" fill="none" opacity={.7} />)}</g>; };
 
 /** Cabeza con gorra de servicio británica (1914). Centro en la línea de los ojos. */
-export const Head: React.FC<SoldierProps> = ({t = 0, blink = 0, look = [0, 0], moustache = '#5b3b22', hair = '#3b281a', tilt = 0, seed = 'h', dirt = 1, gear = 'cap'}) => {
+export const Head: React.FC<SoldierProps> = ({t = 0, blink = 0, look = [0, 0], moustache = '#5b3b22', hair = '#3b281a', tilt = 0, seed = 'h', dirt = 1, gear = 'cap', mood}) => {
+  const M = {up: 0, ang: 0, open: 0, wide: 0, curve: 0, red: 0, sweat: 0, ...mood}, mo = clamp(M.open), cv = M.curve * 16, jaw = mo * 34;
   const u = useUid();
-  const face: P[] = [[-138, -110], [-147, -30], [-143, 45], [-128, 118], [-88, 184], [-36, 217], [0, 221], [36, 217], [88, 184], [128, 118], [143, 45], [147, -30], [138, -110]];
+  const face: P[] = [[-138, -110], [-147, -30], [-143, 45], [-128, 118 + jaw * .2], [-88, 184 + jaw * .7], [-36, 217 + jaw], [0, 221 + jaw], [36, 217 + jaw], [88, 184 + jaw * .7], [128, 118 + jaw * .2], [143, 45], [147, -30], [138, -110]];
   const fd = sp(face) + 'Z';
   const peak = 'M-151 -106C-95 -128 95 -128 151 -106C152 -80 92 -45 0 -43C-92 -45 -152 -80 -151 -106Z';
   return <g transform={`rotate(${tilt} 0 220)`}>
@@ -59,7 +63,7 @@ export const Head: React.FC<SoldierProps> = ({t = 0, blink = 0, look = [0, 0], m
     <Shape d={fd} p={PAL.skin} dx={46} dy={2} hx={12} hy={2}>
       <radialGradient id={u + "b"}><stop offset="0" stopColor="#b9523e" stopOpacity=".5" /><stop offset="1" stopColor="#b9523e" stopOpacity="0" /></radialGradient><ellipse cx={-84} cy={78} rx={72} ry={48} fill={`url(#${u}b)`} /><ellipse cx={82} cy={78} rx={66} ry={46} fill={`url(#${u}b)`} />
       {/* sombra de la visera */}
-      {(gear === 'cap' || gear === 'helmet') && <path d="M-160 -120H160V-50C90 -8 -90 -8 -160 -50Z" fill="#6e4230" opacity={.6} />}
+      {(gear === 'cap' || gear === 'helmet' || gear === 'm1') && <path d="M-160 -120H160V-50C90 -8 -90 -8 -160 -50Z" fill="#6e4230" opacity={.6} />}
       <path d="M-124 96C-108 150 -58 206 0 208C58 206 108 150 124 96C132 170 80 240 0 240C-80 240 -132 170 -124 96Z" fill="#6f4a38" opacity={.32} />
       {range(150).map(i => { const a = rnd(seed + 'a' + i, .12, 3.02), r = rnd(seed + 'r' + i, .74, 1);
         return <circle key={i} cx={Math.cos(a) * 128 * r} cy={96 + Math.sin(a) * 118 * r} r={1.9} fill="#40291c" opacity={.5} />; })}
@@ -71,19 +75,23 @@ export const Head: React.FC<SoldierProps> = ({t = 0, blink = 0, look = [0, 0], m
     </Shape>
     {/* patillas */}
     {[-1, 1].map(s => <path key={s} d={`M${s * 147} -60L${s * 126} -60C${s * 130} -20 ${s * 131} 10 ${s * 136} 26L${s * 146} 10Z`} fill={hair} />)}
-    <Eye x={-63} s={-1} blink={blink} look={look} id={u + 'l'} /><Eye x={63} s={1} blink={blink} look={look} id={u + 'r'} />
-    <Brow x={-62} s={-1} c={hair} /><Brow x={62} s={1} c={hair} />
+    <Eye x={-63} s={-1} blink={blink} look={look} id={u + 'l'} wide={M.wide} red={M.red} /><Eye x={63} s={1} blink={blink} look={look} id={u + 'r'} wide={M.wide} red={M.red} />
+    {[-1, 1].map(b => <g key={b} transform={`translate(0 ${-M.up * 26}) rotate(${b * M.ang * 17} ${b * 62} -20)`}><Brow x={b * 62} s={b as 1 | -1} c={hair} /></g>)}{(M.up > .3 || M.ang > .3) && <path d="M-60 -78Q0 -94 60 -78M-48 -98Q0 -112 48 -98" stroke="#7a4732" strokeWidth={4} fill="none" opacity={.6 * Math.max(M.up, M.ang)} />}{M.ang < -.2 && <path d="M-12 -34Q-6 -16 -12 0M12 -34Q6 -16 12 0" stroke="#7a4732" strokeWidth={4.5} fill="none" opacity={-M.ang} />}{M.sweat > 0 && [[-112, -40, 0], [104, -62, .4], [122, 50, .7]].map(([x, y, q], i) => { const c = (t * .8 + q) % 1; return <path key={i} d={`M${x} ${y + c * 70}c-9 13 -8 24 0 24c8 0 9 -11 0 -24Z`} fill="#d6ecf2" stroke="#5f8794" strokeWidth={2} opacity={M.sweat * Math.sin(c * 3.14)} />; })}
     {/* nariz */}
     <path d="M17 -14C20 28 30 60 38 84C42 100 28 106 12 104C20 70 14 26 17 -14Z" fill="#a0664b" opacity={.8} />
     <path d="M-30 98C-44 92 -40 72 -29 74M31 98C46 92 41 72 30 74M-30 98C-20 94 -15 101 -7 105C-2 108 4 108 9 105C16 101 22 94 31 98" stroke="#6d3d2a" strokeWidth={4.4} fill="none" strokeLinecap="round" />
     <path d="M-26 96C-20 90 -12 94 -9 101ZM27 96C21 90 13 94 10 101Z" fill="#4a261a" />
     <ellipse cx={-2} cy={82} rx={20} ry={17} fill="#c35f4c" opacity={.32} /><path d="M-6 6C-8 34 -9 52 -10 68" stroke="#efc6a6" strokeWidth={5} strokeLinecap="round" opacity={.7} fill="none" />
     {/* boca */}
-    <path d="M-45 148C-24 139 -9 137 0 141C9 137 24 139 45 148C24 151 -24 151 -45 148Z" fill="#91584c" /><path d="M-36 151C-14 154 14 154 36 151C24 169 -24 169 -36 151Z" fill="#a96f62" />
+    {mood ? <g><path d={`M-50 ${150 - cv}C-24 ${138 - mo * 6} 24 ${138 - mo * 6} 50 ${150 - cv}C${40 - mo * 4} ${156 + mo * 74 + cv * .5} ${-40 + mo * 4} ${156 + mo * 74 + cv * .5} -50 ${150 - cv}Z`} fill={mo > .08 ? '#3a1114' : '#91584c'} stroke="#a96f62" strokeWidth={9} strokeLinejoin="round" />{mo > .2 && <><path d={`M-34 ${150 - cv * .6}C-16 ${146 - mo * 4} 16 ${146 - mo * 4} 34 ${150 - cv * .6}L30 ${158 - cv * .4 + mo * 5}C14 ${156 + mo * 6} -14 ${156 + mo * 6} -30 ${158 - cv * .4 + mo * 5}Z`} fill="#e9e2d2" /><path d={`M-24 ${162 + mo * 46}Q0 ${146 + mo * 40} 24 ${162 + mo * 46}Q0 ${172 + mo * 50} -24 ${162 + mo * 46}Z`} fill="#b5565a" /></>}<path d={`M-50 ${150 - cv}Q0 ${150 + cv * .5 - mo * 12} 50 ${150 - cv}`} stroke="#4a2219" strokeWidth={mo > .1 ? 0 : 5} fill="none" strokeLinecap="round" /><path d={`M-58 ${140 - cv}q-10 ${8 + cv * .3} -4 20M58 ${140 - cv}q10 ${8 + cv * .3} 4 20`} stroke="#8a5540" strokeWidth={4} fill="none" opacity={.7} /></g> : <g>    <path d="M-45 148C-24 139 -9 137 0 141C9 137 24 139 45 148C24 151 -24 151 -45 148Z" fill="#91584c" /><path d="M-36 151C-14 154 14 154 36 151C24 169 -24 169 -36 151Z" fill="#a96f62" />
     <path d={`M-49 149C-24 ${152 + Math.sin(t * 38) * 1.5} 24 ${152 + Math.sin(t * 38) * 1.5} 49 150`} stroke="#4a2219" strokeWidth={4.4} fill="none" strokeLinecap="round" /><path d="M-26 179C-10 186 12 186 26 179" stroke="#8a5540" strokeWidth={3.5} fill="none" />
+</g>}
     {moustache && <g><path d="M0 113C-26 106 -58 120 -72 146C-52 150 -20 147 0 138C20 147 52 150 72 146C58 120 26 106 0 113Z" fill={moustache} />
       {range(44).map(i => { const v = i / 43 * 2 - 1, X = v * 58; return <path key={i} d={`M${X * .8} ${115 + Math.abs(v) * 10}q${v * 8} 12 ${v * 15 + rnd(seed + 'm' + i, -3, 3)} ${27 + rnd(seed + 'n' + i, -5, 4)}`} stroke={i % 3 ? '#33200f' : '#8a6440'} strokeWidth={2.4} fill="none" strokeLinecap="round" opacity={.85} />; })}</g>}
-    {(gear === 'bandage' || gear === 'hair') && <Bandage seed={seed} hair={hair} bare={gear === 'hair'} />}{gear === 'helmet' && <Helmet seed={seed} />}
+    {(gear === 'bandage' || gear === 'hair' || gear === 'sailor' || gear === 'officer') && <Bandage seed={seed} hair={hair} bare={gear !== 'bandage'} />}{gear === 'helmet' && <Helmet seed={seed} />}
+    {gear === 'm1' && <g><path d="M-140 -90C-150 20 -120 150 -40 232M140 -90C150 20 120 150 40 232" stroke="#4a4028" strokeWidth={11} fill="none" /><Shape d="M-172 -62C-178 -100 -164 -120 -160 -150C-150 -250 -80 -296 0 -296C80 -296 150 -250 160 -150C164 -120 178 -100 172 -62C100 -96 -100 -96 -172 -62Z" p={{fill: '#626b48', shade: '#434a2f', hi: '#9aa37a', line: '#1f2413'}} dx={60} hx={14} hy={12} hw={5} sw={7}><path d="M-176 -84C-100 -116 100 -116 176 -84" stroke="#363c25" strokeWidth={5} fill="none" /></Shape></g>}
+    {gear === 'sailor' && <g transform="rotate(-6)"><Shape d="M-150 -150C-140 -250 -60 -276 0 -276C70 -276 140 -250 150 -150Z" p={{fill: '#e4e6e2', shade: '#aeb7b8', hi: '#ffffff', line: '#3c474c'}} dx={44} sw={6} /><Shape d="M-164 -136C-170 -180 -160 -206 -150 -214C-60 -186 60 -186 150 -214C160 -206 170 -180 164 -136C80 -112 -80 -112 -164 -136Z" p={{fill: '#eceeea', shade: '#b4bdbe', hi: '#ffffff', line: '#3c474c'}} dx={44} sw={6}><path d="M-160 -176C-60 -150 60 -150 160 -176" stroke="#9aa5a7" strokeWidth={4} fill="none" strokeDasharray="12 7" /></Shape></g>}
+    {gear === 'officer' && <g><Shape d="M-150 -118C-160 -170 -206 -190 -214 -218C-190 -272 -90 -296 0 -296C90 -296 190 -272 214 -218C206 -190 160 -170 150 -118Z" p={{fill: '#6c6a48', shade: '#4a4930', hi: '#a09d74', line: '#24230f'}} dx={54} sw={6} /><Shape d="M-153 -172C-80 -196 80 -196 153 -172L150 -112C80 -134 -80 -134 -150 -112Z" p={{fill: '#5a5a3c', shade: '#3e3e28', hi: '#8f8d66', line: '#24230f'}} dx={40} sw={5} /><Shape d="M-150 -112C-80 -136 80 -136 150 -112C140 -74 70 -56 0 -56C-70 -56 -140 -74 -150 -112Z" p={PAL.leather} dx={40} dy={6} sw={6} /><circle cy={-208} r={24} fill="#b9913f" stroke="#443112" strokeWidth={5} /></g>}
     {gear === 'cap' && <>
     {/* gorra */}
     <Shape d="M-150 -100C-158 -132 -160 -150 -156 -164C-186 -178 -214 -196 -216 -218C-206 -258 -110 -288 4 -290C116 -288 208 -258 218 -216C214 -194 186 -178 156 -164C160 -150 158 -132 150 -100C95 -122 -95 -122 -150 -100Z" p={PAL.cap} dx={54} dy={0} hx={12} hy={10}>
