@@ -43,3 +43,7 @@ Lo común está en `comun.js` (fondos, luz, subtítulos, montaje) y `sonido_base
 ```bash
 python3 alinear.py ../../entregas/SpiderMan_guion_completo.txt palabras.json narracion_spiderman.js 'Si nadie supiera' problema:91:1.2 ben:100:1.2 alcanzas:170.5:2.4
 ```
+
+### Personajes con volumen (`heroe.js`)
+
+Cabezas que giran, cuerpo articulado, rostros que hablan y ciudad en perspectiva. Ejemplo completo con un héroe original: `farol.html`, `farol.js`, `narracion_farol.js` y `sonido_farol.py`.
