@@ -3,7 +3,7 @@ import {P, PAL, Pal, Shape, clamp, range, rnd, sp, useUid} from './kit';
 
 /** Personaje reutilizable de la serie. boca: 0 cerrada, 1 abierta. ceja: 0 neutra, 1 preocupada. */
 export type Look = {skin: Pal; hair: string; hairHi: string; iris: string; pelo: 'corto' | 'rodete' | 'largo'; edad?: number; barba?: number; fem?: boolean; seed: string};
-export type PersonaProps = {look: Look; boca?: number; blink?: number; mira?: P; tilt?: number; ceja?: number; feliz?: number; t?: number; tiras?: number};
+export type PersonaProps = {look: Look; boca?: number; blink?: number; mira?: P; tilt?: number; ceja?: number; feliz?: number; t?: number; tiras?: number; giro?: number; cabeceo?: number};
 
 const Ojo: React.FC<{x: number; s: 1 | -1; blink: number; mira: P; k: Look}> = ({x, s, blink, mira, k}) => {
   const id = useUid(), o = (k.fem ? 20 : 17) * (1 - blink), m = (v: number) => x + s * v, l = k.skin.line;
@@ -40,7 +40,7 @@ const Boca: React.FC<{k: Look; a: number; f: number}> = ({k, a, f}) => {
 };
 
 /** Cabeza de frente; origen en la línea de los ojos, mentón en y=221. */
-export const Cabeza: React.FC<PersonaProps> = ({look: k, boca = 0, blink = 0, mira = [0, 0], tilt = 0, ceja = 0, feliz = 0}) => {
+export const Cabeza: React.FC<PersonaProps> = ({look: k, boca = 0, blink = 0, mira = [0, 0], tilt = 0, ceja = 0, feliz = 0, giro = 0, cabeceo = 0}) => {
   const u = useUid(), j = clamp(boca) * 14, n = k.fem ? .92 : 1, l = k.skin.line;
   const cara: P[] = [[-104, -196], [-136, -120], [-146, -30], [-142, 45], [-126 * n, 118], [-86 * n, 184 + j], [-36 * n, 217 + j], [0, 221 + j], [36 * n, 217 + j], [86 * n, 184 + j], [126 * n, 118], [142, 45], [146, -30], [136, -120], [104, -196]];
   const pelo = k.pelo === 'corto'
@@ -48,7 +48,7 @@ export const Cabeza: React.FC<PersonaProps> = ({look: k, boca = 0, blink = 0, mi
     : 'M-150 46C-178 -20 -182 -124 -140 -184C-104 -236 -40 -250 4 -248C66 -250 128 -226 156 -170C178 -112 172 -20 150 46L141 10C144 -40 130 -92 92 -128C52 -158 6 -170 -26 -174C-54 -140 -112 -108 -134 -52C-140 -30 -142 -10 -141 10Z';
   return <g transform={`rotate(${tilt} 0 220)`}>
     {k.pelo === 'rodete' && <Shape d="M-70 -222C-86 -290 -40 -322 6 -320C58 -320 92 -284 74 -222C40 -200 -40 -200 -70 -222Z" p={{fill: k.hair, shade: '#170d0e', hi: k.hairHi, line: '#120a0b'}} dx={16}>{range(7).map(i => <path key={i} d={`M${-60 + i * 20} -214C${-70 + i * 22} -270 ${-20 + i * 8} -300 ${10 + i * 6} -312`} stroke={k.hairHi} strokeWidth={2.5} opacity={.4} fill="none" />)}</Shape>}
-    {[-1, 1].map(s => <g key={s} transform={`scale(${s} 1)`}><Shape d="M136 -18C158 -42 182 -30 178 6C175 40 164 72 146 78C134 74 134 10 136 -18Z" p={k.skin} sw={4.5} dx={s * 10} /><path d="M150 -10C166 -22 172 -4 166 18C162 36 158 48 150 54M152 14C160 12 160 24 153 32" stroke={l} strokeWidth={3.2} fill="none" /></g>)}
+    {[-1, 1].map(s => <g key={s} transform={`translate(${-giro * 16} ${-cabeceo * 8}) scale(${s} 1)`}><Shape d="M136 -18C158 -42 182 -30 178 6C175 40 164 72 146 78C134 74 134 10 136 -18Z" p={k.skin} sw={4.5} dx={s * 10} /><path d="M150 -10C166 -22 172 -4 166 18C162 36 158 48 150 54M152 14C160 12 160 24 153 32" stroke={l} strokeWidth={3.2} fill="none" /></g>)}
     <Shape d={sp(cara) + 'Z'} p={k.skin} dx={46} dy={2} hx={11} hy={2} sw={4.5}>
       <radialGradient id={u}><stop offset="0" stopColor="#b9523e" stopOpacity=".34" /><stop offset="1" stopColor="#b9523e" stopOpacity="0" /></radialGradient>
       <ellipse cx={-84} cy={82} rx={66} ry={44} fill={`url(#${u})`} /><ellipse cx={82} cy={82} rx={62} ry={42} fill={`url(#${u})`} />
@@ -58,11 +58,11 @@ export const Cabeza: React.FC<PersonaProps> = ({look: k, boca = 0, blink = 0, mi
       {!!k.barba && <><path d="M-126 92C-108 150 -58 200 0 204C58 200 108 150 126 92C134 170 80 240 0 246C-80 240 -134 170 -126 92Z" fill="#4a3434" opacity={.26 * k.barba} />{range(130).map(i => { const a = rnd(k.seed + 'a' + i, .12, 3.02), r = rnd(k.seed + 'r' + i, .76, 1); return <circle key={i} cx={Math.cos(a) * 126 * r} cy={98 + Math.sin(a) * 118 * r} r={1.7} fill="#33201d" opacity={.42 * k.barba!} />; })}</>}
       {!!k.edad && <g stroke={l} fill="none" strokeLinecap="round" opacity={.55}><path d="M-46 104C-70 122 -76 142 -74 160M47 104C70 122 76 142 74 160" strokeWidth={4} /><path d="M-70 -76C-30 -84 30 -84 70 -76M-54 -56C-20 -62 24 -62 56 -56" strokeWidth={3} opacity={.7} /><path d="M-9 -30C-13 -20 -12 -12 -9 -6M10 -30C14 -20 13 -12 10 -6" strokeWidth={3} /></g>}
     </Shape>
-    <Ojo x={-63} s={-1} blink={blink} mira={mira} k={k} /><Ojo x={63} s={1} blink={blink} mira={mira} k={k} /><Ceja x={-62} s={-1} k={k} w={ceja} /><Ceja x={62} s={1} k={k} w={ceja} />
-    <g transform={k.fem ? 'translate(0 6) scale(.84 .94)' : undefined}><path d="M17 -14C20 28 30 60 38 84C42 100 28 106 12 104C20 70 14 26 17 -14Z" fill={k.skin.shade} opacity={.72} />
+    <g transform={`translate(${giro * 34} ${cabeceo * 18}) scale(${1 - Math.abs(giro) * .1} 1)`}><Ojo x={-63} s={-1} blink={blink} mira={mira} k={k} /><Ojo x={63} s={1} blink={blink} mira={mira} k={k} /><Ceja x={-62} s={-1} k={k} w={ceja} /><Ceja x={62} s={1} k={k} w={ceja} />
+    <g transform={`translate(${giro * 13} ${cabeceo * 6 + (k.fem ? 6 : 0)}) scale(${k.fem ? '.84 .94' : 1})`}><path d="M17 -14C20 28 30 60 38 84C42 100 28 106 12 104C20 70 14 26 17 -14Z" fill={k.skin.shade} opacity={.72} />
       <path d="M-30 98C-44 92 -40 72 -29 74M31 98C46 92 41 72 30 74M-30 98C-20 94 -15 101 -7 105C-2 108 4 108 9 105C16 101 22 94 31 98" stroke={l} strokeWidth={4.2} fill="none" strokeLinecap="round" /><path d="M-26 96C-20 90 -12 94 -9 101ZM27 96C21 90 13 94 10 101Z" fill="#35150f" />
       <path d="M-6 6C-8 34 -9 52 -10 68" stroke={k.skin.hi} strokeWidth={5} strokeLinecap="round" opacity={.7} fill="none" /></g>
-    <Boca k={k} a={clamp(boca)} f={feliz} />
+    <Boca k={k} a={clamp(boca)} f={feliz} /></g>
     <Shape d={pelo} p={{fill: k.hair, shade: '#170d0e', hi: k.hairHi, line: '#120a0b'}} dx={30} dy={4} hx={8} hy={10}>
       {k.pelo === 'corto' ? <>{range(46).map(i => { const a = -2.95 + i / 45 * 2.8, r = rnd(k.seed + 'p' + i, .72, 1.02); return <path key={i} d={`M${Math.cos(a) * 128 * r} ${-84 + Math.sin(a) * 108 * r}q${22 + Math.cos(a) * 18} ${-26 + Math.sin(a) * 10} ${46 + Math.cos(a) * 22} ${-10 + Math.sin(a) * 12}`} stroke={i % 3 ? k.hairHi : '#120a0b'} strokeWidth={2.8} opacity={.5} fill="none" />; })}
         {!!k.edad && [-1, 1].map(s => range(18).map(i => <path key={s + '.' + i} d={`M${s * rnd(k.seed + 'c' + i, 138, 166)} ${-110 + i * 7}q${s * -3} 14 ${s * -8} 26`} stroke="#b9aeb0" strokeWidth={3} opacity={.62} fill="none" />))}</>
@@ -72,7 +72,7 @@ export const Cabeza: React.FC<PersonaProps> = ({look: k, boca = 0, blink = 0, mi
 };
 
 /** Auricular con micrófono. Va dentro del mismo giro que la cabeza. */
-const Auricular: React.FC<{tilt: number}> = ({tilt}) => <g transform={`rotate(${tilt} 0 220)`}>
+export const Auricular: React.FC<{tilt: number}> = ({tilt}) => <g transform={`rotate(${tilt} 0 220)`}>
   <path d="M-166 -20C-196 -170 -110 -272 0 -274C110 -272 196 -170 166 -20" stroke="#140b10" strokeWidth={26} fill="none" /><path d="M-166 -20C-196 -170 -110 -272 0 -274C110 -272 196 -170 166 -20" stroke="#4d3a45" strokeWidth={17} fill="none" /><path d="M-172 -60C-184 -176 -104 -266 0 -270" stroke="#93788a" strokeWidth={3} fill="none" />
   {[-1, 1].map(s => <Shape key={s} d={`M${s * 140} -40C${s * 150} -62 ${s * 196} -62 ${s * 204} -30C${s * 212} 10 ${s * 208} 50 ${s * 196} 74C${s * 180} 92 ${s * 148} 88 ${s * 142} 66C${s * 134} 30 ${s * 134} -10 ${s * 140} -40Z`} p={PAL.dark} dx={12} sw={4.5}><path d={`M${s * 186} -40C${s * 194} 0 ${s * 194} 40 ${s * 184} 74`} stroke="#6d5563" strokeWidth={3} fill="none" /></Shape>)}
   <path d="M-184 62C-176 150 -130 186 -74 182" stroke="#140b10" strokeWidth={11} fill="none" strokeLinecap="round" /><path d="M-184 62C-176 150 -130 186 -74 182" stroke="#6d5563" strokeWidth={4} fill="none" strokeLinecap="round" /><Shape d="M-92 164C-66 158 -48 168 -48 182C-48 196 -68 204 -92 198C-104 188 -104 174 -92 164Z" p={PAL.dark} sw={4} dx={6} />

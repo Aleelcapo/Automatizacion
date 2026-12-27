@@ -1,6 +1,6 @@
 import React from 'react';
-import {AbsoluteFill, useCurrentFrame} from 'remotion';
-import {Cam, FPS, P, clamp, ease, lerp} from './kit';
+import {AbsoluteFill, useCurrentFrame, useVideoConfig} from 'remotion';
+import {Cam, P, clamp, ease, lerp} from './kit';
 
 /** corte: seco. portal: zoom al punto `from` del plano anterior. fundido: cruza. barrido: la cámara pega un latigazo en la dirección dada. */
 export type Plano = {ini: number; V: React.FC<{T: number}>; tr?: 'corte' | 'portal' | 'fundido' | 'barrido'; from?: P; dir?: P};
@@ -14,7 +14,7 @@ export const camara = (T: number, k: [number, number, number, number, number][],
 };
 
 export const montar = (planos: Plano[], fin: number): React.FC => () => {
-  const T = useCurrentFrame() / FPS;
+  const T = useCurrentFrame() / useVideoConfig().fps;
   return <AbsoluteFill style={{background: '#0b0709', overflow: 'hidden'}}>{planos.map(({ini, V, tr = 'corte', from, dir}, i) => {
     const nx = planos[i + 1], end = nx?.ini ?? fin, [a, b] = DUR[tr], [na, nb] = DUR[nx?.tr ?? 'corte'];
     if (T < ini - a || (nx && T >= end + nb)) return null;

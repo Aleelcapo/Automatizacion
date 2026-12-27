@@ -46,21 +46,26 @@ def latido(): t = T(.7); g = lambda s, a: a * np.sin(2 * np.pi * np.cumsum(42 + 
 def olas(n): t = np.arange(n) / SR; return bp(R.standard_normal(n), 250, 2600) * (.35 + .65 * np.sin(2 * np.pi * .16 * t) ** 2) + lp(R.standard_normal(n), 200) * 1.2
 def suena(x, d): return np.convolve(x[::480], np.ones(int(d * 100)) / int(d * 100), "same").repeat(480)[:len(x)]
 class Pista:
-    """Corta los silencios del narrador, inserta los diálogos y mezcla. dlg: {clave: instante original}; efecto: {clave: función}."""
-    def __init__(self, nombre, dlg, efecto={}, cola=1.5):
-        self.nombre = nombre; SRC = D / f"voz/{nombre}_narrador.mp3"; nar = load(SRC); self.orig = DUR = len(nar) / SR
+    """Corta los silencios del narrador, inserta los diálogos y mezcla. dlg: {clave: instante original}; quita: [[claves, desde, hasta]] tramos leídos por el narrador que se reemplazan por esos diálogos (en vez de dlg); aire: escala de las pausas; efecto: {clave: función}."""
+    def __init__(self, nombre, dlg, efecto={}, cola=1.5, quita=None, aire=1.):
+        self.nombre = nombre; SRC = D / f"voz/{nombre}_narrador.mp3"; SRC = SRC if SRC.exists() else D / f"voz/entero/{nombre}.mp3"; nar = load(SRC); self.orig = DUR = len(nar) / SR
         log = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(SRC), "-af", "silencedetect=n=-38dB:d=0.16", "-f", "null", "-"], capture_output=True, text=True).stderr
         sil = list(zip(map(float, re.findall(r"silence_start: ([\d.]+)", log)), map(float, re.findall(r"silence_end: ([\d.]+)", log)))); at = {min(range(len(sil)), key=lambda i: abs(sil[i][0] - v)): k for k, v in dlg.items()}
         assert len(at) == len(dlg) and all(abs(sil[i][0] - dlg[k]) < .35 for i, k in at.items()), {k: sil[i] for i, k in at.items()}
+        at = {i: [k] for i, k in at.items()}
+        if quita:
+            for ks, a, b in quita: sil = [q for q in sil if q[1] <= a or q[0] >= b] + [(a, b)]
+            sil.sort(); at = {sil.index((a, b)): ks for ks, a, b in quita}
         nar = rms(hp(nar, 70), -19); voz = np.zeros(int(150 * SR)); per = np.zeros_like(voz); self.mapa = []; self.dial = {}; o = .25; prev = 0.
         def pega(dst, x, t): i = int(t * SR); dst[i:i + len(x)] += x
         for i, (a, b) in enumerate(sil + [(DUR, DUR)]):
             a2 = min(a + .05, DUR); b2 = max(b - .04, a2); s = nar[int(prev * SR):int(a2 * SR)].copy()
             if len(s): pega(voz, s * env(len(s), .008, .02), o); self.mapa.append([round(prev, 3), round(a2, 3), round(o, 3)]); o += a2 - prev
             if i in at:
-                k = at[i]; x = rms(load(D / f"voz/{nombre}_{k}.wav"), -19); x = efecto.get(k, lambda q: q)(x); o += .16
+              for k in at[i]:
+                x = rms(load(D / f"voz/{nombre}_{k}.wav"), -19); x = efecto.get(k, lambda q: q)(x); o += .16
                 self.dial[k] = [round(o, 3), round(o + len(x) / SR, 3)]; pega(per, x * env(len(x), .005, .02), o); o += len(x) / SR + .2
-            elif i < len(sil): o += .09 if b - a < .3 else (.15 if b - a < .45 else .22)
+            elif i < len(sil): o += aire * (.09 if b - a < .3 else (.15 if b - a < .45 else .22))
             prev = b2
         self.FIN = o + cola; self.N = N = int(self.FIN * SR); self.voz, per = voz[:N], per[:N]
         ir = bp(noise(.22) * np.exp(-T(.22) * 26), 250, 4500); ir /= np.sqrt((ir ** 2).sum()); self.per = per + fftconvolve(per, ir)[:N] * .16; self.fx = np.zeros((N, 2)); self.mu = np.zeros((N, 2))
