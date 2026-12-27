@@ -17,6 +17,7 @@ import {CUADROS as CMR, Marinero} from './marinero/Film';
 import {CUADROS as CRE, Rescatista} from './rescatista/Film';
 import {CUADROS as CAL, Altura} from './altura/Film';
 import {CUADROS as CGP, Guardaparques} from './guardaparques/Film';
-const videos: [string, React.FC, number][] = [['Piloto', Piloto, CUADROS], ['Buzo', BuzoFilm, CB], ['Cirujano', Cirujano, CC], ['Astronauta', Astronauta, CA], ['Cocinero', Cocinero, CK], ['Salvavidas', Salvavidas, CS], ['Helicoptero', Helicoptero, CH], ['Maquinista', Maquinista, CMQ], ['Paracaidista', Paracaidista, CPR], ['Camionero', Camionero, CCM], ['Controlador', Controlador, CCT], ['Minero', Minero, CMN], ['Marinero', Marinero, CMR], ['Rescatista', Rescatista, CRE], ['Altura', Altura, CAL], ['Guardaparques', Guardaparques, CGP]];
+import {CUADROS as CAP, Apicultor} from './apicultor/Film';
+const videos: [string, React.FC, number][] = [['Piloto', Piloto, CUADROS], ['Buzo', BuzoFilm, CB], ['Cirujano', Cirujano, CC], ['Astronauta', Astronauta, CA], ['Cocinero', Cocinero, CK], ['Salvavidas', Salvavidas, CS], ['Helicoptero', Helicoptero, CH], ['Maquinista', Maquinista, CMQ], ['Paracaidista', Paracaidista, CPR], ['Camionero', Camionero, CCM], ['Controlador', Controlador, CCT], ['Minero', Minero, CMN], ['Marinero', Marinero, CMR], ['Rescatista', Rescatista, CRE], ['Altura', Altura, CAL], ['Guardaparques', Guardaparques, CGP], ['Apicultor', Apicultor, CAP]];
 /** Cada video sale en dos versiones: Nombre (30 cuadros/s, para revisar) y Nombre60 (la final). */
 export const Root = () => <>{videos.flatMap(([id, F, n]) => [1, 2].map((k) => <Composition key={id + k} id={k === 2 ? id + '60' : id} component={F} width={W} height={H} fps={FPS * k} durationInFrames={n * k} />))}</>;
