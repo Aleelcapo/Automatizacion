@@ -3,7 +3,7 @@
 # El video se arma en out/ y pasa a entregas/ recién cuando está completo.
 main() {
 set -e; export BUND=out/bundle_$2; npx remotion bundle src/index.ts --out-dir=$BUND --log=error >/dev/null; exec 9>/tmp/final.lock; flock 9  # de a uno por vez
-V=$2; N=$(awk -F'[= ;]+' '/FIN/{printf "%d",$4*60+.5; exit}' src/$V/datos.ts); D=$(awk "BEGIN{print $N/60}"); O=out/${V}_final.mp4
+V=$2; N=$(awk -F'[= ;]+' '/FIN/{printf "%d",int($4*30+.5)*2; exit}' src/$V/datos.ts); D=$(awk "BEGIN{print $N/60}"); O=out/${V}_final.mp4
 ./render.sh "${1}60" out/${V}_60.mp4 $N
 A="loudnorm=I=-15:TP=-1.5:LRA=7,aresample=48000,alimiter=limit=0.8:level=0"
 ffmpeg -v error -y -i audio/${V}_mezcla.wav -af "$A" -b:a 192k entregas/${V}_audio.mp3
