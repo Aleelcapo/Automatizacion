@@ -8,7 +8,7 @@ Objetos que vuelven: **la perla**, **la lámpara** y **el abrigo**.
 ## INTRO · La leyenda
 
 **1. Azotea, luna, capa al viento** *(ya hecha)*
-> Toda Gotham conoce tu sombra. Nadie conoce tu cara.
+> Toda Ciudad Gótica conoce tu sombra. Nadie conoce tu cara.
 
 **2. Expediente policial; los sellos caen uno por uno** — *Vuela: NO. Superfuerza: NO. Duerme: NO*
 > No vuelas. No tienes poderes. Y aun así, los que sí los tienen te piden ayuda.
@@ -105,7 +105,7 @@ Objetos que vuelven: **la perla**, **la lámpara** y **el abrigo**.
 > Hubo otras ideas. Alfred las quemó.
 
 **28. Delincuentes en un almacén; las luces se apagan una a una; dos ojos blancos**
-> Y una noche, en Gotham, alguien apaga la luz. Esta vez eres tú.
+> Y una noche, en Ciudad Gótica, alguien apaga la luz. Esta vez eres tú.
 
 ---
 
@@ -159,7 +159,7 @@ Objetos que vuelven: **la perla**, **la lámpara** y **el abrigo**.
 > No sabes qué decirle. Así que te quedas con ella.
 
 **42. El farol del callejón, que parpadeaba, se enciende del todo**
-> Nunca vas a salvar a todos. Es una promesa imposible. Y aun así, cada noche, alguien en Gotham vuelve a ver la luz por ti.
+> Nunca vas a salvar a todos. Es una promesa imposible. Y aun así, cada noche, alguien en Ciudad Gótica vuelve a ver la luz por ti.
 
 **43. La mano se abre: la perla; se funde con la luna**
 > No naciste siendo Batman. Naciste siendo un niño que le tenía miedo a la oscuridad. Solo que un día decidiste entrar en ella para acompañar a los demás.
