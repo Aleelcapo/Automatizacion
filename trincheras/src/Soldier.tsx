@@ -1,7 +1,7 @@
 import React from 'react';
 import {P, PAL, Pal, Shape, clamp, lerp, mixc, range, rnd, sp, useUid} from './kit';
 
-export type SoldierProps = {t?: number; blink?: number; look?: P; moustache?: string | null; hair?: string; tilt?: number; rifle?: boolean; seed?: string; dirt?: number; gear?: 'cap' | 'bandage' | 'helmet' | 'hair' | 'sailor' | 'officer' | 'm1' | 'nurse'; mood?: Mood; face?: Face};
+export type SoldierProps = {t?: number; blink?: number; look?: P; moustache?: string | null; hair?: string; tilt?: number; rifle?: boolean; seed?: string; dirt?: number; gear?: 'cap' | 'bandage' | 'helmet' | 'hair' | 'sailor' | 'officer' | 'm1' | 'nurse'; mood?: Mood; face?: Face; hat?: React.ReactNode};
 /** Rasgos: sc escala de cabeza, jaw ancho de mandíbula, chin mentón, nose [ancho, largo], brow grosor, stubble barba de días 0..1, beard color de barba entera, age arrugas 0..1. */
 export type Face = {sc?: P; jaw?: number; chin?: number; nose?: P; eye?: number; iris?: string; brow?: number; stubble?: number; beard?: string; age?: number; freckles?: boolean; hairdo?: 'side' | 'slick' | 'curly' | 'bald' | 'bun'; fem?: boolean; skin?: Pal; glasses?: boolean; ears?: number};
 /** Gesto: up cejas arriba, ang >0 preocupado / <0 enojado, open boca abierta, wide ojos abiertos, curve >0 sonrisa / <0 mueca. */
@@ -52,7 +52,7 @@ const Helmet: React.FC<{seed: string}> = ({seed}) => { const p = {fill: '#6a736f
   {range(60).map(i => <circle key={i} cx={rnd(seed + 'ic' + i, -96, 96)} cy={rnd(seed + 'id' + i, 118, 212)} r={rnd(seed + 'ie' + i, 1.5, 4.5)} fill="#eef6fa" opacity={.55} />)}{[-62, 62].map(x => <path key={x} d={`M${x - 34} -22q34 -16 68 0`} stroke="#eef6fa" strokeWidth={6} strokeDasharray="5 9" strokeLinecap="round" fill="none" opacity={.7} />)}</g>; };
 
 /** Cabeza con gorra de servicio británica (1914). Centro en la línea de los ojos. */
-export const Head: React.FC<SoldierProps> = ({t = 0, blink = 0, look = [0, 0], moustache = '#5b3b22', hair = '#3b281a', tilt = 0, seed = 'h', dirt = 1, gear = 'cap', mood, face: F = {}}) => {
+export const Head: React.FC<SoldierProps> = ({t = 0, blink = 0, look = [0, 0], moustache = '#5b3b22', hair = '#3b281a', tilt = 0, seed = 'h', dirt = 1, gear = 'cap', mood, face: F = {}, hat}) => {
   const sk = F.skin ?? PAL.skin, jx = (y: number) => lerp(1, F.jaw ?? 1, clamp((y + 10) / 190)), cy = (y: number) => y + (F.chin ?? 0) * clamp((y - 60) / 160), ns = F.nose ?? [1, 1], my = (F.chin ?? 0) * .4 + (ns[1] - 1) * 70;
   const M = {up: 0, ang: 0, open: 0, wide: 0, curve: 0, red: 0, sweat: 0, ...mood}, mo = clamp(M.open), cv = M.curve * 16, jaw = mo * 34;
   const u = useUid();
@@ -119,7 +119,7 @@ export const Head: React.FC<SoldierProps> = ({t = 0, blink = 0, look = [0, 0], m
     <g transform="translate(0 -170)"><path d="M-14 -8C-24 -26 -8 -30 -10 -44C0 -36 2 -40 4 -50C12 -38 24 -28 14 -8Z" fill="#dcb65f" stroke="#443112" strokeWidth={3} /><circle r={15} cy={6} fill="#b9913f" stroke="#443112" strokeWidth={3} /><path d="M-8 1A11 11 0 0 1 2 -4" stroke="#f7e2a6" strokeWidth={3} fill="none" /></g>
     {/* gotas en la visera */}
     {range(5).map(i => { const c = ((t * .7 + i * .37) % 1), X = -112 + i * 56, Y = -46 - Math.abs(i - 2) ** 2 * 7; return <path key={i} d={`M${X} ${Y + (c > .8 ? (c - .8) * 260 : 0)}c-7 ${8 + clamp(c) * 6} -6 18 0 18c6 0 7 -10 0 -18Z`} fill="#dbe6e6" stroke="#6b7c80" strokeWidth={1.5} opacity={c > .8 ? (1 - c) * 4 : .85} />; })}
-    </>}
+    </>}{hat}
   </g>;
 };
 
