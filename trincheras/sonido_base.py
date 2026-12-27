@@ -42,6 +42,8 @@ def boom(f0, f1, d): return chirp(f0, f1, d, .5) * ad(d, .006, d / 4) + .25 * ba
 def shell(): d = 3.0; return norm(band(noise(d), 24, 120) * ad(d, .03, .6) + .3 * band(noise(d), 60, 380) * ad(d, .015, .25))
 def tick(f=2200): return (np.sin(2 * np.pi * f * T(.05)) + .5 * np.sin(2 * np.pi * f * 1.52 * T(.05))) * np.exp(-T(.05) / .006)
 
+def blip(f, d): return chirp(f, f * 1.5, d) * ad(d, .002, d / 3)
+def crunch(d): return norm(band(noise(d), 300, 2600) * ad(d, .01, d / 3))
 def heart(t, a=1.0):
     for dt, g_ in ((0, 1), (.17, .7)): fx.add(chirp(68, 42, .22) * ad(.22, .006, .06), t + dt, .36 * a * g_)
 def knock(t, g_): fx.add(chirp(210, 165, .16) * ad(.16, .002, .035) + .5 * norm(band(noise(.16), 350, 1400)) * ad(.16, .001, .015), t, g_); wet.add(chirp(190, 150, .12) * ad(.12, .002, .03), t, g_ * .4)
