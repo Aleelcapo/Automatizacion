@@ -1,18 +1,32 @@
 {
-"andes": {
-"Aún": "Aun"
-},
-"curie": {
-"Y la electricidad?": "¿Y la electricidad?",
-"ciegas.": "ciegas."
-},
-"ypres": {
-"canadiences.": "canadienses."
-},
-"indianapolis": {
-"indianápolis.": "Indianápolis."
-},
-"leningrado": {
-"el eningrado,": "Leningrado,"
-}
+ "andes": {
+  "Aún": "Aun"
+ },
+ "curie": {
+  "Y la electricidad?": "¿Y la electricidad?",
+  "ciegas.": "ciegas."
+ },
+ "ypres": {
+  "canadiences.": "canadienses."
+ },
+ "indianapolis": {
+  "indianápolis.": "Indianápolis."
+ },
+ "leningrado": {
+  "el eningrado,": "Leningrado,"
+ },
+ "messines": {
+  "mesins.": "Messines.",
+  "caban": "cavan"
+ },
+ "minnesota": {
+  "Ansel": "Ancel",
+  "Aún": "Aun"
+ },
+ "nightingale": {
+  "Istanbul.": "Estambul."
+ },
+ "penicilina": {
+  "Hay tampoco que": "Hay tan poco que"
+ }
 }
