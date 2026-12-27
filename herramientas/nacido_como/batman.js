@@ -34,11 +34,12 @@ function cuna(t){
 }
 let CARA=null; // gesto forzado del bebé
 function face(t){if(CARA)return CARA;const look=sm(t,1.1,1.5),blink=(t>2.75&&t<2.87)||t>3.55&&t<3.65;return{open:blink?.06:look,dx:mix(0,-7,sm(t,2.9,3.1)),frown:sm(t,1.5,1.9)}}
+var EMBLEMA=BAT; // figura de la cuna y del móvil
 function crib(t){
   const wood='#6b3022',lite='#8e4630',gold='#e0ae48';
   shape('M430 640 Q960 340 1490 640 V690 Q960 420 430 690Z',lite,7);
   for(let i=0;i<13;i++)shape(box(495+i*74,560-Math.sin((i+.5)/13*Math.PI)*105,24,320),wood,5);
-  at(960,470,.62,0,()=>shape(BAT,gold,8));
+  at(960,470,.62,0,()=>shape(EMBLEMA,gold,8));
   shape('M455 790 H1465 V905 H455Z','#ece5dc',6);shape(box(520,752,270,92,38),'#fffaf0',6);shape('M1130 785 H1465 V905 H1090Z','#3f4d7d',6);for(let i=0;i<4;i++)shape(`M${1190+i*70} 788 L${1165+i*78} 900`,0,4,'#5f70a6');
   baby(t);
   shape(box(415,865,1090,44,10),lite,7);for(let i=0;i<14;i++)shape(box(465+i*73.5,909,26,150),wood,5);shape(box(415,1040,1090,36,8),lite,7);shape('M430 876H1490',0,5,'rgba(255,200,140,.4)');
@@ -47,7 +48,7 @@ function crib(t){
   shape('M1515 530 Q1530 90 960 96',0,21);shape('M1515 530 Q1530 90 960 96',0,11,gold);shape('M960 96V150',0,5);
   [0,1,2,3].map(i=>{const a=t*.95+i*TAU/4;return{i,x:960+Math.cos(a)*265,z:Math.sin(a)}}).sort((a,b)=>a.z-b.z).forEach(({i,x,z})=>{const y=258+z*16+Math.sin(t*2+i)*6,s=1+z*.18;
     shape(`M960 150 L${x} ${168+z*12}`,0,8,INK);shape(`M960 150 L${x} ${168+z*12}`,0,4,gold);shape(`M${x} ${168+z*12}V${y-20}`,0,3);
-    at(x,y,[s*(.72+.28*Math.cos(t*1.4+i)),s],.08*Math.sin(t*2.2+i),()=>{if(i%2==0){shape(BAT,'#34344d',8);shape('M-60-22 Q-30-30-24-10',0,5,'#62628a');shape(circ(-5,-8,3),'#fff');shape(circ(5,-8,3),'#fff')}
+    at(x,y,[s*(.72+.28*Math.cos(t*1.4+i)),s],.08*Math.sin(t*2.2+i),()=>{if(i%2==0){shape(EMBLEMA,'#34344d',8);shape('M-60-22 Q-30-30-24-10',0,5,'#62628a');shape(circ(-5,-8,3),'#fff');shape(circ(5,-8,3),'#fff')}
       else if(i==1)shape('M15-46 A46 46 0 1 0 38 26 A38 38 0 0 1 15-46Z','#f5cf5e',7);else shape(poly([...Array(10)].map((_,k)=>{const r=k%2?22:50,q=k*TAU/10-Math.PI/2;return[Math.cos(q)*r,Math.sin(q)*r]})),'#f5cf5e',7)})});
 }
 function baby(t){const f=face(t),br=Math.sin(t*2.3)*4;at(960,655+br,1,.012*Math.sin(t*1.3),()=>{
