@@ -12,3 +12,17 @@ python3 sonido.py audio.wav && node render.js salida.mp4 audio.wav
 ```
 
 Requiere Node con Playwright, ffmpeg y Python con numpy. Fuentes Alegreya: licencia OFL (`fuentes/LICENSE`).
+
+## Video vertical sincronizado con la voz (1080x1920)
+
+- `personajes.js`: personajes cabezones paramétricos (pelo, ropa, gesto, accesorios), manos y globos
+- `alinear.py`: une el guion con la transcripción por palabra y genera `narracion.js`
+- `vertical.js`: escenas, subtítulos y montaje; los tiempos salen de palabras del guion (`P('perla', desde)`)
+- `sonido_vertical.py`: voz + música + efectos sincronizados
+- `render_tramos.sh`: render en paralelo por tramos
+
+```bash
+python3 alinear.py guion.md palabras.json            # palabras.json: [[inicio, fin, "palabra"], ...]
+python3 sonido_vertical.py voz48k_mono.wav mezcla.wav
+./render_tramos.sh vertical.html /tmp/tramos TOTAL_DE_CUADROS
+```

@@ -1,6 +1,6 @@
 // Utilidades de dibujo 2D reutilizables. Todo depende solo de t: el render es determinista.
-const W=1920,H=1080,INK='#140c12',TAU=Math.PI*2;
-const cv=document.getElementById('c');let g=cv.getContext('2d');
+const [W,H]=window.TAM||[1920,1080];const INK='#140c12',TAU=Math.PI*2;
+const cv=document.getElementById('c');cv.width=W;cv.height=H;let g=cv.getContext('2d');
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),mix=(a,b,k)=>a+(b-a)*k;
 const seg=(t,a,b)=>cl((t-a)/(b-a)),ease=k=>k*k*(3-2*k),sm=(t,a,b)=>ease(seg(t,a,b));
 const back=k=>{k=cl(k);const c=1.9;return 1+(c+1)*(k-1)**3+c*(k-1)**2};
@@ -27,6 +27,6 @@ function rain(t,n,len,a,seed=0,slow=1){g.save();g.lineCap='round';for(let i=0;i<
   g.strokeStyle=`rgba(175,205,245,${a*z})`;g.lineWidth=1.1*z+.5;g.beginPath();g.moveTo(x,y);g.lineTo(x-len*z*.12,y+len*z);g.stroke()}g.restore()}
 function dust(t,n,rgb,a){g.save();g.globalCompositeOperation='screen';for(let i=0;i<n;i++){const x=(rnd(i)*W+t*(8+20*rnd(i+50))+30*Math.sin(t+i))%W,y=(rnd(i+9)*H-t*(10+14*rnd(i+3))+H*9)%H,r=3+8*rnd(i+30);
   g.fillStyle=rad(x,y,r,[0,`rgba(${rgb},${a*(.5+.5*Math.sin(t*1.7+i*2))})`],[1,`rgba(${rgb},0)`]);g.fillRect(x-r,y-r,2*r,2*r)}g.restore()}
-function label(x,y,big,small,k,rot=-.05,s=1){if(k<=0)return;at(x,y,s*back(k),rot+(1-cl(k))*.25,()=>{g.textAlign='center';g.font='46px LoreSans';const w=Math.max(g.measureText(big).width,150)+56,h=small?98:72;
+function label(x,y,big,small,k,rot=-.05,s=1){if(k<=0)return;at(x,y,s*back(k),rot+(1-cl(k))*.25,()=>{g.textAlign='center';g.font='27px LoreSans';const ws=small?g.measureText(small).width:0;g.font='46px LoreSans';const w=Math.max(g.measureText(big).width,ws,150)+56,h=small?98:72;
   g.shadowColor='rgba(0,0,0,.55)';g.shadowBlur=18;g.shadowOffsetY=8;shape(box(-w/2,-h/2,w,h,12),'#fbf6e6');g.shadowColor='transparent';shape(box(-w/2,-h/2,w,h,12),0,5);
   g.fillStyle=INK;g.fillText(big,0,small?2:16);if(small){g.font='27px LoreSans';g.fillStyle='#5b4a4a';g.fillText(small,0,33)}})}
