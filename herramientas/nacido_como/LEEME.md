@@ -26,3 +26,20 @@ python3 alinear.py guion.md palabras.json            # palabras.json: [[inicio, 
 python3 sonido_vertical.py voz48k_mono.wav mezcla.wav
 ./render_tramos.sh vertical.html /tmp/tramos TOTAL_DE_CUADROS
 ```
+
+### Hacer otro personaje
+
+Lo común está en `comun.js` (fondos, luz, subtítulos, montaje) y `sonido_base.py` (sintetizadores y mezcla). Cada video agrega lo suyo:
+
+| | Batman | Spider-Man |
+|---|---|---|
+| Página | `vertical.html` | `spiderman.html` |
+| Escenas | `vertical.js` | `spiderman.js` |
+| Tiempos | `narracion.js` | `narracion_spiderman.js` |
+| Sonido | `sonido_vertical.py` | `sonido_spiderman.py` |
+
+`alinear.py` acepta el guion para ElevenLabs tal cual (quita los `[tonos]`), el archivo de salida, el texto donde cortar y las pausas `palabra:desde:segundos`:
+
+```bash
+python3 alinear.py ../../entregas/SpiderMan_guion_completo.txt palabras.json narracion_spiderman.js 'Si nadie supiera' problema:91:1.2 ben:100:1.2 alcanzas:170.5:2.4
+```
