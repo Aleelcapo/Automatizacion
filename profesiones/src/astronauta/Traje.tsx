@@ -9,7 +9,7 @@ export const TELA: Pal = {fill: '#d9cdca', shade: '#8d7b83', hi: '#fff6ee', line
 const GRIS: Pal = {fill: '#9d8f97', shade: '#5f5059', hi: '#e8dfe0', line: '#2a1a23'}, FR: Pal = {fill: '#d8604f', shade: '#8f3a33', hi: '#ffb3a4', line: '#3a1512'}, FT: Pal = {fill: '#3f9d92', shade: '#256159', hi: '#a5f0e4', line: '#10302b'};
 export const AGUA = {base: '#7fdcf0', borde: '#d8fbff'};
 
-const Guante: React.FC<{en: P; de: P; s: 1 | -1}> = ({en, de, s}) => { const r = Math.atan2(en[1] - de[1], en[0] - de[0]) * 57.3 - 90; return <g transform={`translate(${en}) rotate(${r}) scale(${s * 1.2} 1.2)`}>
+export const Guante: React.FC<{en: P; de: P; s: 1 | -1}> = ({en, de, s}) => { const r = Math.atan2(en[1] - de[1], en[0] - de[0]) * 57.3 - 90; return <g transform={`translate(${en}) rotate(${r}) scale(${s * 1.2} 1.2)`}>
   {([[-58, 146, -10, 104], [-20, 176, -4, 128], [20, 174, 4, 124], [57, 144, 10, 98]] as number[][]).map(([x, y, a, l], i) => <Shape key={i} d={`M${x - 21} ${y - l + 24}C${x - 23} ${y - 20} ${x - 18 + a * .5} ${y + 18} ${x + a * .5} ${y + 20}C${x + 20 + a * .5} ${y + 18} ${x + 23} ${y - 20} ${x + 21} ${y - l + 24}Z`} p={TELA} dx={9} sw={4.5}><path d={`M${x - 30} ${y - 14}h70v50h-70z`} fill="#8d7b83" opacity={.35} /></Shape>)}
   <Shape d="M-70 30C-116 44 -138 84 -124 116C-112 134 -90 126 -84 102L-58 82Z" p={TELA} dx={8} sw={4.5} />
   <Shape d="M-76 -14C-90 30 -90 66 -78 92C-40 110 40 110 78 92C90 66 90 30 76 -14Z" p={TELA} dx={18} sw={5}><path d="M-60 60C-20 78 20 78 62 60M-50 34C-20 44 20 44 50 34" stroke={TELA.line} strokeWidth={3.5} fill="none" opacity={.5} /></Shape>
@@ -17,7 +17,7 @@ const Guante: React.FC<{en: P; de: P; s: 1 | -1}> = ({en, de, s}) => { const r =
 </g>; };
 
 const pliegues = (p: P[], w: number[], c: string) => p.slice(0, -1).flatMap((a, i) => { const b = p[i + 1], l = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, n = [-(b[1] - a[1]) / l, (b[0] - a[0]) / l], m = Math.floor(l / 78); return range(m).map(j => { const u = (j + .6) / m, W = lerp(w[i], w[i + 1], u), x = lerp(a[0], b[0], u), y = lerp(a[1], b[1], u), k = j % 2 ? .95 : .5; return <path key={i + '.' + j} d={`M${x + n[0] * W} ${y + n[1] * W}Q${x + (b[0] - a[0]) / l * 20} ${y + (b[1] - a[1]) / l * 20} ${x + n[0] * W * (1 - k * 1.6)} ${y + n[1] * W * (1 - k * 1.6)}`} stroke={c} strokeWidth={4} fill="none" opacity={.5} strokeLinecap="round" />; }); });
-const Miembro: React.FC<{p: P[]; w: number[]; banda?: Pal; en?: number}> = ({p, w, banda, en = .5}) => { const u = en, a = p[0], b = p[1], q: P[] = [[lerp(a[0], b[0], u), lerp(a[1], b[1], u)], [lerp(a[0], b[0], u + .2), lerp(a[1], b[1], u + .2)]]; return <Shape d={tubo(p, w)} p={TELA} dx={26} dy={4} sw={6}>
+export const Miembro: React.FC<{p: P[]; w: number[]; banda?: Pal; en?: number}> = ({p, w, banda, en = .5}) => { const u = en, a = p[0], b = p[1], q: P[] = [[lerp(a[0], b[0], u), lerp(a[1], b[1], u)], [lerp(a[0], b[0], u + .2), lerp(a[1], b[1], u + .2)]]; return <Shape d={tubo(p, w)} p={TELA} dx={26} dy={4} sw={6}>
   {pliegues(p, w, TELA.line)}{banda && <path d={`M${q[0]}L${q[1]}`} stroke={banda.fill} strokeWidth={300} />}</Shape>; };
 
 /** Agua pegada a la cara, vista de frente. a: 0 nada · .35 orejas · .7 ojos · 1 nariz. */
@@ -35,19 +35,22 @@ export const AguaCara: React.FC<{a: number; t: number}> = ({a, t}) => {
   </g>;
 };
 
-export type AstroProps = PersonaProps & {agua?: number; banda?: 'coral' | 'teal'; brazoI?: P[]; brazoD?: P[]; piernas?: number; luz?: number; vaho?: number};
+export type AstroProps = PersonaProps & {agua?: number; banda?: 'coral' | 'teal'; brazoI?: P[]; brazoD?: P[]; piernas?: number; luz?: number; vaho?: number; gota?: [number, number, number]; vidrio?: number; casco?: boolean};
 /** Casco con la cabeza adentro; origen en la línea de los ojos. */
-export const Casco: React.FC<AstroProps> = ({agua = 0, luz = 1, vaho = 0, ...pr}) => { const id = useUid(), t = pr.t ?? 0; return <g>
+export const Casco: React.FC<AstroProps> = ({agua = 0, luz = 1, vaho = 0, gota, vidrio = 0, casco = true, ...pr}) => { const id = useUid(), t = pr.t ?? 0;
+  const gorro = <g transform={`rotate(${pr.tilt ?? 0} 0 220) translate(${(pr.giro ?? 0) * 8} 0)`}><Shape d="M-152 128C-210 60 -214 -120 -160 -200C-100 -276 100 -276 160 -200C214 -120 210 60 152 128C140 110 134 70 136 30C146 -60 130 -128 92 -150C40 -172 -40 -172 -92 -150C-130 -128 -146 -60 -136 30C-134 70 -140 110 -152 128Z" p={TELA} dx={26} sw={5}><path d="M-60 -290C-74 -230 -78 -200 -80 -150H80C78 -200 74 -230 60 -290Z" fill="#5a3d3c" /></Shape>
+      {[-1, 1].map(s => <Shape key={s} d={`M${s * 142} -34C${s * 160} -58 ${s * 204} -50 ${s * 208} -10C${s * 210} 30 ${s * 196} 66 ${s * 168} 70C${s * 142} 66 ${s * 134} 0 ${s * 142} -34Z`} p={PAL.dark} dx={8} sw={4} />)}
+      <path d="M-172 62C-166 140 -132 178 -80 176" stroke="#140b10" strokeWidth={10} fill="none" strokeLinecap="round" /><path d="M-172 62C-166 140 -132 178 -80 176" stroke="#8a7382" strokeWidth={4} fill="none" /><circle cx={-78} cy={176} r={11} fill="#140b10" /></g>;
+  if (!casco) return <g><Shape d="M-88 150H88V360H-88Z" p={pr.look.skin} dx={30}><path d="M-90 170C-40 262 50 262 90 170V270H-90Z" fill={pr.look.skin.shade} opacity={.85} /></Shape><Cabeza {...pr} />{gorro}<AguaCara a={agua} t={t} /></g>;
+  return <g>
   <Shape d={sp([[0, -420], [-210, -376], [-352, -210], [-384, 0], [-346, 190], [-250, 306], [0, 340], [250, 306], [346, 190], [384, 0], [352, -210], [210, -376]], true)} p={TELA} dx={46} sw={7}><path d="M-420 -150C-300 -260 300 -260 420 -150" stroke={TELA.line} strokeWidth={4} fill="none" opacity={.4} /></Shape>
   {[-1, 1].map(s => <g key={s}><Shape d={`M${s * 318} -236L${s * 420} -214C${s * 440} -180 ${s * 440} -110 ${s * 424} -70L${s * 340} -84Z`} p={GRIS} dx={12} sw={5} /><circle cx={s * 398} cy={-146} r={24} fill="#fff3d0" stroke={GRIS.line} strokeWidth={5} /><circle cx={s * 398} cy={-146} r={70} fill="#ffe9b0" opacity={.22 * luz} /></g>)}
   <clipPath id={id}><path d={sp([[0, -330], [-190, -292], [-292, -140], [-306, 20], [-262, 176], [-150, 268], [0, 290], [150, 268], [262, 176], [306, 20], [292, -140], [190, -292]], true)} /></clipPath>
   <g clipPath={`url(#${id})`}><rect x={-400} y={-400} width={800} height={800} fill="#1c1118" /><ellipse cx={0} cy={-60} rx={300} ry={260} fill="#3d2935" />
     <Shape d="M-88 150H88V360H-88Z" p={pr.look.skin} dx={30}><path d="M-90 170C-40 262 50 262 90 170V270H-90Z" fill={pr.look.skin.shade} opacity={.85} /></Shape>
     <Cabeza {...pr} />
-    {/* gorro de comunicaciones */}
-    <g transform={`rotate(${pr.tilt ?? 0} 0 220)`}><Shape d="M-152 128C-210 60 -214 -120 -160 -200C-100 -276 100 -276 160 -200C214 -120 210 60 152 128C140 110 134 70 136 30C146 -60 130 -128 92 -150C40 -172 -40 -172 -92 -150C-130 -128 -146 -60 -136 30C-134 70 -140 110 -152 128Z" p={TELA} dx={26} sw={5}><path d="M-60 -290C-74 -230 -78 -200 -80 -150H80C78 -200 74 -230 60 -290Z" fill="#5a3d3c" /></Shape>
-      {[-1, 1].map(s => <Shape key={s} d={`M${s * 142} -34C${s * 160} -58 ${s * 204} -50 ${s * 208} -10C${s * 210} 30 ${s * 196} 66 ${s * 168} 70C${s * 142} 66 ${s * 134} 0 ${s * 142} -34Z`} p={PAL.dark} dx={8} sw={4} />)}
-      <path d="M-172 62C-166 140 -132 178 -80 176" stroke="#140b10" strokeWidth={10} fill="none" strokeLinecap="round" /><path d="M-172 62C-166 140 -132 178 -80 176" stroke="#8a7382" strokeWidth={4} fill="none" /><circle cx={-78} cy={176} r={11} fill="#140b10" /></g>
+    {gorro}
+    {gota && <g transform={`translate(${gota[0]} ${gota[1]}) scale(${gota[2] * (1 + Math.sin(t * 5) * .05)} ${gota[2] * (1 - Math.sin(t * 5) * .05)})`}><circle r={30} fill={AGUA.base} fillOpacity={.62} stroke={AGUA.borde} strokeWidth={5} /><circle cx={-10} cy={-11} r={7} fill="#fff" /><path d="M6 20Q20 14 21 0" stroke="#fff" strokeWidth={4} fill="none" opacity={.6} strokeLinecap="round" /></g>}
     <AguaCara a={agua} t={t} />
     {vaho > 0 && <ellipse cx={0} cy={190} rx={150} ry={80} fill="#eafcff" opacity={vaho * .3} style={{filter: 'blur(26px)'}} />}
     <path d="M-270 40C-290 -120 -210 -262 -70 -300L-20 -300C-150 -250 -230 -130 -226 40Z" fill="#fff" opacity={.13} /><path d="M236 150C274 90 284 -40 262 -120" stroke="#fff" strokeWidth={12} strokeLinecap="round" fill="none" opacity={.34} /><path d="M-150 260C-60 292 60 292 160 256" stroke="#ff9a72" strokeWidth={14} fill="none" opacity={.4} />
@@ -55,6 +58,7 @@ export const Casco: React.FC<AstroProps> = ({agua = 0, luz = 1, vaho = 0, ...pr}
   <path d={sp([[0, -330], [-190, -292], [-292, -140], [-306, 20], [-262, 176], [-150, 268], [0, 290], [150, 268], [262, 176], [306, 20], [292, -140], [190, -292]], true)} fill="none" stroke="#33212b" strokeWidth={9} /><path d={sp([[-190, -300], [-300, -140], [-316, 20], [-270, 184]])} fill="none" stroke="#fff6ee" strokeWidth={5} opacity={.7} />
   {/* visera dorada levantada */}
   <Shape d="M-300 -150C-262 -300 -130 -400 0 -402C130 -400 262 -300 300 -150C210 -250 110 -290 0 -292C-110 -290 -210 -250 -300 -150Z" p={PAL.gold} dx={20} dy={-12} sw={6}><path d="M-230 -240C-150 -330 -60 -356 40 -356" stroke="#fff6d8" strokeWidth={14} fill="none" opacity={.6} strokeLinecap="round" /></Shape>
+  {vidrio > 0 && <g><path d={tubo([[640, 940], [470, 620], [lerp(420, 190, vidrio), lerp(420, 190, vidrio)]], [120, 104, 86])} fill={TELA.fill} stroke={TELA.line} strokeWidth={6} /><path d={tubo([[640, 940], [470, 620], [lerp(420, 190, vidrio), lerp(420, 190, vidrio)]].map(([x, y]) => [x + 40, y + 12] as P), [70, 60, 46])} fill={TELA.shade} opacity={.6} /><Guante en={[lerp(420, 176, vidrio), lerp(420, 176, vidrio)]} de={[470, 620]} s={1} /></g>}
 </g>; };
 
 const BI: P[] = [[-352, 520], [-470, 800], [-330, 1040]], BD: P[] = [[352, 520], [470, 800], [330, 1040]];
@@ -63,7 +67,8 @@ export const Astronauta: React.FC<AstroProps> = pr => {
   const {t = 0, brazoI = BI, brazoD = BD, piernas = 0, banda = 'coral'} = pr, b = banda === 'coral' ? FR : FT, f = Math.sin(t * .8) * 14, cap = clamp(piernas);
   const pi = mix([[-150, 1090], [-196, 1500], [-178, 1900]], [[-150, 1090], [-270, 1400], [-190, 1740]], cap).map(([x, y], i) => [x - i * f * .6, y] as P), pd = mix([[150, 1090], [196, 1500], [178, 1900]], [[150, 1090], [300, 1380], [330, 1720]], cap).map(([x, y], i) => [x - i * f * .6, y] as P);
   const bota = (q: P, s: 1 | -1) => <g transform={`translate(${q}) rotate(${s * -6})`}><Shape d="M-104 -30C-112 40 -126 90 -122 130C-112 172 112 172 122 130C126 90 112 40 104 -30Z" p={GRIS} dx={24} sw={6}><path d="M-140 124H140V190H-140Z" fill="#4d3b46" /></Shape></g>;
-  const brazo = (p: P[], s: 1 | -1) => <g><Miembro p={p} w={[128, 100, 82]} banda={b} en={.34} /><Guante en={p[2]} de={p[1]} s={s} /></g>;
+  const ext = (a: P, q: P, l: number): P => { const h = Math.hypot(q[0] - a[0], q[1] - a[1]) || 1; return [q[0] + (q[0] - a[0]) / h * l, q[1] + (q[1] - a[1]) / h * l]; };
+  const brazo = (p: P[], s: 1 | -1) => <g><Miembro p={[p[0], p[1], ext(p[0], p[1], 46)]} w={[128, 106, 78]} banda={b} en={.34} /><Miembro p={[ext(p[2], p[1], 40), p[1], p[2]]} w={[70, 104, 82]} /><Guante en={p[2]} de={p[1]} s={s} /></g>;
   return <g>
     <Shape d="M-330 330C-350 240 -300 190 -220 180H220C300 190 350 240 330 330L346 1010C300 1070 -300 1070 -346 1010Z" p={GRIS} dx={40} sw={7} />
     {bota(pi[2], -1)}{bota(pd[2], 1)}<Miembro p={pi} w={[170, 140, 112]} banda={b} en={.52} /><Miembro p={pd} w={[170, 140, 112]} banda={b} en={.52} />
