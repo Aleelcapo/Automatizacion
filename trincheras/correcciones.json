@@ -10,7 +10,8 @@
   "canadiences.": "canadienses."
  },
  "indianapolis": {
-  "indianápolis.": "Indianápolis."
+  "indianápolis.": "Indianápolis.",
+  "media noche,": "medianoche,"
  },
  "leningrado": {
   "el eningrado,": "Leningrado,"
@@ -21,12 +22,20 @@
  },
  "minnesota": {
   "Ansel": "Ancel",
-  "Aún": "Aun"
+  "Aún": "Aun",
+  "pierde en": "pierden",
+  "tiene frío": "tienen frío"
  },
  "nightingale": {
   "Istanbul.": "Estambul."
  },
  "penicilina": {
   "Hay tampoco que": "Hay tan poco que"
+ },
+ "holanda": {
+  "bajos,": "Bajos,"
+ },
+ "malvinas": {
+  "cruz roja.": "Cruz Roja."
  }
 }
