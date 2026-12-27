@@ -6,6 +6,7 @@ import {BuzoFilm, CUADROS as CB} from './buzo/Film';
 import {CUADROS as CC, Cirujano} from './cirujano/Film';
 import {Astronauta, CUADROS as CA} from './astronauta/Film';
 import {Cocinero, CUADROS as CK} from './cocinero/Film';
-const videos: [string, React.FC, number][] = [['Piloto', Piloto, CUADROS], ['Buzo', BuzoFilm, CB], ['Cirujano', Cirujano, CC], ['Astronauta', Astronauta, CA], ['Cocinero', Cocinero, CK]];
+import {CUADROS as CS, Salvavidas} from './salvavidas/Film';
+const videos: [string, React.FC, number][] = [['Piloto', Piloto, CUADROS], ['Buzo', BuzoFilm, CB], ['Cirujano', Cirujano, CC], ['Astronauta', Astronauta, CA], ['Cocinero', Cocinero, CK], ['Salvavidas', Salvavidas, CS]];
 /** Cada video sale en dos versiones: Nombre (30 cuadros/s, para revisar) y Nombre60 (la final). */
 export const Root = () => <>{videos.flatMap(([id, F, n]) => [1, 2].map((k) => <Composition key={id + k} id={k === 2 ? id + '60' : id} component={F} width={W} height={H} fps={FPS * k} durationInFrames={n * k} />))}</>;
