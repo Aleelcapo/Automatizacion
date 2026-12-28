@@ -29,7 +29,7 @@ function cuerpo(o={},t=0){const r=o.ropa||TRAJE,gi=o.giro||0,aw=1-Math.abs(gi)*.
     if(!T0){const[a,b,l=1]=F||[k*(.17+res*.008),k*(.05+res*.014)],x=F?ds:1;C=mas(S0,[Math.sin(a)*x,Math.cos(a)],L1);T=mas(C,[Math.sin(b)*x,Math.cos(b)],L2*l)}
     else{const D=dist(S0,T0),z=cl(D/1.2/86,.66,1);[C,T]=ik(S0,T0,L1*z,L2*z,dt)} // si la mano queda cerca, el brazo se acorta en vez de quebrar el codo
     const m=miembro(S0,C,T),B=trazo(m,WB),an=(k<0?o.ami:o.amd)??m.an,tm=(k<0?o.tmi:o.tmd)||(T0||F?'puno':'relax'),largo=!r.ante;
-    manoC(T,an,tm,r.mano||piel,0,(k<0?o.smi:o.smd)||1,k*ds);shape(B.p,0,8.5);shape(B.p,largo?man:r.ante);cel(B.p);if(!largo)at(T[0],T[1],1,an,()=>shape(circ(1,0,17,9.5*e),r.mano||piel));if(largo){const c=trazo(m,WB,.93,1,1.5,{ini:0,fin:0});shape(c.p,man,5)}
+    manoC(T,an,tm,r.mano||piel,0,(k<0?o.smi:o.smd)||1,k*ds);shape(B.p,0,8.5);shape(B.p,largo?man:r.ante);cel(B.p);if(!largo)at(T[0],T[1],1,an,()=>shape(circ(1,0,17,9.5*e),r.mano||piel));
     if(!largo){const q=trazo(m,WB,0,.36,3,{fin:0,vuelo:4.5});shape(q.p,0,8.5);shape(q.p,man);cel(q.p);const z=trazo(m,WB,.315,.36,6.6,{ini:0,fin:0});inside(q.p,()=>shape(z.p,r.puno||'rgba(30,20,60,.16)'))}
     if(!(o.detras||[]).includes(k<0?'mi':'md')){const c=mas(S0,R([-k*13,3]),1),z=circ(c[0],c[1],25*e);g.save();g.rotate(tor);const tp=TR();g.clip(tp);g.rotate(-tor);shape(z,man);g.restore()}};
   const pierna=(k)=>()=>{const S0=k<0?cI:cD,T0=(k<0?o.pi:o.pd)||[k*40,236];let C,T;if(o.arrod){C=[k*48,112];T=[k*56,140]}else{const D=dist(S0,T0),z=cl(D/1.12/121,.62,1);[C,T]=ik(S0,T0,P1*z,P2*z,(k<0?o.ri:o.rd)??-k)}const m=miembro(S0,C,T,.42),B=trazo(m,WP),fa=(k<0?o.api:o.apd)??(k<0?2.6:.55);
