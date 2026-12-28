@@ -1,0 +1,33 @@
+{
+ "out": "Comic_1_Stardust", "title": "El superhéroe más cruel de 1940",
+ "voice": "es-AR-TomasNeural", "rate": "+10%",
+ "fuente": "Fantastic Comics nº 7 (Fox Feature Syndicate, junio de 1940), Stardust, por Fletcher Hanks - https://archive.org/details/page-43-fantastic-comics-007",
+ "beats": [
+  {"text": "Este superhéroe le dio a un villano un castigo peor que la muerte. Y es de mil novecientos cuarenta.",
+   "shots": [{"p":58,"b":[60,752,402,1052],"cx":0.42},{"p":56,"b":[452,692,955,1360],"cx":0.75},{"p":52,"b":[60,75,940,590]}]},
+  {"text": "Se llama Stardust, el súper mago. Tiene su propio asteroide, y desde ahí vigila la Tierra.",
+   "shots": [{"p":57,"b":[60,75,450,603],"cx":0.7},{"p":52,"b":[62,797,380,1078]},{"p":53,"b":[458,170,950,500],"cx":0.35}]},
+  {"text": "Un día descubre a un mafioso, Gyp Clipp, con un plan ridículo: frenar el planeta para apagar la gravedad.",
+   "shots": [{"p":52,"b":[404,780,940,1078],"cx":0.2,"cx2":0.8},{"p":53,"b":[66,625,382,856],"cx":0.5},{"p":53,"b":[64,270,436,502],"cx":0.3,"cx2":0.65}]},
+  {"text": "¿La idea? Que toda la humanidad salga volando al espacio, y quedarse él con todo.",
+   "shots": [{"p":52,"b":[62,1107,388,1354],"cx":0.75},{"p":52,"b":[414,1165,745,1354],"cx":0.3,"cx2":0.8}]},
+  {"text": "Y lo peor es que funciona. La Tierra se detiene, y millones de personas caen hacia el cielo.",
+   "shots": [{"p":53,"b":[406,604,660,856]},{"p":53,"b":[684,592,950,856]},{"p":53,"b":[70,937,950,1363],"cx":0.35,"cx2":0.75,"w":1.6}]},
+  {"text": "La banda se salva porque se encadenó al piso. Pero Gyp no quiere compartir, y les dispara a sus propios socios.",
+   "shots": [{"p":54,"b":[507,180,830,396],"cx":0.35,"cx2":0.75},{"p":54,"b":[464,900,944,1100],"cx":0.35},{"p":54,"b":[56,1128,416,1360],"cx":0.3,"cx2":0.75}]},
+  {"text": "Se queda solo, festejando que el mundo es suyo. Hasta que el cielo se llena de gente, bajando.",
+   "shots": [{"p":54,"b":[446,1170,664,1360],"cx":0.6},{"p":55,"b":[482,592,684,853],"cx":0.35},{"p":55,"b":[708,612,940,853]},{"p":55,"b":[512,1172,940,1360],"cx":0.4}]},
+  {"text": "Stardust había atrapado a todos con sus rayos, y devolvió a cada persona al lugar exacto donde estaba.",
+   "shots": [{"p":54,"b":[292,424,944,708],"cx":0.3,"cx2":0.85},{"p":55,"b":[484,180,942,478],"cx":0.6},{"p":55,"b":[56,964,486,1360],"cx":0.5}]},
+  {"text": "Y después, fue a buscar a Gyp.",
+   "shots": [{"p":56,"b":[54,160,344,660]},{"p":56,"b":[370,160,706,658]}]},
+  {"text": "No lo mata. No lo mete preso. Lo lanza al espacio con una sola mano.",
+   "shots": [{"p":56,"b":[54,759,428,1360],"cx":0.6},{"p":57,"b":[60,75,450,603],"cx":0.35},{"p":57,"b":[474,75,942,603],"cx":0.35,"cx2":0.7},{"p":57,"b":[60,740,268,1348]}]},
+  {"text": "Y lo encierra en una prisión de hielo que flota en el espacio. Ahí va a vivir congelado para siempre: sin poder moverse, pero viendo, y pensando en lo que hizo.",
+   "shots": [{"p":57,"b":[294,707,942,1343],"cx":0.55},{"p":58,"b":[690,72,948,395]},{"p":58,"b":[575,424,948,722],"cx":0.25,"cx2":0.6},{"p":58,"b":[62,385,543,724],"cx":0.2,"cx2":0.8},{"p":58,"b":[62,752,400,1052],"cx":0.42,"w":1.2}]},
+  {"text": "Su despedida fue: seguí pensando, Gyp.",
+   "shots": [{"p":58,"b":[426,748,952,1050],"cx":0.35,"cx2":0.8}]},
+  {"text": "Y decime vos: ¿eso fue justicia, o se pasó?",
+   "shots": [{"p":53,"b":[458,170,950,500],"cx":0.32},{"p":58,"b":[62,752,400,1052],"cx":0.42}]}
+ ]
+}
