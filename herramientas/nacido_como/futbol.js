@@ -3,6 +3,7 @@ const pelos=(L,w,c)=>L.forEach(P=>shape(curva(P,false),0,w,c));
 /* Barba con volumen. o: col, luz, alto (0..1 cuánto sube por la mejilla), fina */
 const barbaF=(o={})=>(vol,q)=>{const a=o.alto??.5,m=o.bigote??1,top=.62-a*.3;
   const p=curva([q(-1,.02),q(-.93,.06),q(-.86,top-.02),q(-.66,top+.10),q(-.42,top+.13),q(-.30,.50),q(-.18,.455),q(-.05,.445),q(0,.46),q(.05,.445),q(.18,.455),q(.30,.50),q(.42,top+.13),q(.66,top+.10),q(.86,top-.02),q(.93,.06),q(1,.02),[130,70],[60,160],[-60,160],[-130,70]]);
+  if(window.CARA2){shape(p,o.col||'#7a4226');cel(p,-12,-6,'rgba(20,4,30,.28)');return}
   g.save();g.globalAlpha=o.a??.92;g.fillStyle=lin(-80,20,70,110,[0,o.luz||'#a8643a'],[.45,o.col||'#7a4226'],[1,o.osc||'#3e1f1c']);g.fill(p);g.restore();
   inside(p,()=>{for(let i=0;i<120;i++){const u=-1+rnd(i*3.1+2)*2,v=.1+rnd(i*7.7+5)*.88,k=q(u,v),d=u*7+(rnd(i)-.5)*5;shape(`M${k[0]} ${k[1]} q${d*.3} 6 ${d} ${10+rnd(i+9)*6}`,0,1.7,i%3?'rgba(35,12,12,.42)':(o.brillo||'rgba(230,160,105,.5)'))}});
   // borde de pelitos
@@ -49,7 +50,7 @@ const ABUELA=(o={})=>({piel:'#e9b592',claro:'#ffdcc0',som:'#b87a74',osc:'#6e4460
 const PAPA=extra(0,{hc:'#4a2a1e',pelo:PEINADO.corto,gran:.8,nariz:1.2,id:9}),DT=extra(3,{edad:1,hc:'#8c8688',pelo:PEINADO.gorro,nariz:1.25,gran:.8,id:8});DT.gorra='#b9303a';
 const cab=(f,o={},al=0,k=1)=>()=>at(0,al,k,0,()=>rostro(f(o),tt));
 /* Jugador completo: J(x,y,escala,ropa,cara,gestos,pose,{r,nino}) — y es la pelvis; los pies quedan a +250*escala */
-const J=(x,y,s,ropa,cara,o={},pose={},q={})=>at(x,y,s,q.r||0,()=>{q.antes&&q.antes();cuerpo({ropa,hs:q.nino?.86:.66,anch:q.nino?.94:1.04,...pose,cabeza:q.nuca?()=>at(0,-8,1,0,()=>nuca(cara({}))):cab(cara,o,q.nino?-34:-8)},tt);q.desp&&q.desp()});
+const J=(x,y,s,ropa,cara,o={},pose={},q={})=>at(x,y,s,q.r||0,()=>{q.antes&&q.antes();cuerpo({ropa,hs:window.CARA2?(q.nino?.92:.80):q.nino?.86:.66,anch:q.nino?.94:1.04,...pose,cabeza:q.nuca?()=>at(0,-8,1,0,()=>nuca(cara({}))):cab(cara,o,(q.nino?-34:-8)-(window.CARA2?12:0))},tt);q.desp&&q.desp()});
 const corr=(ph,a=1)=>({giro:.7,tor:.22,...POSES.corr(ph,a),ri:-1,rd:-1,pi:[Math.cos(ph)*104,208-Math.max(0,-Math.sin(ph))*96*a],pd:[-Math.cos(ph)*104,208-Math.max(0,Math.sin(ph))*96*a],api:.15+Math.max(0,-Math.sin(ph))*1.1,apd:.15+Math.max(0,Math.sin(ph))*1.1,detras:['mi','pi']});
 // corre de frente a cámara
 const frente=(ph)=>{const s=Math.sin(ph),c=Math.cos(ph);return{tor:s*.05,...POSES.frente(ph),pi:[-34,226-Math.max(0,s)*110],pd:[34,226-Math.max(0,-s)*110],api:2.62-Math.max(0,s)*.5,apd:.52+Math.max(0,-s)*.5}};

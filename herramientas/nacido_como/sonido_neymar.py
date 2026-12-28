@@ -78,4 +78,15 @@ ola(A(136.5),A(137.6),.08);lapiz(P('firmas',138.3),P('santos',139.6)+.25,.08);go
 for i in range(3):boom(P('todas',150.3)+i*.5,.35,46)
 c=P('tu',152.2);subida(c,1.0,.24);boom(c,.9);golpe(c,.6);grito(c+.05,.5,3.0);tribuna(P('todas',150.3),D-.6,.10);acorde((76,79,84,88,91),c,.09,3)
 pop(FIN+.75,.3);pop(FIN+4.1,.3);[add(bell(m,1,5),FIN+4.2+i*.1,.08) for i,m in enumerate((79,84,88))]
+if os.environ.get('PRO'):
+    # sonidos de la apertura nueva
+    whoosh(A(.98),.45,.35)
+    for i,o in enumerate((1.62,1.80,1.98)):boom(A(o)+.16,.55+.1*i,44);golpe(A(o)+.16,.5);whoosh(A(o)-.05,.2,.25)
+    for a in(P('y',3.3),P('no',6)-.05,P('espera',8.7),P('seas',9.2)):whoosh(a-.18,.4,.4)
+    pop(P('y',3.3)+.1,.35);click(P('pasarla',3.7)+.1,.3)
+    for o in(.02,.5):whoosh(P('les',4.7)+o,.6,.35)
+    for i,a in enumerate((P('no',6)-.12,P('hace',6.3)-.22,P('ninguna',6.4))):golpe(a+.07,.6+.1*i);boom(a+.07,.35+.1*i,50)
+    c=P('pele',9.9)+.33;golpe(c,.4);[add(bell(m,1.2,5),c+i*.04,.12) for i,m in enumerate((88,95,100))]
+    for i in range(9):add(bell((84,88,91,95)[i%4],.5,7),P('es',12.2)+.2+i*.33,.035,(-1)**i*.5)
+    c=A(16.35)+.1;patada(c,.8);whoosh(c,.85,.55);boom(P('neymar',17.2)-.06,.6,40)
 mezclar()

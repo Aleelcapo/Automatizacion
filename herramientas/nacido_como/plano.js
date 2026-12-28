@@ -3,7 +3,7 @@
 window.PLANO=1;
 const SOMB='rgba(44,10,62,.24)';
 // sombra dura de dibujo animado: lo que queda fuera de la figura corrida hacia la luz
-const cel=(p,dx=-7,dy=-6,c=SOMB)=>inside(p,()=>{const q=new Path2D;q.rect(-900,-900,1800,1800);q.addPath(p,new DOMMatrix([1,0,0,1,dx,dy]));g.fillStyle=c;g.fill(q,'evenodd')});
+const cel=(p,dx=-7,dy=-6,c=SOMB)=>{g.save();g.clip(p);const q=new Path2D;q.rect(-900,-900,1800,1800);q.addPath(p,new DOMMatrix([1,0,0,1,dx,dy]));g.fillStyle=c;g.fill(q,'evenodd');g.restore()};
 /* Miembro continuo: hombro-codo-muñeca con la articulación redondeada. w: [[u,ancho]...] */
 function miembro(S0,C,T,red=.5){const a=mas(C,[S0[0]-C[0],S0[1]-C[1]],red),b=mas(C,[T[0]-C[0],T[1]-C[1]],red),L=[],n=9;for(let i=0;i<n;i++)L.push([mix(S0[0],a[0],i/n),mix(S0[1],a[1],i/n)]);for(let i=0;i<=n+3;i++){const k=i/(n+3),m=1-k;L.push([m*m*a[0]+2*m*k*C[0]+k*k*b[0],m*m*a[1]+2*m*k*C[1]+k*k*b[1]])}for(let i=1;i<=n;i++)L.push([mix(b[0],T[0],i/n),mix(b[1],T[1],i/n)]);
   let d=[0];for(let i=1;i<L.length;i++)d.push(d[i-1]+dist(L[i],L[i-1]));const D=d.at(-1)||1;return{L,u:d.map(x=>x/D),an:Math.atan2(T[1]-b[1],T[0]-b[0])}}

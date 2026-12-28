@@ -20,7 +20,7 @@ const box=(x,y,w,h,r=0)=>{const p=new Path2D;p.roundRect(x,y,w,h,r);return p};
 const poly=pts=>{const p=new Path2D;pts.forEach((q,i)=>i?p.lineTo(...q):p.moveTo(...q));p.closePath();return p};
 const lin=(x0,y0,x1,y1,...s)=>{const q=g.createLinearGradient(x0,y0,x1,y1);s.forEach(([o,c])=>q.addColorStop(o,c));return q};
 const rad=(x,y,r,...s)=>{const q=g.createRadialGradient(x,y,0,x,y,r);s.forEach(([o,c])=>q.addColorStop(o,c));return q};
-const inside=(p,fn)=>{g.save();g.clip(p);fn();g.restore()};
+const inside=(p,fn)=>{if(window._liso)return;g.save();g.clip(p);fn();g.restore()};
 const glow=(x,y,r,rgb,a)=>{g.save();g.globalCompositeOperation='screen';g.fillStyle=rad(x,y,r,[0,`rgba(${rgb},${a})`],[.35,`rgba(${rgb},${a*.42})`],[1,`rgba(${rgb},0)`]);g.fillRect(x-r,y-r,2*r,2*r);g.restore()};
 const vignette=(a=.75)=>{g.save();g.setTransform(1,0,0,1,0,0);g.translate(W/2,H/2);g.scale(1,.66);g.fillStyle=rad(0,0,1190,[0,'rgba(0,0,0,0)'],[.5,'rgba(0,0,0,0)'],[1,`rgba(4,2,10,${a})`]);g.fillRect(-W,-H*1.5,2*W,3*H);g.restore()};
 function rain(t,n,len,a,seed=0,slow=1){g.save();g.lineCap='round';for(let i=0;i<n;i++){const z=.5+rnd(i+seed),v=(1700+900*z)*slow,y=((rnd(i*3+seed)*1400+t*v)%1400)-160,x=rnd(i*7+seed)*2200-60-y*.12;
