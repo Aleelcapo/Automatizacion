@@ -51,3 +51,5 @@ Cabezas que giran, cuerpo articulado, rostros que hablan y ciudad en perspectiva
 ### Futbolistas (`futbol.js`)
 
 Caras en caricatura, camisetas sin escudos, pelota, estadios y copas genéricas. Video de Messi: `messi.html`, `messi.js`, `narracion_messi.js` y `sonido_messi.py` (usa `sonido_futbol.py`). Láminas de caras: `caras.html`.
+
+Estilo 2D plano: `plano.js` (brazos, piernas y manos nuevos, poses con arrastre). Video de Neymar: `neymar.html`, `neymar.js`, `narracion_neymar.js` y `sonido_neymar.py`. Prueba de movimiento: `prueba_brazos.html`.
