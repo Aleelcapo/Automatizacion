@@ -47,3 +47,7 @@ python3 alinear.py ../../entregas/SpiderMan_guion_completo.txt palabras.json nar
 ### Personajes con volumen (`heroe.js`)
 
 Cabezas que giran, cuerpo articulado, rostros que hablan y ciudad en perspectiva. Ejemplo completo con un héroe original: `farol.html`, `farol.js`, `narracion_farol.js` y `sonido_farol.py`.
+
+### Futbolistas (`futbol.js`)
+
+Caras en caricatura, camisetas sin escudos, pelota, estadios y copas genéricas. Video de Messi: `messi.html`, `messi.js`, `narracion_messi.js` y `sonido_messi.py` (usa `sonido_futbol.py`). Láminas de caras: `caras.html`.
