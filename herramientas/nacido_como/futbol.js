@@ -50,7 +50,7 @@ const ABUELA=(o={})=>({piel:'#e9b592',claro:'#ffdcc0',som:'#b87a74',osc:'#6e4460
 const PAPA=extra(0,{hc:'#4a2a1e',pelo:PEINADO.corto,gran:.8,nariz:1.2,id:9}),DT=extra(3,{edad:1,hc:'#8c8688',pelo:PEINADO.gorro,nariz:1.25,gran:.8,id:8});DT.gorra='#b9303a';
 const cab=(f,o={},al=0,k=1)=>()=>at(0,al,k,0,()=>rostro(f(o),tt));
 /* Jugador completo: J(x,y,escala,ropa,cara,gestos,pose,{r,nino}) — y es la pelvis; los pies quedan a +250*escala */
-const J=(x,y,s,ropa,cara,o={},pose={},q={})=>at(x,y,s,q.r||0,()=>{q.antes&&q.antes();cuerpo({ropa,hs:window.CARA2?(q.nino?.92:.80):q.nino?.86:.66,anch:q.nino?.94:1.04,...pose,cabeza:q.nuca?()=>at(0,-8,1,0,()=>nuca(cara({}))):cab(cara,o,(q.nino?-34:-8)-(window.CARA2?12:0))},tt);q.desp&&q.desp()});
+let J=(x,y,s,ropa,cara,o={},pose={},q={})=>at(x,y,s,q.r||0,()=>{q.antes&&q.antes();cuerpo({ropa,hs:window.CARA2?(q.nino?.92:.80):q.nino?.86:.66,anch:q.nino?.94:1.04,...pose,cabeza:q.nuca?()=>at(0,-8,1,0,()=>nuca(cara({}))):cab(cara,o,(q.nino?-34:-8)-(window.CARA2?12:0))},tt);q.desp&&q.desp()});
 const corr=(ph,a=1)=>({giro:.7,tor:.22,...POSES.corr(ph,a),ri:-1,rd:-1,pi:[Math.cos(ph)*104,208-Math.max(0,-Math.sin(ph))*96*a],pd:[-Math.cos(ph)*104,208-Math.max(0,Math.sin(ph))*96*a],api:.15+Math.max(0,-Math.sin(ph))*1.1,apd:.15+Math.max(0,Math.sin(ph))*1.1,detras:['mi','pi']});
 // corre de frente a cámara
 const frente=(ph)=>{const s=Math.sin(ph),c=Math.cos(ph);return{tor:s*.05,...POSES.frente(ph),pi:[-34,226-Math.max(0,s)*110],pd:[34,226-Math.max(0,-s)*110],api:2.62-Math.max(0,s)*.5,apd:.52+Math.max(0,-s)*.5}};
@@ -84,7 +84,7 @@ const mundial=(x,y,s,r=0)=>at(x,y,s,r,()=>{copa(0,20,1.18,'oro');at(0,-232,44,0,
 // cabeza vista de atrás
 const nuca=(o={})=>{const vol=volumen({ment:.12,a:o.a||75,b:o.b||101}),H=camino(vol.hull),q=(u,v,e)=>{const p=vol.q(u,v,e);return[p[0],p[1]]},c=o.hc||'#4a2616';for(const k of[-1,1])shape(circ(k*76,8,13,22,k*.18),o.piel,4.5);shape(H,o.piel,4.8);const p=curva([q(-1,.1,1.03),q(-1,-.4,1.08),q(-.8,-.85,1.12),q(-.3,-1,1.14),q(.3,-1,1.14),q(.8,-.85,1.12),q(1,-.4,1.08),q(1,.1,1.03),q(.8,.46),q(.45,.58),q(0,.62),q(-.45,.58),q(-.8,.46)]);shape(p,c);inside(p,()=>{g.fillStyle=lin(-80,-130,90,60,[0,'rgba(255,220,180,.25)'],[.5,'rgba(0,0,0,0)'],[1,'rgba(10,0,30,.5)']);g.fillRect(-170,-190,340,400);for(let i=0;i<30;i++){const u=-.95+i*.066;pelos([[q(u*.4,-.95,1.08),q(u*.9,-.3,1.04),q(u*.85,.5,1)]],i%6==1?4:2,i%6==1?'rgba(255,205,150,.2)':'rgba(10,4,10,.4)')}});shape(p,0,4.8)};
 // zoom que nunca descubre los bordes del fondo
-const zm=(a,b,u,d,x=540,y=860)=>{const k=ease(cl(u/d)),s=mix(a,b,k),hx=540/s,hy=960/s;cam(s,cl(mix(540,x,k),hx,W-hx),cl(mix(960,y,k),hy,H-hy))};
+let zm=(a,b,u,d,x=540,y=860)=>{const k=ease(cl(u/d)),s=mix(a,b,k),hx=540/s,hy=960/s;cam(s,cl(mix(540,x,k),hx,W-hx),cl(mix(960,y,k),hy,H-hy))};
 const oroBalon=(x,y,s)=>at(x,y,s,0,()=>{shape('M-56 60 L-34 6 H34 L56 60Z',metal('oro',56),6);shape(box(-66,56,132,30,5),'#2a2236',6);balon(0,-46,62,.3,.5,{c:'#f4b93a',p:'#b87818',l:'#a8680f'})});
 const brillo=(x,y,r,k)=>{if(k<=0)return;at(x,y,r*k,tt*.4,()=>shape('M0-1 Q.1-.1 1 0 Q.1.1 0 1 Q-.1.1-1 0 Q-.1-.1 0-1Z','#fffbe6'));glow(x,y,r*2.6,'255,235,170',.6*k)};
 const estrella=(x,y,r,k)=>{glow(x,y,r*7,'200,220,255',.75*k);glow(x,y,r*2.6,'255,250,225',k);at(x,y,r*k,0,()=>shape('M0-2.2 Q.14-.14 2.2 0 Q.14.14 0 2.2 Q-.14.14-2.2 0 Q-.14-.14 0-2.2Z','#fff'))};
@@ -99,10 +99,13 @@ const hoja=(x,y,w,h,r,fn,c='#fbf6e8')=>at(x,y,1,r,()=>{g.save();g.shadowColor='r
 
 /* ---- Ayudas de escena compartidas ---- */
 const NOC=n=>()=>estadio({h:n||900}),DUST='255,225,160';
-const bg=(n,fn,b=0)=>still(n,fn,b);
+let bg=(n,fn,b=0)=>still(n,fn,b);
 // fondo que se desplaza sin costura: baldosas espejadas
 const desliza=(n,fn,x)=>{const i=Math.floor(x/W),m=x-i*W;for(const k of[0,1])esc(()=>{g.translate(k*W-m,0);if(((i+k)%2+2)%2){g.translate(W,0);g.scale(-1,1)}still(n,fn)})};
 const lateral=(n,u,v,o={})=>{desliza(n,()=>estadio({lat:1,...o}),u*v);for(let i=0;i<10;i++){const q=1-(((rnd(i)*W*1.4+u*v*1.6)%(W*1.4)))/(W*1.4),y=(o.h||900)+120+i*88;shape(`M${q*W*1.4-200} ${y}h${120+i*16}`,0,3+i*.6,'rgba(235,255,225,.16)')}};
 const pasto=(x,y,u,n=8,c='150,190,120')=>{for(let i=0;i<n;i++){const q=(u*2.4+i/n)%1;shape(circ(x-q*260,y-Math.sin(q*3)*60,15*(1-q)+4),`rgba(${c},${.6*(1-q)})`)}};
-const golT=(k,y=420,s='¡GOL!',c='#ffd23f',sz=250)=>{if(k>0)at(540,y,back(k),-.05,()=>{g.shadowColor='rgba(255,190,40,.8)';g.shadowBlur=50;txt(s,0,0,sz,c,'center','LoreSerif',28);g.shadowBlur=0})};
+let golT=(k,y=420,s='¡GOL!',c='#ffd23f',sz=250)=>{if(k>0)at(540,y,back(k),-.05,()=>{g.shadowColor='rgba(255,190,40,.8)';g.shadowBlur=50;txt(s,0,0,sz,c,'center','LoreSerif',28);g.shadowBlur=0})};
 function mix2(a,b,k){return[mix(a[0],b[0],k),mix(a[1],b[1],k)]}
+const TIRADO={tor:.1,mi:[-70,-60],md:[96,-150],pi:[-34,210],pd:[70,170],api:1.9,apd:1.2,tmi:'abierta',tmd:'abierta'};
+const oscuro=(a,b)=>{g.fillStyle=lin(0,0,0,H,[0,a],[1,b]);g.fillRect(-100,-100,W+200,H+200)};
+const foco=(x,w0,w1,y1,a=.5,c='190,215,255')=>esc(()=>{g.globalCompositeOperation='screen';g.filter='blur(16px)';g.fillStyle=lin(0,0,0,y1,[0,`rgba(${c},${a})`],[1,`rgba(${c},.05)`]);g.fill(poly([[x-w0,-20],[x+w0,-20],[x+w1,y1],[x-w1,y1]]))});

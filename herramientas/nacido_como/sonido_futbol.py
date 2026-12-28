@@ -23,3 +23,13 @@ def acorde(ms,at,v=.10,d=2.6):[add(bell(m,d,1.9),at,v,.4*(-1)**i) for i,m in enu
 def lapiz(a,b,v=.07):
     t=a
     while t<b:d=R.uniform(.08,.2);add(noise(d,2500,8000)*np.sin(np.pi*T(d)/d),t,v,.2);t+=d+R.uniform(.02,.07)
+
+def transiciones(nombre):
+    """Barridos, pelotazos y cierres de iris en los cambios de escena (los exporta director.js)."""
+    import json,os
+    for i,(t,e) in enumerate(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),f'transiciones_{nombre}.json')))):
+        if e in 'bv':whoosh(t+.02,.34,.4)
+        elif e=='p':whoosh(t+.05,.5,.6);boom(t,.28,46)
+        elif e=='i':whoosh(t-.05,.16,.5);pop(t+.18,.16)
+        elif e=='z':subida(t,.45,.16);boom(t,.35,44)
+        elif e=='f':add(noise(.4,1500,8000)*np.exp(-9*T(.4)),t,.12)

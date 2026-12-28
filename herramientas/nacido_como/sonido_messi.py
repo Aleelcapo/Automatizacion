@@ -57,4 +57,13 @@ lapiz(P('y',123.3),A(125));acorde((69,72,76),P('te',125.1),.09,3);click(P('selec
 golpe(P('muy',130.6),.6);whoosh(P('chico',130.9)+.35,.4,.3);[golpe(P('perdiste',131.5)+i*.13,.4) for i in range(4)]
 tribuna(P('y',133.1),D-.6,.09);pasos(P('y',133.1),P('y',133.1)+.4,6,.1);add(noise(.9,150,900)*env(.9,.2,.3),P('y',133.1)+.05,.10);patada(P('y',133.1)+1.0,.5);boom(P('pelota',134.5),.6);grito(P('pelota',134.5)+.35,.38,2.4)
 pop(FIN+.75,.3);pop(FIN+4.1,.3);[add(bell(m,1,5),FIN+4.2+i*.1,.08) for i,m in enumerate((79,84,88))]
+if os.environ.get('PRO'):
+    # apertura nueva
+    whoosh(P('menos',.4)+.1,.45,.45);pop(P('menos',.4)+.05,.3);boom(P('todos',1.1)+.15,.5,44)
+    for a in(P('y',1.9),P('te',4.6),P('medio',9.5)):whoosh(a,.36,.4)
+    for o in(2.75,3.65,4.35):whoosh(A(o)+.1,.4,.45);boom(A(o)+.15,.32,46);uuh(A(o)+.15,.10)
+    golpe(P('cinco',6.9),.7);boom(P('cinco',6.9),.6,42)
+    pop(P('llamado',8.3),.4);[add(bell(96+3*(i%2),.10,24),P('llamado',8.3)-.35+i*.06,.04) for i in range(5)]
+    c=A(16.05)+.1;patada(c,.8);whoosh(c+.1,.75,.5);boom(P('messi',16.9)-.06,.6,40)
+    transiciones('messi')
 mezclar()

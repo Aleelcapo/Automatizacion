@@ -89,4 +89,9 @@ if os.environ.get('PRO'):
     c=P('pele',9.9)+.33;golpe(c,.4);[add(bell(m,1.2,5),c+i*.04,.12) for i,m in enumerate((88,95,100))]
     for i in range(9):add(bell((84,88,91,95)[i%4],.5,7),P('es',12.2)+.2+i*.33,.035,(-1)**i*.5)
     c=A(16.35)+.1;patada(c,.8);whoosh(c,.85,.55);boom(P('neymar',17.2)-.06,.6,40)
+    transiciones('neymar')
+    # columna de goles que sube, papeles y suelas
+    c=A(110.2)
+    for i in range(19):x=T(.09);add(np.sin(2*np.pi*(300+i*26)*x)*np.exp(-30*x),c+2.1*(i/19)**1.6*.62,.06)
+    golpe(P('goles',111.6)+.1,.5)
 mezclar()

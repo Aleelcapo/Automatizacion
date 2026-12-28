@@ -15,7 +15,7 @@ const vig=(a=.7)=>esc(()=>{g.setTransform(1,0,0,1,0,0);g.translate(W/2,H/2);g.sc
 const lluvia=(t,n,l,a,sl=1)=>esc(()=>{g.scale(1,1.45);rain(t,n,l,a,3,sl)});
 const txt=(s,x,y,sz,c='#fff',al='center',f='LoreSans',lw=0)=>{g.font=`${sz}px ${f}`;g.textAlign=al;if(lw){g.lineJoin='round';g.lineWidth=lw;g.strokeStyle=INK;g.strokeText(s,x,y)}g.fillStyle=c;g.fillText(s,x,y)};
 const sello=(s,x,y,k,r=-.12,sz=70,c='#c3202f')=>{if(k<=0)return;at(x,y,mix(2.2,1,ease(cl(k))),r,()=>{g.globalAlpha=cl(k*2);g.font=`${sz}px LoreSans`;const w=g.measureText(s).width+44;shape(box(-w/2,-sz*.72,w,sz*1.12,10),0,8,c);txt(s,0,sz*.2,sz,c)})};
-const tag=(x,y,a,b,t,t0,r=-.05,s=1.35)=>label(x,y,a,b,seg(t,t0,t0+.3),r,s);
+let tag=(x,y,a,b,t,t0,r=-.05,s=1.35)=>label(x,y,a,b,seg(t,t0,t0+.3),r,s);
 const flashB=(k,c='235,242,255')=>{if(k>.01){g.fillStyle=`rgba(${c},${k})`;g.fillRect(0,0,W,H)}};
 const negro=k=>flashB(k,'0,0,0');
 const llama=(x,y,s,t,id=0)=>at(x,y,s,0,()=>{for(const[c,k]of[['#e8542b',1],['#f9a23a',.68],['#ffe28a',.36]]){const w=Math.sin(t*11+id)*9*k,h=(150+18*Math.sin(t*8+id*2))*k;shape(`M${-46*k} 0 Q${-60*k} ${-h*.5} ${w} ${-h} Q${62*k} ${-h*.45} ${46*k} 0 Q0 ${22*k} ${-46*k} 0Z`,c,k==1?6:0)}});
