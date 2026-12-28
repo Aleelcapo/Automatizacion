@@ -20,7 +20,7 @@ function rostro(o={},t=0){const vol=volumen({yaw:o.yaw||0,pitch:o.pitch||0,ment:
   // orejas
   for(const k of[-1,1]){const e=vol.pr(k*(o.a||75)*.97,4,-6);if(e[2]>-62){shape(circ(e[0]+k*3,e[1]+4,13,22,k*.18),piel,4.5);shape(`M${e[0]+k*5} ${e[1]-8} q${k*7} 10 ${-k*2} 20`,0,3,som)}}
   o.atrasPelo&&o.atrasPelo(vol,q);
-  shape(H,piel);inside(H,()=>{g.fillStyle=lin(-70,-60,84,70,[0,o.claro||'#ffe0c4'],[.42,piel],[.6,piel],[.74,som],[1,o.osc||'#7c4460']);g.fillRect(-150,-150,300,300);for(const k of[-1,1]){const p=q(k*.52,.36);g.fillStyle=rad(p[0],p[1],27,[0,`rgba(235,85,85,${o.rubor??.22})`],[1,'rgba(235,90,90,0)']);g.fillRect(-150,-150,300,300)}
+  shape(H,piel);if(window.PLANO)cel(H,-17,-9,'rgba(90,24,64,.27)');inside(H,()=>{if(!window.PLANO){g.fillStyle=lin(-70,-60,84,70,[0,o.claro||'#ffe0c4'],[.42,piel],[.6,piel],[.74,som],[1,o.osc||'#7c4460']);g.fillRect(-150,-150,300,300)}for(const k of[-1,1]){const p=q(k*.52,.36);g.fillStyle=rad(p[0],p[1],27,[0,`rgba(235,85,85,${o.rubor??.22})`],[1,'rgba(235,90,90,0)']);g.fillRect(-150,-150,300,300)}
     if(o.barba){g.globalAlpha=.5;g.fillStyle=rad(0,96,86,[0,o.barba],[.7,o.barba],[1,'rgba(0,0,0,0)']);g.fillRect(-150,20,300,140);g.globalAlpha=1}
     // sombra bajo el pelo
     g.fillStyle='rgba(110,40,60,.26)';g.fill(curva([q(-.95,-.5),q(-.5,-.36),q(0,-.4),q(.5,-.34),q(.95,-.5),[140,-160],[-140,-160]]));
