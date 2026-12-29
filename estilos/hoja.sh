@@ -1,0 +1,1 @@
+T="${2:-.9 3.6 4.4 5.6 7.8 9.6 10.8 12.2 14.9 16.1 17.3 18.8 20.6 22.2 23.6 26}"; node cuadros.js $1 hoja $T && ffmpeg -v error -y -framerate 1 -i out/h$1/%03d.jpg -vf "tile=${3:-8}x$(( ($(echo $T|wc -w)+${3:-8}-1)/${3:-8} ))" -frames:v 1 out/hoja$1.jpg

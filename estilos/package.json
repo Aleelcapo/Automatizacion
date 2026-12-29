@@ -1,0 +1,23 @@
+{
+  "name": "estilos",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/anton": "^6.0.1",
+    "@fontsource/bangers": "^6.0.1",
+    "@fontsource/bebas-neue": "^6.0.0",
+    "@fontsource/homemade-apple": "^6.0.0",
+    "@fontsource/oswald": "^6.0.1",
+    "@fontsource/permanent-marker": "^6.0.0",
+    "@fontsource/staatliches": "^6.0.1",
+    "@fontsource/titan-one": "^6.0.0",
+    "three": "^0.170.0"
+  }
+}

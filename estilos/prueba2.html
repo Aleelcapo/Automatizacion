@@ -1,0 +1,6 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#000"><script type=importmap>{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script><canvas id=c></canvas><script type=module>
+import * as T from 'three';import {Soldado} from './lib/cuerpo.js';import * as X from './lib/actores.js';import {capa} from './lib/capa.js';
+
+c.width=3240;c.height=1920;const cx=c.getContext('2d');const a=X.mk(X.ARG),b=X.mk(X.BRI),r=X.fusil(),r2=X.fusil(),q=new URLSearchParams(location.search);const cl=['#e8a24a','#efe7d6','#7d98a0'];
+const big=q.get('z');for(const i of[0,1,2]){const k=document.createElement('canvas');k.width=1080;k.height=1920;const g=k.getContext('2d');g.fillStyle=cl[i];g.fillRect(0,0,1080,1920);X.apunta(a,r,1,0,{pos:[-.95,0,0],yaw:Math.PI/2});X.apunta(b,r2,1,+(q.get('k')||0),{pos:[.95,0,0],yaw:-Math.PI/2,f:2});if(big){capa(g,[a.g],{x:1250,y:2350,s:1000,md:i,ry:.35});}else capa(g,[a.g,b.g],{x:540,y:1500,s:370,md:i});cx.drawImage(k,i*1080,0)}
+c.style.width='1500px';document.title='ok';window.listo=1;</script>

@@ -1,0 +1,4 @@
+<!doctype html><meta charset=utf8><link rel=stylesheet href=node_modules/@fontsource/oswald/600.css><link rel=stylesheet href=node_modules/@fontsource/staatliches/400.css><link rel=stylesheet href=node_modules/@fontsource/anton/400.css><body style="margin:0;background:#000"><script type=importmap>{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script><canvas id=c width=1080 height=1920></canvas><script type=module>
+import {crear} from './lib/escenas.js';const q=new URLSearchParams(location.search);await Promise.all(['600 80px Oswald','400 80px Staatliches','400 80px Anton'].map(f=>document.fonts.load(f,'ÁÍ1A')));const d=crear(c.getContext('2d'),+q.get('e')||0);
+window.cuadro=(t,q=.95,s=1)=>{d(t);let k=c;if(s!=1){k=document.createElement('canvas');k.width=1080*s;k.height=1920*s;const g=k.getContext('2d');g.imageSmoothingQuality='high';g.drawImage(c,0,0,k.width,k.height)}return k.toDataURL('image/jpeg',q).split(',')[1]};window.listo=1;
+</script>
