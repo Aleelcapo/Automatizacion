@@ -13,7 +13,7 @@ for a, b, t in words:
     else: ch.append([a, b, t, 1])
 os.makedirs("out/subs", exist_ok=True)
 html = """<style>@font-face{font-family:I;font-weight:700;src:url(file://%s/node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2)}body{margin:0;background:transparent}
-div{width:1080px;height:120px;line-height:120px;text-align:center;font:700 50px/120px I;color:#fff;letter-spacing:-.5px;text-shadow:0 2px 5px rgba(0,0,0,.85),0 0 4px rgba(0,0,0,.7),0 0 10px rgba(0,0,0,.45)}</style>""" % os.getcwd() + "".join(f"<div>{c[2]}</div>" for c in ch) + "<div></div>"
+div{width:1080px;height:120px;line-height:120px;text-align:center;font:700 50px/120px I;color:#fff;letter-spacing:-.5px;text-shadow:0 2px 5px rgba(0,0,0,.85),0 0 4px rgba(0,0,0,.7),0 0 10px rgba(0,0,0,.45);-webkit-text-stroke:%spx #111;paint-order:stroke fill}</style>""" % (os.getcwd(), os.environ.get("BORDE", "0")) + "".join(f"<div>{c[2]}</div>" for c in ch) + "<div></div>"
 open("out/subs/s.html", "w").write(html)
 subprocess.run(["node", "-e", """const {chromium}=require('playwright');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:800}});await p.goto('file://'+process.cwd()+'/out/subs/s.html');await p.evaluate(()=>document.fonts.ready);if(!await p.evaluate(()=>document.fonts.check('700 50px I')))throw 'fuente';const n=await p.$$('div');for(let i=0;i<n.length;i++)await n[i].screenshot({path:`out/subs/${i}.png`,omitBackground:true});await b.close()})()"""], check=True)
 # lista de imágenes: cada grupo queda hasta el siguiente si la pausa es corta
