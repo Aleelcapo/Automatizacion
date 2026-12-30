@@ -1,2 +1,4 @@
 entregas/*.zip
 entregas/zip_partes/
+
+__pycache__/
