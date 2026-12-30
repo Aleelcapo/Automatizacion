@@ -55,3 +55,5 @@ Caras en caricatura, camisetas sin escudos, pelota, estadios y copas genéricas.
 Estilo 2D plano: `plano.js` (brazos, piernas y manos nuevos, poses con arrastre). Video de Neymar: `neymar.html`, `neymar.js`, `narracion_neymar.js` y `sonido_neymar.py`. Prueba de movimiento: `prueba_brazos.html`.
 
 Versión mejorada: `neymar_pro.html` y `messi_pro.html` (caras en `caras2d.js`, planos y transiciones en `director.js`, `neymar_dir.js` y `messi_pro.js`). El sonido se genera con `PRO=1`.
+
+`pintura.js` da el acabado pintado (telas, pliegues, césped, tierra, casas, sombras de contacto) y el movimiento con peso. Se carga después de `director.js`.
