@@ -1,4 +1,4 @@
-import React from 'react';
+import React, {useLayoutEffect, useRef} from 'react';
 import {Cam, H, Layer, P, W, clamp, lerp, range, rnd, sp, useUid} from './kit';
 /** Segundo nivel de la serie: luz con volumen, agua con espuma y reflejo, lluvia y movimientos con peso. */
 
@@ -41,3 +41,20 @@ export const Vapor: React.FC<{T: number; t0: number; x: number; y: number; dx?: 
 /** Capa cercana fuera de foco. */
 export const Cerca: React.FC<{cam: Cam; d?: number; b?: number; children: React.ReactNode}> = ({cam, d = .95, b = 10, children}) => <Layer cam={cam} d={d} blur={b}>{children}</Layer>;
 export const Destello: React.FC<{o: number; c?: string}> = ({o, c = '#dfe8ff'}) => o > .01 ? <rect width={W} height={H} fill={c} opacity={o} /> : null;
+
+/** Luz de cine: redondea la figura (volumen), le da brillo húmedo, un filo de luz y la tiñe con el color de la escena. */
+export const Cine: React.FC<{c?: string; lado?: number; a?: number; vol?: number; tinte?: [number, number, number]; brillo?: number; children: React.ReactNode}> = ({c = '#ffcf98', lado = -1, a = 13, vol = 1, tinte = [.86, .84, .98], brillo = .5, children}) => { const id = useUid(); return <g><filter id={id} x="-15%" y="-10%" width="130%" height="120%" colorInterpolationFilters="sRGB">
+  <feColorMatrix in="SourceGraphic" type="saturate" values="1.22" result="s" /><feColorMatrix in="s" type="matrix" values={`${tinte[0]} 0 0 0 0 0 ${tinte[1]} 0 0 0 0 0 ${tinte[2]} 0 0 0 0 0 1 0`} result="t" />
+  <feOffset in="SourceAlpha" dx={lado * a * 9 * vol} dy={-a * 3.5 * vol} /><feGaussianBlur stdDeviation={a * 4.2} result="b2" /><feComposite in="SourceAlpha" in2="b2" operator="out" result="lejos" /><feFlood floodColor="#0a0c22" floodOpacity={.6} /><feComposite in2="lejos" operator="in" result="som" />
+  <feOffset in="SourceAlpha" dx={-lado * a * 3.6} dy={a * 2.6} /><feGaussianBlur stdDeviation={a * 2.6} result="b3" /><feComposite in="SourceAlpha" in2="b3" operator="out" result="ancho" /><feFlood floodColor={c} floodOpacity={brillo} /><feComposite in2="ancho" operator="in" result="bri" /><feBlend in="bri" in2="t" mode="screen" result="t2" /><feMerge result="cuerpo"><feMergeNode in="t2" /><feMergeNode in="som" /></feMerge>
+  <feOffset in="SourceAlpha" dx={-lado * a * .8} dy={a * .6} /><feGaussianBlur stdDeviation={a * .32} result="b1" /><feComposite in="SourceAlpha" in2="b1" operator="out" result="filo" /><feFlood floodColor={c} /><feComposite in2="filo" operator="in" result="luz" />
+  <feMerge><feMergeNode in="cuerpo" /><feMergeNode in="luz" /></feMerge></filter><g filter={`url(#${id})`}>{children}</g></g>; };
+
+let punto: HTMLCanvasElement | null = null;
+const mota = () => { if (punto) return punto; punto = document.createElement('canvas'); punto.width = punto.height = 64; const c = punto.getContext('2d')!, g = c.createRadialGradient(32, 32, 0, 32, 32, 32); g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(.35, 'rgba(240,252,255,.55)'); g.addColorStop(1, 'rgba(220,245,255,0)'); c.fillStyle = g; c.fillRect(0, 0, 64, 64); return punto; };
+const az = (n: number) => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+/** Miles de gotas y bruma. ancho: largo del frente que salpica; e: fuerza en px; niebla: cantidad de bruma. */
+export const Rocio: React.FC<{T: number; t0: number; d?: number; x: number; y: number; n?: number; e?: number; ancho?: number; niebla?: number; s?: number; abre?: number; r?: number}> = ({T, t0, d = 1.2, x, y, n = 900, e = 700, ancho = 200, niebla = 60, s = 1, abre = 1, r = 1}) => { const ref = useRef<HTMLCanvasElement>(null), vive = T > t0 && T < t0 + d;
+  useLayoutEffect(() => { const c = ref.current?.getContext('2d'); if (!c) return; c.clearRect(0, 0, W, H); const u = (T - t0) / d, m = mota(); for (let i = 0; i < niebla; i++) { const k = i * 7 + s * 991, v = e * (.2 + az(k) * .8), a = -Math.PI / 2 + (az(k + 1) - .5) * 2 * abre, q = 1 - Math.pow(1 - u, 2.2), R = (90 + 260 * az(k + 2)) * (.35 + q) * r; c.globalAlpha = .34 * (1 - u) * Math.min(1, u * 9); c.drawImage(m, x + (az(k + 3) - .5) * ancho + Math.cos(a) * v * q - R, y + Math.sin(a) * v * q * 1.5 - R, R * 2, R * 2); }
+    c.lineCap = 'round'; for (let i = 0; i < n; i++) { const k = i * 5 + s * 577, v = e * (.25 + Math.pow(az(k), 1.6) * 1.35), a = -Math.PI / 2 + (az(k + 1) - .5) * 2 * abre, X = x + (az(k + 2) - .5) * ancho, Y = y + az(k + 3) * 50, f = (q: number): P => [X + Math.cos(a) * v * q * 1.3, Y + Math.sin(a) * v * q * 2.5 + q * q * e * 2.5], p = f(u), o = f(Math.max(0, u - .028)), g = (1.2 + Math.pow(az(k + 4), 4) * 13) * r * (1 - u * .6); c.globalAlpha = Math.min(1, (1 - u) * 2) * (.45 + .55 * az(k + 5)); c.strokeStyle = i % 5 ? '#eefcff' : '#9fdbe6'; c.lineWidth = g; c.beginPath(); c.moveTo(...o); c.lineTo(...p); c.stroke(); } });
+  return vive ? <canvas ref={ref} width={W} height={H} style={{position: 'absolute', left: 0, top: 0}} /> : null; };
