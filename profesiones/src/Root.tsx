@@ -16,11 +16,12 @@ import {CUADROS as CMN, Minero} from './minero/Film';
 import {CUADROS as CMR, Marinero} from './marinero/Film';
 import {CUADROSV as CMV, MarineroVida} from './marinero/Vida';
 import {MarineroCine} from './marinero/Cine';
+import {MarineroToma} from './marinero/Toma';
 import {CUADROS as CRE, Rescatista} from './rescatista/Film';
 import {CUADROS as CAL, Altura} from './altura/Film';
 import {CUADROS as CGP, Guardaparques} from './guardaparques/Film';
 import {CUADROS as CAP, Apicultor} from './apicultor/Film';
 import {CUADROS as CAN, Anestesista} from './anestesista/Film';
-const videos: [string, React.FC, number][] = [['Piloto', Piloto, CUADROS], ['Buzo', BuzoFilm, CB], ['Cirujano', Cirujano, CC], ['Astronauta', Astronauta, CA], ['Cocinero', Cocinero, CK], ['Salvavidas', Salvavidas, CS], ['Helicoptero', Helicoptero, CH], ['Maquinista', Maquinista, CMQ], ['Paracaidista', Paracaidista, CPR], ['Camionero', Camionero, CCM], ['Controlador', Controlador, CCT], ['Minero', Minero, CMN], ['Marinero', Marinero, CMR],  ['MarineroVida', MarineroVida, CMV],  ['MarineroCine', MarineroCine, CMV], ['Rescatista', Rescatista, CRE], ['Altura', Altura, CAL], ['Guardaparques', Guardaparques, CGP], ['Apicultor', Apicultor, CAP], ['Anestesista', Anestesista, CAN]];
+const videos: [string, React.FC, number][] = [['Piloto', Piloto, CUADROS], ['Buzo', BuzoFilm, CB], ['Cirujano', Cirujano, CC], ['Astronauta', Astronauta, CA], ['Cocinero', Cocinero, CK], ['Salvavidas', Salvavidas, CS], ['Helicoptero', Helicoptero, CH], ['Maquinista', Maquinista, CMQ], ['Paracaidista', Paracaidista, CPR], ['Camionero', Camionero, CCM], ['Controlador', Controlador, CCT], ['Minero', Minero, CMN], ['Marinero', Marinero, CMR],  ['MarineroVida', MarineroVida, CMV],  ['MarineroCine', MarineroCine, CMV],  ['MarineroToma', MarineroToma, CMV], ['Rescatista', Rescatista, CRE], ['Altura', Altura, CAL], ['Guardaparques', Guardaparques, CGP], ['Apicultor', Apicultor, CAP], ['Anestesista', Anestesista, CAN]];
 /** Cada video sale en dos versiones: Nombre (30 cuadros/s, para revisar) y Nombre60 (la final). */
 export const Root = () => <>{videos.flatMap(([id, F, n]) => [1, 2].map((k) => <Composition key={id + k} id={k === 2 ? id + '60' : id} component={F} width={W} height={H} fps={FPS * k} durationInFrames={n * k} />))}</>;

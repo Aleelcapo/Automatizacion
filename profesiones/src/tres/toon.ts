@@ -1,0 +1,55 @@
+import * as THREE from 'three';
+/** Acabado de dibujo: bandas de sombra pintadas, luz de borde, tinta negra y borde blanco de calcomanía. */
+export const LUZ = {sol: {value: new THREE.Vector3(-.5, .62, .6).normalize()}, luz: {value: new THREE.Color('#ffe2bd')}, sombra: {value: new THREE.Color('#39406e')}, filo: {value: new THREE.Color('#ffb27a')}, rayo: {value: 0}, t: {value: 0}, alto: {value: 1920}, niebla: {value: new THREE.Color('#8a4a55')}, dn: {value: 0}};
+const RUIDO = `float hh(vec3 p){p=fract(p*vec3(.1031,.11369,.13787));p+=dot(p,p.yzx+19.19);return fract((p.x+p.y)*p.z);}
+float nn(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(mix(hh(i),hh(i+vec3(1,0,0)),f.x),mix(hh(i+vec3(0,1,0)),hh(i+vec3(1,1,0)),f.x),f.y),mix(mix(hh(i+vec3(0,0,1)),hh(i+vec3(1,0,1)),f.x),mix(hh(i+vec3(0,1,1)),hh(i+vec3(1,1,1)),f.x),f.y),f.z);}
+float ff(vec3 p){return nn(p)*.55+nn(p*2.1+3.)*.3+nn(p*4.3+7.)*.15;}`;
+const VERT = `#include <common>
+#include <skinning_pars_vertex>
+varying vec3 vN,vP,vR,vRN;varying vec2 vU;varying float vD;uniform float boca;
+void main(){vR=position;vRN=normal;vU=uv;vec3 transformed=position;
+#ifdef CARA
+transformed.y-=boca*.024*smoothstep(1.652,1.625,position.y)*smoothstep(-.01,.06,position.z)*step(1.52,position.y);
+#endif
+vec3 objectNormal=normal;
+#include <skinbase_vertex>
+#include <skinnormal_vertex>
+#include <skinning_vertex>
+vec4 w=modelMatrix*vec4(transformed,1.);vP=w.xyz;vN=normalize(mat3(modelMatrix)*objectNormal);vec4 m=viewMatrix*w;vD=-m.z;gl_Position=projectionMatrix*m;}`;
+const FRAG = `uniform vec3 color,color2,sol,luz,sombra,filo,niebla;uniform float rayo,t,mojado,escala,brilla,dn;uniform int tipo;uniform sampler2D mapa;uniform vec3 agua;varying vec3 vN,vP,vR,vRN;varying vec2 vU;varying float vD;
+${RUIDO}
+float li(float d,float a){return 1.-smoothstep(a*.6,a,abs(d));}
+void main(){vec3 n=normalize(vN),v=normalize(cameraPosition-vP),b=color;if(!gl_FrontFacing)n=-n;float ink=0.,x=abs(vR.x);float ref=0.;
+#ifdef MAPA
+vec4 mm=texture2D(mapa,vU);b=mix(b,mm.rgb,mm.a);
+#endif
+#ifdef CARA
+{vec2 u=vec2(vR.x/.24+.5,(vR.y-1.545)/.28);float k=smoothstep(.02,.05,vR.z)*smoothstep(.02,.2,vRN.z+.18);vec4 c=texture2D(mapa,u);b=mix(b,c.rgb/max(c.a,.001),c.a*k*step(0.,u.x)*step(u.x,1.)*step(0.,u.y)*step(u.y,1.));b=mix(b,color*vec3(1.08,.72,.66),.38*smoothstep(.05,.0,length(vR.xy*vec2(1.,1.)-vec2(sign(vR.x)*.06,1.668)))*k+.3*smoothstep(.022,.0,length(vR-vec3(0.,1.674,.135))));}
+#endif
+if(tipo==1){float s=(x-.19)*.7071-(vR.y-1.43)*.7071;bool br=x>.24||(x>.2&&vR.y>1.15&&vR.y<1.4);if(!br){ink=max(li(vR.x-.0,.0038),0.)*step(0.,vR.z)*step(vR.y,1.5);ink=max(ink,li(vR.x-.03,.0026)*step(0.,vR.z)*step(vR.y,1.5)*.8);ref=1.-step(.026,abs(vR.y-1.035));ref=max(ref,1.-step(.022,abs(vR.y-.80)));float bo=length(vec2(vR.x-.015,mod(vR.y-.02,.105)-.052));if(vR.z>0.&&bo<.009){b=color2;ink=0.;}
+ if(vR.z>0.&&vR.y<.99&&vR.y>.84&&x>.062&&x<.165){float d=min(min(x-.062,.165-x),min(vR.y-.84,.99-vR.y));ink=max(ink,1.-smoothstep(.002,.0045,d));ink=max(ink,li(vR.y-.955,.004));}}else{ref=1.-step(.024,abs(s-.36));ink=max(ink,li(s-.485,.004));}}
+if(tipo==2){float s=(x-.19)*.7071-(vR.y-1.43)*.7071;bool br=x>.24||(x>.2&&vR.y>1.15&&vR.y<1.4);if(!br){if(vR.y>1.335+.04*x)b=color2;ink=li(vR.y-1.335-.04*x,.004);ink=max(ink,li(vR.x,.005)*step(0.,vR.z));ref=1.-step(.020,abs(vR.y-1.13));if(vR.y<.915)b=color2;ink=max(ink,li(vR.y-.915,.004));}else{if(s<.02)b=color2;ink=li(s-.02,.004);ref=1.-step(.022,abs(s-.2));if(s>.475)b=color2;ink=max(ink,li(s-.475,.004));}}
+if(tipo==3){b=mix(b,color2,step(vR.y,.045));ink=li(vR.y-.045,.004);ink=max(ink,li(vR.y-.29,.004));}
+if(tipo==4){b*=.86+.28*step(.5,fract(atan(vR.z+.01,vR.x)*7.+vR.y*2.));}
+b=mix(b,vec3(.93,.95,.90),ref);
+float r=ff(vR*escala),r2=ff(vR*escala*2.7+5.),d=dot(n,sol)+(r-.5)*.52,s1=smoothstep(-.02,.05,d-.04),s2=smoothstep(-.02,.04,d-.42),s3=smoothstep(-.02,.03,d-.93);
+vec3 c=b*sombra*(1.25+.5*max(n.y,0.)+.28*(r2-.5));c=mix(c,b*mix(sombra,luz,.62)*.86,s1);c=mix(c,b*luz,s2);c=mix(c,b*luz*1.13+.03,s3);
+c*=.93+.14*r2;float fr=1.-max(dot(n,v),0.);float bo=smoothstep(.60,.68,fr+(r-.5)*.22)*smoothstep(-.25,.25,dot(n,normalize(vec3(-sol.x,.35,-abs(sol.z)-.4))));c+=filo*bo*(.30+.7*b);
+vec3 h=normalize(sol+v);float sp=max(dot(n,h),0.);c+=luz*mojado*smoothstep(.55,.62,pow(sp,34.)+(r2-.5)*.35)*.42;c+=b*brilla;c+=ref*vec3(.32,.33,.30)*smoothstep(.5,.9,dot(v,n));
+c+=rayo*vec3(.55,.66,1.)*b*(.35+.75*smoothstep(-.1,.3,dot(n,normalize(vec3(.35,.5,-.6)))));c=mix(c,b*.10,ink);
+if(agua.z>.5){float k=smoothstep(agua.x+.10,agua.x-.02,vP.y);c=mix(c,c*vec3(.45,.75,.85),k*.8);}
+c=mix(c,niebla,1.-exp(-vD*dn));gl_FragColor=vec4(pow(clamp(c,0.,1.),vec3(.94)),1.);}`;
+export type Opc = {color: string; color2?: string; tipo?: number; mapa?: THREE.Texture; cara?: boolean; mojado?: number; escala?: number; brilla?: number; doble?: boolean};
+export const toon = (o: Opc) => { const col = (c: string) => new THREE.Color().setStyle(c, THREE.LinearSRGBColorSpace); return new THREE.ShaderMaterial({vertexShader: VERT, fragmentShader: FRAG, side: o.doble ? THREE.DoubleSide : THREE.FrontSide, defines: {...(o.mapa && !o.cara ? {MAPA: ''} : {}), ...(o.cara ? {CARA: ''} : {})}, uniforms: {...LUZ, color: {value: col(o.color)}, color2: {value: col(o.color2 ?? '#1b1512')}, tipo: {value: o.tipo ?? 0}, mapa: {value: o.mapa ?? null}, mojado: {value: o.mojado ?? 0}, escala: {value: o.escala ?? 9}, brilla: {value: o.brilla ?? 0}, boca: {value: 0}, agua: {value: new THREE.Vector3()}}}); };
+const VT = `#include <common>
+#include <skinning_pars_vertex>
+uniform float ancho,atras,alto,boca;varying float vD;
+void main(){vec3 transformed=position;vec3 objectNormal=normal;
+#ifdef CARA
+transformed.y-=boca*.024*smoothstep(1.652,1.625,position.y)*smoothstep(-.01,.06,position.z)*step(1.52,position.y);
+#endif
+#include <skinbase_vertex>
+#include <skinnormal_vertex>
+#include <skinning_vertex>
+vec4 m=modelViewMatrix*vec4(transformed,1.);vec3 n=normalize(mat3(modelViewMatrix)*objectNormal);vD=-m.z;float px=-m.z/(projectionMatrix[1][1]*960.);float w=ancho*clamp(3.2/max(-m.z,.01),.30,1.6);m.xyz+=n*px*w;vec4 c=projectionMatrix*m;vec4 q=projectionMatrix*(m-vec4(0.,0.,atras,0.));c.z=q.z/q.w*c.w;gl_Position=c;}`;
+export const tinta = (ancho = 5, color = '#0c0709', atras = 0, cara = false) => new THREE.ShaderMaterial({vertexShader: VT, defines: cara ? {CARA: ''} : {}, fragmentShader: 'uniform vec3 color,niebla;uniform float dn;varying float vD;void main(){gl_FragColor=vec4(mix(color,niebla,1.-exp(-vD*dn)),1.);}', side: THREE.BackSide, uniforms: {ancho: {value: ancho}, atras: {value: atras}, alto: LUZ.alto, boca: {value: 0}, niebla: LUZ.niebla, dn: LUZ.dn, color: {value: new THREE.Color().setStyle(color, THREE.LinearSRGBColorSpace)}}});
