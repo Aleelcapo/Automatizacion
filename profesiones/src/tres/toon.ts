@@ -9,7 +9,7 @@ const VERT = `#include <common>
 varying vec3 vN,vP,vR,vRN;varying vec2 vU;varying float vD;uniform float boca;
 void main(){vR=position;vRN=normal;vU=uv;vec3 transformed=position;
 #ifdef CARA
-transformed.y-=boca*.024*smoothstep(1.652,1.625,position.y)*smoothstep(-.01,.06,position.z)*step(1.52,position.y);
+transformed.y-=boca*.034*smoothstep(1.650,1.618,position.y)*smoothstep(-.01,.06,position.z)*step(1.52,position.y);
 #endif
 vec3 objectNormal=normal;
 #include <skinbase_vertex>
@@ -46,7 +46,7 @@ const VT = `#include <common>
 uniform float ancho,atras,alto,boca;varying float vD;
 void main(){vec3 transformed=position;vec3 objectNormal=normal;
 #ifdef CARA
-transformed.y-=boca*.024*smoothstep(1.652,1.625,position.y)*smoothstep(-.01,.06,position.z)*step(1.52,position.y);
+transformed.y-=boca*.034*smoothstep(1.650,1.618,position.y)*smoothstep(-.01,.06,position.z)*step(1.52,position.y);
 #endif
 #include <skinbase_vertex>
 #include <skinnormal_vertex>
