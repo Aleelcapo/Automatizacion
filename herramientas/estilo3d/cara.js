@@ -1,0 +1,4 @@
+import*as M from'./motor.js';const{T}=M;import{MESSI}from'./gente.js';
+const s=new T.Scene;s.background=new T.Color('#39517c');const k=new T.DirectionalLight('#fff4e0',2.9);k.castShadow=true;k.shadow.mapSize.set(2048,2048);Object.assign(k.shadow.camera,{left:-2,right:2,top:2,bottom:-2});k.shadow.bias=-.001;k.shadow.normalBias=.012;k.position.set(3,6,5);s.add(k,new T.HemisphereLight('#cfd8ff','#5a5070',1.5));
+const j=M.jugador(MESSI),c=new T.PerspectiveCamera(22,1080/1920,.1,50);s.add(j.g);const g=document.getElementById('c').getContext('2d');window.DUR=8;window.cv=g.canvas;
+window.draw=t=>{const i=Math.floor(t),a=[0,.65,1.5,-.6,0,Math.PI][i];j.posar(i==4?{mL:[.30,.95,.2],mR:[-.30,1.05,.28]}:{});j.cara([{},{sonr:1},{},{ceja:.7,boca:.5},{ceja:.5,sonr:.8},{}][i]);const d=i>3?4.2:1.75,y=i>3?1.35:1.62;c.position.set(Math.sin(a)*d,y,Math.cos(a)*d);c.lookAt(0,y,0);M.gl.render(s,c);g.drawImage(M.gl.domElement,0,0)};

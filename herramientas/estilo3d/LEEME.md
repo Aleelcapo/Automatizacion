@@ -1,0 +1,11 @@
+# Estilo 3D pintado
+Personajes propios en 3D con acabado de dibujo (sombra en tonos, tinta y borde blanco), estadio con público y rótulos grandes.
+
+- `esculpir.py modelo/`: esculpe cuerpo, cabezas, pelos y ropa (requiere numpy y scikit-image) y los guarda con huesos.
+- `motor.js`: pintura, cara dibujada, esqueleto y movimientos (carrera, barrida, patada, festejo, brazos cruzados).
+- `estadio.js`: estadio y potrero. `rotulos.js`: títulos, etiquetas, impactos y transiciones. `gente.js`: personajes.
+- `messi3d.js`: prueba con los primeros 17 s de Messi. `ficha.js` y `cara.js`: hojas de control.
+- Cuadros sueltos: `node render.js --cuadros carpeta messi3d 1.5 3`. Video: `DESDE=0 HASTA=147 node render.js p0.mp4 messi3d`.
+- Sonido: `python3 sonido_messi3d.py voz48.wav salida.wav`.
+
+Son caricaturas: sin escudos, marcas ni imitación de voz. three.js (MIT) y la letra Poppins (OFL) van en `lib/`.
