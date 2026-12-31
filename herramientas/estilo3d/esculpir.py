@@ -20,6 +20,10 @@ ss=lambda x,a,b:(lambda t:t*t*(3-2*t))(np.clip((x-a)/(b-a),0,1))
 AN=np.radians(40);DIR=V(np.sin(AN),-np.cos(AN),0)
 H=V(.182,1.405,-.012);C=H+DIR*.285;M=C+DIR*.255+V(0,0,.012)
 esp=lambda p:np.stack([np.abs(p[...,0]),p[...,1],p[...,2]],-1)
+from scipy.interpolate import PchipInterpolator as PI
+def baja(p,o,d):   # corre nariz y boca hacia abajo: alturas del molde (o) -> alturas medidas en la foto (d)
+    y=p[...,1];q=p.copy();q[...,1]=np.where((y>o[0])&(y<o[-1]),PI(d,o)(np.clip(y,o[0],o[-1])),y);return q
+MOLDE=[1.540,1.556,1.620,1.642,1.652,1.664,1.684,1.700]
 # ---------- anatomía ----------
 def torso(p):
     q=esp(p)
@@ -55,15 +59,19 @@ def cabeza_messi(p):   # cara angosta, pómulo marcado, nariz larga de punta anc
     d=u(d,ell(q,(.0308,1.6880,.0705),(.0172,.0165,.0165)),.002)
     o=ell(q,(.0785,1.681,-.014),(.0090,.028,.0165));o=resta(o,ell(q,(.0870,1.685,-.010),(.0065,.017,.009)),.006);d=u(d,o,.008)
     return u(d,cono(q,(0,1.44,-.022),(0,1.60,-.006),.052,.045),.03)
-def cabeza_cris(p):   # mandíbula cuadrada, mentón fuerte, pómulo alto y nariz recta
-    q=esp(p);d=junta([ell(q,(0,1.720,-.014),(.0750,.086,.099)),(ell(q,(0,1.654,.026),(.0528,.086,.066)),.05),(ell(q,(.049,1.669,.046),(.021,.016,.026)),.036),(ell(q,(.0385,1.618,.022),(.0175,.026,.034)),.045),(ell(q,(0,1.583,.074),(.0220,.0185,.020)),.034),
+def cabeza_cris(p):
+    p=baja(p,MOLDE,[1.540,1.556,1.604,1.626,1.641,1.653,1.683,1.700])
+    #   # mandíbula cuadrada, mentón fuerte, pómulo alto y nariz recta
+    q=esp(p);d=junta([ell(q,(0,1.720,-.014),(.0750,.086,.099)),(ell(q,(0,1.654,.026),(.0500,.086,.066)),.05),(ell(q,(.049,1.669,.046),(.021,.016,.026)),.036),(ell(q,(.0385,1.618,.022),(.0175,.026,.034)),.045),(ell(q,(0,1.583,.074),(.0220,.0185,.020)),.034),
       (cono(q,(.046,1.7070,.0745),(.010,1.7030,.0890),.0095,.0100),.016)],.04)
     d=resta(d,ell(q,(.0315,1.688,.109),(.0215,.0142,.027)),.018)
     d=u(d,cono(q,(0,1.702,.086),(0,1.6640,.1155),.0070,.0086),.012);d=u(d,ell(q,(0,1.6630,.1120),(.0092,.0080,.0095)),.008);d=u(d,ell(q,(.0118,1.6610,.0980),(.0070,.0068,.0100)),.008);d=resta(d,ell(q,(.0068,1.6545,.105),(.0038,.003,.006)),.004)
     d=u(d,ell(q,(0,1.6355,.0890),(.0245,.0054,.0102)),.007);d=u(d,ell(q,(0,1.6258,.0875),(.0200,.0064,.0112)),.007);d=resta(d,cono(q,(0,1.6305,.1015),(.022,1.6315,.090),.0011,.0010),.004)
     d=u(d,ell(q,(.0312,1.6880,.0705),(.0174,.0168,.0166)),.002);o=ell(q,(.0785,1.681,-.014),(.0092,.028,.0165));o=resta(o,ell(q,(.0870,1.685,-.010),(.0065,.017,.009)),.006);d=u(d,o,.008)
     return u(d,cono(q,(0,1.44,-.022),(0,1.60,-.006),.053,.046),.03)
-def cabeza_garna(p):   # joven: cara larga y fina, nariz redondeada, labios gruesos, orejas algo salidas
+def cabeza_garna(p):
+    p=baja(p,MOLDE,[1.540,1.556,1.609,1.632,1.646,1.658,1.683,1.700])
+    #   # joven: cara larga y fina, nariz redondeada, labios gruesos, orejas algo salidas
     q=esp(p);d=junta([ell(q,(0,1.720,-.014),(.0735,.086,.098)),(ell(q,(0,1.650,.026),(.0500,.088,.065)),.05),(ell(q,(.046,1.664,.046),(.020,.020,.026)),.035),(ell(q,(.0325,1.614,.018),(.0165,.027,.032)),.035),(ell(q,(0,1.582,.072),(.0190,.0180,.019)),.032),
       (cono(q,(.046,1.7070,.0735),(.010,1.7030,.0870),.0085,.0090),.018)],.04)
     d=resta(d,ell(q,(.0310,1.688,.109),(.0215,.0150,.027)),.018)
@@ -71,11 +79,14 @@ def cabeza_garna(p):   # joven: cara larga y fina, nariz redondeada, labios grue
     d=u(d,ell(q,(0,1.6358,.0895),(.0225,.0070,.0112)),.007);d=u(d,ell(q,(0,1.6240,.0880),(.0195,.0080,.0120)),.007);d=resta(d,cono(q,(0,1.6305,.1025),(.021,1.6315,.091),.0011,.0010),.004)
     d=u(d,ell(q,(.0310,1.6880,.0705),(.0174,.0170,.0166)),.002);o=ell(q,(.0800,1.682,-.012),(.0100,.030,.0175));o=resta(o,ell(q,(.0890,1.686,-.008),(.0070,.018,.0095)),.006);d=u(d,o,.008)
     return u(d,cono(q,(0,1.44,-.022),(0,1.60,-.006),.050,.044),.03)
-def pelo_garna(p):   # costados cortos y arriba ondulado y despeinado
-    x,y,z=p[...,0],p[...,1],p[...,2];b=pelo_base(p,.0032,1.646,1.772,1.692);ax=np.abs(x)
-    t=junta([ell(p,(.0,1.766,.036),(.064,.055,.053)),(ell(p,(0,1.762,-.018),(.0745,.058,.073)),.02),(ell(p,(0,1.750,-.066),(.062,.054,.043)),.02)],.02)
-    X=x+.010*np.sin(y*90+z*40);Z=z+.010*np.sin(x*80+y*50);r=np.sin(X*150+1)*np.sin(Z*135)+.55*np.sin(X*265+Z*90)*np.sin(y*210+Z*160);t=t-(.25+.75*ss(y,1.755,1.785))*(.0062*r+.002)
-    fr=1.7475+.0040*np.sin(x*170)-.018*ss(ax,.054,.078);return u(b,inter(t,np.where(z>.0,fr-y,1.744-.22*np.maximum(0,-z)-y),.006),.005)
+def pelo_garna(p):   # 2022: castaño oscuro, mechones ondulados que caen sobre la frente y las sienes; abajo, corto
+    b=pelo_base(p,.0032,1.646,1.772,1.692);d=u(b,inter(ell(p,(0,1.737,-.014),(.0800,.0790,.1010)),1.757-p[...,1],.006),.006)
+    def pt(an,y,k):r=np.sqrt(max(.02,1-((y-1.722)/.093)**2))*k;return V(np.cos(an)*.0785*r,y,np.sin(an)*.1015*r-.014)
+    for i in range(62):   # mechones: gruesos en la raíz, en punta y desparejos al final
+        an=2*np.pi*i/62+rng.normal(0,.07);f=np.sin(an);g=rng.choice([-1,1],p=[.35,.65])*(.10+.22*rng.random());k=1.03+.09*rng.random();gr=.5+.5*np.sin(an*7+1.3)
+        fin=(1.713+.030*gr+.008*rng.random() if f>.45 else 1.722+.022*rng.random() if f>-.2 else 1.708+.03*rng.random());h=1.803+.013*rng.random()
+        a,m,n,e=pt(an-g*1.3,h-.004,k*.98),pt(an-g*.4,1.786,k+.045),pt(an+g*.55,1.757,k+.035),pt(an+g*.1,fin,k+.015);d=u(d,cono(p,a,m,.0105,.0135),.004);d=u(d,cono(p,m,n,.0130,.0092),.003);d=u(d,cono(p,n,e,.0090,.0012),.002)
+    return d-.0010*np.sin(p[...,0]*430+p[...,1]*160)*np.sin(p[...,2]*400+p[...,1]*120)
 def cabeza_nino(p):
     q=esp(p);d=junta([ell(q,(0,1.716,-.010),(.080,.088,.100)),(ell(q,(0,1.655,.026),(.064,.068,.064)),.05),(ell(q,(.036,1.646,.052),(.030,.026,.028)),.03),(ell(q,(0,1.604,.062),(.020,.015,.018)),.03),(cono(q,(.046,1.7085,.072),(.012,1.703,.084),.0080,.0085),.02)],.04)
     d=resta(d,ell(q,(.0325,1.688,.108),(.024,.018,.026)),.018);d=u(d,cono(q,(0,1.690,.084),(0,1.6640,.1025),.0060,.0095),.018);d=u(d,ell(q,(.0105,1.6615,.093),(.0066,.0062,.0085)),.010)
@@ -95,8 +106,8 @@ def pelo_messi(p):   # costados cortos y copete con volumen; las hebras van haci
     return u(b,inter(t,np.where(z>.0,fr-y,1.744-.22*np.maximum(0,-z)-y),.008),.006)
 def pelo_cris(p):   # costados muy cortos y arriba corto, firme, peinado con gel hacia adelante y arriba
     x,y,z=p[...,0],p[...,1],p[...,2];b=pelo_base(p,.0030,1.646,1.772,1.692);ax=np.abs(x)
-    t=junta([ell(p,(.0,1.762,.040),(.062,.054,.050)),(ell(p,(0,1.756,-.018),(.0735,.056,.072)),.02),(ell(p,(0,1.746,-.066),(.060,.052,.042)),.02)],.02);w=x-.25*z;a=np.abs(np.sin(w*120+.8*np.sin(z*40)));c=np.abs(np.sin(w*290+z*50))
-    t=t+(.3+.7*ss(y,1.755,1.785))*(.0085*(1-a)**1.4+.0032*(1-c))-.005*np.sin(z*95+w*60)*ss(y,1.775,1.80);fr=1.7465+.0075*np.exp(-((ax-.047)/.012)**2)-.018*ss(ax,.054,.078)
+    t=junta([ell(p,(.0,1.762,.040),(.062,.054,.050)),(ell(p,(0,1.756,-.018),(.0735,.056,.072)),.02),(ell(p,(0,1.746,-.066),(.060,.052,.042)),.02)],.02);w=x-.25*z;X=x+.007*np.sin(z*110+y*60);Z=z+.007*np.sin(x*120);a=np.abs(np.sin(X*190+.8*np.sin(Z*90)))*.6+.4*np.abs(np.sin(Z*150+X*60));c=np.abs(np.sin(X*330+Z*210))
+    t=t+(.3+.7*ss(y,1.755,1.785))*(.0125*(1-a)**1.3+.0045*(1-c))-.005*np.sin(z*95+w*60)*ss(y,1.775,1.80);fr=1.7560+.0022*np.sin(x*260)+.0014*np.sin(x*610+1)+.0050*np.exp(-((ax-.047)/.012)**2)-.018*ss(ax,.054,.078)
     return u(b,inter(t,np.where(z>.0,fr-y,1.744-.22*np.maximum(0,-z)-y),.007),.006)
 def pelo_nino(p):   # flequillo largo que cae sobre la frente y las orejas
     d=pelo_base(p,.0085,1.632,1.748,1.690)
@@ -114,6 +125,14 @@ def pelo_punta(p):
         a_=i*2.4;r=.078*np.sqrt((i+.5)/40);x,z=r*np.cos(a_),r*1.2*np.sin(a_)-.012;y=1.722+.088*np.sqrt(max(0,1-(x/.088)**2-((z+.012)/.110)**2));a=V(x,y-.006,z);b=a+V(x*.30,.032,z*.22+.008);d=u(d,cono(p,a,b,.0150,.0045),.008)
     return d
 # ---------- ropa ----------
+def solapa(p):   # cuello polo con dos puntas
+    q=esp(p);x,y,z=q[...,0],q[...,1],q[...,2]
+    d=junta([ell(q,(0,1.295,-.006),(.178,.185,.130)),(ell(q,(.080,1.335,.074),(.086,.064,.040)),.05),(cono(q,(0,1.495,-.03),(.165,1.435,-.018),.054,.052),.05),(cono(q,(0,1.44,-.004),(0,1.535,.004),.092,.068),.03)],.06)-.0075
+    L=[(.004,1.404),(.074,1.372),(.106,1.452),(.112,1.60)];f=np.full(x.shape,-1.)
+    for (a,b),(c,e) in zip(L,L[1:]):
+        n=V(e-b,-(c-a));n/=np.linalg.norm(n);f=np.maximum(f,(x-a)*n[0]+(y-b)*n[1])
+    f=np.where(z>-.01,f,np.maximum(f,1.462-y));d=inter(d,f,.004);d=inter(d,y-1.530,.004);d=resta(d,np.where(z>.0,(1.418+2.0*x-y)*.447,.05),.004)
+    d=resta(d,cono(q,(0,1.44,.0),(0,1.62,.010),.066,.076),.005);return resta(d,ell(q,(0,1.462,.085),(.034,.046,.06)),.005)
 def arruga(p,s=1):
     x,y,z=p[...,0],p[...,1],p[...,2];w=np.sin(72*(y+.42*np.abs(x))+9*z+1.7*np.sin(21*x+5*z))+.6*np.sin(47*(y-.55*np.abs(x))-14*z+2*np.sin(17*y));return .0026*s*w
 def camiseta(p):
@@ -138,7 +157,7 @@ def pesos(p,pieza):
     n=len(p);W=np.zeros((n,17));q=esp(p);y=p[:,1];izq=p[:,0]>0
     if pieza.startswith(('cabeza','pelo')):
         k=ss(y,1.50,1.585) if pieza.startswith('cabeza') else np.ones(n);W[:,4]=k;W[:,3]=1-k;return W
-    a=1/(1+np.exp(-(torso(p)-brazo(p))/.010)) if pieza in('cuerpo','camiseta') else np.zeros(n);s=(q-H)@DIR;a=np.where(q[:,0]>.10,a,0)*ss(s,-.055,.045);a=np.maximum(a,ss(s,.09,.13)*(q[:,0]>.20)*(y>.75)) if pieza in('cuerpo','camiseta') else a
+    a=1/(1+np.exp(-(torso(p)-brazo(p))/.010)) if pieza in('cuerpo','camiseta','solapa') else np.zeros(n);s=(q-H)@DIR;a=np.where(q[:,0]>.10,a,0)*ss(s,-.055,.045);a=np.maximum(a,ss(s,.09,.13)*(q[:,0]>.20)*(y>.75)) if pieza in('cuerpo','camiseta','solapa') else a
     l=ss(-y,-.99,-.86) if pieza!='camiseta' else ss(-y,-.98,-.80)*.55
     t=1-a;e1,e2=ss(s,.285-.045,.285+.045),ss(s,.54-.022,.54+.022);r1,r2=ss(-y,-.565,-.455),ss(-y,-.125,-.075);x=ss(p[:,0],-.025,.025)
     if pieza=='botin':r1=np.ones(n);r2=np.ones(n);l=np.ones(n)
@@ -147,7 +166,7 @@ def pesos(p,pieza):
     for lado,o,m in((5,11,1),(8,14,0)):
         f=(izq==bool(m));W[:,lado]=a*(1-e1)*f;W[:,lado+1]=a*e1*(1-e2)*f;W[:,lado+2]=a*e1*e2*f;g=t*l*(x if m else 1-x);W[:,o]=g*(1-r1);W[:,o+1]=g*r1*(1-r2);W[:,o+2]=g*r1*r2
     return W
-PIEZAS={'cabeza_garna':(cabeza_garna,(-.105,.105,1.47,1.825,-.135,.135),.0024),'pelo_garna':(pelo_garna,(-.115,.115,1.62,1.86,-.16,.125),.0023),'cabeza_cris':(cabeza_cris,(-.105,.105,1.47,1.825,-.135,.135),.0024),'pelo_cris':(pelo_cris,(-.115,.115,1.62,1.86,-.16,.125),.0023),'cuerpo':(cuerpo,(-.70,.70,.05,1.60,-.17,.17),.0072),'cabeza':(cabeza,(-.105,.105,1.47,1.825,-.135,.135),.0024),'cabeza_messi':(cabeza_messi,(-.105,.105,1.47,1.825,-.135,.135),.0024),'cabeza_nino':(cabeza_nino,(-.105,.105,1.47,1.825,-.135,.135),.0026),'pelo_nino':(pelo_nino,(-.12,.125,1.60,1.86,-.15,.125),.0032),'camiseta':(camiseta,(-.46,.46,.85,1.58,-.19,.19),.0070),'pantalon':(pantalon,(-.26,.26,.59,1.05,-.17,.17),.0070),
+PIEZAS={'solapa':(solapa,(-.13,.13,1.35,1.55,-.13,.16),.0030),'cabeza_garna':(cabeza_garna,(-.105,.105,1.47,1.825,-.135,.135),.0024),'pelo_garna':(pelo_garna,(-.115,.115,1.62,1.86,-.16,.125),.0023),'cabeza_cris':(cabeza_cris,(-.105,.105,1.47,1.825,-.135,.135),.0024),'pelo_cris':(pelo_cris,(-.115,.115,1.62,1.86,-.16,.125),.0023),'cuerpo':(cuerpo,(-.70,.70,.05,1.60,-.17,.17),.0072),'cabeza':(cabeza,(-.105,.105,1.47,1.825,-.135,.135),.0024),'cabeza_messi':(cabeza_messi,(-.105,.105,1.47,1.825,-.135,.135),.0024),'cabeza_nino':(cabeza_nino,(-.105,.105,1.47,1.825,-.135,.135),.0026),'pelo_nino':(pelo_nino,(-.12,.125,1.60,1.86,-.15,.125),.0032),'camiseta':(camiseta,(-.46,.46,.85,1.58,-.19,.19),.0070),'pantalon':(pantalon,(-.26,.26,.59,1.05,-.17,.17),.0070),
  'media':(media,(-.18,.18,.07,.48,-.11,.10),.0056),'botin':(botin,(-.18,.18,-.01,.17,-.115,.19),.0048),'pelo_messi':(pelo_messi,(-.115,.125,1.62,1.87,-.16,.125),.0023),'pelo_corto':(pelo_corto,(-.10,.10,1.62,1.835,-.13,.10),.0036),'pelo_rulos':(pelo_rulos,(-.11,.11,1.62,1.845,-.14,.11),.0032),'pelo_punta':(pelo_punta,(-.12,.12,1.62,1.88,-.15,.13),.0034)}
 def hacer(a):
     n,out=a;f,(x0,x1,y0,y1,z0,z1),h=PIEZAS[n];ax=[np.arange(l,r+h,h) for l,r in((x0,x1),(y0,y1),(z0,z1))];p=np.stack(np.meshgrid(*ax,indexing='ij'),-1);global rng;rng=np.random.default_rng(4);d=f(p)
