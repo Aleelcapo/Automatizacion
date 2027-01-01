@@ -10,7 +10,7 @@ const E=new T.Scene;luz(E,'#ffe9c8',3.3,[4.5,5.2,5],'#8fa6ff','#5a3a52',1.35);
 const plata=(o='')=>M.pintura(`float a=atan(vR.x,vR.z);float q=.5+.5*sin(a*3.+1.2);col=mix(vec3(.30,.34,.44),vec3(.93,.95,1.),smoothstep(.36,.40,q));col=mix(col,vec3(.58,.64,.76),step(.74,q)*step(q,.80));${o}`,{},{trazo:0}),copa=new T.Group;
 const pf=[[0,0],[.085,0],[.088,.030],[.060,.045],[.030,.075],[.024,.115],[.045,.140],[.080,.175],[.108,.235],[.120,.310],[.122,.375],[.134,.392],[.128,.400],[.112,.390],[0,.385]].map(p=>new T.Vector2(...p));copa.add(M.malla(new T.LatheGeometry(pf,64),plata('if(vR.y<.032)col=vec3(.08,.07,.11);if(abs(vR.y-.30)<.008||abs(vR.y-.345)<.004)col=vec3(.80,.55,.14);')));
 for(const s of[-1,1]){const c=new T.CatmullRomCurve3([[.108,.365],[.165,.392],[.205,.345],[.195,.265],[.150,.205],[.088,.190]].map(([x,y])=>new T.Vector3(x*s,y,0)));copa.add(M.malla(new T.TubeGeometry(c,40,.0125,12),plata()))}
-const a=M.jugador({...CRIS,...CINE,cab:[1.13,1.08,1.10],escala:1.05}),b=M.jugador({...GARNA,...CINE,escala:1.02});E.add(a.g,b.g,copa);copa.position.set(0,1.0,.36);copa.scale.setScalar(1.08);
+const a=M.jugador({...CRIS,...CINE,cab:[1.13,1.08,1.10],escala:1.05}),b=M.jugador({...GARNA,...CINE,escala:1.02});E.add(a.g,b.g,copa);copa.position.set(0,1.0,.36);copa.scale.setScalar(1.08);copa.traverse(o=>o.castShadow=false);
 // banco de suplentes
 const B=new T.Scene;B.background=new T.Color('#04070f');B.fog=new T.Fog('#04070f',5,15);const kB=luz(B,'#cfe0ff',3.3,[3.0,4.6,4.2],'#6f8fd8','#1a2036',1.15);
 const h=M.jugador({...GARNA,...CINE,capa:0,pelo:'#3a2a1e',hebras:'#d9b365',puntas:'#b98d4c',bozo:.30,sombra:.16,kit:{c1:'#5c1230',cuello:'#8fc4e8',pant:'#e8e6ee',franja:'#8fc4e8',media:'#8fc4e8',num:'#fff'}});B.add(h.g);
