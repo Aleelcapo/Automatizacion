@@ -17,6 +17,7 @@ const ancho = (() => { let c: CanvasRenderingContext2D | null = null; return (l:
 /** tira de papel con los bordes cortados a mano */
 const tira = (w: number, h: number, id: string) => { const n = Math.max(4, Math.round(w / 90)), q: string[] = []; for (let i = 0; i <= n; i++) q.push(`${-w / 2 + w * i / n} ${-h / 2 + rnd(id + 'a' + i, -6, 6)}`); for (let i = n; i >= 0; i--) q.push(`${-w / 2 + w * i / n + (i === n ? 12 : i === 0 ? -10 : 0)} ${h / 2 + rnd(id + 'b' + i, -6, 6)}`); return `M${q.join('L')}Z`; };
 type M = {x?: number; y?: number; r?: number; s?: number; o?: number; c?: string};
+const resorteo = (q: number) => q < .5 ? 0 : 1 - Math.exp(-(q - .5) * 9) * Math.cos((q - .5) * 22);
 type Gesto = {g?: string; l?: (n: number, largo: number, renglon: number, total: number) => M; linea?: string; flecha?: number; sinLinea?: boolean};
 const sal = (u: number) => 1 - (1 - Math.min(1, Math.max(0, u))) ** 3;
 /** cada palabra hace lo que dice. q = segundos desde que entra, d = cuánto dura */
@@ -158,6 +159,26 @@ const gesto = (t: string, q: number, T: number, d: number): Gesto => {
     case '1. LLAMA': return {g: `rotate(${Math.sin(T * 44) * 4 * (Math.sin(T * 7) > 0 ? 1 : 0)})`, linea: '#45e39b'};
     case 'DESDE\nTIERRA FIRME': return {g: `translate(0 ${lerp(200, 0, sal(q / .26))})`, linea: '#45e39b'};
     case 'RESPIRA': { const u = .5 - .5 * Math.cos(q * 4.4); return {linea: '#45e39b', g: `scale(${1 + .09 * u})`, l: (n, N) => ({x: (n - (N - 1) / 2) * 7 * u})}; }
+    // helicóptero
+    case 'SIN\nMOTOR': { const u = Math.sin(T * 31) * Math.sin(T * 17) > .35 && q < 1 ? .35 : 1; return {l: n => ({o: n > 3 ? u : 1, y: n > 3 ? 14 * lin(q, .6, 1.4) : 0, r: n === 6 ? 14 * lin(q, .7, 1.2) : 0}), linea: '#ff5a4a'}; }
+    case 'PLANEA': return {l: (n, N) => ({y: -26 + n * 10 + Math.sin(T * 2.4 - n * .5) * 7, r: 6}), sinLinea: true};
+    case 'TAMBIÉN\nPUEDE': return {linea: '#45e39b'};
+    case 'SI REACCIONAS\nYA': { const u = sal((q - .35) / .15); return {linea: '#ffd23c', l: (n, N, r) => r ? {s: lerp(.2, 1.25, u), c: '#ffd23c'} : {}}; }
+    case 'BAJAR LA\nPALANCA': { const u = resorteo(q); return {linea: '#45e39b', l: (n, N, r) => r ? {y: lerp(-34, 6, u)} : {}}; }
+    case 'ÁNGULO': { const a = lerp(-20, 0, lin(q, .2, 1.1)); return {g: `rotate(${a})`, linea: '#ffd23c'}; }
+    case 'NO SE\nFRENAN': case 'GIRAN\nSOLAS': return {linea: '#45e39b', l: (n, N, r) => r ? {r: Math.sin(Math.min(1, q * 1.4) * Math.PI) * -24 * Math.sin(T * 10 - n), x: Math.sin(T * 9 - n * .8) * 4} : {}};
+    case 'AIRE DE\nABAJO': return {linea: '#ffd23c', l: n => ({y: 40 * (1 - sal((q - n * .03) / .2)) - Math.abs(Math.sin(T * 5 - n * .6)) * 13})};
+    case 'CON TU\nPROPIA CAÍDA': { const u = lin(q, .5, d); return {l: (n, N, r) => r ? {y: 26 * u * (n / 11), r: 4 * u} : {}, linea: '#45e39b'}; }
+    case 'LUGAR\nPLANO': return {linea: '#45e39b', g: `scale(1 ${lerp(1.5, 1, sal(q / .25))})`};
+    case 'UN SOLO\nNÚMERO': return {linea: '#ffd23c', g: `scale(${1 + .06 * Math.exp(-((q * 1.6) % 1) * 5)})`};
+    case 'VUELTAS\nDEL ROTOR': return {linea: '#45e39b', l: (n, N, r) => r ? {} : {r: 360 * (1 - lin(q, n * .04, n * .04 + .4)) ** 3, y: Math.sin(T * 8 - n * .9) * 6}};
+    case 'TIRAR HACIA\nARRIBA': { const u = lin(q, .1, .7); return {linea: '#ff5a4a', l: (n, N, r) => r ? {y: lerp(30, -8, u), c: '#ff9a8c'} : {}}; }
+    case 'SE FRENAN': { const v = 1 - lin(q, 0, 1.1); return {linea: '#ff5a4a', l: n => ({x: Math.sin(T * 26 - n * .9) * 16 * v, c: '#ff9a8c'}), g: `skewX(${-16 * v})`}; }
+    case 'NO HAY\nVUELTA ATRÁS': { const u = lin(q, .5, d); return {l: n => ({y: 70 * u * u + n % 3 * 7 * u, r: (n % 2 ? 9 : -9) * u, c: '#ff9a8c'}), sinLinea: true}; }
+    case 'LEVANTAR\nLA NARIZ': return {linea: '#45e39b', g: `rotate(${-9 * sal((q - .15) / .3)})`};
+    case 'AHORA SÍ:\nSUBIR': { const u = lin(q, .4, 1.1); return {linea: '#45e39b', l: (n, N, r) => r ? {y: lerp(26, -6, u), s: 1 + .1 * u, c: '#8ff0c0'} : {}}; }
+    case 'ÚLTIMA\nENERGÍA': { const u = lin(q, .3, d); return {linea: '#ffd23c', l: (n, N, r) => r ? {o: n / N < 1 - u * .8 ? 1 : .4, c: n / N < 1 - u * .8 ? '#ffe27a' : '#fff'} : {}}; }
+    case '¿BAJARÍAS\nLA PALANCA?': return {linea: '#45e39b', l: (n, N, r) => r ? {y: 9 * Math.sin(T * 3 - n * .3)} : {}};
   }
   return {};
 };

@@ -2,6 +2,8 @@
 import pathlib
 from lib import *
 def gota(f=700): q = T(.16); return np.sin(2 * np.pi * np.cumsum(f * (1 + 5 * q)) / SR) * np.exp(-q * 26)
+def llamarada(d=1.4): q = T(d); return (lp(noise(d), 700) * 2.6 + bp(noise(d), 700, 2600) * .5) * np.minimum(1, q / .09) * np.exp(-q * 2.4)
+def golpef(f=520): q = T(1.1); return sum(np.sin(2 * np.pi * f * h * q) * np.exp(-q * (4 + h * 2.2)) / h ** .6 for h in (1, 2.31, 3.74, 5.2)) * env(len(q), .002, .1) * .4
 def base(x, g):
     s = (pathlib.Path(__file__).parent / f"mezcla_{x}.py").read_text(); exec(s[:s.rindex("P.cierra()")], g); g["P"].nombre = x + "_3d"
 def cortes(P, l, v=.30):
