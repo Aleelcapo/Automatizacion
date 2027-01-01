@@ -1,11 +1,15 @@
-"""Música y efectos del gancho de Garnacho, todavía sin voz. Uso: python3 sonido_gancho.py salida.wav"""
+"""Música y efectos del gancho de Garnacho, todavía sin voz. Uso: python3 sonido_gancho.py salida.wav musica.wav"""
 import os,sys,wave;sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','nacido_como'));os.environ['NARRACION']='narracion_messi.js'
 import numpy as np,sonido_base as B
 B.D=10.8;B.n=int(B.D*B.SR);B.mus=np.zeros((B.n,2),'f4');B.fx=np.zeros((B.n,2),'f4');B.INS=[];B.INI=0
 from sonido_futbol import *
-sal=sys.argv[1];w=wave.open(sal+'.mudo.wav','wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes(np.zeros(SR,'<i2').tobytes());w.close();sys.argv=[sys.argv[0],sal+'.mudo.wav',sal]
+sal=sys.argv[1];MUS=sys.argv[2];w=wave.open(sal+'.mudo.wav','wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes(np.zeros(SR,'<i2').tobytes());w.close();sys.argv=[sys.argv[0],sal+'.mudo.wav',sal]
 Am,F,C,G=(33,45,52,60),(41,48,57,60),(36,48,55,64),(43,50,59,62)
-sec(0,6.1,[C,G],.038,'pulso',.11);sec(6.1,7.9,[Am],.024);sec(7.9,10.8,[Am,F],.034,'lenta',.11)
+# música de tribuna (musica_futbol.py): tema grande con las fotos, parte tensa cuando se apaga
+def musica(f,desde,a,b,v):
+    w=wave.open(f);r=w.getframerate();w.setpos(int(desde*r));d=np.frombuffer(w.readframes(int((b-a)*r)),'<i2').reshape(-1,2)/32768;k=int((b-a)*SR);x=np.linspace(0,len(d)-1,k);e=np.minimum(np.arange(k)/(.02*SR),1)*np.minimum((k-np.arange(k))/(.12*SR),1);i=int(a*SR)
+    for c in(0,1):y=np.interp(x,np.arange(len(d)),d[:,c])*e*v;B.mus[i:i+k,c]+=y[:len(B.mus)-i]
+CO=4*60/124;musica(MUS,40*CO,0,6.1,.8);musica(MUS,24*CO,6.15,10.8,1.25)
 tribuna(0,6.1,.10)
 def marcador(a,b,v=.13):
     t=a
