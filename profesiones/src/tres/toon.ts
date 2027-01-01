@@ -9,7 +9,7 @@ const VERT = `#include <common>
 varying vec3 vN,vP,vR,vRN;varying vec2 vU;varying float vD;uniform float boca;
 void main(){vR=position;vRN=normal;vU=uv;vec3 transformed=position;
 #ifdef CARA
-transformed.y-=boca*.034*smoothstep(1.650,1.618,position.y)*smoothstep(-.01,.06,position.z)*step(1.52,position.y);
+transformed.y-=boca*.025*smoothstep(1.627,1.604,position.y)*smoothstep(-.01,.06,position.z)*step(1.52,position.y);
 #endif
 vec3 objectNormal=normal;
 #include <skinbase_vertex>
@@ -30,6 +30,7 @@ if(tipo==1){float s=(x-.19)*.7071-(vR.y-1.43)*.7071;bool br=x>.24||(x>.2&&vR.y>1
  if(vR.z>0.&&vR.y<.99&&vR.y>.84&&x>.062&&x<.165){float d=min(min(x-.062,.165-x),min(vR.y-.84,.99-vR.y));ink=max(ink,1.-smoothstep(.002,.0045,d));ink=max(ink,li(vR.y-.955,.004));}}else{ref=1.-step(.024,abs(s-.36));ink=max(ink,li(s-.485,.004));}}
 if(tipo==2){float s=(x-.19)*.7071-(vR.y-1.43)*.7071;bool br=x>.24||(x>.2&&vR.y>1.15&&vR.y<1.4);if(!br){if(vR.y>1.335+.04*x)b=color2;ink=li(vR.y-1.335-.04*x,.004);ink=max(ink,li(vR.x,.005)*step(0.,vR.z));ref=1.-step(.020,abs(vR.y-1.13));if(vR.y<.915)b=color2;ink=max(ink,li(vR.y-.915,.004));}else{if(s<.02)b=color2;ink=li(s-.02,.004);ref=1.-step(.022,abs(s-.2));if(s>.475)b=color2;ink=max(ink,li(s-.475,.004));}}
 if(tipo==3){b=mix(b,color2,step(vR.y,.045));ink=li(vR.y-.045,.004);ink=max(ink,li(vR.y-.29,.004));}
+if(tipo==5){float y0=1.817+vR.z*.10;if(vR.y<y0+.030)b=color2;if(vR.z>.10&&vR.y<1.806)b=vec3(.07,.06,.08);if(vR.z>.05&&length(vec2(vR.x,vR.y-1.844)*vec2(1.,1.1))<.022)b=vec3(.95,.72,.20);ink=li(vR.y-y0-.030,.003);}
 if(tipo==4){b*=.86+.28*step(.5,fract(atan(vR.z+.01,vR.x)*7.+vR.y*2.));}
 b=mix(b,vec3(.93,.95,.90),ref);
 float r=ff(vR*escala),r2=ff(vR*escala*2.7+5.),d=dot(n,sol)+(r-.5)*.52,s1=smoothstep(-.02,.05,d-.04),s2=smoothstep(-.02,.04,d-.42),s3=smoothstep(-.02,.03,d-.93);
@@ -46,7 +47,7 @@ const VT = `#include <common>
 uniform float ancho,atras,alto,boca;varying float vD;
 void main(){vec3 transformed=position;vec3 objectNormal=normal;
 #ifdef CARA
-transformed.y-=boca*.034*smoothstep(1.650,1.618,position.y)*smoothstep(-.01,.06,position.z)*step(1.52,position.y);
+transformed.y-=boca*.025*smoothstep(1.627,1.604,position.y)*smoothstep(-.01,.06,position.z)*step(1.52,position.y);
 #endif
 #include <skinbase_vertex>
 #include <skinnormal_vertex>
