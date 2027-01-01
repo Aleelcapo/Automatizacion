@@ -137,6 +137,27 @@ const gesto = (t: string, q: number, T: number, d: number): Gesto => {
     case 'CIERRA': { const u = 1 - (1 - lin(q, 0, .55)) ** 2, b = q > .55 ? Math.exp(-(q - .55) * 10) : 0; return {l: (n, N) => ({x: (n < N / 2 ? -1 : 1) * (150 * (1 - u) + 10 * b)}), linea: '#ffd23c'}; }
     case 'LLAMA': return {g: `rotate(${Math.sin(T * 44) * 4 * (Math.sin(T * 7) > 0 ? 1 : 0)})`, linea: '#45e39b'};
     case '¿TIENES UNA\nTAPA CERCA?': return {linea: '#ffd23c'};
+    // salvavidas
+    case 'SE AHOGA': { const u = .5 + .5 * Math.sin(q * 3.6); return {l: n => ({y: 46 * u + Math.sin(T * 4 - n * .7) * 6, o: 1 - .45 * u, c: `rgb(${Math.round(255 - 90 * u)},${Math.round(255 - 20 * u)},255)`})}; }
+    case 'DARTE\nCUENTA': { const u = sal(q / .2); return {g: `scale(${lerp(1.5, 1, u)})`, linea: '#ffd23c'}; }
+    case '¡AYUDA!': return {linea: '#ffd23c', l: n => ({r: Math.sin(T * 13 + n * 1.2) * 13, y: -Math.abs(Math.sin(T * 9 + n)) * 18})};
+    case 'ASÍ NO ES': return {g: `rotate(${Math.sin(q * 22) * 5 * Math.exp(-q * 2)})`, linea: '#ff5a4a'};
+    case 'NO GRITA': { const u = lin(q, .1, .7); return {linea: '#7fdcf0', g: `scale(${lerp(1.1, .8, u)})`, l: n => ({o: n > 2 ? lerp(1, .55, u) : 1})}; }
+    case 'NO AGITA\nLOS BRAZOS': { const u = Math.max(0, 1 - q / .45); return {linea: '#7fdcf0', l: n => ({r: Math.sin(T * 30 + n) * 16 * u})}; }
+    case 'SIN AIRE\nPARA GRITAR': { const u = .5 + .5 * Math.sin(q * 3.4); return {linea: '#ff5a4a', l: (n, N) => ({x: -(n - (N - 1) / 2) * 5 * u, y: 8 * u, c: '#ffb0a6'})}; }
+    case '20 A 60\nSEGUNDOS': { const s = Math.floor(q * 2), b = Math.exp(-((q * 2) % 1) * 5); return {linea: '#ff5a4a', g: `scale(${1 + .05 * b})`, l: n => n < 5 ? {c: b > .4 ? '#ff7868' : '#fff'} : {y: s % 2 === n % 2 ? -6 * b : 0}}; }
+    case '1. AVISAR': return {linea: '#ffd23c', l: (n, N) => ({x: Math.sin(T * 50 + n) * 3 * (q < .6 ? 1 : 0), s: 1 + .10 * Math.max(0, Math.sin(q * 14 - n * .5)) * (q < .8 ? 1 : 0)})};
+    case '2. CON\nFLOTADOR': case '2. ALGO QUE\nFLOTE': return {linea: '#45e39b', l: n => ({y: Math.sin(T * 3.4 - n * .55) * 13, r: Math.cos(T * 3.4 - n * .55) * 4})};
+    case 'TU ESCUDO': { const u = sal(q / .22); return {linea: '#45e39b', g: `scale(${lerp(1.7, 1, u)})`}; }
+    case 'FRENA\nANTES': { const u = 1 - (1 - lin(q, 0, .35)) ** 4; return {linea: '#ffd23c', g: `translate(${lerp(-700, 0, u)} 0) skewX(${14 * Math.exp(-Math.max(0, q - .25) * 7) * (q > .2 ? 1 : 0)})`}; }
+    case '¿Y\nABRAZARLO?': { const u = .5 + .5 * Math.sin(q * 5); return {linea: '#ffd23c', l: (n, N, r) => r ? {x: -(n - (N - 1) / 2) * 6 * u} : {}}; }
+    case 'SE AFERRA': { const u = sal((q - .25) / .15); return {linea: '#ff5a4a', l: (n, N) => ({x: -(n - (N - 1) / 2) * 13 * u + Math.sin(T * 40 + n) * 2 * u, c: u > .5 ? '#ff9a8c' : '#fff'})}; }
+    case 'TE HUNDE': { const u = lin(q, .15, d); return {sinLinea: true, l: n => ({y: 130 * u * u, r: (n % 2 ? 7 : -7) * u, c: `rgb(${Math.round(255 - 110 * u)},${Math.round(255 - 50 * u)},255)`})}; }
+    case 'MANOS\nVACÍAS': return {linea: '#ff5a4a', l: (n, N, r) => r ? {o: .45 + .55 * Math.abs(Math.cos(q * 3)), c: '#ff9a8c'} : {}};
+    case 'DOS\nVÍCTIMAS': return {linea: '#ff5a4a', g: `scale(${1 + .10 * Math.exp(-Math.max(0, q - .0) * 6) + .10 * (q > .5 ? Math.exp(-(q - .5) * 6) : 0)})`, l: () => ({c: '#ff9a8c'})};
+    case '1. LLAMA': return {g: `rotate(${Math.sin(T * 44) * 4 * (Math.sin(T * 7) > 0 ? 1 : 0)})`, linea: '#45e39b'};
+    case 'DESDE\nTIERRA FIRME': return {g: `translate(0 ${lerp(200, 0, sal(q / .26))})`, linea: '#45e39b'};
+    case 'RESPIRA': { const u = .5 - .5 * Math.cos(q * 4.4); return {linea: '#45e39b', g: `scale(${1 + .09 * u})`, l: (n, N) => ({x: (n - (N - 1) / 2) * 7 * u})}; }
   }
   return {};
 };
