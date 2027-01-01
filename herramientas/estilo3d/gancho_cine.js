@@ -52,10 +52,10 @@ const PL=[
  const sal=ease(seg(t,TN.duda,TN.duda+.45)),cen=ease(seg(t,TN.duda,TN.duda+.7));
  recuadro(t,TN.cris,'cris',mix(282,-420,sal),mix(338,180,sal),-.055-.4*sal,1,0,0,['Cristiano','Ronaldo'],'#1d1a26',TN.crisN,.95);
  recuadro(t,TN.suc,'garna',mix(798,540,cen),mix(346,352,cen),mix(.05,-.02,cen),mix(1,1.12,cen),1-d,f,['“su sucesor”'],'#c3202c',TN.sucN,.70);
- R.destello(.45*(d>0?1-d:0));R.titulo(t,[['ALEJANDRO',100,'#fff',TN.ve+.04],['GARNACHO',150,'#ffd76a',TN.garna]],1540,TN.duda-.1);R.titulo(t,[['O ESO',118,'#fff',TN.duda],['DECÍAN TODOS',130,'#ffd76a',TN.decian]],1560)}],
+ R.destello(.45*(d>0?1-d:0))}],
 [TN.hoy,(t,u)=>{const k=ease(cl(u/3.2)),al=sm(t,TN.paso+.35,TN.paso+1.0);h.g.position.set(0,0,0);h.g.rotation.y=.10;h.posar({...M.PARADO,p:[0,-.395,-.02],pr:[.05,0,0],cin:[.20,0,0],pec:[.22+Math.sin(t*1.6)*.010,0,0],cue:[mix(.22,-.06,al),0,0],cab:[mix(.24,-.12,al),mix(.10,-.05,al),0],mL:[.065,1.13,.43],mR:[-.065,1.11,.44],eL:[1,-.55,-.2],eR:[-1,-.55,-.2],fL:[.17,.095,.44,0,.15],fR:[-.17,.095,.40,0,-.15],kL:[.25,.2,1],kR:[-.25,.2,1]});h.cara({ceja:-.5,alza:.3,sonr:-.45,my:mix(-.7,.1,al),pest:pest(t,.95)});mira([mix(.70,.40,k),mix(1.15,1.20,k),mix(4.6,3.15,k)],[0,mix(1.05,1.13,k),0],mix(34,31,k));g.fillStyle='#04070f';g.fillRect(0,0,W,H);frente(B);
   g.save();g.globalCompositeOperation='screen';const l=g.createLinearGradient(0,0,0,1300);l.addColorStop(0,'rgba(120,165,240,.34)');l.addColorStop(1,'rgba(80,120,220,0)');g.fillStyle=l;g.filter='blur(26px)';g.beginPath();g.moveTo(W*.40,-60);g.lineTo(W*.68,-60);g.lineTo(W*1.02,1350);g.lineTo(W*.02,1350);g.fill();g.restore();for(let i=0;i<34;i++){g.globalAlpha=.10+.25*rnd(i);g.fillStyle='#cfe0ff';g.beginPath();g.arc((rnd(i+3)*W+t*14*(rnd(i)-.5)*3+W)%W,(rnd(i+5)*H+t*18)%H,1.5+2.5*rnd(i+8),0,TAU);g.fill()}g.globalAlpha=1;
-  color('#1c3f9c','#101830',.55,.26);R.titulo(t,[['¿QUÉ LE',130,'#fff',TN.que],['PASÓ?',190,'#ffd76a',TN.paso]],330)}]];
+  color('#1c3f9c','#101830',.55,.26);}]];
 window.CORTES=PL.slice(1).map(p=>p[0]);
 window.draw=t=>{uT.value=t;let i=PL.length-1;while(i&&t<PL[i][0])i--;g.globalAlpha=1;PL[i][1](t,t-PL[i][0]);
  const d=1-Math.abs(t-TN.hoy)/.26;if(d>0)cinta(t,ease(cl(d*1.6)),'HOY');
