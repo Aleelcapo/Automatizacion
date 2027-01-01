@@ -16,6 +16,41 @@ const ENF = '#ffd23c', PEL = '#ff4a42';
 const ancho = (() => { let c: CanvasRenderingContext2D | null = null; return (l: string, f: string, e = 0) => { c ??= document.createElement('canvas').getContext('2d')!; c.font = f; return c.measureText(l).width + e * l.length; }; })();
 /** tira de papel con los bordes cortados a mano */
 const tira = (w: number, h: number, id: string) => { const n = Math.max(4, Math.round(w / 90)), q: string[] = []; for (let i = 0; i <= n; i++) q.push(`${-w / 2 + w * i / n} ${-h / 2 + rnd(id + 'a' + i, -6, 6)}`); for (let i = n; i >= 0; i--) q.push(`${-w / 2 + w * i / n + (i === n ? 12 : i === 0 ? -10 : 0)} ${h / 2 + rnd(id + 'b' + i, -6, 6)}`); return `M${q.join('L')}Z`; };
+type M = {x?: number; y?: number; r?: number; s?: number; o?: number; c?: string};
+type Gesto = {g?: string; l?: (n: number, largo: number, renglon: number, total: number) => M; linea?: string; flecha?: number; sinLinea?: boolean};
+const sal = (u: number) => 1 - (1 - Math.min(1, Math.max(0, u))) ** 3;
+/** cada palabra hace lo que dice. q = segundos desde que entra, d = cuánto dura */
+const gesto = (t: string, q: number, T: number, d: number): Gesto => {
+  const flota = (n: number): M => ({y: Math.sin(T * 4.2 - n * .75) * 13 * sal(q / .3), r: Math.cos(T * 4.2 - n * .75) * 5}), cae = (u: number) => 1 - resorte(u, 0, 9, 16);
+  switch (t) {
+    case '¿QUÉ HACES?': case 'DOS EN\nEL AGUA': return {l: n => flota(n)};
+    case 'NO SE\nDETIENE': return {g: `translate(${lerp(-26, 26, q / d)} 0)`, l: (n, N, i) => i ? {x: n * 5 * q, r: 0} : {}};
+    case 'UN PUNTO': return {g: `scale(${lerp(1.16, .74, sal(q / d * 1.1))})`};
+    case 'cuenta': { const u = lin(q, 0, 2); return {g: `scale(${1 + .1 * Math.abs(Math.sin(q * Math.PI * 2.2)) ** 6 + u * .16})`, linea: u > .6 ? '#ff5a4a' : undefined, l: () => ({c: `rgb(255,${Math.round(lerp(255, 120, u * u))},${Math.round(lerp(255, 104, u * u))})`})}; }
+    case '1 MINUTO': return d < 1 ? {g: `scale(${1 + .25 * (1 - sal(q / .3))})`, linea: '#ff5a4a', l: () => ({c: '#ff7868'})} : {g: `scale(${1 + .05 * Math.sin(T * 13)})`};
+    case '¡GRITA!': return {g: `scale(${1 + .2 * sal(q / .2) * Math.exp(-q * 1.2)})`, l: n => ({x: rnd('gx' + n + Math.floor(T * 30), -5, 5), y: rnd('gy' + n + Math.floor(T * 30), -6, 6), s: 1 + .12 * Math.sin(T * 26 - n)})};
+    case 'SALVAVIDAS': return {l: (n, N) => { const u = Math.min(1, Math.max(0, (q - n * .03) / .34)); return {x: (1 - u) * -260, y: -Math.sin(u * Math.PI) * 120, r: (1 - u) * -200, o: u > 0 ? 1 : 0}; }};
+    case '¿INÚTIL?': return {l: (n, N) => ({r: Math.sin(q * 5 - n * .3) * 5 * Math.exp(-q), y: n === N - 1 ? -Math.abs(Math.sin(q * 7)) * 20 * Math.exp(-q * .8) : 0})};
+    case 'SEÑÁLALO': return {flecha: 150 * sal((q - .25) / .35)};
+    case '¿SEÑALAR?': return {flecha: 90 * sal((q - .25) / .35)};
+    case 'NO DEJES\nDE MIRAR': return {g: `scale(${lerp(1, 1.07, q / d)})`};
+    case 'PASE LO\nQUE PASE': { const g = q > .17 ? Math.exp(-(q - .17) * 5) : 0; return {g: `rotate(${g * Math.sin(q * 46) * 5}) translate(${g * 34} 0)`}; }
+    case '¡GIRA!': return {g: `rotate(${lerp(-34, 9, resorte(q, 0, 4.2, 7))})`};
+    case 'TU BRAZO\nES LA BRÚJULA': return {l: (n, N, i) => i && n >= 6 ? {c: '#ffd76a', r: Math.sin(q * 9 - n * .2) * 9 * Math.exp(-q * 1.6)} : {}, linea: '#ffd76a'};
+    case 'VUELVE SOBRE\nSU RUTA': return {l: (n, N, i, k) => { const u = sal((q - k * .03) / .3); return {y: (1 - u) * -60, r: (1 - u) * 90, o: u}; }};
+    case 'EL FRÍO': return {linea: '#bfeaff', l: n => ({c: n > 2 ? '#bfeaff' : '#fff', x: Math.sin(T * 74 + n * 2) * 3.4, y: Math.cos(T * 67 + n * 3) * 2})};
+    case '10 MINUTOS': return {l: (n, N, i) => { const u = i ? 0 : sal((q - .75 - rnd('dm' + n, 0, .6)) / .9); return {r: u * rnd('dr' + n, 8, 24) * (n % 2 ? 1 : -1), y: u * rnd('dy' + n, 4, 20)}; }};
+    case '1 HORA': { const u = lin(q, .5, d); return {g: `translate(0 ${u * u * 46}) rotate(${u * u * 9})`, l: () => ({o: 1 - u * u * .3, c: '#dbe9f5'})}; }
+    case 'EL ERROR': return {l: n => ({y: -90 * cae(Math.max(0, q - n * .025))})};
+    case 'SALTAR': return {l: n => { const u = Math.max(0, Math.min(1, (q - .06 - n * .045) / .36)); return {y: -Math.sin(u * Math.PI) * 120, r: Math.sin(u * Math.PI) * 16}; }};
+    case '¡QUIETO!': return {g: `scale(${lerp(1.9, 1.08, sal(q / .12))})`};
+    case 'NADIE\nSEÑALA': return {l: (n, N, i) => i ? {o: 1 - .8 * sal((q - .35 - n * .05) / .25)} : {}};
+    case 'VUELVE': return {g: `scale(${lerp(.3, 1.08, sal(q / .6))})`};
+    case 'ENTRE TRES': { const u = [0, .2, .4].reduce((h, t0) => h + sal((q - t0) / .16) / 3, 0); return {g: `translate(0 ${(1 - u) * 130})`}; }
+    case '¿O SALTAR?': return {g: `rotate(${lin(q, .1, 1.4) * 5 + Math.sin(q * 5) * 1.2})`, l: (n, N) => n >= N - 2 ? {y: lin(q, .3, 1.3) * 14, r: lin(q, .3, 1.3) * 11} : {}};
+  }
+  return {};
+};
 export const Letra: React.FC<P> = ({T, a, b, t, y = 400, x = 460, s = 118, c = '#fff', sub, fijo}) => {
   if (T < a || T > b) return null;
   const f = 1 - lin(T, b - .14, b), L = [...t.split('\n').map(l => ({l, k: 1})), ...(sub ? [{l: sub, k: .62}] : [])], id = fijo ? 'fijo' : t;
@@ -31,10 +66,12 @@ export const Letra: React.FC<P> = ({T, a, b, t, y = 400, x = 460, s = 118, c = '
     const u = lin(T, a + i * .14, a + i * .14 + .26), r = lin(T, a + i * .14 + .2, a + i * .14 + .42), q = `pin${id}${i}`.replace(/\W/g, ''), ul = i === t.split('\n').length - 1 && !sub && !fijo;
     return <g key={i}><clipPath id={q}><rect x={-w / 2 - 30} y={cy - z * 1.2} width={(w + 60) * (fijo ? 1 : u)} height={z * 1.7} /></clipPath><text clipPath={`url(#${q})`} textAnchor="middle" y={cy} fontSize={z} fontFamily="Permanent Marker" fill={c === PEL ? '#ff7a5c' : '#fffaf0'}>{l}</text>
       {ul && c !== '#fff' && <path d={`M${-w / 2} ${cy + z * .2}Q${-w * .1} ${cy + z * .08} ${w / 2} ${cy + z * .17}`} pathLength={1} strokeDasharray="1 2" strokeDashoffset={1 - r} opacity={r > 0 ? 1 : 0} fill="none" stroke={c === PEL ? '#ff7a5c' : '#5fe0d0'} strokeWidth={15} strokeLinecap="round" />}</g>; })}</g>;
-  if (ESTILO === 3) return <g transform={`translate(${x} ${y})`} opacity={f}>{L.map(({l, k}, i) => {
-    const z = s * k * 1.1, esp = z * .05, w = ancho(fijo ? '00 s' : l, `700 ${z}px "Barlow Condensed"`, esp), cy = yy, last = i === L.length - 1; yy += z * (L[i + 1]?.k === .62 ? .82 : .96);
-    const e = lin(T, a + i * .1, a + i * .1 + .22), o = 1 - (1 - e) ** 3, r = 1 - (1 - lin(T, a + .08, a + .42)) ** 3;
-    return <g key={i} opacity={lin(T, a + i * .1, a + i * .1 + .12)}><g style={{filter: 'drop-shadow(0 3px 5px rgba(5,6,15,.8)) drop-shadow(0 0 30px rgba(5,6,15,.6))'}}><text textAnchor="middle" x={esp / 2} y={cy + (1 - o) * 40} fontSize={z} fontFamily="Barlow Condensed" fontWeight={700} letterSpacing={esp} fill="#fff">{l}</text>{last && <rect x={-(w + 24) / 2 * r} y={cy + z * .2} width={(w + 24) * r} height={10} rx={5} fill={c === PEL ? '#ff5a4a' : '#5fe0d0'} />}</g></g>; })}</g>;
+  if (ESTILO === 3) { const q = T - a, G = gesto(fijo ? 'cuenta' : t, q, T, b - a); return <g transform={`translate(${x} ${y}) ${G.g ?? ''}`} opacity={f}>{L.map(({l, k}, i) => {
+    const z = s * k * 1.1, esp = z * .05, fu = `700 ${z}px "Barlow Condensed"`, w = ancho(fijo ? '00 s' : l, fu, esp), wl = ancho(l, fu, esp), cy = yy, last = i === L.length - 1; yy += z * (L[i + 1]?.k === .62 ? .82 : .96);
+    const r = 1 - (1 - lin(T, a + .08, a + .42)) ** 3, col = c === PEL ? '#ff5a4a' : G.linea ?? '#5fe0d0', R = (w + 24) / 2, des = t.split('\n').slice(0, i).join('').length;
+    return <g key={i}><g style={{filter: 'drop-shadow(0 3px 5px rgba(5,6,15,.8)) drop-shadow(0 0 30px rgba(5,6,15,.6))'}} opacity={lin(T, a + i * .1, a + i * .1 + .1)}>{[...l].map((ch, n) => { const m = G.l?.(n, l.length, i, des + n) ?? {}, cx = -wl / 2 + ancho(l.slice(0, n), fu, esp) + ancho(ch, fu) / 2 + esp / 2;
+      return <text key={n} transform={`translate(${cx + (m.x ?? 0)} ${cy + (m.y ?? 0)}) rotate(${m.r ?? 0} 0 ${-z * .36}) scale(${m.s ?? 1})`} opacity={m.o ?? 1} textAnchor="middle" fontSize={z} fontFamily="Barlow Condensed" fontWeight={700} fill={m.c ?? '#fff'}>{ch}</text>; })}
+      {last && !G.sinLinea && <g transform={`translate(0 ${cy + z * .2})`}><rect x={-R * r} width={(R * 2 + (G.flecha ?? 0)) * r} height={10} rx={5} fill={col} />{!!G.flecha && <path d="M-30 -21L0 5L-30 31" transform={`translate(${-R * r + (R * 2 + G.flecha) * r} 0)`} fill="none" stroke={col} strokeWidth={11} strokeLinecap="round" strokeLinejoin="round" />}</g>}</g></g>; })}</g>; }
   return null;
 };
 /** con {solo: 1} se exportan únicamente las letras, con fondo transparente, para ponerlas sobre el video ya hecho (letras.sh) */
