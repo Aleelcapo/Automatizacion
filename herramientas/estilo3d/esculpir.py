@@ -146,6 +146,77 @@ def pelo_punta(p):
     for i in range(40):
         a_=i*2.4;r=.078*np.sqrt((i+.5)/40);x,z=r*np.cos(a_),r*1.2*np.sin(a_)-.012;y=1.722+.088*np.sqrt(max(0,1-(x/.088)**2-((z+.012)/.110)**2));a=V(x,y-.006,z);b=a+V(x*.30,.032,z*.22+.008);d=u(d,cono(p,a,b,.0150,.0045),.008)
     return d
+# ---------- Dybala, Nico Paz y Messi: cabezas medidas sobre las fotos ----------
+def cara_med(p,D,mand,ment,pom,nar,punta,ala,lab,ore,cue,ojo=.0325):
+    e=esp(p);p=baja(p,MOLDE,D);q=esp(p);(mx,my,mr),(cx,cz),(px,py,pr)=mand,ment,pom
+    d=junta([ell(q,(0,1.720,-.014),(.0750,.086,.099)),(ell(q,(0,1.652,.026),(.0515,.086,.066)),.05),(ell(q,(px,py,.045),(pr,.018,.026)),.035),(ell(q,(mx,my,.018),(mr,.026,.034)),.038),(ell(q,(mx*.90,1.648,-.006),(.0200,.036,.044)),.030),(ell(q,(0,1.581,cz),(cx,.0188,.020)),.034),
+      (cono(q,(.046,1.7070,.0745),(.010,1.7030,.0885),.0095,.0100),.016)],.04)
+    d=resta(d,ell(q,(ojo-.001,1.688,.109),(.0215,.0142,.027)),.018);nz,nr=nar
+    d=u(d,cono(q,(0,1.702,.086),(0,1.6640,nz),nr,nr+.0018),.012);d=u(d,ell(q,(0,1.6630,nz-.003),(punta,.0082,.0095)),.008);d=u(d,ell(q,(ala,1.6610,.0975),(.0070,.0070,.0100)),.008);d=resta(d,ell(q,(ala*.58,1.6545,.104),(.0038,.003,.006)),.004)
+    d=u(d,ell(q,(0,1.6356,.0888),(.0240,.0052*lab,.0100)),.007);d=u(d,ell(q,(0,1.6250,.0873),(.0200,.0062*lab,.0108)),.007)
+    if lab<1.15:d=resta(d,cono(q,(0,1.6305,.1012),(.022,1.6315,.090),.0011,.0010),.004)
+    d=u(d,ell(q,(ojo,1.6880,.0705),(.0176,.0170,.0166)),.002);ox,oy,oa,oh=ore
+    o=ell(e,(ox,oy,-.013),(oa,oh,.0170));o=resta(o,ell(e,(ox+.0090,oy+.004,-.009),(oa*.69,oh*.61,.0092)),.005);d=u(d,o,.007);return u(d,cono(q,(0,1.44,-.022),(0,1.60,-.008),cue,cue-.006),.03)
+def cabeza_dybala(p):return cara_med(p,[1.540,1.556,1.600,1.623,1.638,1.652,1.683,1.700],(.0335,1.617,.0150),(.0165,.0745),(.049,1.670,.021),(.1150,.0066),.0092,.0120,1.0,(.0815,1.6770,.0105,.0290),.053)
+def cabeza_nico(p):return cara_med(p,[1.540,1.556,1.602,1.626,1.641,1.655,1.683,1.700],(.0385,1.613,.0165),(.0235,.0735),(.049,1.666,.021),(.1130,.0064),.0100,.0122,1.2,(.0850,1.6720,.0125,.0290),.060)
+def cabeza_leo(p):return cara_med(p,[1.540,1.556,1.611,1.632,1.643,1.656,1.683,1.700],(.0325,1.618,.0155),(.0165,.0730),(.050,1.667,.021),(.1180,.0074),.0108,.0130,.9,(.0825,1.6690,.0115,.0285),.054)
+def sup(x,z,k=1.):   # altura del cráneo para (x,z), agrandado k
+    return 1.720+.0885*k*np.sqrt(np.maximum(.0,1-(x/(.0785*k))**2-((z+.014)/(.1015*k))**2))
+def pelo_dybala(p):   # largo, raya al medio, peinado hacia los costados y atrás; tapa el borde de arriba de las orejas
+    d=pelo_base(p,.0042,1.632,1.778,1.700)
+    def tira(z0,s,fin,dz,k,r):
+        nonlocal d;P=[];x0=.005+s*.0015;a1=np.arccos(np.clip((fin-1.722)/.0935,-1,1))
+        for t in np.linspace(0,1,9):
+            a=.05+(a1-.05)*t**.92;z=z0+dz*t;w=np.sqrt(max(.03,1-((z+.014)/.112)**2));Y=1.722+.0935*np.cos(a);ap=np.exp(-((Y-(1.715+.60*z))/.011)**2)*(z>-.012);ex=1+(k*np.sin(np.pi*min(1,t*1.02))**.8+.050*t)*(1-.80*ap);P.append(V(x0*(1-t)+s*.0800*w*ex*np.sin(a)**.92,1.722+.0935*(w**.55)*ex*np.cos(a),z+.0015*np.sin(t*9+z0*90)))
+        d=mechon(d,p,P,[r*.75]+[r]*5+[r*.9,r*.7,.0016],.0012)
+    for i in range(430):
+        s=1 if i%2 else -1;z0=-.098+.168*rng.random();f=(z0+.098)/.168
+        tira(z0,s,(1.706+.014*rng.random() if f>.35 else 1.668+.030*rng.random()),-.012-.050*f*rng.random()**.7-.012*f,.100+.060*rng.random(),.0030+.0020*rng.random())
+    for i in range(70):   # frente: nace en la línea del pelo y se va hacia la sien por debajo de la vincha
+        s=1 if i%2 else -1;t0=rng.random();P=[]
+        for t in np.linspace(0,1,7):x=s*(.004+.030*t0*(1-t)+.0790*t);x=np.clip(x,-.0800,.0800);y=1.784-.014*t0-.072*t**1.9;r=np.sqrt(max(.02,1-((y-1.72)/.0935)**2));z=-.014+.1060*np.sqrt(max(.02,r*r-(x/.0850)**2));P.append(V(x+s*.004*t,y,z-.004*t))
+        d=mechon(d,p,P,[.0032,.0040,.0042,.0042,.0038,.0030,.0013],.0012)
+    for i in range(16):   # pelitos parados en la coronilla
+        a=rng.normal(0,.5);x,z=.012*rng.normal(),-.02+.02*rng.normal();y=sup(x,z,1.05);d=mechon(d,p,[V(x,y,z),V(x+.010*a,y+.010,z-.002),V(x+.026*a,y+.014+.006*rng.random(),z-.006)],[.0026,.0019,.0010],.0008)
+    return d
+def vincha(p):
+    x,y,z=p[...,0],p[...,1],p[...,2];c=ell(p,(0,1.720,-.014),(.0925,.1015,.1115));a=np.maximum(c,-(c+.0075));m=1.7150+.60*z-.0*x;d=inter(a,np.abs(y-m)*.86-.0062,.002);return np.maximum(d,-.006-z)
+def pelo_nico(p):   # castaño, mojado y ondulado, hacia atrás con raya apenas marcada; rulos sueltos en la frente y puntas detrás de las orejas
+    d=pelo_base(p,.0040,1.640,1.770,1.698)
+    def onda(P,r,k=.0011):
+        nonlocal d;n=len(P);d=mechon(d,p,P,[r*.8]+[r]*(n-3)+[r*.65,.0012],k)
+    def hebra(an,y0,y1,g,k,am,fr,r,n=9):
+        fa=rng.random()*6;P=[]
+        for t in np.linspace(0,1,n):P.append(pt(an+g*t+am*np.sin(fa+t*fr)*t,y0+(y1-y0)*t**1.1+.003*np.sin(fa*2+t*fr),k*(1+.05*np.sin(np.pi*t))+.022*np.sin(fa+t*fr)*t))
+        onda(P,r)
+    def borde(x):return 1.766-.006*np.exp(-((x-.004)/.014)**2)-.008*ss(abs(x),.030,.058)-.040*ss(abs(x),.056,.080)+.003*np.sin(x*260)
+    for i in range(420):   # cortina ondulada: sale de la raya, sube un poco y cae al costado y atrás
+        s=1 if rng.random()>.48 else -1;z0=-.095+.178*rng.random();f=ss(z0,-.03,.06);k=.055+.060*rng.random();fa=rng.random()*6;w0=7+6*rng.random();A=.005+.006*rng.random();y1=(1.722+.030*rng.random() if f>.6 else 1.700+.028*rng.random() if f>.1 else 1.655+.040*rng.random());y1=max(y1,1.700);a1=np.arccos((y1-1.722)/.0935) if rng.random()>.35 else rng.uniform(.5,1.1);dz=-.010-.040*f*rng.random();P=[]
+        for t in np.linspace(0,1,10):
+            a=.04+(a1-.04)*t;z=z0+dz*t+A*np.sin(fa+w0*t);w=np.sqrt(max(.03,1-((z+.014)/.110)**2));ex=1+k*np.sin(np.pi*min(1,.10+t*.92))**.7;x=.004+s*.0800*w*ex*np.sin(a)+A*.5*np.cos(fa+w0*t);y=1.722+.0935*(w**.55)*ex*np.cos(a)+A*.5*np.sin(fa*2+w0*t)
+            if z>.030:y=max(y,borde(x))
+            P.append(V(x,y,z))
+        onda(P,.0024+.0018*rng.random())
+    for i in range(150):
+        an=rng.uniform(.15,2.99) if rng.random()<.6 else rng.random()*2*np.pi;y0=1.772+.030*rng.random();fa=rng.random()*6;s=1 if np.cos(an)>0 else -1;R_=.006+.007*rng.random();v=5+4*rng.random();P=[]
+        for t in np.linspace(0,1,9):a=an-s*.55*t*max(0,np.sin(an));y=y0-.030*t*(1-.6*max(0,np.sin(an)))+R_*.5*np.sin(fa+v*t);q=pt(a+R_*9*np.cos(fa+v*t)*.5,y,1.085+.035*np.sin(np.pi*t));P.append(V(q[0],max(q[1],borde(q[0])+.002) if q[2]>.03 else q[1],q[2]))
+        onda(P,.0024+.0014*rng.random())
+    def fr(x,y,k=1.045):r=max(.02,1-((y-1.72)/.0885)**2-(x/.0785)**2);return V(x,y,-.014+.1015*k*np.sqrt(r)+.0006)
+    for pts in ([(-.050,1.772),(-.058,1.756),(-.060,1.738),(-.054,1.722),(-.043,1.713),(-.036,1.712)],[(-.038,1.776),(-.050,1.762),(-.055,1.745),(-.050,1.728),(-.041,1.718)],[(-.008,1.776),(-.021,1.765),(-.026,1.750),(-.020,1.736),(-.006,1.730),(.006,1.735),(.011,1.742)],[(.012,1.778),(.004,1.768),(-.010,1.763),(-.019,1.757)],[(.034,1.776),(.047,1.765),(.050,1.750),(.046,1.738)],[(.046,1.772),(.058,1.757),(.064,1.738),(.0655,1.716),(.060,1.700)],[(.030,1.776),(.022,1.765),(.025,1.752),(.034,1.747)],[(-.060,1.764),(-.067,1.745),(-.070,1.725),(-.068,1.708)],[(.056,1.766),(.068,1.745),(.0715,1.722),(.070,1.702)],[(-.030,1.776),(-.041,1.768),(-.047,1.755),(-.046,1.742),(-.040,1.734)],[(.020,1.778),(.033,1.771),(.041,1.758),(.041,1.744),(.035,1.736)],[(.052,1.770),(.061,1.752),(.060,1.733),(.053,1.722),(.046,1.720)],[(-.016,1.778),(-.030,1.772),(-.037,1.760)]):
+        q=np.array(pts,float);u_=np.linspace(0,1,len(q));tt=np.linspace(0,1,16);X,Y=(PI(u_,q[:,j])(tt) for j in(0,1));d=mechon(d,p,[fr(x,y) for x,y in zip(X,Y)],list(np.linspace(.0034,.0011,16)),.0008)
+    for s in(-1,1):   # puntas que asoman por la nuca
+        for i in range(12):
+            z=-.050+.022*rng.random();y=1.672-.010*rng.random();l=.022+.024*rng.random();d=mechon(d,p,[V(s*.064,y,z),V(s*.071,y-l*.5,z+.002),V(s*(.072+.004*rng.random()),y-l*.9,z+.004),V(s*(.080+.008*rng.random()),y-l,z+.006)],[.0052,.0044,.0030,.0011],.0012)
+    return d
+def pelo_leo(p):   # corto: costados parejos, arriba parado en puntas finas, frente alta
+    x,y,z=p[...,0],p[...,1],p[...,2];b=pelo_base(p,.0048,1.640,1.776,1.694);ax=np.abs(x)
+    t=junta([ell(p,(.0,1.757,.034),(.0610,.048,.050)),(ell(p,(0,1.754,-.018),(.0770,.054,.073)),.02),(ell(p,(0,1.744,-.066),(.063,.051,.043)),.02)],.02);d=u(b,inter(t,np.where(z>.0,1.7660-.014*ss(ax,.046,.074)-y,1.740-.22*np.maximum(0,-z)-y),.005),.006)
+    for i in range(900):
+        an=rng.random()*2*np.pi;r=np.sqrt(rng.random())*.97;X=.0700*r*np.cos(an);Z=-.014+.097*r*np.sin(an);h=np.sqrt(max(0,1-(X/.0775)**2-((Z+.014)/.103)**2));Y=1.755+.0530*h;n=V(.55*X/.0775,.75+h,.45*(Z+.014)/.103);n/=np.linalg.norm(n)
+        a=V(X,Y-.004,Z);L=.0065+.0065*rng.random()*(.6+.6*(Z>.0));dv=n+rng.normal(0,.20,3)+V(0,0,.12);m=a+dv*L*.6;e=a+(dv+rng.normal(0,.16,3))*L*1.15;d=mechon(d,p,[a,m,e],[.0036,.0026,.0009],.0008)
+    for i in range(70):   # borde de la frente, dentado
+        X=-.060+.120*(i+rng.random())/70;yb=1.7665-.013*ss(abs(X),.046,.074);Z=-.014+.1020*np.sqrt(max(0,1-(X/.0795)**2-((yb-1.72)/.0890)**2));l=.0025+.0035*rng.random();d=mechon(d,p,[V(X,yb+.006,Z-.001),V(X,yb,Z+.0022),V(X+rng.normal(0,.0012),yb-l,Z+.0022)],[.0030,.0024,.0010],.0008)
+    return d
 # ---------- ropa ----------
 def solapa(p):   # cuello polo con dos puntas
     q=esp(p);x,y,z=q[...,0],q[...,1],q[...,2]
@@ -177,7 +248,7 @@ def cuerpo(p):
 B=['pelvis','cintura','pecho','cuello','cabeza','brazoL','anteL','manoL','brazoR','anteR','manoR','musloL','piernaL','pieL','musloR','piernaR','pieR']
 def pesos(p,pieza):
     n=len(p);W=np.zeros((n,17));q=esp(p);y=p[:,1];izq=p[:,0]>0
-    if pieza.startswith(('cabeza','pelo')):
+    if pieza.startswith(('cabeza','pelo','vincha')):
         k=ss(y,1.50,1.585) if pieza.startswith('cabeza') else np.ones(n);W[:,4]=k;W[:,3]=1-k;return W
     a=1/(1+np.exp(-(torso(p)-brazo(p))/.010)) if pieza in('cuerpo','camiseta','solapa') else np.zeros(n);s=(q-H)@DIR;a=np.where(q[:,0]>.10,a,0)*ss(s,-.055,.045);a=np.maximum(a,ss(s,.09,.13)*(q[:,0]>.20)*(y>.75)) if pieza in('cuerpo','camiseta','solapa') else a
     l=ss(-y,-.99,-.86) if pieza!='camiseta' else ss(-y,-.98,-.80)*.55
@@ -188,7 +259,7 @@ def pesos(p,pieza):
     for lado,o,m in((5,11,1),(8,14,0)):
         f=(izq==bool(m));W[:,lado]=a*(1-e1)*f;W[:,lado+1]=a*e1*(1-e2)*f;W[:,lado+2]=a*e1*e2*f;g=t*l*(x if m else 1-x);W[:,o]=g*(1-r1);W[:,o+1]=g*r1*(1-r2);W[:,o+2]=g*r1*r2
     return W
-PIEZAS={'solapa':(solapa,(-.13,.13,1.35,1.55,-.13,.16),.0030),'cabeza_garna':(cabeza_garna,(-.105,.105,1.47,1.825,-.135,.135),.0024),'pelo_garna':(pelo_garna,(-.122,.122,1.62,1.865,-.165,.132),.0017),'cabeza_cris':(cabeza_cris,(-.105,.105,1.47,1.825,-.135,.135),.0024),'pelo_cris':(pelo_cris,(-.115,.115,1.62,1.86,-.16,.130),.0017),'cuerpo':(cuerpo,(-.70,.70,.05,1.60,-.17,.17),.0072),'cabeza':(cabeza,(-.105,.105,1.47,1.825,-.135,.135),.0024),'cabeza_messi':(cabeza_messi,(-.105,.105,1.47,1.825,-.135,.135),.0024),'cabeza_nino':(cabeza_nino,(-.105,.105,1.47,1.825,-.135,.135),.0026),'pelo_nino':(pelo_nino,(-.12,.125,1.60,1.86,-.15,.125),.0032),'camiseta':(camiseta,(-.46,.46,.85,1.58,-.19,.19),.0070),'pantalon':(pantalon,(-.26,.26,.59,1.05,-.17,.17),.0070),
+PIEZAS={'cabeza_dybala':(cabeza_dybala,(-.105,.105,1.47,1.825,-.135,.135),.0024),'cabeza_nico':(cabeza_nico,(-.105,.105,1.47,1.825,-.135,.135),.0024),'cabeza_leo':(cabeza_leo,(-.105,.105,1.47,1.825,-.135,.135),.0024),'pelo_dybala':(pelo_dybala,(-.122,.122,1.60,1.870,-.165,.132),.0017),'pelo_nico':(pelo_nico,(-.122,.122,1.60,1.870,-.165,.132),.0017),'pelo_leo':(pelo_leo,(-.115,.115,1.61,1.870,-.16,.130),.0017),'vincha':(vincha,(-.105,.105,1.69,1.82,-.01,.115),.0017),'solapa':(solapa,(-.13,.13,1.35,1.55,-.13,.16),.0030),'cabeza_garna':(cabeza_garna,(-.105,.105,1.47,1.825,-.135,.135),.0024),'pelo_garna':(pelo_garna,(-.122,.122,1.62,1.865,-.165,.132),.0017),'cabeza_cris':(cabeza_cris,(-.105,.105,1.47,1.825,-.135,.135),.0024),'pelo_cris':(pelo_cris,(-.115,.115,1.62,1.86,-.16,.130),.0017),'cuerpo':(cuerpo,(-.70,.70,.05,1.60,-.17,.17),.0072),'cabeza':(cabeza,(-.105,.105,1.47,1.825,-.135,.135),.0024),'cabeza_messi':(cabeza_messi,(-.105,.105,1.47,1.825,-.135,.135),.0024),'cabeza_nino':(cabeza_nino,(-.105,.105,1.47,1.825,-.135,.135),.0026),'pelo_nino':(pelo_nino,(-.12,.125,1.60,1.86,-.15,.125),.0032),'camiseta':(camiseta,(-.46,.46,.85,1.58,-.19,.19),.0070),'pantalon':(pantalon,(-.26,.26,.59,1.05,-.17,.17),.0070),
  'media':(media,(-.18,.18,.07,.48,-.11,.10),.0056),'botin':(botin,(-.18,.18,-.01,.17,-.115,.19),.0048),'pelo_messi':(pelo_messi,(-.115,.125,1.62,1.87,-.16,.125),.0023),'pelo_corto':(pelo_corto,(-.10,.10,1.62,1.835,-.13,.10),.0036),'pelo_rulos':(pelo_rulos,(-.11,.11,1.62,1.845,-.14,.11),.0032),'pelo_punta':(pelo_punta,(-.12,.12,1.62,1.88,-.15,.13),.0034)}
 def hacer(a):
     n,out=a;f,(x0,x1,y0,y1,z0,z1),h=PIEZAS[n];ax=[np.arange(l,r+h,h) for l,r in((x0,x1),(y0,y1),(z0,z1))];p=np.stack(np.meshgrid(*ax,indexing='ij'),-1);global rng;rng=np.random.default_rng(4);d=f(p)

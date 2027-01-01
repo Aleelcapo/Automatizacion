@@ -1,0 +1,5 @@
+// Hoja de control: cada cara de frente, de tres cuartos y sonriendo. t=0..8 (personaje*3+vista)
+import*as M from'./motor.js';M.ESTILO.cine=1;const{T}=M,{LEO,NICO,DYBALA}=await import('./gente_dybala.js');
+const s=new T.Scene;s.background=new T.Color('#5b6a86');const k=new T.DirectionalLight('#fff0dc',3.0);k.castShadow=true;k.shadow.mapSize.set(2048,2048);Object.assign(k.shadow.camera,{left:-2,right:2,top:2,bottom:-2});k.shadow.bias=-.001;k.shadow.normalBias=.012;k.position.set(2.2,4.4,6);s.add(k,new T.HemisphereLight('#c8d4ff','#6a5060',1.5));
+const J=[DYBALA,NICO,LEO].map(o=>M.jugador(o));J.forEach(j=>s.add(j.g));const c=new T.PerspectiveCamera(17,1080/1920,.1,50),g=document.getElementById('c').getContext('2d');window.cv=g.canvas;window.DUR=9;
+window.draw=t=>{const n=Math.floor(t/3),v=Math.floor(t)%3;J.forEach((j,i)=>j.g.visible=i==n);const j=J[n],a=[0,.55,0][v];j.posar({});j.cara([{sonr:.15},{sonr:.3},{risa:.6}][v]);c.position.set(Math.sin(a)*2.1,1.69,Math.cos(a)*2.1);c.lookAt(0,1.69,0);M.gl.render(s,c);g.drawImage(M.gl.domElement,0,0)};
