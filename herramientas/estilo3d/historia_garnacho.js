@@ -1,7 +1,7 @@
 // Historia de Garnacho después del gancho, en modo cine. El tiempo 0 es el comienzo de la segunda grabación.
 import*as M from'./motor.js';M.ESTILO.cine=1;const R=await import('./rotulos.js'),{estadio,potrero,uT}=await import('./estadio.js'),{CRIS,GARNA,rival}=await import('./gente.js');
 await Promise.all(['900 20px PopN','800 20px Pop','20px Marc','20px Diario','20px Inter7'].map(f=>document.fonts.load(f)));
-const{T,W,H,cl,mix,seg,ease,sm,rnd,TAU,back}=M,g=R.g,PI=Math.PI;window.cv=document.getElementById('c');window.DUR=115.2;
+const{T,W,H,cl,mix,seg,ease,sm,rnd,TAU,back}=M,g=R.g,PI=Math.PI;window.cv=document.getElementById('c');window.DUR=3455/30;const ATRAS=8/30/* el video arranca 8 cuadros antes de la voz */;
 const V3=(...a)=>new T.Vector3(...a),CINE={poros:0,luz:0,pomulo:0,sombra:.08,pliegue:.22,cab:[1.10,1.07,1.09],cuello:.010};
 /* ---------- escenarios ---------- */
 const luz=(s,c,i,p,c2,c3,i2)=>{const k=new T.DirectionalLight(c,i);k.castShadow=true;k.shadow.mapSize.set(2048,2048);Object.assign(k.shadow.camera,{left:-4,right:4,top:4,bottom:-4,near:1,far:40});k.shadow.bias=-.001;k.shadow.normalBias=.016;k.userData.d=p;const h=new T.HemisphereLight(c2,c3,i2);s.add(k,k.target,h);k.userData.h=h;return k};
@@ -25,7 +25,7 @@ const tele=new T.Group;{const c=M.lienzo(512,288,(c)=>{const l=['#7ec3f0','#f6fb
 /* ---------- personajes: se crean la primera vez que hacen falta ---------- */
 const VILLA={c1:'#5c1230',cuello:'#8fc4e8',pant:'#e8e6ee',franja:'#8fc4e8',media:'#8fc4e8',num:'#fff'},AZUL={c1:'#1c3fae',cuello:'#f2f4fb',pant:'#1c3fae',franja:'#f2f4fb',media:'#f2f4fb',num:'#fff'};
 const rub={pelo:'#3a2a1e',hebras:'#d9b365',puntas:'#b98d4c',bozo:.30,sombra:.16},traje=c=>({c1:c,cuello:c,pant:c,franja:c,media:c,num:c});
-const FI={gr:()=>({...GARNA,...CINE,escala:1.02}),cr:()=>({...CRIS,...CINE,cab:[1.13,1.08,1.10],escala:1.05}),ga:()=>({...GARNA,...CINE,...rub,kit:AZUL}),gv:()=>({...GARNA,...CINE,...rub,num:'',nombre:'',kit:VILLA}),
+const FI={gr:()=>({...GARNA,...CINE,escala:1.02}),cr:()=>({...CRIS,...CINE,cab:[1.13,1.08,1.10],escala:1.05}),ga:()=>({...GARNA,...CINE,...rub,kit:AZUL}),gv:()=>({...GARNA,...CINE,...rub,num:' ',nombre:' ',kit:VILLA}),
  ne:()=>({...GARNA,...CINE,capa:0,rapado:0,detalle:0,baja:null,afeitado:0,bozo:0,cejaF:null,forma:'pelo_nino',cabeza:'cabeza_nino',fino:.90,pelo:'#3b2a21',cejas:'#2a1912',ojoX:0,caida:0,parpado:1,kit:{c1:'#c8121d',cuello:'#fff',pant:'#20222e',franja:'#c8121d',media:'#e9e2d2',num:'#fff'},num:'7',nombre:'',cab:[1.55,1.34,1.48],cuello:.040,ojoG:1.20,ojoB:1,escala:.68,botin:'#4a3020'}),
  dt:()=>({...rival(0),...CINE,escala:1.07,kit:traje('#2a3350'),cab:[1.10,1.07,1.09]}),dv:()=>({...rival(0),...CINE,escala:1.05,kit:traje('#232838'),cab:[1.10,1.07,1.09]})};
 for(const[k,c]of Object.entries({b:['#e9ebf2','#1a1d2a'],e:['#2346b4','#f2f4fb'],c:['#86c3ea','#f4f7fc'],r:null}))for(let i=0;i<4;i++)FI[k+i]=()=>({...rival(i),...CINE,...(c?{kit:{c1:c[0],cuello:c[1],pant:c[1],franja:c[0],media:c[0],num:k=='b'?'#1a1d2a':'#fff'}}:{kit:GARNA.kit}),cab:[1.10,1.07,1.09]});
@@ -102,4 +102,4 @@ const PL=[
 const CO=PL.map(p=>p[0]);window.CORTES=CO.slice(1);
 // cortes con latigazo de luz suave, salvo los que ya tienen su propio golpe
 const SUAVE=new Set([2.45,5.55,52.85,69.15,97.00,111.45]);
-window.draw=o=>{uT.value=o;est.led.tx.offset.x=o*.035;let i=PL.length-1;while(i&&o<CO[i])i--;limpia();if(caja.p)caja.p.visible=false;if(caja.q)caja.q.visible=false;g.globalAlpha=1;g.globalCompositeOperation='source-over';g.filter='none';PL[i][1](o,o-CO[i]);const d=o-CO[i];if(i&&d<.12)R.destello((SUAVE.has(CO[i])?.55:.28)*(1-d/.12),SUAVE.has(CO[i])?'#fff3d8':'#fff');R.aviso('Recreación animada en caricatura. Escena imaginaria.')};
+window.draw=t=>{const o=t-ATRAS;uT.value=o;est.led.tx.offset.x=o*.035;let i=PL.length-1;while(i&&o<CO[i])i--;limpia();if(caja.p)caja.p.visible=false;if(caja.q)caja.q.visible=false;g.globalAlpha=1;g.globalCompositeOperation='source-over';g.filter='none';PL[i][1](o,o-CO[i]);const d=o-CO[i];if(i&&d<.12)R.destello((SUAVE.has(CO[i])?.55:.28)*(1-d/.12),SUAVE.has(CO[i])?'#fff3d8':'#fff');R.aviso('Recreación animada en caricatura. Escena imaginaria.')};
