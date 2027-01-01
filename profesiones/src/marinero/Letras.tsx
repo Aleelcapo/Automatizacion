@@ -35,3 +35,6 @@ export const Letra: React.FC<P> = ({T, a, b, t, y = 400, x = 460, s = 118, c = '
     return <g key={i} opacity={e}><text textAnchor="middle" x={esp / 2} y={cy + (1 - o) * 40} fontSize={z} fontFamily="Barlow Condensed" fontWeight={700} letterSpacing={esp} fill="#fff">{l}</text>{last && <rect x={-w / 2 * r} y={cy + z * .2} width={w * r} height={9} rx={4.5} fill={c === PEL ? '#ff5a4a' : '#5fe0d0'} />}</g>; })}</g>;
   return null;
 };
+/** con {solo: 1} se exportan únicamente las letras, con fondo transparente, para ponerlas sobre el video ya hecho (letras.sh) */
+export const SOLO = !!(getInputProps() as {solo?: number}).solo;
+export const soloLetras = (svg: React.ReactElement<{children?: React.ReactNode}>, tipos: unknown[]) => !SOLO ? svg : React.cloneElement(svg, {}, React.Children.toArray(svg.props.children).filter(h => React.isValidElement(h) && tipos.includes(h.type)));
