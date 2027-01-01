@@ -31,10 +31,10 @@ export const Letra: React.FC<P> = ({T, a, b, t, y = 400, x = 460, s = 118, c = '
     const u = lin(T, a + i * .14, a + i * .14 + .26), r = lin(T, a + i * .14 + .2, a + i * .14 + .42), q = `pin${id}${i}`.replace(/\W/g, ''), ul = i === t.split('\n').length - 1 && !sub && !fijo;
     return <g key={i}><clipPath id={q}><rect x={-w / 2 - 30} y={cy - z * 1.2} width={(w + 60) * (fijo ? 1 : u)} height={z * 1.7} /></clipPath><text clipPath={`url(#${q})`} textAnchor="middle" y={cy} fontSize={z} fontFamily="Permanent Marker" fill={c === PEL ? '#ff7a5c' : '#fffaf0'}>{l}</text>
       {ul && c !== '#fff' && <path d={`M${-w / 2} ${cy + z * .2}Q${-w * .1} ${cy + z * .08} ${w / 2} ${cy + z * .17}`} pathLength={1} strokeDasharray="1 2" strokeDashoffset={1 - r} opacity={r > 0 ? 1 : 0} fill="none" stroke={c === PEL ? '#ff7a5c' : '#5fe0d0'} strokeWidth={15} strokeLinecap="round" />}</g>; })}</g>;
-  if (ESTILO === 3) return <g transform={`translate(${x} ${y})`} opacity={f} style={{filter: 'drop-shadow(0 3px 5px rgba(5,6,15,.8)) drop-shadow(0 0 30px rgba(5,6,15,.6))'}}>{L.map(({l, k}, i) => {
+  if (ESTILO === 3) return <g transform={`translate(${x} ${y})`} opacity={f}>{L.map(({l, k}, i) => {
     const z = s * k * 1.1, esp = z * .05, w = ancho(fijo ? '00 s' : l, `700 ${z}px "Barlow Condensed"`, esp), cy = yy, last = i === L.length - 1; yy += z * (L[i + 1]?.k === .62 ? .82 : .96);
     const e = lin(T, a + i * .1, a + i * .1 + .22), o = 1 - (1 - e) ** 3, r = 1 - (1 - lin(T, a + .08, a + .42)) ** 3;
-    return <g key={i} opacity={e}><text textAnchor="middle" x={esp / 2} y={cy + (1 - o) * 40} fontSize={z} fontFamily="Barlow Condensed" fontWeight={700} letterSpacing={esp} fill="#fff">{l}</text>{last && <rect x={-(w + 24) / 2 * r} y={cy + z * .2} width={(w + 24) * r} height={10} rx={5} fill={c === PEL ? '#ff5a4a' : '#5fe0d0'} />}</g>; })}</g>;
+    return <g key={i} opacity={lin(T, a + i * .1, a + i * .1 + .12)}><g style={{filter: 'drop-shadow(0 3px 5px rgba(5,6,15,.8)) drop-shadow(0 0 30px rgba(5,6,15,.6))'}}><text textAnchor="middle" x={esp / 2} y={cy + (1 - o) * 40} fontSize={z} fontFamily="Barlow Condensed" fontWeight={700} letterSpacing={esp} fill="#fff">{l}</text>{last && <rect x={-(w + 24) / 2 * r} y={cy + z * .2} width={(w + 24) * r} height={10} rx={5} fill={c === PEL ? '#ff5a4a' : '#5fe0d0'} />}</g></g>; })}</g>;
   return null;
 };
 /** con {solo: 1} se exportan únicamente las letras, con fondo transparente, para ponerlas sobre el video ya hecho (letras.sh) */
