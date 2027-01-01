@@ -1,5 +1,5 @@
 import React from 'react';
-import {getInputProps} from 'remotion';
+import {continueRender, delayRender, getInputProps} from 'remotion';
 import '@fontsource/permanent-marker/400.css';
 import '@fontsource/anton/400.css';
 import '@fontsource/barlow-condensed/600.css';
@@ -8,7 +8,9 @@ import {lerp, rnd} from '../kit';
 import {lin} from '../film';
 import {resorte} from '../vida';
 /** Letras propias de la serie. 1 = papel cortado, 2 = pincel, 3 = limpio. */
-export const ESTILO = Number((getInputProps() as {letras?: number}).letras ?? 1);
+export const ESTILO = Number((getInputProps() as {letras?: number}).letras ?? 3);
+// las letras se miden para dibujar la línea y el papel: hay que esperar a que estén cargadas
+const espera = delayRender('letras'); Promise.all(['700 99px "Barlow Condensed"', '99px Anton', '99px "Permanent Marker"'].map(f => document.fonts.load(f, 'AÑ¿1'))).then(() => continueRender(espera));
 type P = {T: number; a: number; b: number; t: string; y?: number; x?: number; s?: number; c?: string; sub?: string; fijo?: boolean};
 const ENF = '#ffd23c', PEL = '#ff4a42';
 const ancho = (() => { let c: CanvasRenderingContext2D | null = null; return (l: string, f: string, e = 0) => { c ??= document.createElement('canvas').getContext('2d')!; c.font = f; return c.measureText(l).width + e * l.length; }; })();
@@ -30,9 +32,9 @@ export const Letra: React.FC<P> = ({T, a, b, t, y = 400, x = 460, s = 118, c = '
     return <g key={i}><clipPath id={q}><rect x={-w / 2 - 30} y={cy - z * 1.2} width={(w + 60) * (fijo ? 1 : u)} height={z * 1.7} /></clipPath><text clipPath={`url(#${q})`} textAnchor="middle" y={cy} fontSize={z} fontFamily="Permanent Marker" fill={c === PEL ? '#ff7a5c' : '#fffaf0'}>{l}</text>
       {ul && c !== '#fff' && <path d={`M${-w / 2} ${cy + z * .2}Q${-w * .1} ${cy + z * .08} ${w / 2} ${cy + z * .17}`} pathLength={1} strokeDasharray="1 2" strokeDashoffset={1 - r} opacity={r > 0 ? 1 : 0} fill="none" stroke={c === PEL ? '#ff7a5c' : '#5fe0d0'} strokeWidth={15} strokeLinecap="round" />}</g>; })}</g>;
   if (ESTILO === 3) return <g transform={`translate(${x} ${y})`} opacity={f} style={{filter: 'drop-shadow(0 3px 5px rgba(5,6,15,.8)) drop-shadow(0 0 30px rgba(5,6,15,.6))'}}>{L.map(({l, k}, i) => {
-    const z = s * k * .96, esp = z * .07, w = ancho(l, `700 ${z}px "Barlow Condensed"`, esp), cy = yy, last = i === L.length - 1; yy += z * (L[i + 1]?.k === .62 ? .82 : .96);
-    const e = lin(T, a + i * .1, a + i * .1 + .22), o = 1 - (1 - e) ** 3, r = resorte(T, a + .1, 9, 14);
-    return <g key={i} opacity={e}><text textAnchor="middle" x={esp / 2} y={cy + (1 - o) * 40} fontSize={z} fontFamily="Barlow Condensed" fontWeight={700} letterSpacing={esp} fill="#fff">{l}</text>{last && <rect x={-w / 2 * r} y={cy + z * .2} width={w * r} height={9} rx={4.5} fill={c === PEL ? '#ff5a4a' : '#5fe0d0'} />}</g>; })}</g>;
+    const z = s * k * 1.1, esp = z * .05, w = ancho(fijo ? '00 s' : l, `700 ${z}px "Barlow Condensed"`, esp), cy = yy, last = i === L.length - 1; yy += z * (L[i + 1]?.k === .62 ? .82 : .96);
+    const e = lin(T, a + i * .1, a + i * .1 + .22), o = 1 - (1 - e) ** 3, r = 1 - (1 - lin(T, a + .08, a + .42)) ** 3;
+    return <g key={i} opacity={e}><text textAnchor="middle" x={esp / 2} y={cy + (1 - o) * 40} fontSize={z} fontFamily="Barlow Condensed" fontWeight={700} letterSpacing={esp} fill="#fff">{l}</text>{last && <rect x={-(w + 24) / 2 * r} y={cy + z * .2} width={(w + 24) * r} height={10} rx={5} fill={c === PEL ? '#ff5a4a' : '#5fe0d0'} />}</g>; })}</g>;
   return null;
 };
 /** con {solo: 1} se exportan únicamente las letras, con fondo transparente, para ponerlas sobre el video ya hecho (letras.sh) */
