@@ -114,6 +114,29 @@ const gesto = (t: string, q: number, T: number, d: number): Gesto => {
     case 'UN NERVIO': return {linea: '#ffe45a', l: n => ({x: rnd('nx' + n + Math.floor(T * 40), -7, 7) * Math.exp(-q * 1.1), y: rnd('ny' + n + Math.floor(T * 40), -9, 9) * Math.exp(-q * 1.1), c: Math.sin(T * 50 + n) > .2 ? '#ffe45a' : '#fff'})};
     case 'AGUANTA': return {g: `scale(${1 + .05 * Math.abs(Math.sin(q * 4.2)) ** 3})`, linea: '#45e39b'};
     case 'UN DEDO': return {g: `translate(0 ${lerp(-260, 0, sal(q / .16))})`, linea: '#ffd23c'};
+    // cocinero
+    case 'SE PRENDE': case 'ARDE SOLO': case 'ACEITE\nARDIENDO': case 'BOLA DE\nFUEGO': { const u = sal(q / .16); return {g: t === 'BOLA DE\nFUEGO' ? `scale(${lerp(.1, 1, sal(q / .3))})` : undefined, linea: '#ff8a2a', l: n => { const f = Math.sin(T * 17 + n * 1.9) * .5 + .5; return {y: -Math.abs(Math.sin(T * 9 + n * 1.3)) * 11 * u, s: 1 + .06 * f, c: `rgb(255,${Math.round(150 + 90 * f)},${Math.round(60 + 90 * f)})`}; }}; }
+    case 'SE CALIENTA': { const u = lin(q, 0, d); return {linea: '#ff8a2a', l: n => ({x: rnd('ca' + n + Math.floor(T * 30), -1, 1) * 5 * u, y: rnd('cb' + n + Math.floor(T * 30), -1, 1) * 5 * u, c: `rgb(255,${Math.round(255 - 140 * u)},${Math.round(255 - 205 * u)})`})}; }
+    case 'GRASA': return {linea: '#ffc23c', l: n => ({y: sal((q - .15 - n * .06) / .7) * (12 + 20 * (n % 2)), c: '#ffd676'})};
+    case 'TODA LA\nCOCINA': return {linea: '#ff5a4a', g: `scale(${lerp(.7, 1.06, lin(q, 0, d))})`, l: n => ({y: -Math.abs(Math.sin(T * 8 + n)) * 9, c: '#ffb36a'})};
+    case '1. APAGAR': { const u = lin(q, .55, .8); return {linea: '#45e39b', l: n => ({o: n < 2 ? 1 : 1 - .0 * u, r: n < 2 ? 0 : -14 * (1 - u) + 0, c: u < .5 && n > 1 ? '#ffb36a' : '#fff'})}; }
+    case 'SIN CALOR': { const u = lin(q, 0, .9); return {linea: '#7fdcf0', l: n => ({c: `rgb(${Math.round(255 - 75 * u)},${Math.round(180 + 55 * u)},${Math.round(110 + 145 * u)})`, y: lerp(-10, 0, u) * Math.abs(Math.sin(T * 9 + n))})}; }
+    case '2. TAPA': return {g: `translate(0 ${lerp(-240, 0, sal(q / .24))})`, linea: '#45e39b'};
+    case 'DESDE EL\nCOSTADO': return {g: `translate(${lerp(-640, 0, 1 - (1 - lin(q, 0, .6)) ** 3)} 0)`, linea: '#7fdcf0'};
+    case 'NUNCA POR\nARRIBA': { const u = Math.max(0, Math.sin(q * 6)); return {linea: '#ff5a4a', l: n => ({y: -u * 12 - Math.abs(Math.sin(T * 10 + n)) * 4, c: '#ff9a7c'})}; }
+    case 'SIN AIRE': { const u = lin(q, .1, d); return {linea: '#7fdcf0', g: `scale(${lerp(1.05, .86, u)} ${lerp(1.05, .92, u)})`, l: (n, N) => ({x: -(n - (N - 1) / 2) * 9 * u, c: `rgb(${Math.round(255 - 80 * u)},${Math.round(255 - 60 * u)},255)`})}; }
+    case 'NO LA\nMUEVAS': return {linea: '#ffd23c'};
+    case 'NO LA\nDESTAPES': { const u = Math.abs(Math.sin(q * 9)) * (q < .8 ? 1 : 0); return {linea: '#ff5a4a', l: n => n < 5 ? {y: -u * 14, r: -u * 3} : {}}; }
+    case 'ESPERA': return {linea: '#ffd23c', l: n => ({r: Math.sin(q * Math.PI * 2 - n * .25) * 7, y: Math.sin(q * 3 - n * .5) * 5})};
+    case 'AIRE': return {linea: '#9fe6ff', l: n => { const u = sal((q - n * .06) / .3); return {x: (1 - u) * (n % 2 ? 300 : -300) + Math.sin(T * 5 - n) * 8, y: Math.cos(T * 4 - n) * 8}; }};
+    case 'OTRA VEZ': return {linea: '#ff8a2a', g: `rotate(${360 * (1 - sal(q / .32))})`, l: n => ({y: -Math.abs(Math.sin(T * 9 + n * 1.3)) * 9, c: '#ffb36a'})};
+    case '¿AGUA?': return {linea: '#5fc8ff', l: n => ({y: Math.sin(q * 6 - n * .8) * 13, c: '#9fe0ff'})};
+    case 'SE HUNDE': { const u = lin(q, .15, d); return {l: n => ({y: 110 * u * u + Math.sin(T * 4 + n) * 4, r: (n % 2 ? 9 : -9) * u, c: `rgb(${Math.round(255 - 100 * u)},${Math.round(255 - 40 * u)},255)`})}; }
+    case 'VAPOR': { const u = 1 - (1 - lin(q, 0, .3)) ** 3; return {g: `scale(${lerp(.3, 1, u)})`, l: (n, N) => ({x: (n - (N - 1) / 2) * 16 * lin(q, .1, d), y: -Math.abs(Math.sin(T * 3 + n)) * 15, s: 1 + .08 * Math.sin(T * 6 + n)})}; }
+    case 'SAL': return {g: `translate(${420 * lin(q, d - .25, d) ** 2} 0)`, linea: '#45e39b', l: n => ({x: Math.sin(q * 20) * 3})};
+    case 'CIERRA': { const u = 1 - (1 - lin(q, 0, .55)) ** 2, b = q > .55 ? Math.exp(-(q - .55) * 10) : 0; return {l: (n, N) => ({x: (n < N / 2 ? -1 : 1) * (150 * (1 - u) + 10 * b)}), linea: '#ffd23c'}; }
+    case 'LLAMA': return {g: `rotate(${Math.sin(T * 44) * 4 * (Math.sin(T * 7) > 0 ? 1 : 0)})`, linea: '#45e39b'};
+    case '¿TIENES UNA\nTAPA CERCA?': return {linea: '#ffd23c'};
   }
   return {};
 };

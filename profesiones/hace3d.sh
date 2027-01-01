@@ -6,7 +6,7 @@ S=""; for ((a=0;a<N;a+=200)); do b=$((a+199)); [ $b -ge $N ] && b=$((N-1)); S="$
 GL=swangle BUND=$O/bundle PROPS=out/letras/sin.json ./tramos.sh ${C}60 $O 3 $S
 for s in $S; do echo "file $s.mp4"; done > $O/l.txt; ffmpeg -v error -y -f concat -i $O/l.txt -c copy $O/base.mp4
 [ audio/${X}_3d_mezcla.wav -nt audio/mezcla_${X}_3d.py ] || (cd audio && python3 mezcla_${X}_3d.py)
-F=entregas/${X}_3d_final.mp4; ./letras.sh ${C}60 $O/base.mp4 audio/${X}_3d_mezcla.wav 3 $F
+F=entregas/${X}_3d_final.mp4; BUND=$O/bundle ./letras.sh ${C}60 $O/base.mp4 audio/${X}_3d_mezcla.wav 3 $F
 ffprobe -v error -count_packets -select_streams v -show_entries stream=width,height,r_frame_rate,nb_read_packets:format=duration -of csv=p=0 $F | tr '\n' ' '; echo "esperados $N"
 ffmpeg -hide_banner -i $F -vn -af ebur128=peak=true,silencedetect=n=-45dB:d=0.4 -f null - 2>&1 | grep -E "I:|Peak:|silence_" &
 ffmpeg -hide_banner -i $F -an -vf blackdetect=d=0.05:pix_th=0.06,freezedetect=n=-60dB:d=0.15 -f null - 2>&1 | grep -E "black_|freeze_" & wait
