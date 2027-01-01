@@ -8,7 +8,7 @@ const VERT = `#include <common>
 #include <skinning_pars_vertex>
 varying vec3 vN,vP,vR,vRN;varying vec2 vU;varying float vD;uniform float boca,infla;
 void main(){vR=position;vRN=normal;vU=uv;vec3 transformed=position+normal*infla*smoothstep(.225,.165,abs(position.x))*smoothstep(1.49,1.40,position.y);
-#ifdef CARA
+#if defined(CARA)||defined(MUEVE)
 transformed.y-=boca*.025*smoothstep(1.627,1.604,position.y)*smoothstep(-.01,.06,position.z)*step(1.52,position.y);
 #endif
 vec3 objectNormal=normal;
@@ -19,7 +19,7 @@ vec3 objectNormal=normal;
 transformed=(instanceMatrix*vec4(transformed,1.)).xyz;objectNormal=mat3(instanceMatrix)*objectNormal;vR+=instanceMatrix[3].xyz;
 #endif
 vec4 w=modelMatrix*vec4(transformed,1.);vP=w.xyz;vN=normalize(mat3(modelMatrix)*objectNormal);vec4 m=viewMatrix*w;vD=-m.z;gl_Position=projectionMatrix*m;}`;
-const FRAG = `uniform vec3 color,color2,sol,luz,sombra,filo,niebla;uniform float rayo,t,mojado,escala,brilla,dn,caus;uniform int tipo;uniform sampler2D mapa;uniform vec3 agua;varying vec3 vN,vP,vR,vRN;varying vec2 vU;varying float vD;
+const FRAG = `uniform vec3 color,color2,sol,luz,sombra,filo,niebla;uniform float rayo,t,mojado,escala,brilla,dn,caus;uniform int tipo;uniform sampler2D mapa;uniform vec3 agua;uniform vec4 tajo;varying vec3 vN,vP,vR,vRN;varying vec2 vU;varying float vD;
 ${RUIDO}
 float li(float d,float a){return 1.-smoothstep(a*.6,a,abs(d));}
 void main(){vec3 n=normalize(vN),v=normalize(cameraPosition-vP),b=color;if(!gl_FrontFacing)n=-n;float ink=0.,x=abs(vR.x);float ref=0.;
@@ -37,6 +37,10 @@ if(tipo==5){float y0=1.817+vR.z*.10;if(vR.y<y0+.030)b=color2;if(vR.z>.10&&vR.y<1
 if(tipo==6){float s=(x-.19)*.7071-(vR.y-1.43)*.7071;bool br=x>.24||(x>.2&&vR.y>1.15&&vR.y<1.4);if(!br){if(vR.y>.86&&x>.115-.05*smoothstep(1.3,1.0,vR.y)){b=color2;}ink=li(x-.115+.05*smoothstep(1.3,1.0,vR.y),.0035)*step(.86,vR.y);ink=max(ink,li(vR.x,.0045)*step(0.,vR.z)*step(1.0,vR.y));if(vR.y<.86){float kk=length((vec2(x-.115,vR.y-.50))*vec2(1.,.55));if(vR.z>0.&&kk<.050){b=color2*.8;}ink=max(ink,li(kk-.050,.0035)*step(0.,vR.z));}}else{if(s<.10)b=color2;ink=li(s-.10,.0035);ref=1.-step(.008,abs(s-.13));ink=max(ink,li(s-.50,.0035));}}
 if(tipo==10){float s=(x-.19)*.7071-(vR.y-1.43)*.7071;if(s>.08&&x>.235&&vR.y>.95){float w=abs(s-.155);if(w<.022)b=color2;ink=li(w-.022,.0028);ink=max(ink,li(fract((s-.275)*26.)-.5,.055)*step(abs(s-.275),.052)*.55);ink=max(ink,li(s-.44,.0035));if(s>.44)b*=.80;}else if(vR.y>.87){float w=abs(vR.y-1.03);if(w<.017)b=vec3(.55,.58,.63);ink=li(w-.017,.0030);ink=max(ink,li(vR.y-1.40,.0026)*step(x,.17)*.7);}else{float w=abs(vR.y-.715);if(w<.024)b=color2;ink=li(w-.024,.0028);ink=max(ink,li(fract((vR.y-.5)*24.)-.5,.055)*step(abs(vR.y-.5),.07)*.55);}}
 if(tipo==11){float w=abs(x-.050);if(x<.050&&vR.y>1.66)b=color2;ink=li(w,.0026)*step(1.66,vR.y);}
+if(tipo==12){float s=(x-.19)*.7071-(vR.y-1.43)*.7071;bool br=x>.24||(x>.2&&vR.y>1.15&&vR.y<1.4);if(!br){float w=abs(vR.y-1.05);if(w<.014)b=color2;ink=li(w-.014,.0028);ink=max(ink,li(length(vec2(x,(vR.y-1.53)*.8))-.118,.0032)*step(0.,vR.z));}else{if(s>.44)b=vec3(.90,.92,.90);ink=li(s-.44,.004);}}
+if(tipo==13){float an=atan(vRN.z,vRN.y)-.62;float pa=vR.x*9.;for(int i=0;i<2;i++){vec2 c=i==0?vec2(0.,tajo.x):vec2(.30,tajo.z);float hw=i==0?tajo.y:tajo.w;if(c.y>.003){vec2 q=vec2((vR.x-c.x)/c.y,an/hw);q.y+=.12*sin(vR.x*60.);float d=length(q);if(d<1.)b=vec3(.16,.02,.05);else if(d<1.5)b=mix(vec3(1.,.66,.58),b,smoothstep(1.25,1.5,d));ink=max(ink,li(d-1.,.07));}}ink=max(ink,.30*li(fract(vR.x*2.6+.18*sin(vRN.y*4.))-.5,.018));b=mix(b,b*1.16+.03,smoothstep(.12,.08,abs(an+.10+.10*sin(pa))));}
+if(tipo==15){float h=vR.y-1.752-vR.z*.17;ink=max(ink,li(h-.030,.0026));ink=max(ink,li(x-.045-.02*h,.0020)*.55*step(.03,h));}
+if(tipo==14){ink=max(ink,max(li(vR.y-1.655,.0014),max(li(vR.y-1.640,.0014),li(vR.y-1.625,.0014)))*.6*smoothstep(.085,.06,x));if(vR.y>1.676-.0*x&&x<.05)b*=.9;}
 if(tipo==8){float q=abs(nn(vR*24.)-.5)+abs(nn(vR*47.+4.)-.5)*.35;ink=smoothstep(.20*color2.r,.14*color2.r,q)*step(.01,color2.r);ink=max(ink,li(vR.y+.01+x*.35,.0018)*.5);}
 if(tipo==7){ink=max(li(vR.y-1.13,.0035),li(vR.y-1.33-.1*x,.0035));float w=abs(vR.y-1.165);if(w<.020){b=color2;ink=0.;}ink=max(ink,li(w-.020,.003));if(vR.z>0.&&length(vec2(x-.125,vR.y-1.245))<.018){b=vec3(.92,.92,.88);}}
 if(tipo==4){b*=.86+.28*step(.5,fract(atan(vR.z+.01,vR.x)*7.+vR.y*2.));}
@@ -48,8 +52,8 @@ vec3 h=normalize(sol+v);float sp=max(dot(n,h),0.);c+=luz*mojado*smoothstep(.55,.
 if(caus>0.){vec2 q=vP.xz+vP.y*.35;float a=1.-abs(nn(vec3(q*2.6,t*.9))-nn(vec3(q*3.1+7.,t*.8+3.)));c+=luz*caus*(tipo==9?.45:1.)*(.35+b)*smoothstep(.86,.985,a)*smoothstep(-.1,.7,n.y+.35);}c+=rayo*vec3(.55,.66,1.)*b*(.35+.75*smoothstep(-.1,.3,dot(n,normalize(vec3(.35,.5,-.6)))));c=mix(c,b*.10,ink);
 if(agua.z>.5){float k=smoothstep(agua.x+.10,agua.x-.02,vP.y);c=mix(c,c*vec3(.45,.75,.85),k*.8);}
 c=mix(c,niebla,1.-exp(-vD*dn));gl_FragColor=vec4(pow(clamp(c,0.,1.),vec3(.94)),1.);}`;
-export type Opc = {color: string; color2?: string; tipo?: number; mapa?: THREE.Texture; cara?: boolean; mojado?: number; escala?: number; brilla?: number; doble?: boolean};
-export const toon = (o: Opc) => { const col = (c: string) => new THREE.Color().setStyle(c, THREE.LinearSRGBColorSpace); return new THREE.ShaderMaterial({vertexShader: VERT, fragmentShader: FRAG, side: o.doble ? THREE.DoubleSide : THREE.FrontSide, defines: {...(o.mapa && !o.cara ? {MAPA: ''} : {}), ...(o.cara ? {CARA: ''} : {})}, uniforms: {...LUZ, color: {value: col(o.color)}, color2: {value: col(o.color2 ?? '#1b1512')}, tipo: {value: o.tipo ?? 0}, mapa: {value: o.mapa ?? null}, mojado: {value: o.mojado ?? 0}, escala: {value: o.escala ?? 9}, brilla: {value: o.brilla ?? 0}, boca: {value: 0}, infla: {value: 0}, agua: {value: new THREE.Vector3()}}}); };
+export type Opc = {color: string; color2?: string; tipo?: number; mapa?: THREE.Texture; cara?: boolean; mojado?: number; escala?: number; brilla?: number; doble?: boolean; mueve?: boolean};
+export const toon = (o: Opc) => { const col = (c: string) => new THREE.Color().setStyle(c, THREE.LinearSRGBColorSpace); return new THREE.ShaderMaterial({vertexShader: VERT, fragmentShader: FRAG, side: o.doble ? THREE.DoubleSide : THREE.FrontSide, defines: {...(o.mapa && !o.cara ? {MAPA: ''} : {}), ...(o.cara ? {CARA: ''} : {}), ...(o.mueve ? {MUEVE: ''} : {})}, uniforms: {...LUZ, color: {value: col(o.color)}, color2: {value: col(o.color2 ?? '#1b1512')}, tipo: {value: o.tipo ?? 0}, mapa: {value: o.mapa ?? null}, mojado: {value: o.mojado ?? 0}, escala: {value: o.escala ?? 9}, brilla: {value: o.brilla ?? 0}, boca: {value: 0}, infla: {value: 0}, agua: {value: new THREE.Vector3()}, tajo: {value: new THREE.Vector4()}}}); };
 const VT = `#include <common>
 #include <skinning_pars_vertex>
 uniform float ancho,atras,alto,boca,infla;varying float vD;
