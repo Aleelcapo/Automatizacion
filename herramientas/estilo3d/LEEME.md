@@ -9,3 +9,6 @@ Personajes propios en 3D con acabado de dibujo (sombra en tonos, tinta y borde b
 - Sonido: `python3 sonido_messi3d.py voz48.wav salida.wav`.
 
 Son caricaturas: sin escudos, marcas ni imitación de voz. three.js (MIT) y la letra Poppins (OFL) van en `lib/`.
+
+## Foto en Blender
+`blender_foto.js` arma la pose, `node blender_saca.js carpeta` saca mallas y color, `blender_prepara.py carpeta` hace las hebras de pelo, `blender_escena.py carpeta render.png porcentaje muestras` renderiza con Cycles (`pip install bpy`, Python 3.13) y `blender_junta.py carpeta render.png salida.jpg` suma el estadio. La cámara está escrita en `blender_foto.js` y en `blender_escena.py`: tienen que coincidir. El color se proyecta desde la cámara, así que por ahora sirve para fotos, no para mover la cámara.
