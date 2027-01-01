@@ -74,6 +74,26 @@ const gesto = (t: string, q: number, T: number, d: number): Gesto => {
     case 'ANTES DE\n2 HORAS': return {l: (n, N, i) => i && n === 0 ? {s: 1 + .12 * Math.sin(T * 8)} : {}};
     case 'MÁS DEL 90 %': return {g: `scale(${lerp(.72, 1.06, sal(q / 1.3))})`, linea: '#45e39b'};
     case '¿BAJARÍAS?': return {g: `translate(0 ${lin(q, .2, 2) * 46})`, l: n => ({y: Math.sin(T * 3.2 - n * .7) * 12, r: Math.cos(T * 3.2 - n * .7) * 4})};
+    // astronauta
+    case 'AGUA': return {linea: '#5fd8f5', l: n => { const u = sal((q - n * .05) / .3); return {y: (1 - u) * 90 + Math.sin(T * 5 - n * .9) * 15 * u, r: Math.cos(T * 5 - n * .9) * 5, o: u}; }};
+    case 'NO CAE': return {l: n => { const u = sal(q / .28); return {y: lerp(-170, 0, u) + Math.sin(T * 2.6 + n * 1.3) * 14 * u, r: Math.sin(T * 2 + n * 2) * 9 * u}; }};
+    case 'NUCA': case 'OREJAS': case 'OJOS': return {linea: '#5fd8f5', l: n => { const u = sal((q - .12 - n * .10) / .2); return {c: u > .5 ? '#8fe9ff' : '#fff', y: -Math.sin(u * Math.PI) * 26}; }};
+    case 'NARIZ\nY BOCA': return {linea: '#5fd8f5', l: (n, N, i) => { const u = sal((q - .1 - (i ? 0 : .45)) / .3); return {c: u > .5 ? '#8fe9ff' : '#fff', y: Math.sin(T * 4 - n) * 9 * u}; }};
+    case 'AHOGARTE': { const u = lin(q, .1, d); return {g: `translate(0 ${u * 120})`, linea: '#ff5a4a', l: n => ({y: Math.sin(T * 4 - n * .8) * 11, x: Math.sin(T * 31 + n * 5) * 3, o: 1 - u * .45})}; }
+    case 'AVISAR': { const u = Math.abs(Math.sin(q * 11)); return {g: `scale(${1 + .07 * u})`, linea: u > .5 ? '#ff5a4a' : '#ffd23c'}; }
+    case 'SIN AIRE': return {linea: '#ff5a4a', l: (n, N) => { const u = sal(q / d); return {x: (n - (N - 1) / 2) * lerp(-3, 15, u), s: lerp(1.05, .84, u), o: 1 - .2 * u}; }};
+    case 'DESPACIO': return {l: n => { const u = sal((q - n * .065) / .3); return {x: (1 - u) * 46, o: u}; }};
+    case 'CASI NO VES': return {linea: '#5fd8f5', l: n => ({o: .3 + .7 * Math.abs(Math.sin(q * 2.1 + n * .55)) ** .8, x: Math.sin(T * 3 + n * .8) * 8, y: Math.cos(T * 2.6 + n * .7) * 8})};
+    case 'METRO\nA METRO': return {l: (n, N, i) => { const u = sal((q - i * .45) / .22); return {x: (1 - u) * -240, o: u}; }};
+    case '¿LA BOLSA?': return {l: n => ({r: Math.sin(q * 6 - n * .3) * 7 * Math.exp(-q * .9)})};
+    case 'PASÓ DE\nVERDAD': return {g: `scale(${lerp(1.5, 1, sal(q / .14))})`, linea: '#ffd23c'};
+    case '2013': return {linea: '#ffd23c', l: n => ({y: -130 * cae(Math.max(0, q - n * .06))})};
+    case '1,5 LITROS': return {linea: '#5fd8f5', l: n => { const u = sal((q - n * .07) / .35); return {y: (1 - u) * 60 + Math.sin(T * 4 - n * .7) * 6, o: .2 + .8 * u}; }};
+    case 'UNA SEMANA\nANTES': return {l: (n, N, i, k) => { const u = sal((q - (17 - k) * .022) / .25); return {x: (1 - u) * 190, o: u}; }};
+    case 'SIN\nINVESTIGAR': return {g: `rotate(-5) scale(${lerp(1.9, 1, sal(q / .11))})`, linea: '#ff5a4a', l: () => ({c: '#ff8a78'})};
+    case 'CON VIDA': return {g: `scale(${1 + .07 * Math.abs(Math.sin(q * 4.4)) ** 4})`, linea: '#45e39b'};
+    case '¿Y TÚ?': return {g: `scale(${lerp(.5, 1.12, sal(q / .5))})`};
+    case '¿A CIEGAS?': return {l: n => ({o: .18 + .82 * Math.abs(Math.cos(q * 1.9 + n * .5)) ** .6, y: Math.sin(T * 2.6 - n * .7) * 10})};
   }
   return {};
 };

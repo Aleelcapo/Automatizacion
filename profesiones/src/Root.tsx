@@ -1,3 +1,4 @@
+import {AstronautaToma} from './astronauta/Toma';
 import {BuzoToma} from './buzo/Toma';
 import React from 'react';
 import {Composition} from 'remotion';
@@ -23,6 +24,6 @@ import {CUADROS as CAL, Altura} from './altura/Film';
 import {CUADROS as CGP, Guardaparques} from './guardaparques/Film';
 import {CUADROS as CAP, Apicultor} from './apicultor/Film';
 import {CUADROS as CAN, Anestesista} from './anestesista/Film';
-const videos: [string, React.FC, number][] = [['Piloto', Piloto, CUADROS], ['Buzo', BuzoFilm, CB], ['BuzoToma', BuzoToma, CB], ['Cirujano', Cirujano, CC], ['Astronauta', Astronauta, CA], ['Cocinero', Cocinero, CK], ['Salvavidas', Salvavidas, CS], ['Helicoptero', Helicoptero, CH], ['Maquinista', Maquinista, CMQ], ['Paracaidista', Paracaidista, CPR], ['Camionero', Camionero, CCM], ['Controlador', Controlador, CCT], ['Minero', Minero, CMN], ['Marinero', Marinero, CMR],  ['MarineroVida', MarineroVida, CMV],  ['MarineroCine', MarineroCine, CMV],  ['MarineroToma', MarineroToma, CMR], ['Rescatista', Rescatista, CRE], ['Altura', Altura, CAL], ['Guardaparques', Guardaparques, CGP], ['Apicultor', Apicultor, CAP], ['Anestesista', Anestesista, CAN]];
+const videos: [string, React.FC, number][] = [['Piloto', Piloto, CUADROS], ['Buzo', BuzoFilm, CB], ['BuzoToma', BuzoToma, CB], ['Cirujano', Cirujano, CC], ['Astronauta', Astronauta, CA], ['AstronautaToma', AstronautaToma, CA], ['Cocinero', Cocinero, CK], ['Salvavidas', Salvavidas, CS], ['Helicoptero', Helicoptero, CH], ['Maquinista', Maquinista, CMQ], ['Paracaidista', Paracaidista, CPR], ['Camionero', Camionero, CCM], ['Controlador', Controlador, CCT], ['Minero', Minero, CMN], ['Marinero', Marinero, CMR],  ['MarineroVida', MarineroVida, CMV],  ['MarineroCine', MarineroCine, CMV],  ['MarineroToma', MarineroToma, CMR], ['Rescatista', Rescatista, CRE], ['Altura', Altura, CAL], ['Guardaparques', Guardaparques, CGP], ['Apicultor', Apicultor, CAP], ['Anestesista', Anestesista, CAN]];
 /** Cada video sale en dos versiones: Nombre (30 cuadros/s, para revisar) y Nombre60 (la final). */
 export const Root = () => <>{videos.flatMap(([id, F, n]) => [1, 2].map((k) => <Composition key={id + k} id={k === 2 ? id + '60' : id} component={F} width={W} height={H} fps={FPS * k} durationInFrames={n * k} />))}</>;
