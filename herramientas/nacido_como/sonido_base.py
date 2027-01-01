@@ -56,7 +56,7 @@ def mezclar():
     N=2**24;ir=R.normal(size=(int(1.6*SR),2))*np.exp(-4.2*T(1.6))[:,None]
     def rev(x,g):return x+g*np.stack([np.fft.irfft(np.fft.rfft(x[:,c],N)*np.fft.rfft(ir[:,c],N),N)[:n] for c in(0,1)],1)
     rms=lambda x:np.sqrt((x**2).mean());mus=rev(mus,.012);fx=rev(fx,.006)
-    mus*=.085/rms(mus);mus=np.tanh(mus*1.2)/1.2
+    mus*=.085/max(rms(mus),1e-9);mus=np.tanh(mus*1.2)/1.2
     out=mus*(1-.52*duck)+fx*.62*(1-.25*duck)+voz[:,None]*.95
     en=np.minimum(np.arange(n)/(.15*SR),1)*np.minimum((n-np.arange(n))/(.8*SR),1);out*=en[:,None];out=np.tanh(out*.95)
     W=wave.open(sys.argv[2],'wb');W.setnchannels(2);W.setsampwidth(2);W.setframerate(SR);W.writeframes((out/np.abs(out).max()*.9*32767).astype('<i2').tobytes());W.close()
