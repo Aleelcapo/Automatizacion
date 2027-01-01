@@ -34,6 +34,12 @@ in vec2 p;out vec2 v;void main(){v=p;gl_Position=vec4(p,.9999,1.);}`;
 export const FQ = COMUN + `
 in vec2 v;out vec4 o;uniform float HO;
 void main(){vec3 d=normalize(transpose(VM)*vec3(v.x*${(W / H).toFixed(5)}/F,v.y/F,-1.));
+ if(HO>1.5){float up=d.y,dep=clamp(-CAM.y/32.,0.,1.);vec3 X=normalize(cross(L,vec3(0.,0.,1.))),Y=cross(X,L);float cs=max(dot(d,L),0.),a=atan(dot(d,Y),dot(d,X));
+  float ra=pow(ns(vec2(a*5.+T*.16,T*.13)),2.)*.9+pow(ns(vec2(a*13.-T*.2,T*.16+4.)),3.)*1.1;float az=abs(a);ra*=smoothstep(.03,.30,sqrt(max(1.-cs*cs,0.)))*pow(cs,1.6);
+  if(HO>2.5){o=vec4(vec3(.50,.98,.90)*ra*mix(.34,.13,dep)*(1.-NO),1.);return;}
+  vec3 c=mix(vec3(.006,.045,.085),vec3(.020,.235,.315),smoothstep(-.75,.30,up));c=mix(c,vec3(.11,.56,.60),smoothstep(.10,.95,up));c=mix(c,vec3(.55,.95,.86),pow(cs,5.)*.55);c*=mix(1.12,.60,dep);c+=vec3(.42,.95,.88)*ra*mix(.42,.22,dep);
+  if(up>.015&&CAM.y<0.){float di=-CAM.y/up;vec2 q=CAM.xz+d.xz*di;float w1=abs(ns(q*.55+T*.35)-ns(q*.7-vec2(T*.3,T*.1))),w2=abs(ns(q*1.7+T*.6)-ns(q*2.1-T*.5)),ca=pow(1.-w1,7.)*.7+pow(1.-w2,9.)*.45;float sn=smoothstep(.60,.80,up+(ns(q*.8+T*.4)-.5)*.16);vec3 su=mix(vec3(.02,.24,.31),vec3(.42,.90,.86),sn)+vec3(.55,.95,.85)*ca*mix(.28,.75,sn);su=(floor(su*7.)+smoothstep(.3,.7,fract(su*7.)))/7.;c=mix(c,su,exp(-di*.050));}
+  c=mix(c,c*vec3(.20,.26,.36),NO);o=vec4(tono(c),1.);return;}
  if(HO>0.){vec2 u=v*vec2(.5625,1.);float y=v.y*.5+.5;vec3 c=mix(vec3(.004,.02,.045),vec3(.02,.17,.24),smoothstep(.0,.7,y+HO*.12));c=mix(c,vec3(.10,.50,.55),smoothstep(.55,1.05,y));
   vec2 s=u-vec2(.16,1.35);float a=atan(s.x,-s.y),ra=pow(ns(vec2(a*9.+T*.23,T*.17)),2.)*.8+pow(ns(vec2(a*23.-T*.3,T*.2+4.)),3.)*.9;c+=vec3(.42,.95,.92)*ra*smoothstep(-.35,1.05,v.y)*.62;c+=vec3(.7,1.,.95)*exp(-length(s)*1.9)*.55;
   float su=smoothstep(.80,.99,v.y+.05*sin(u.x*7.+T*2.)+.03*sin(u.x*17.-T*3.));vec2 k=vec2(u.x*5./(1.25-v.y),1./(1.25-v.y));float ca=pow(1.-abs(ns(k*1.3+T*.5)-ns(k*1.7-T*.4)),9.);c+=su*vec3(.5,.95,.9)*ca*.8;
@@ -42,13 +48,13 @@ void main(){vec3 d=normalize(transpose(VM)*vec3(v.x*${(W / H).toFixed(5)}/F,v.y/
  o=vec4(tono(cielo(d)),1.);}`;
 const N = ONDAS.length, g = (n: number) => n.toFixed(5);
 export const VM_ = COMUN + `
-in vec2 p;uniform float MAR;uniform vec3 MU;uniform vec4 BA;uniform vec2 BL;out vec3 P;out vec3 Nn;out float Es;out float Al;out float De;
+in vec2 p;uniform float MAR;uniform vec3 MU;uniform vec4 BA;uniform vec2 BL;uniform float QU;out vec3 P;out vec3 Nn;out float Es;out float Al;out float De;
 vec3 des(vec2 q,float r,out float es){vec3 s=vec3(q.x,0.,q.y);es=0.;float ph,c,sn,at;
 ${ONDAS.map((o, i) => `at=MAR*${g(o.a)}*smoothstep(${g(6.2832 / o.k * 60)},${g(6.2832 / o.k * 12)},r);ph=${g(o.k)}*(${g(o.dx)}*q.x+${g(o.dz)}*q.y)-${g(o.w)}*T;c=cos(ph);sn=sin(ph);s+=vec3(${g(-.0)}+${g(o.dx * .82)}*at*c,at*sn,${g(o.dz * .82)}*at*c);es+=at*${g(o.k * 1.9)}*sn;`).join('\n')}
  if(MU.y>0.){float z0=MU.x+q.x*q.x*.006+(ns(vec2(q.x*.09,1.))-.5)*5.,u=(q.y-z0);float an=u>0.?MU.z*.55:MU.z*1.9;float e=exp(-u*u/(an*an));float al=MU.y*e*(.86+.28*ns(vec2(q.x*.16,T*.3)));s.y+=al;float k=al/MU.y;s.z+=k*k*k*MU.y*.62;s.y-=k*k*k*k*MU.y*.10;es+=smoothstep(.88,1.02,k)*1.1;}
- if(BL.x>0.){vec2 k=q-BA.xy;k=vec2(k.x*BA.z-k.y*BA.w,k.x*BA.w+k.y*BA.z);vec2 u=k/BL;float e=pow(pow(abs(u.x),3.)+pow(abs(u.y),3.),.3333);s.y=mix(s.y,min(s.y,-1.)-.6,smoothstep(1.02,.86,e));es+=.75*smoothstep(1.55,1.0,e);float a=-(k.x+BL.x*.8);if(a>0.){float w=BL.y*(.75+a*.035);es+=1.05*smoothstep(w,w*.35,abs(k.y))*exp(-a*.02)+.5*exp(-pow((abs(k.y)-BL.y*(1.+a*.11))/(1.+a*.03),2.))*exp(-a*.022);}}
+ if(BL.x>0.){vec2 k=q-BA.xy;k=vec2(k.x*BA.z-k.y*BA.w,k.x*BA.w+k.y*BA.z);vec2 u=k/BL;float e=pow(pow(abs(u.x),3.)+pow(abs(u.y),3.),.3333);s.y=mix(s.y,min(s.y,-1.)-.6,smoothstep(1.02,.86,e));es+=.75*smoothstep(1.55,1.0,e)*(1.-QU*.45);float a=-(k.x+BL.x*.8);if(a>0.&&QU<.5){float w=BL.y*(.75+a*.035);es+=1.05*smoothstep(w,w*.35,abs(k.y))*exp(-a*.02)+.5*exp(-pow((abs(k.y)-BL.y*(1.+a*.11))/(1.+a*.03),2.))*exp(-a*.022);}}
  return s;}
-void main(){float r=(CAM.y>14.||VM[1][2]>.5||BL.x>0.?.03:.35)*pow(CAM.y>14.||VM[1][2]>.5||BL.x>0.?90000.:9000.,p.x),a=(p.y-.5)*3.1;if(BL.x>0.)a*=mix(2.0269,1.,smoothstep(2.5,9.,r));float yw=atan(-VM[0][2],VM[2][2]);vec2 dir=vec2(sin(a+yw),-cos(a+yw));if(CAM.y>14.||VM[1][2]>.5){a=(p.y-.5)*6.2832;dir=vec2(sin(a),-cos(a));}
+void main(){float r=(CAM.y>14.||VM[1][2]>.5||BL.x>0.?mix(.03,.003,QU):.35)*pow(CAM.y>14.||VM[1][2]>.5||BL.x>0.?mix(90000.,900000.,QU):9000.,p.x),a=(p.y-.5)*3.1;if(BL.x>0.)a*=mix(2.0269,1.,smoothstep(2.5,9.,r));float yw=atan(-VM[0][2],VM[2][2]);vec2 dir=vec2(sin(a+yw),-cos(a+yw));if(CAM.y>14.||VM[1][2]>.5){a=(p.y-.5)*6.2832;dir=vec2(sin(a),-cos(a));}
  vec2 q=CAM.xz+dir*r;float e0,e1;float h=max(.05,r*.012);vec3 A=des(q,r,e0),B=des(q+vec2(h,0.),r,e1),C=des(q+vec2(0.,h),r,e1);P=A;Nn=normalize(cross(C-A,B-A));Es=e0;Al=A.y;
  vec3 e=VM*(A-CAM);De=-e.z;gl_Position=vec4(e.x*F*${g(H / W)},e.y*F,(-e.z*1.0002-.2),-e.z);}`;
 export const FM = COMUN + `

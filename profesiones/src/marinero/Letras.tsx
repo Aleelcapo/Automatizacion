@@ -48,6 +48,32 @@ const gesto = (t: string, q: number, T: number, d: number): Gesto => {
     case 'VUELVE': return {g: `scale(${lerp(.3, 1.08, sal(q / .6))})`};
     case 'ENTRE TRES': { const u = [0, .2, .4].reduce((h, t0) => h + sal((q - t0) / .16) / 3, 0); return {g: `translate(0 ${(1 - u) * 130})`}; }
     case '¿O SALTAR?': return {g: `rotate(${lin(q, .1, 1.4) * 5 + Math.sin(q * 5) * 1.2})`, l: (n, N) => n >= N - 2 ? {y: lin(q, .3, 1.3) * 14, r: lin(q, .3, 1.3) * 11} : {}};
+    // buzo
+    case 'DEMASIADO\nRÁPIDO': return {l: (n, N, i, k) => { const u = sal((q - k * .02) / .22); return {y: (1 - u) * 330 - q * 16 * (i ? 1 : .4), s: 1}; }};
+    case '30 METROS': return {g: `translate(0 ${lerp(-120, 0, resorte(q, 0, 7, 9))})`, l: n => ({y: Math.sin(T * 3 - n * .6) * 5})};
+    case 'MÁS DE\n3 MINUTOS': return {l: (n, N, i, k) => { const u = sal((q - k * .075) / .5); return {y: (1 - u) * 70, o: u}; }};
+    case 'MENOS\nDE 1': return {linea: '#ff5a4a', l: (n, N, i, k) => { const u = sal((q - k * .012) / .13); return {y: (1 - u) * 620, o: u, c: '#ff8a78'}; }};
+    case 'NO CONTENGAS\nEL AIRE': { const u = lin(q, .1, d); return {g: `scale(${1 + .13 * u + .012 * Math.sin(T * 30) * u})`, linea: '#ff5a4a', l: () => ({c: `rgb(255,${Math.round(255 - 110 * u)},${Math.round(255 - 130 * u)})`})}; }
+    case 'SE EXPANDE': { const u = sal(q / d * 1.15); return {l: (n, N) => ({x: (n - (N - 1) / 2) * lerp(-10, 7, u), s: lerp(.72, 1.07, u)})}; }
+    case 'SE ROMPEN': return {linea: '#ff5a4a', l: n => { const u = sal((q - .16) / .5); return {x: rnd('rx' + n, -46, 46) * u, y: rnd('ry' + n, -30, 90) * u, r: rnd('rr' + n, -34, 34) * u, c: '#ff7868'}; }};
+    case '1 METRO': return {g: `translate(0 ${lerp(150, 0, sal(q / .9))})`, linea: '#ffd23c'};
+    case 'VACÍA': return {l: (n, N) => { const u = sal((q - .15) / .8); return {s: lerp(1.28, .92, u), x: (n - (N - 1) / 2) * lerp(26, -2, u)}; }};
+    case 'FRENA': { const u = resorte(q, 0, 8, 7); return {g: `translate(0 ${(1 - u) * 300}) scale(1 ${1 + (1 - u) * .5})`}; }
+    case 'NITRÓGENO': return {linea: '#5ff0e2', l: n => { const u = sal((q - rnd('nq' + n, 0, .3)) / .4); return {x: (1 - u) * rnd('nx' + n, -260, 260) + Math.sin(T * 2.4 + n) * 5, y: (1 - u) * rnd('ny' + n, -240, 240) + Math.cos(T * 2.9 + n * 2) * 7, r: (1 - u) * 120, o: u}; }};
+    case 'BURBUJAS': return {l: n => { const u = sal((q - n * .035) / .22); return {s: u * (1 + .14 * Math.sin(T * 9 + n * 1.3)), y: -q * 26 * rnd('bu' + n, .3, 1.6)}; }};
+    case 'LA TRAMPA': return {linea: '#ff5a4a', l: (n, N, i) => { const u = sal((q - .22) / .1), m = n - (N - 1) / 2; return {y: lerp(m % 2 ? -60 : 60, 0, u), x: m * lerp(16, 0, u)}; }};
+    case '15 MINUTOS': return {l: n => n < 2 ? {s: 1 + .13 * Math.abs(Math.sin(q * Math.PI * 2)) ** 8} : {}};
+    case '12 HORAS': return {linea: '#ff5a4a', l: n => n < 2 ? {y: -90 * cae(q), c: '#ffb3a6'} : {}};
+    case 'HORMIGUEO': return {l: n => ({x: Math.sin(T * 83 + n * 9) * 4.5, y: Math.cos(T * 71 + n * 5) * 4.5, r: Math.sin(T * 60 + n * 3) * 3})};
+    case 'DOLOR': { const u = Math.abs(Math.sin(q * 4.6)) ** 5; return {g: `scale(${1 + .13 * u})`, linea: '#ff5a4a', l: () => ({c: `rgb(255,${Math.round(225 - 120 * u)},${Math.round(215 - 120 * u)})`})}; }
+    case 'NO\nRESPONDEN': return {linea: '#ff5a4a', l: (n, N, i) => { const u = sal((q - .3 - n * .05) / .4); return i ? {y: u * u * rnd('np' + n, 16, 52), r: u * rnd('nr' + n, 18, 60) * (n % 2 ? 1 : -1), o: 1 - .25 * u} : {}; }};
+    case 'TE AHOGAS': { const u = lin(q, .1, d); return {g: `translate(0 ${u * 130})`, linea: '#ff5a4a', l: n => ({y: Math.sin(T * 3 - n) * 8, o: 1 - u * .65})}; }
+    case 'OXÍGENO': return {g: `scale(${1 + .07 * Math.sin(q * 5.4)})`, linea: '#45e39b'};
+    case 'CÁMARA DE\nPRESIÓN': return {g: `scale(${lerp(1.22, .96, sal(q / .9))} ${lerp(.9, 1.02, sal(q / .9))})`};
+    case 'SE ACHICAN': return {g: `scale(${lerp(1.25, .62, lin(q, .1, d))})`};
+    case 'ANTES DE\n2 HORAS': return {l: (n, N, i) => i && n === 0 ? {s: 1 + .12 * Math.sin(T * 8)} : {}};
+    case 'MÁS DEL 90 %': return {g: `scale(${lerp(.72, 1.06, sal(q / 1.3))})`, linea: '#45e39b'};
+    case '¿BAJARÍAS?': return {g: `translate(0 ${lin(q, .2, 2) * 46})`, l: n => ({y: Math.sin(T * 3.2 - n * .7) * 12, r: Math.cos(T * 3.2 - n * .7) * 4})};
   }
   return {};
 };
