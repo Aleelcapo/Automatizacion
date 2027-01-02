@@ -403,6 +403,36 @@ const gesto = (t: string, q: number, T: number, d: number): Gesto => {
     case '1 ENTRE\nMILES': return {linea: '#ffd23c', l: (n, N, r) => !r && n === 0 ? {c: '#ff7a6a', s: 1.12} : {}};
     case 'SE ENTRENA': return {linea: '#45e39b', l: n => ({y: -8 * Math.max(0, Math.sin(T * 7 - n * .6))})};
     case '¿CUÁNDO\nPARAR?': return {linea: '#ffd23c'};
+    // piloto
+    case 'SIN\nMOTORES': { const u = sal((q - .4) / .9); return {linea: '#ff5a4a', l: (n, N, r) => r ? {c: n < N * u ? '#8a86b0' : '#ff9a8c'} : {}}; }
+    case '10.000 M': return {linea: '#45e39b', l: n => ({y: 6 * Math.sin(T * 2.4 - n * .5)})};
+    case '+300\nPERSONAS': return {linea: '#ffd23c', l: (n, N, r) => r ? {y: -9 * Math.max(0, Math.sin(T * 7 - n * .7))} : {c: '#ffe08a'}};
+    case 'NO CAE ASÍ': { const u = lin(q, .2, 1.2); return {linea: '#ff5a4a', l: n => n > 2 && n < 7 ? {y: 34 * u * u, r: 10 * u * (n % 2 ? 1 : -1), c: '#ff9a8c'} : {}}; }
+    case 'PLANEA': return {linea: '#45e39b', l: (n, N) => ({y: 6 * (n - N / 2) + 5 * Math.sin(T * 3 - n * .5), r: 4, c: '#8ff0c0'})};
+    case 'PIERDE\nALTURA': { const u = lin(q, .1, d); return {linea: '#ff5a4a', l: (n, N, r) => r ? {y: 7 * n * u, c: '#ff9a8c'} : {}}; }
+    case '20 MINUTOS': { const i = Math.floor(q * 6); return {linea: '#ff5a4a', l: n => n > 2 && n < 3 + i ? {c: '#8a86b0'} : {}}; }
+    case 'VELOCIDAD\nEXACTA': { const u = 1 - sal(q / 1.1); return {linea: '#45e39b', l: (n, N, r) => r ? {c: '#8ff0c0'} : {x: 22 * u * Math.sin(T * 9)}}; }
+    case 'SIN\nENERGÍA': return {linea: '#ff5a4a', l: (n, N, r) => r ? {c: Math.sin(T * 31 + n * 2) > lin(q, .1, 1.2) * 2 - 1 ? '#ffe08a' : '#6a668e'} : {}};
+    case 'UNA HÉLICE': return {linea: '#45e39b', l: n => n > 3 ? {y: 7 * Math.sin(T * 10 - n), r: 6 * Math.cos(T * 10 - n), c: '#ffe08a'} : {}};
+    case 'EL VIENTO': { const u = 1 - sal(q / .6); return {linea: '#45e39b', l: n => n > 2 ? {x: 60 * u + 4 * Math.sin(T * 8 - n), c: '#9fe8ff'} : {}}; }
+    case 'DA\nENERGÍA': return {linea: '#45e39b', l: (n, N, r) => r ? {c: n < N * lin(q, .1, .7) ? '#ffe08a' : '#6a668e'} : {}};
+    case 'MANDOS': return {linea: '#45e39b'};
+    case 'MAYDAY': return {linea: '#ff5a4a', l: n => ({s: 1 + .10 * Math.max(0, Math.sin(T * 9 - n * .5)), c: '#ff9a8c'})};
+    case '¿ENCIENDE?': return {linea: '#ffd23c', l: n => ({c: Math.sin(T * 24 + n * 2) > .2 ? '#ffe08a' : '#8a86b0'})};
+    case 'UNA PISTA': return {linea: '#45e39b'};
+    case 'UN SOLO\nINTENTO': return {linea: '#ff5a4a', l: (n, N, r) => r ? {s: 1 + .07 * Math.max(0, Math.sin(T * 9)), c: '#ff9a8c'} : {}};
+    case 'EL ERROR:\nSUBIR LA NARIZ': { const u = sal((q - .7) / .9); return {linea: '#ff5a4a', l: (n, N, r) => r ? {y: -2.6 * (n - N / 2) * u, c: '#ff9a8c'} : {}}; }
+    case 'SE\nFRENA': { const u = 1 - sal(q / 1); return {linea: '#ff5a4a', l: (n, N, r) => r ? {x: -60 * u, c: '#ff9a8c'} : {}}; }
+    case 'EL AIRE SE\nDESPEGA': { const u = lin(q, .2, 1.1); return {linea: '#ff5a4a', l: (n, N, r) => r ? {y: u * 9 * Math.sin(T * 11 + n * 2), r: u * 8 * Math.sin(T * 9 + n), c: '#ff9a8c'} : {}}; }
+    case 'CAE': { const u = lin(q, .15, d); return {linea: '#ff5a4a', l: n => ({y: 40 * u * u * (1 + n * .4), c: '#ff9a8c'})}; }
+    case '¿MUY ALTO?': return {linea: '#ffd23c', l: n => ({y: -10 * sal(q / .6)})};
+    case 'DAR\nVUELTAS': return {linea: '#45e39b', l: (n, N, r) => r ? {y: 9 * Math.sin(T * 6 - n * .8), x: 5 * Math.cos(T * 6 - n * .8), c: '#8ff0c0'} : {}};
+    case '¿IMPOSIBLE?': return {linea: '#ffd23c'};
+    case 'AÑO 2001': return {linea: '#ffd23c', l: n => n > 3 ? {c: '#ffe08a'} : {}};
+    case '306\nPERSONAS': return {linea: '#ffd23c', l: (n, N, r) => r ? {} : {c: '#ffe08a'}};
+    case '19 MINUTOS\nPLANEANDO': return {linea: '#45e39b', l: (n, N, r) => r ? {y: 6 * Math.sin(T * 3 - n * .5), c: '#8ff0c0'} : {}};
+    case 'TODOS\nVIVOS': return {linea: '#45e39b', l: (n, N, r) => ({y: -14 * Math.max(0, Math.sin(T * 7 - n * .7 - r)), c: r ? '#8ff0c0' : undefined})};
+    case '¿HABRÍAS\nMANTENIDO\nLA CALMA?': return {linea: '#ffd23c'};
   }
   return {};
 };
