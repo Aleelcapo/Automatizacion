@@ -8,8 +8,9 @@ import {Pose, V3} from '../tres/persona';
 import {CUB} from '../tres/barco';
 import {Toma, dibuja, nivel, pant} from '../tres/mundo';
 import {Icono, boca} from './Vida';
+import {FIN} from './datos';
 import * as P2 from './Parte2';
-import {Letra} from './Letras';
+import {Letra, SOLO, soloLetras} from './Letras';
 /** Los primeros 17 segundos del marinero: un solo mundo 3D dibujado y una toma que vuela sin cortes. */
 export type K3 = [number, V3][];
 /** Curva suave que pasa por los puntos sin frenar en cada uno. */
@@ -77,7 +78,7 @@ export const TIP: React.CSSProperties = {fontFamily: FONT, fontWeight: 700, font
 
 export const Titular = Letra;
 const Encima: React.FC<{T: number}> = ({T}) => { const cam = camEn(T), seg = Math.round(k(T, [[11.2, 0], [13.4, 60]])); const [ux, uy, um] = T > 9 && T < 11.2 ? pant(cam, [X0, .3, Z]) : [0, 0, 0]; const [bx, by] = T >= 14.1 && T < 15.3 ? pant(cam, enB(T, [XB, CUB + 1.68, 2.7])) : [0, 0]; void um;
-  return <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute', left: 0, top: 0}}>
+  return soloLetras(<svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute', left: 0, top: 0}}>
     {T >= 2.05 && T < 3.02 && <g>{range(9).map(i => <path key={i} d={`M${120 + i * 120 + Math.sin(T * 2 + i) * 30} -40L${-180 + i * 170} 2000H${-60 + i * 170}L${190 + i * 120} -40Z`} fill="#c9ffff" opacity={.05 + .04 * Math.sin(T * 5 + i * 2)} />)}{range(110).map(i => { const q = (T - 2.05) * rnd('bv' + i, .5, 1.5) + rnd('bo' + i, -.25, .5), x = 540 + rnd('bx' + i, -1, 1) * 330 + Math.sin(T * 8 + i) * 16, y = 1500 - q * 1150, r = 4 + Math.pow(rnd('br' + i, 0, 1), 3) * 46; return q > 0 && <g key={i} transform={`translate(${x} ${y})`}><circle r={r} fill="#9fe9ee" fillOpacity={.22} stroke="#0c2430" strokeWidth={Math.min(5, 1.5 + r * .12)} /><circle r={r * .86} fill="none" stroke="#e9ffff" strokeWidth={Math.max(1.5, r * .1)} opacity={.75} /><circle cx={-r * .35} cy={-r * .35} r={r * .2} fill="#fff" /></g>; })}</g>}
     {T >= 14.4 && T < 15.3 && [14.4, 14.62, 14.84, 15.06].map(t => { const u = (T - t) / .55; return u > 0 && u < 1 && <ellipse key={t} cx={bx} cy={by} rx={270 + u * 700} ry={300 + u * 760} fill="none" stroke="#fff3c8" strokeWidth={26 * (1 - u)} opacity={.75 * (1 - u)} />; })}
     {T > 9.55 && T < 11.05 && <g transform={`translate(${ux} ${uy}) rotate(${(1 - resorte(T, 9.55, 8, 9)) * 90})`} opacity={1 - lin(T, 10.9, 11.05)} fill="none" strokeLinecap="round">{[['#0d0709', 26], ['#ffd23c', 13]].map(([c, w]) => <g key={c} stroke={c as string} strokeWidth={w as number}><circle r={lerp(330, 92, resorte(T, 9.55, 8, 9))} /><path d="M0 -125v-52M0 125v52M-125 0h-52M125 0h52" /></g>)}</g>}
@@ -85,11 +86,12 @@ const Encima: React.FC<{T: number}> = ({T}) => { const cam = camEn(T), seg = Mat
     <Vignette o={.52} />
     <Titular T={T} a={3.72} b={4.36} t="¿QUÉ HACES?" c="#ffd23c" s={134} /><Titular T={T} a={6.75} b={7.95} t={'NO SE\nDETIENE'} s={134} /><Titular T={T} a={9.6} b={11.02} t="UN PUNTO" c="#ffd23c" x={430} s={136} /><Titular T={T} a={14.24} b={15.2} t="¡GRITA!" c="#ffd23c" s={170} /><Titular T={T} a={15.5} b={16.6} t="SALVAVIDAS" x={430} s={118} />
     <Letra T={T} a={11.25} b={13.28} t={`${seg} s`} s={170} fijo /><Letra T={T} a={13.28} b={14.05} t="1 MINUTO" c="#ffd23c" s={140} />
-  </svg>; };
+  </svg>, [Letra]); };
 export const FINT = 17;
 export const MarineroToma = () => { const T = useCurrentFrame() / useVideoConfig().fps, fuera = (T < 2.05 || T >= 3.02) && !P2.dentro(T), cam = camEn(T), p = (q: V3) => pant(cam, q), [cx, cy] = T < 2 ? p([XB, 5, 1]) : [0, 0], [ax, ay] = T > 16.4 ? p([X0 - 2, 0, Z + .6]) : [0, 0];
-  return <AbsoluteFill style={{background: '#0b0709', overflow: 'hidden'}}><Mundo3 T={T} f={P2.color2(T)} />
+  if (SOLO) return <AbsoluteFill style={{opacity: 1 - lin(T, FIN - .35, FIN)}}><Encima T={T} />{T >= 17 && <P2.Encima2 T={T} cam={cam} />}</AbsoluteFill>;
+  return <AbsoluteFill style={{background: '#0b0709', overflow: 'hidden'}}><Mundo3 T={T} f={P2.color2(T)} /><AbsoluteFill key={T}>{/* capa nueva en cada cuadro: así el navegador no reusa un pedazo viejo de un destello */}
     <Rocio T={T} t0={.52} d={1.3} x={cx} y={cy + 200} n={1900} e={950} ancho={1500} niebla={46} s={5} abre={1.4} r={1.6} /><Rocio T={T} t0={1.98} d={.5} x={540} y={1300} n={1800} e={900} ancho={1100} niebla={90} s={6} abre={1.4} r={1.5} /><Rocio T={T} t0={2.98} d={.95} x={540} y={1450} n={1500} e={640} ancho={900} niebla={26} s={11} r={1.2} /><Rocio T={T} t0={16.58} d={.42} x={ax} y={ay} n={700} e={430} ancho={420} niebla={16} s={14} r={1.1} />
     {fuera && <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute', left: 0, top: 0}}><Lluvia t={T} v={.38} o={.6} /></svg>}
     {T >= 17 && <P2.Agua2 T={T} cam={cam} />}<Encima T={T} />{T >= 17 && <P2.Encima2 T={T} cam={cam} />}<svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute', left: 0, top: 0}}><Destello o={lin(T, 2.0, 2.05) * (1 - lin(T, 2.05, 2.22)) * .8 + lin(T, 2.96, 3.02) * (1 - lin(T, 3.02, 3.16)) * .75 + lin(T, 14.02, 14.1) * (1 - lin(T, 14.1, 14.24)) * .85} c="#e8fbff" /></svg>
-    <Redondo t={T} n={k(T, [[0, 1], [8, .9], [14, .8], [24, .66], [32.8, .54], [36, .5], [39.4, .4], [42, .26], [44.9, .2], [52.7, .12], [55.8, .12], [57, .6]])} o={lin(T, 4.5, 4.8) * (1 - lin(T, 57, 57.3))} vacioEsMalo>{Icono}</Redondo></AbsoluteFill>; };
+    <Redondo t={T} n={k(T, [[0, 1], [8, .9], [14, .8], [24, .66], [32.8, .54], [36, .5], [39.4, .4], [42, .26], [44.9, .2], [52.7, .12], [55.8, .12], [57, .6]])} o={lin(T, 4.5, 4.8) * (1 - lin(T, 57, 57.3))} vacioEsMalo>{Icono}</Redondo></AbsoluteFill></AbsoluteFill>; };
