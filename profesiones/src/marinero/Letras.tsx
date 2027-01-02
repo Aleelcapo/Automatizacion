@@ -378,6 +378,31 @@ const gesto = (t: string, q: number, T: number, d: number): Gesto => {
     case 'PUEDE\nVOLVER': { const u = Math.exp(-Math.abs(q - 1.1) * 4); return {linea: '#ff5a4a', l: (n, N, r) => r ? {y: -22 * u * Math.sin((n + 1) / (N + 1) * Math.PI), c: '#ff9a8c'} : {}}; }
     case 'RESPIRA\nMEJOR': { const u = .5 + .5 * Math.sin(q * 6); return {linea: '#45e39b', l: (n, N) => ({x: (n - (N - 1) / 2) * 7 * u, c: '#b6f7d8'})}; }
     case '¿SABRÍAS\nUSARLA?': return {linea: '#ffd23c'};
+    // anestesista
+    case 'NO RESPIRA': { const u = .5 + .5 * Math.sin(T * 5); return {linea: '#ff5a4a', l: n => n > 2 ? {y: 5 * u, c: '#ff9a8c'} : {}}; }
+    case 'SIN FUERZA': { const u = sal((q - .4) / 1); return {linea: '#ffd23c', l: n => n > 3 ? {y: 7 * u * (n - 3), r: 5 * u * (n % 2 ? 1 : -1)} : {}}; }
+    case 'DEPENDE\nDE TI': return {linea: '#ff5a4a', l: (n, N, r) => r ? {s: 1 + .08 * Math.max(0, Math.sin(T * 8)), c: '#ff9a8c'} : {}};
+    case 'UN TUBO': { const u = lin(q, 0, .7); return {linea: '#ffd23c', l: n => n > 2 ? {x: -70 * (1 - u)} : {}}; }
+    case 'NO ENTRA': { const u = Math.abs(Math.sin(q * 6)); return {linea: '#ff5a4a', l: n => n > 2 ? {x: 12 * u, c: '#ff9a8c'} : {}}; }
+    case 'MASCARILLA': return {linea: '#ffd23c', l: n => ({y: 5 * Math.sin(T * 5 - n * .4)})};
+    case 'NO PASA': { const u = Math.abs(Math.sin(q * 6)); return {linea: '#ff5a4a', l: n => n > 2 ? {x: 12 * u, c: '#ff9a8c'} : {}}; }
+    case 'CEREBRO:\nMINUTOS': { const i = Math.floor(q * 3.2); return {linea: '#ff5a4a', l: (n, N, r) => r ? {c: n < i ? '#8a86b0' : '#ff9a8c'} : {}}; }
+    case '1. DECIRLO': return {linea: '#45e39b', l: n => n > 2 ? {s: 1 + .12 * Math.max(0, Math.sin(T * 9 - n * .7)), c: '#8ff0c0'} : {}};
+    case 'CAMBIA\nLA SALA': { const u = 1 - sal(q / .6); return {linea: '#45e39b', l: (n, N, r) => ({x: (r ? 1 : -1) * 60 * u})}; }
+    case 'ÚLTIMO\nPLAN': return {linea: '#ffd23c', l: (n, N, r) => r ? {c: '#ffe08a', s: 1.06} : {}};
+    case '2. PUNTO\nBLANDO': { const u = Math.max(0, Math.sin(T * 4)); return {linea: '#45e39b', l: (n, N, r) => r ? {y: 12 * u * Math.exp(-((n - (N - 1) / 2) ** 2) / 2), c: '#ffe08a'} : {}}; }
+    case 'BAJO\nLA NUEZ': return {linea: '#45e39b', l: (n, N, r) => r ? {c: '#ffe08a'} : {}};
+    case '3. CORTE': { const u = sal((q - .5) / .3); return {linea: '#45e39b', l: n => n > 2 ? {y: (n % 2 ? 1 : -1) * 4 * u, x: (n > 5 ? 1 : -1) * 6 * u} : {}}; }
+    case 'UNA GUÍA': return {linea: '#45e39b', l: n => n > 3 ? {c: '#ffe08a', y: 5 * Math.sin(T * 6 - n)} : {}};
+    case 'EL TUBO': { const u = lin(q, 0, .7); return {linea: '#45e39b', l: n => n > 2 ? {y: -50 * (1 - u)} : {}}; }
+    case 'PASA EL\nOXÍGENO': return {linea: '#45e39b', l: (n, N, r) => r ? {y: 6 * Math.sin(T * 5 - n * .8), c: '#9fe8ff'} : {}};
+    case 'INSISTIR': { const u = Math.abs(Math.sin(q * 5.3)); return {linea: '#ff5a4a', l: () => ({x: 14 * u, c: '#ff9a8c'})}; }
+    case '¿INSISTIR?': return {linea: '#ffd23c'};
+    case 'GASTA\nOXÍGENO': { const u = lin(q, .2, d); return {linea: '#ff5a4a', l: (n, N, r) => r ? {c: n >= N * (1 - u) ? '#7a769c' : '#9fe8ff'} : {}}; }
+    case 'MUY RARO': return {linea: '#ffd23c'};
+    case '1 ENTRE\nMILES': return {linea: '#ffd23c', l: (n, N, r) => !r && n === 0 ? {c: '#ff7a6a', s: 1.12} : {}};
+    case 'SE ENTRENA': return {linea: '#45e39b', l: n => ({y: -8 * Math.max(0, Math.sin(T * 7 - n * .6))})};
+    case '¿CUÁNDO\nPARAR?': return {linea: '#ffd23c'};
   }
   return {};
 };
