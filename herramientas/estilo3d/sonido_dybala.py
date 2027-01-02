@@ -15,6 +15,7 @@ def aire(a,b,v=.05):ad(noise(b-a,90,420)*F.env(b-a,.3,.3),a,v)
 def papel(at):ad(noise(.30,1200,7000)*np.exp(-9*T(.30)),at,.30);golpe(at+.22,.4)
 def disparo(at):boom(at,.30,70);ad(noise(.5,300,3000)*np.exp(-9*T(.5)),at,.12)
 for c in(9.05,10.95,13.0,24.5,27.1,36.82,41.42,46.45,48.15,62.45,67.8,75.95,82.33,85.0,89.85,91.65,103.72,109.4,114.85,124.84):whoosh(c+.02,.20,.4)
+if os.environ.get('CANCION'):aco=lambda *a,**k:None  # con una canción encima, sin acordes propios
 # comienzo y final
 trib(0,5.95,.05);dato(.2,.28);dato(3.46,.4);subida(5.0,1.4,.16);boom(5.03,.55);aco((60,64,67,72),5.05,.07,2.2);trib(130.5,134.7,.05);subida(134.2,1.4,.10)
 # infancia

@@ -12,3 +12,6 @@ Son caricaturas: sin escudos, marcas ni imitación de voz. three.js (MIT) y la l
 
 ## Foto en Blender
 `blender_foto.js` arma la pose, `node blender_saca.js carpeta` saca mallas y color, `blender_prepara.py carpeta` hace las hebras de pelo, `blender_escena.py carpeta render.png porcentaje muestras` renderiza con Cycles (`pip install bpy`, Python 3.13) y `blender_junta.py carpeta render.png salida.jpg` suma el estadio. La cámara está escrita en `blender_foto.js` y en `blender_escena.py`: tienen que coincidir. El color se proyecta desde la cámara, así que por ahora sirve para fotos, no para mover la cámara.
+
+## Música de los videos de futbolistas
+El usuario quiere **su canción** ("Feet Don't Fail Me Now", de Joy Crookes) en todos los videos, no la música propia. El archivo lo manda él y no se guarda en el repositorio. Entregar siempre también la versión sin música y recordar el riesgo de derechos. Estribillo en 34,81 s, parte tranquila de 143,1 a 160,1 s y vuelta fuerte en 160,13 s: en Dybala la canción empieza en 29,79 s. Mezcla: `mezclar_cancion.sh`.
