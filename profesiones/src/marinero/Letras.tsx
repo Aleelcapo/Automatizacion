@@ -11,7 +11,7 @@ import {resorte} from '../vida';
 export const ESTILO = Number((getInputProps() as {letras?: number}).letras ?? 3);
 // las letras se miden para dibujar la línea y el papel: hay que esperar a que estén cargadas
 const espera = delayRender('letras'); Promise.all(['700 99px "Barlow Condensed"', '99px Anton', '99px "Permanent Marker"'].map(f => document.fonts.load(f, 'AÑ¿1'))).then(() => continueRender(espera));
-type P = {T: number; a: number; b: number; t: string; y?: number; x?: number; s?: number; c?: string; sub?: string; fijo?: boolean};
+type P = {claro?: boolean; T: number; a: number; b: number; t: string; y?: number; x?: number; s?: number; c?: string; sub?: string; fijo?: boolean};
 const ENF = '#ffd23c', PEL = '#ff4a42';
 const ancho = (() => { let c: CanvasRenderingContext2D | null = null; return (l: string, f: string, e = 0) => { c ??= document.createElement('canvas').getContext('2d')!; c.font = f; return c.measureText(l).width + e * l.length; }; })();
 /** tira de papel con los bordes cortados a mano */
@@ -301,7 +301,7 @@ const gesto = (t: string, q: number, T: number, d: number): Gesto => {
     case '3. DETECTOR': { const b = Math.sin(T * 16) > 0; return {linea: '#ffd23c', l: n => n > 1 ? {c: b ? '#ffe08a' : '#ffffff'} : {}}; }
     case 'ENVÍA\nSEÑAL': return {linea: '#ffd23c', l: (n, N, r) => r ? {s: 1 + .14 * Math.max(0, Math.sin(T * 9 - Math.abs(n - (N - 1) / 2) * 1.4)), c: '#ffe08a'} : {}};
     case 'EL NÚMERO\nBAJA': { const u = lin(q, .2, d); return {linea: '#45e39b', l: (n, N, r) => r ? {y: n * 13 * u} : {}}; }
-    case '4. LA VARA': { const u = Math.exp(-Math.abs(q - 1.3) * 8); return {linea: '#45e39b', l: n => n > 3 ? {y: 18 * u} : {}}; }
+    case '4. LA\nVARA': { const u = Math.exp(-Math.abs(q - 1.3) * 8); return {linea: '#45e39b', l: n => n > 3 ? {y: 18 * u} : {}}; }
     case 'ES LA\nGUÍA': return {linea: '#45e39b'};
     case '5. CAVAR': return {linea: '#45e39b', l: n => n > 1 ? {r: -12 * Math.max(0, Math.sin(T * 9 - n * .6)), y: -12 * Math.max(0, Math.sin(T * 9 - n * .6))} : {}};
     case 'NO\nENCIMA': { const u = lin(q, .1, .35); return {linea: '#ff5a4a', l: (n, N, r) => r ? {c: '#ff9a8c'} : {y: 16 * u, s: 1 + .12 * u}}; }
@@ -436,7 +436,7 @@ const gesto = (t: string, q: number, T: number, d: number): Gesto => {
   }
   return {};
 };
-export const Letra: React.FC<P> = ({T, a, b, t, y = 400, x = 460, s = 118, c = '#fff', sub, fijo}) => {
+export const Letra: React.FC<P> = ({T, a, b, t, y = 400, x = 460, s = 118, c = '#fff', sub, fijo, claro}) => {
   if (T < a || T > b) return null;
   const f = 1 - lin(T, b - .14, b), L = [...t.split('\n').map(l => ({l, k: 1})), ...(sub ? [{l: sub, k: .62}] : [])], id = fijo ? 'fijo' : t;
   let yy = 0;
@@ -454,8 +454,8 @@ export const Letra: React.FC<P> = ({T, a, b, t, y = 400, x = 460, s = 118, c = '
   if (ESTILO === 3) { const q = T - a, G = gesto(fijo ? 'cuenta' : t, q, T, b - a); return <g transform={`translate(${x} ${y}) ${G.g ?? ''}`} opacity={f}>{L.map(({l, k}, i) => {
     const z = s * k * 1.1, esp = z * .05, fu = `700 ${z}px "Barlow Condensed"`, w = ancho(fijo ? '00 s' : l, fu, esp), wl = ancho(l, fu, esp), cy = yy, last = i === L.length - 1; yy += z * (L[i + 1]?.k === .62 ? .82 : .96);
     const r = 1 - (1 - lin(T, a + .08, a + .42)) ** 3, col = c === PEL ? '#ff5a4a' : G.linea ?? '#5fe0d0', R = (w + 24) / 2, des = t.split('\n').slice(0, i).join('').length;
-    return <g key={i}><g style={{filter: 'drop-shadow(0 3px 5px rgba(5,6,15,.8)) drop-shadow(0 0 30px rgba(5,6,15,.6))'}} opacity={lin(T, a + i * .1, a + i * .1 + .1)}>{[...l].map((ch, n) => { const m = G.l?.(n, l.length, i, des + n) ?? {}, cx = -wl / 2 + ancho(l.slice(0, n), fu, esp) + ancho(ch, fu) / 2 + esp / 2;
-      return <text key={n} transform={`translate(${cx + (m.x ?? 0)} ${cy + (m.y ?? 0)}) rotate(${m.r ?? 0} 0 ${-z * .36}) scale(${m.s ?? 1})`} opacity={m.o ?? 1} textAnchor="middle" fontSize={z} fontFamily="Barlow Condensed" fontWeight={700} fill={m.c ?? '#fff'}>{ch}</text>; })}
+    return <g key={i}><g style={{filter: claro ? 'drop-shadow(0 4px 4px rgba(10,20,50,.7)) drop-shadow(0 0 34px rgba(10,30,80,.75))' : 'drop-shadow(0 3px 5px rgba(5,6,15,.8)) drop-shadow(0 0 30px rgba(5,6,15,.6))'}} opacity={lin(T, a + i * .1, a + i * .1 + .1)}>{[...l].map((ch, n) => { const m = G.l?.(n, l.length, i, des + n) ?? {}, cx = -wl / 2 + ancho(l.slice(0, n), fu, esp) + ancho(ch, fu) / 2 + esp / 2;
+      return <text key={n} transform={`translate(${cx + (m.x ?? 0)} ${cy + (m.y ?? 0)}) rotate(${m.r ?? 0} 0 ${-z * .36}) scale(${m.s ?? 1})`} opacity={m.o ?? 1} textAnchor="middle" fontSize={z} fontFamily="Barlow Condensed" fontWeight={700} fill={m.c ?? '#fff'} {...(claro ? {stroke: '#14264a', strokeWidth: z * .13, strokeLinejoin: 'round' as const, paintOrder: 'stroke'} : {})}>{ch}</text>; })}
       {last && !G.sinLinea && <g transform={`translate(0 ${cy + z * .2})`}><rect x={-R * r} width={(R * 2 + (G.flecha ?? 0)) * r} height={10} rx={5} fill={col} />{!!G.flecha && <path d="M-30 -21L0 5L-30 31" transform={`translate(${-R * r + (R * 2 + G.flecha) * r} 0)`} fill="none" stroke={col} strokeWidth={11} strokeLinecap="round" strokeLinejoin="round" />}</g>}</g></g>; })}</g>; }
   return null;
 };
