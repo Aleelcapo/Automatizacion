@@ -265,6 +265,32 @@ const gesto = (t: string, q: number, T: number, d: number): Gesto => {
     case 'BAJÓ': case 'TAMBIÉN\nBAJÓ': { const u = lin(q, 0, d); return {linea: '#ff5a4a', l: (n, N, r) => r || t === 'BAJÓ' ? {y: 46 * u, c: '#ff9a8c'} : {}}; }
     case '2002': case 'ALEMANIA': case '71\nPERSONAS': case 'MUCHAS\nFALLAS': case 'NO UNA\nPERSONA': return {sinLinea: true};
     case '¿TE HABRÍAS\nCALLADO?': return {linea: '#ffd23c'};
+    // minero
+    case 'ATRAPADO': { const u = sal(q / .35); return {linea: '#ff5a4a', l: (n, N) => ({x: -(n - (N - 1) / 2) * 9 * u, y: 3 * Math.sin(T * 30 + n)})}; }
+    case 'POLVO': return {sinLinea: true, l: n => ({x: 10 * Math.sin(T * 5 + n * 1.7), y: 9 * Math.cos(T * 4 + n * 2.3), r: 8 * Math.sin(T * 3 + n)})};
+    case 'OSCURIDAD': { const u = lin(q, .1, d); return {sinLinea: true, l: n => ({c: u > n / 9 ? '#7a7488' : '#ffffff'})}; }
+    case 'SALIDA\nTAPADA': { const u = Math.exp(-Math.max(0, q - .35) * 7); return {linea: '#ff5a4a', l: (n, N, r) => r ? {y: q < .35 ? -120 * (1 - q / .35) ** 2 : 8 * u, r: 4 * Math.sin(n * 2.3), c: '#ff9a8c'} : {}}; }
+    case 'NADIE\nSABE': { const u = lin(q, .4, d); return {linea: '#ffd23c', g: `scale(${1 - .18 * u})`}; }
+    case '1. CUENTA\nA TU GENTE': { const i = Math.floor((q - .05) / .4); return {linea: '#45e39b', l: (n, N, r) => r && Math.floor(n / N * 3) === i ? {y: -14, c: '#8ff0c0', s: 1.1} : {}}; }
+    case '2. CONTAR\nTODO': return {linea: '#45e39b', l: (n, N, r) => r ? {y: -16 * Math.max(0, Math.sin(q * 6 - n * .8))} : {}};
+    case 'AGUA': return {linea: '#6fd0f0', l: n => ({y: 8 * Math.sin(T * 7 + n * .9), c: '#a8e6ff'})};
+    case 'COMIDA': return {linea: '#ffb03a', l: n => ({s: 1 + .08 * Math.max(0, Math.sin(T * 10 - n)), c: '#ffd08a'})};
+    case 'LUZ': { const f = Math.sin(T * 22) > -.5 || q > .3; return {linea: '#ffd23c', l: () => ({c: f ? '#fff0a0' : '#8a8068'})}; }
+    case 'REPARTIR\nYA': { const u = sal((q - .1) / .6); return {linea: '#45e39b', l: (n, N, r) => r ? {} : {x: (Math.floor(n / 2) - 1.5) * 16 * u}}; }
+    case 'VA A\nTARDAR': { const u = lin(q, 0, d); return {linea: '#ffd23c', l: (n, N, r) => r ? {x: (n - (N - 1) / 2) * 15 * u} : {}}; }
+    case 'APAGAR\nLÁMPARAS': return {linea: '#45e39b', l: (n, N, r) => r ? {c: q > .25 + n * .13 ? '#8a8498' : '#ffe28a'} : {}};
+    case '3. TURNOS': { const i = Math.floor(q * 4) % 6; return {linea: '#45e39b', l: n => n > 1 && n - 2 === i ? {y: -14, c: '#8ff0c0'} : {}}; }
+    case 'UNA TAREA\nCADA UNO': return {linea: '#45e39b', l: n => ({y: -8 * Math.max(0, Math.sin(T * 6 - n * 1.6))})};
+    case 'GASTAR\nTODO': { const u = lin(q, .3, d); return {linea: '#ff5a4a', l: (n, N, r) => r && u > (n + .5) / N ? {s: .55, y: 30, c: '#8a6a68'} : r ? {c: '#ff9a8c'} : {}}; }
+    case 'CHILE\n2010': case '33\nMINEROS': return {linea: '#ffd23c'};
+    case 'A 700 M': { const u = sal(q / .6); return {linea: '#ff5a4a', l: n => ({y: lerp(-90, 0, u) + 0 * n})}; }
+    case 'DÍA 1': case 'DÍA 6': case 'DÍA 12': case 'DÍA 17': return {linea: '#ffd23c', l: n => n > 2 ? {c: '#ffe08a', y: lerp(-30, 0, sal(q / .16))} : {}};
+    case 'LOS\nENCONTRARON': { const u = q < 1.1 ? 0 : Math.exp(-(q - 1.1) * 7) * Math.sin((q - 1.1) * 50); return {linea: '#45e39b', g: `translate(0 ${16 * u})`, l: (n, N, r) => r ? {c: '#8ff0c0'} : {}}; }
+    case '69 DÍAS': return {linea: '#ffd23c'};
+    case 'UNO\nPOR UNO': { const u = (n: number) => sal((q - n * .12) / .3); return {linea: '#45e39b', l: (n, N, r) => r ? {y: lerp(90, 0, u(n)), s: Math.max(.01, u(n))} : {}}; }
+    case 'APENAS\nCABEN': { const u = sal(q / .8); return {linea: '#ffd23c', l: (n, N, r) => r ? {x: -(n - (N - 1) / 2) * 15 * u, r: 3 * Math.sin(n * 2) * u} : {}}; }
+    case 'SALIERON\nTODOS': return {linea: '#45e39b', l: n => ({y: -16 * Math.abs(Math.sin(T * 7 - n * .5)), c: '#c8ffe2'})};
+    case '¿ESPERARÍAS\n17 DÍAS?': return {linea: '#ffd23c'};
   }
   return {};
 };

@@ -5,7 +5,7 @@ export type V3 = [number, number, number];
 export type Mano = 'manoA' | 'manoR' | 'manoG' | 'manoI';
 export type Cara = {mira?: [number, number]; blink?: number; ceja?: number; enojo?: number; boca?: number; ancho?: number; feliz?: number};
 /** Manos y pies en metros, en el espacio de la persona (pies en y=0, mira a +z, su izquierda es +x). */
-export type Pose = {pos?: V3; giro?: number; cuerpo?: V3; cadera?: V3; columna?: V3; pecho?: V3; cabeza?: V3; mI?: V3; mD?: V3; codoI?: V3; codoD?: V3; pI?: V3; pD?: V3; rodI?: V3; rodD?: V3; manoI?: Mano; manoD?: Mano; munI?: V3; munD?: V3; cara?: Cara; e?: number; tobI?: number; tobD?: number};
+export type Pose = {off?: boolean; pos?: V3; giro?: number; cuerpo?: V3; cadera?: V3; columna?: V3; pecho?: V3; cabeza?: V3; mI?: V3; mD?: V3; codoI?: V3; codoD?: V3; pI?: V3; pD?: V3; rodI?: V3; rodD?: V3; manoI?: Mano; manoD?: Mano; munI?: V3; munD?: V3; cara?: Cara; e?: number; tobI?: number; tobD?: number};
 export type Aspecto = {piel: string; pelo: string; iris: string; ropa: 'capa' | 'campera' | 'neopreno' | 'traje'; color: string; color2: string; pantalon: string; botas: string; gorro?: string; gorroT?: number; guantes?: string; barbijo?: string; ropaT?: number; barba?: number; edad?: number; mujer?: boolean; cabeza?: ('pelo' | 'cola' | 'rizos' | 'capucha')[]; gorra?: boolean; cofia?: string; chaleco?: string};
 const bin = (s: string) => { const b = atob(s), u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u.buffer; };
 type D = {n: number; pos: string; nor: string; ix: string; si?: string; sw?: string}; const cache: Record<string, THREE.BufferGeometry> = {};
