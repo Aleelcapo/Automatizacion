@@ -245,6 +245,26 @@ const gesto = (t: string, q: number, T: number, d: number): Gesto => {
     case 'NO HAY\nOTRA': { const u = Math.exp(-((q * 1.5) % 1) * 4); return {linea: '#ff5a4a', g: `scale(${1 + .07 * u})`}; }
     case 'DETENIDO': { const v = 1 - (1 - lin(q, 0, .5)) ** 4; return {linea: '#45e39b', g: `translate(${lerp(-300, 0, v)} 0) skewX(${16 * (1 - v) * (q < .3 ? 1 : .2)})`}; }
     case '¿HABRÍAS\nENTRADO?': return {linea: '#ffd23c', l: (n, N, r) => r ? {y: 6 * Math.sin(T * 2.6 + n * .6)} : {}};
+    // controlador
+    case 'RUMBO DE\nCHOQUE': { const u = (q * 1.3) % 1, v = u < .5 ? 1 - (u / .5) ** 2 : 0; return {linea: '#ff5a4a', l: (n, N, r) => r ? {x: (n < N / 2 ? -1 : 1) * 34 * v, c: '#ff9a8c', s: u > .5 && u < .65 ? 1.1 : 1} : {}}; }
+    case 'DOS\nLUCES': return {linea: '#ffd23c', l: n => ({c: Math.sin(T * 9 + n * .2) > -.2 ? '#ffe28a' : '#fff'})};
+    case 'CIENTOS\nDE PERSONAS': return {linea: '#ffd23c', l: n => ({y: -6 * Math.max(0, Math.sin(T * 7 - n * 1.9))})};
+    case '1. SEPARAR\nALTURAS': { const u = sal((q - .4) / .4); return {linea: '#45e39b', l: (n, N, r) => ({y: (r ? 15 : -15) * u})}; }
+    case 'UNO\nBAJA': case 'TÚ\nBAJAS': { const u = sal(q / .6); return {linea: '#ffd23c', l: (n, N, r) => r ? {y: 30 * u, c: '#ffe08a'} : {}}; }
+    case 'OTRO\nMANTIENE': return {linea: '#45e39b'};
+    case 'CLARO': case 'CORTO': return {linea: '#45e39b', g: `scale(${1 + .12 * Math.exp(-q * 9)})`};
+    case 'SIN\nGRITAR': { const u = sal(q / .7); return {linea: '#45e39b', g: `scale(${lerp(1.25, .94, u)})`}; }
+    case 'SU PROPIA\nALARMA': { const u = Math.sin(T * 24) * Math.exp(-((q * 1.8) % 1) * 3); return {linea: '#ffd23c', l: (n, N, r) => r ? {r: 7 * u, x: 3 * u, c: '#ffe08a'} : {}}; }
+    case 'SE\nCOMUNICAN': { const u = (q * 1.4) % 1; return {linea: '#45e39b', l: (n, N, r) => r ? {y: -20 * Math.exp(-(((n / (N - 1) - (Math.floor(q * 1.4) % 2 ? 1 - u : u)) / .14) ** 2)), c: '#8ff0c0'} : {}}; }
+    case 'TÚ\nSUBES': { const u = sal(q / .6); return {linea: '#45e39b', l: (n, N, r) => r ? {y: -14 * u, s: 1 + .08 * u, c: '#8ff0c0'} : {y: -22 * u}}; }
+    case 'TE\nCALLAS': case 'TÚ,\nSILENCIO': { const u = sal(q / .8); return {linea: '#45e39b', g: `scale(${lerp(1.12, .92, u)})`}; }
+    case 'MANDA\nLA ALARMA': case 'LA ALARMA\nMANDA': { const u = Math.exp(-((q * 1.5) % 1) * 5); return {linea: '#45e39b', g: `scale(${1 + .07 * u})`}; }
+    case 'EL ERROR:\nINSISTIR': { const u = Math.max(0, Math.sin((T - 39.35) * 7)) ** .4; return {linea: '#ff5a4a', l: (n, N, r) => r ? {y: 14 * u, s: 1 - .06 * u, c: '#ff9a8c'} : {}}; }
+    case 'CONTROL:\nBAJA': { const u = sal((q - .2) / .4); return {linea: '#ffd23c', l: (n, N, r) => r ? {y: 24 * u, c: '#ffe08a'} : {}}; }
+    case 'ALARMA:\nSUBE': { const u = sal((q - .2) / .3), v = Math.sin(T * 26) * 2.4; return {linea: '#45e39b', l: (n, N, r) => r ? {y: -12 * u, c: '#8ff0c0'} : {y: -24 * u, x: v, c: '#ff9a8c'}}; }
+    case 'BAJÓ': case 'TAMBIÉN\nBAJÓ': { const u = lin(q, 0, d); return {linea: '#ff5a4a', l: (n, N, r) => r || t === 'BAJÓ' ? {y: 46 * u, c: '#ff9a8c'} : {}}; }
+    case '2002': case 'ALEMANIA': case '71\nPERSONAS': case 'MUCHAS\nFALLAS': case 'NO UNA\nPERSONA': return {sinLinea: true};
+    case '¿TE HABRÍAS\nCALLADO?': return {linea: '#ffd23c'};
   }
   return {};
 };
