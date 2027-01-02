@@ -311,6 +311,26 @@ const gesto = (t: string, q: number, T: number, d: number): Gesto => {
     case 'RESPIRA': { const u = .5 + .5 * Math.sin(q * 5); return {linea: '#45e39b', l: (n, N) => ({x: (n - (N - 1) / 2) * 10 * u, s: 1 + .07 * u, c: '#b6f7d8'})}; }
     case '¿TE QUEDAS\nA CAVAR?': return {linea: '#45e39b'};
     case '¿O\nCORRES?': return {linea: '#ff5a4a', l: (n, N, r) => r ? {x: 8 * Math.sin(T * 9), y: -12 * Math.abs(Math.sin(T * 9 - n * .4)), r: 6} : {}};
+    // altura
+    case 'COLGANDO': return {linea: '#ffd23c', g: `rotate(${5 * Math.sin(T * 2.2)} 0 -120)`, l: n => ({y: 6 * Math.sin(T * 2.2 + n * .5)})};
+    case '¿YA\nPASÓ?': return {linea: '#ffd23c'};
+    case 'OTRO\nPELIGRO': { const u = Math.exp(-q * 5) * Math.sin(q * 46); return {linea: '#ff5a4a', g: `translate(${14 * u} 0)`, l: (n, N, r) => r ? {c: '#ff9a8c'} : {}}; }
+    case 'SIN\nMOVERSE': return {linea: '#ffd23c', l: () => ({c: '#dfe4f4'})};
+    case 'LA SANGRE\nSE QUEDA': { const u = lin(q, .2, d); return {linea: '#ff5a4a', l: (n, N, r) => r ? {y: 34 * u, c: '#ff8a8a'} : {c: u > n / 9 ? '#ff9a9a' : '#ffffff'}}; }
+    case 'SE\nDESMAYA': { const u = sal((q - .7) / .6); return {linea: '#ff5a4a', l: (n, N, r) => r ? {r: 16 * u * (n % 2 ? 1 : .6), y: 20 * u, c: '#ffb0a6'} : {}}; }
+    case 'Y PUEDE\nMORIR': return {linea: '#ff5a4a', l: (n, N, r) => r ? {c: '#ff8a7a'} : {}};
+    case '1. PEDIR\nRESCATE': return {linea: '#45e39b', l: (n, N, r) => r ? {s: 1 + .12 * Math.max(0, Math.sin(T * 10 - n)), c: '#8ff0c0'} : {}};
+    case '2. HÁBLALE': return {linea: '#45e39b', l: n => n > 1 ? {y: -14 * Math.max(0, Math.sin(T * 9 - n * .8))} : {}};
+    case 'PISA LAS\nCINTAS': { const u = Math.max(0, Math.sin(T * 6)); return {linea: '#45e39b', g: `translate(0 ${10 * u})`, l: (n, N, r) => r ? {c: '#ffe08a'} : {s: 1 - .06 * u}}; }
+    case 'LA SANGRE\nCIRCULA': return {linea: '#45e39b', l: (n, N, r) => r ? {y: -16 * Math.max(0, Math.sin(T * 8 - n * .8)), c: '#8ff0c0'} : {}};
+    case '3. BAJARLO': { const u = lin(q, 0, .9); return {linea: '#45e39b', l: n => n > 1 ? {y: lerp(-80, 0, sal(u))} : {}}; }
+    case 'SIEMPRE\nAL MÉDICO': return {linea: '#45e39b', l: (n, N, r) => r ? {c: '#8ff0c0'} : {}};
+    case 'EL ERROR:\nRELAJARSE': return {linea: '#ff5a4a', l: (n, N, r) => r ? {c: '#ff9a8c', y: 8 * Math.sin(T * 2.4 - n * .5)} : {}};
+    case 'NO PUEDE': { const u = Math.exp(-q * 7); return {linea: '#ff5a4a', g: `scale(${1 + .3 * u})`}; }
+    case 'NO ES PARA\nQUEDARSE': return {linea: '#ff5a4a', l: (n, N, r) => r ? {c: '#ff9a8c'} : {}};
+    case 'EL PLAN\nES ANTES': return {linea: '#45e39b', l: (n, N, r) => r ? {c: '#8ff0c0'} : {}};
+    case 'NO\nDESPUÉS': return {linea: '#ff5a4a', l: (n, N, r) => r ? {c: '#ff9a8c'} : {}};
+    case '¿YA ESTABA\nA SALVO?': return {linea: '#ffd23c'};
   }
   return {};
 };
