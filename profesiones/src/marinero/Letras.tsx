@@ -291,6 +291,26 @@ const gesto = (t: string, q: number, T: number, d: number): Gesto => {
     case 'APENAS\nCABEN': { const u = sal(q / .8); return {linea: '#ffd23c', l: (n, N, r) => r ? {x: -(n - (N - 1) / 2) * 15 * u, r: 3 * Math.sin(n * 2) * u} : {}}; }
     case 'SALIERON\nTODOS': return {linea: '#45e39b', l: n => ({y: -16 * Math.abs(Math.sin(T * 7 - n * .5)), c: '#c8ffe2'})};
     case '¿ESPERARÍAS\n17 DÍAS?': return {linea: '#ffd23c'};
+    // rescatista
+    case 'ENTERRADO': return {linea: '#ff5a4a', l: n => ({y: 46 * sal((q - .25 - n * .05) / .5) * (n % 2 ? 1 : .6) - 24, r: 7 * Math.sin(n * 2.7)})};
+    case 'CASI\nSIN AIRE': { const u = .5 + .5 * Math.sin(T * 6); return {linea: '#ff5a4a', l: (n, N, r) => r ? {s: 1 - .10 * u, c: '#ff9a8c'} : {}}; }
+    case '9 DE 10\nVIVEN': return {linea: '#45e39b', l: (n, N, r) => r ? {y: -14 * Math.max(0, Math.sin(T * 7 - n)), c: '#8ff0c0'} : {}};
+    case 'SOLO\n3 DE 10': { const u = Math.exp(-q * 6) * Math.sin(q * 50); return {linea: '#ff5a4a', g: `translate(${14 * u} 0)`, l: (n, N, r) => r ? {c: '#ff9a8c'} : {}}; }
+    case '1. ¿VIENE\nOTRA?': return {linea: '#45e39b', l: (n, N, r) => r ? {x: 10 * Math.sin(T * 3)} : {}};
+    case '2. MARCA\nEL LUGAR': { const u = sal((q - .45) / .25); return {linea: '#45e39b', l: (n, N, r) => r ? {y: lerp(-70, 0, u), c: '#8ff0c0'} : {}}; }
+    case '3. DETECTOR': { const b = Math.sin(T * 16) > 0; return {linea: '#ffd23c', l: n => n > 1 ? {c: b ? '#ffe08a' : '#ffffff'} : {}}; }
+    case 'ENVÍA\nSEÑAL': return {linea: '#ffd23c', l: (n, N, r) => r ? {s: 1 + .14 * Math.max(0, Math.sin(T * 9 - Math.abs(n - (N - 1) / 2) * 1.4)), c: '#ffe08a'} : {}};
+    case 'EL NÚMERO\nBAJA': { const u = lin(q, .2, d); return {linea: '#45e39b', l: (n, N, r) => r ? {y: n * 13 * u} : {}}; }
+    case '4. LA VARA': { const u = Math.exp(-Math.abs(q - 1.3) * 8); return {linea: '#45e39b', l: n => n > 3 ? {y: 18 * u} : {}}; }
+    case 'ES LA\nGUÍA': return {linea: '#45e39b'};
+    case '5. CAVAR': return {linea: '#45e39b', l: n => n > 1 ? {r: -12 * Math.max(0, Math.sin(T * 9 - n * .6)), y: -12 * Math.max(0, Math.sin(T * 9 - n * .6))} : {}};
+    case 'NO\nENCIMA': { const u = lin(q, .1, .35); return {linea: '#ff5a4a', l: (n, N, r) => r ? {c: '#ff9a8c'} : {y: 16 * u, s: 1 + .12 * u}}; }
+    case 'DESDE\nEL COSTADO': { const u = sal(q / .6); return {linea: '#45e39b', l: (n, N, r) => r ? {x: lerp(150, 0, u), c: '#8ff0c0'} : {}}; }
+    case 'IRSE\nTODOS': { const u = lin(q, .5, d); return {linea: '#ff5a4a', l: (n, N, r) => r ? {x: u * u * 40 * (n + 1), r: 8 * u, c: '#ff9a8c'} : {}}; }
+    case 'PUEDE SER\nTARDE': { const i = Math.floor(q * 3.5); return {linea: '#ff5a4a', l: (n, N, r) => r ? {c: n <= i ? '#ff8a7a' : '#ffffff'} : {}}; }
+    case 'RESPIRA': { const u = .5 + .5 * Math.sin(q * 5); return {linea: '#45e39b', l: (n, N) => ({x: (n - (N - 1) / 2) * 10 * u, s: 1 + .07 * u, c: '#b6f7d8'})}; }
+    case '¿TE QUEDAS\nA CAVAR?': return {linea: '#45e39b'};
+    case '¿O\nCORRES?': return {linea: '#ff5a4a', l: (n, N, r) => r ? {x: 8 * Math.sin(T * 9), y: -12 * Math.abs(Math.sin(T * 9 - n * .4)), r: 6} : {}};
   }
   return {};
 };
