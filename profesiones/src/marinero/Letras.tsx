@@ -331,6 +331,29 @@ const gesto = (t: string, q: number, T: number, d: number): Gesto => {
     case 'EL PLAN\nES ANTES': return {linea: '#45e39b', l: (n, N, r) => r ? {c: '#8ff0c0'} : {}};
     case 'NO\nDESPUÉS': return {linea: '#ff5a4a', l: (n, N, r) => r ? {c: '#ff9a8c'} : {}};
     case '¿YA ESTABA\nA SALVO?': return {linea: '#ffd23c'};
+    // guardaparques
+    case 'LEJOS\nDE TODO': { const u = lin(q, .2, d); return {linea: '#ffd23c', l: (n, N, r) => r ? {} : {x: (n - (N - 1) / 2) * 15 * u}}; }
+    case 'LA CARNE': return {linea: '#ff5a4a', l: n => ({x: 2.5 * Math.sin(T * 40 + n), c: n > 2 ? '#ff9a8c' : undefined})};
+    case 'LA SANGRE': return {linea: '#ff5a4a', l: n => ({y: 8 * Math.sin(T * 12 - n * .8), c: n > 2 ? '#ff7a7a' : undefined})};
+    case 'LOS\nNERVIOS': return {linea: '#ffe36a', l: (n, N, r) => r ? {x: 4 * Math.sin(T * 47 + n * 3), y: 4 * Math.cos(T * 53 + n), c: '#ffe98a'} : {}};
+    case 'SE\nHINCHA': { const u = lin(q, .1, d); return {linea: '#ff5a4a', l: (n, N, r) => r ? {s: 1 + .28 * u, x: (n - (N - 1) / 2) * 15 * u, c: '#ff9a8c'} : {}}; }
+    case '1. ALÉJATE': { const u = lin(q, .2, d); return {linea: '#45e39b', g: `translate(${-26 * u} 0)`}; }
+    case '2. ANILLO\nY RELOJ': { const u = sal((q - 1.1) / .5); return {linea: '#45e39b', l: (n, N, r) => r ? {y: -12 * u * Math.abs(Math.sin(T * 7 - n * .6)), c: '#8ff0c0'} : n > 1 && q < 1.1 ? {y: -12 * Math.abs(Math.sin(T * 7 - n * .6))} : {}}; }
+    case 'SERÍAN UNA\nTRAMPA': { const u = sal((q - .2) / .5); return {linea: '#ff5a4a', l: (n, N, r) => r ? {x: -(n - (N - 1) / 2) * 12 * u, c: '#ff9a8c'} : {}}; }
+    case '3. QUIETO': return {linea: '#45e39b'};
+    case 'FOTO\nDE LEJOS': { const u = lin(q, 0, .9); return {linea: '#45e39b', g: `scale(${1.12 - .12 * u})`}; }
+    case 'NO LA\nPERSIGAS': return {linea: '#ff5a4a', l: (n, N, r) => r ? {c: '#ff9a8c'} : {}};
+    case 'DE\nPELÍCULA': { const u = Math.sin(T * 24) > .6 ? 3 : 0; return {linea: '#ffffff', g: `translate(0 ${u})`, l: () => ({c: '#f0f0f0'})}; }
+    case 'NO': { const u = Math.exp(-q * 9); return {linea: '#ff5a4a', g: `scale(${1 + .5 * u})`, l: () => ({c: '#ff8a7a'})}; }
+    case 'OTRA\nHERIDA': return {linea: '#ff5a4a', l: (n, N, r) => r ? {c: '#ff8a7a', y: (n % 2 ? 1 : -1) * 7 * lin(q, .2, .5)} : {}};
+    case 'CHUPAR\nNO SIRVE': return {linea: '#ff5a4a', l: (n, N, r) => r ? {c: '#ff9a8c'} : {s: 1 - .10 * Math.max(0, Math.sin(T * 6))}};
+    case 'NI HIELO': return {linea: '#ff5a4a', l: n => ({x: 2.5 * Math.sin(T * 50 + n * 2), c: n > 1 ? '#bfeaff' : undefined})};
+    case 'NI\nTORNIQUETE': { const u = sal((q - .1) / .6); return {linea: '#ff5a4a', l: (n, N, r) => r ? {x: -(n - (N - 1) / 2) * 8 * u, s: 1 - .06 * u, c: '#ff9a8c'} : {}}; }
+    case 'PIERDES\nEL BRAZO': { const u = lin(q, .2, d); return {linea: '#ff5a4a', l: (n, N, r) => r ? {c: u > n / N ? '#9a8ab8' : '#ff9a8c'} : {}}; }
+    case 'EL\nANTÍDOTO': return {linea: '#45e39b', l: (n, N, r) => r ? {c: Math.floor(T * 9) % 12 === n ? '#fff2b0' : '#8ff0c0'} : {}};
+    case 'HOSPITAL': return {linea: '#45e39b', l: n => ({y: -12 * Math.max(0, Math.sin(T * 8 - n * .7))})};
+    case 'GANAR\nTIEMPO': { const i = Math.floor(q * 4) % 6; return {linea: '#ffd23c', l: (n, N, r) => r ? {y: n === i ? -14 : 0, c: '#ffe08a'} : {}}; }
+    case '¿LA HABRÍAS\nCHUPADO?': return {linea: '#ffd23c'};
   }
   return {};
 };
